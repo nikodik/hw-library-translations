@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="avius.prisonlabor" name="Prison Labor" language="Russian" version="1">
+  <e k="D" t="InteractionDef" key="PL_BeIntrrogatedInteraction.label"><s>being interrogated</s><r>допрашиваемый</r></e>
+  <e k="D" t="InteractionDef" key="PL_BeIntrrogatedInteraction.logRulesInitiator.rulesStrings.0"><s>r_logentry-&gt;[INITIATOR_nameDef] called for mercy.</s><r>r_logentry-&gt;[INITIATOR_nameDef] взывает о пощаде.</r></e>
+  <e k="D" t="InteractionDef" key="PL_BeIntrrogatedInteraction.logRulesInitiator.rulesStrings.1"><s>r_logentry-&gt;[INITIATOR_nameDef] begged to spare the face.</s><r>r_logentry-&gt;[INITIATOR_nameDef] умолял пощадить лицо.</r></e>
+  <e k="D" t="InteractionDef" key="PL_BeIntrrogatedInteraction.logRulesInitiator.rulesStrings.2"><s>r_logentry-&gt;[INITIATOR_nameDef] kept silence.</s><r>r_logentry-&gt;[INITIATOR_nameDef] промолчал.</r></e>
+  <e k="D" t="InteractionDef" key="PL_BeIntrrogatedInteraction.logRulesInitiator.rulesStrings.3"><s>r_logentry-&gt;[INITIATOR_nameDef] has no idea.</s><r>r_logentry-&gt;[INITIATOR_nameDef] понятия не имеет.</r></e>
+  <e k="D" t="InteractionDef" key="PL_BeIntrrogatedInteraction.logRulesInitiator.rulesStrings.4"><s>r_logentry-&gt;[INITIATOR_nameDef] told everything.</s><r>r_logentry-&gt;[INITIATOR_nameDef] всё рассказал.</r></e>
+  <e k="D" t="InteractionDef" key="PL_InterrogateInteraction.label"><s>interrogate</s><r>допрашивать</r></e>
+  <e k="D" t="InteractionDef" key="PL_InterrogateInteraction.logRulesInitiator.rulesStrings.0"><s>r_logentry-&gt;[INITIATOR_nameDef] asked [RECIPIENT_nameDef] [askPart].</s><r>r_logentry-&gt;[INITIATOR_nameDef] спросил [RECIPIENT_nameDef] [askPart].</r></e>
+  <e k="D" t="InteractionDef" key="PL_InterrogateInteraction.logRulesInitiator.rulesStrings.1"><s>r_logentry-&gt;[INITIATOR_nameDef] ordered [RECIPIENT_nameDef] to told about [askPart].</s><r>r_logentry-&gt;[INITIATOR_nameDef] приказал [RECIPIENT_nameDef] рассказать о [askPart].</r></e>
+  <e k="D" t="InteractionDef" key="PL_InterrogateInteraction.logRulesInitiator.rulesStrings.2"><s>askPart-&gt;where is the loot</s><r>askPart-&gt;где добыча</r></e>
+  <e k="D" t="InteractionDef" key="PL_InterrogateInteraction.logRulesInitiator.rulesStrings.3"><s>askPart-&gt;why is Gamora</s><r>askPart-&gt;почему Гамора</r></e>
+  <e k="D" t="InteractionDef" key="PL_InterrogateInteraction.logRulesInitiator.rulesStrings.4"><s>askPart-&gt;when finally starts talking</s><r>askPart-&gt;когда наконец начнет говорить</r></e>
+  <e k="D" t="InteractionDef" key="PL_InterrogateInteraction.logRulesInitiator.rulesStrings.5"><s>askPart-&gt;where is their base</s><r>askPart-&gt;где их база</r></e>
+  <e k="D" t="JobDef" key="PL_Interrogate.reportString"><s>talking.</s><r>говорить.</r></e>
+  <e k="D" t="PawnColumnDef" key="PL_HasIntel.label"><s>Has intel</s><r>Имеет информацию</r></e>
+  <e k="D" t="PawnColumnDef" key="PL_IsWorking.label"><s>Is Working</s><r>Работает</r></e>
+  <e k="D" t="PreceptDef" key="PL_Interrogation.description"><s>Initiate a prisoner interrogation. Warden will take prisoner and try to get usefull information. Depends on warden's traits and abilities prisoner may end up pretty beat up.</s><r>Начать допрос заключенного. Надзиратель возьмет в плен и попытается добыть полезную информацию. В зависимости от качеств и способностей начальника тюрьмы, заключенный может быть изрядно избит.</r></e>
+  <e k="D" t="PreceptDef" key="PL_Interrogation.label"><s>prisoner interrogation</s><r>допрос заключенного</r></e>
+  <e k="D" t="RitualBehaviorDef" key="PL_Interrogation.roles.0.label"><s>warden</s><r>надзиратель</r></e>
+  <e k="D" t="RitualBehaviorDef" key="PL_Interrogation.roles.0.missingDesc"><s>an warden</s><r>надзиратель</r></e>
+  <e k="D" t="RitualBehaviorDef" key="PL_Interrogation.roles.1.label"><s>prisoner</s><r>заключенный</r></e>
+  <e k="D" t="RitualBehaviorDef" key="PL_Interrogation.roles.1.missingDesc"><s>a prisoner</s><r>заключенный</r></e>
+  <e k="D" t="RitualBehaviorDef" key="PL_Interrogation.spectatorFilter.description"><s>Spectators are not needed</s><r>Зрители не нужны</r></e>
+  <e k="D" t="RitualBehaviorDef" key="PL_Interrogation.stages.0.failTriggers.0.desc"><s>Convicted prisoner is not reachable.</s><r>Осужденный заключенный недоступен.</r></e>
+  <e k="D" t="RitualBehaviorDef" key="PL_Interrogation.stages.0.failTriggers.1.desc"><s>escort asleep</s><r>сопровождать спящего</r></e>
+  <e k="D" t="RoomRoleDef" key="PL_InterrogationRoom.label"><s>interrogation room</s><r>комната для допросов</r></e>
+  <e k="D" t="ThingDef" key="PL_InterrogationChair.description"><s>Not comfortable chair used to interrogate prisoners.</s><r>Неудобное кресло, на котором допрашивали заключенных.</r></e>
+  <e k="D" t="ThingDef" key="PL_InterrogationChair.label"><s>interrogation chair</s><r>стул для допросов</r></e>
+  <e k="D" t="ThoughtDef" key="PL_BitMe.stages.0.description"><s>this fricking lunatic bit me during interrogation</s><r>этот чертов псих укусил меня на допросе</r></e>
+  <e k="D" t="ThoughtDef" key="PL_BitMe.stages.0.label"><s>bit me</s><r>укусил меня</r></e>
+  <e k="D" t="ThoughtDef" key="PL_BrutallyInterrogated.stages.0.description"><s>they beat me up during interrogation</s><r>они избили меня на допросе</r></e>
+  <e k="D" t="ThoughtDef" key="PL_BrutallyInterrogated.stages.0.label"><s>brutal interrogation</s><r>жестокий допрос</r></e>
+  <e k="D" t="ThoughtDef" key="PL_Interrogated.stages.0.label"><s>interrogation</s><r>допрос</r></e>
+  <e k="D" t="ThoughtDef" key="PL_KindInterrogation.stages.0.description"><s>Interrogation was kind of... nice?</s><r>Допрос был вроде... приятным?</r></e>
+  <e k="D" t="ThoughtDef" key="PL_KindInterrogation.stages.0.label"><s>kind interrogation</s><r>добрый допрос</r></e>
+  <e k="D" t="WorkGiverDef" key="PrisonLabor_TakeInmateToBed.gerund"><s>taking to bed fellow prisoner</s><r>укладываю в постель товарища по заключению</r></e>
+  <e k="D" t="WorkGiverDef" key="PrisonLabor_TakeInmateToBed.label"><s>taking to bed fellow prisoner</s><r>укладываю в постель товарища по заключению</r></e>
+  <e k="D" t="WorkGiverDef" key="PrisonLabor_TakeInmateToBed.verb"><s>take to bed fellow prisoner</s><r>уложить в постель товарища по заключению</r></e>
+  <e k="K" key="PrisonLabor_EnableWorkByDefault"><s>Enable 'Force to Work' by default:</s><r>Включите «Принудительно работать» по умолчанию:</r></e>
+  <e k="K" key="PrisonLabor_EnableWorkByDefaultDesc"><s>When enabled all new prisoners will have enabled `Force to work` interaction mode</s><r>При включении у всех новых заключенных будет включен режим взаимодействия «Принудить к работе».</r></e>
+  <e k="K" key="PrisonLabor_MechWorksInLaborArea"><s>Mech can work in prison area</s><r>Мех может работать в тюрьме</r></e>
+  <e k="K" key="PrisonLabor_MechWorksInLaborAreaDesc"><s>When disabled mechs will not work in prison labor area</s><r>Когда роботы-инвалиды не будут работать в тюремно-трудовой зоне</r></e>
+  <e k="K" key="PrisonLabor_MissingComp"><s>Something goes wrong, pawn is missing important component.</s><r>Что-то пошло не так, в пешке отсутствует важный компонент.</r></e>
+  <e k="K" key="PrisonLabor_MustBePrisoner"><s>{0} must be a non player faction prisoner.</s><r>{0} должен быть пленником неигровой фракции.</r></e>
+  <e k="K" key="PrisonLabor_NoIntel"><s>{0} doesn't have any more intel.</s><r>У {0} больше нет информации.</r></e>
+  <e k="K" key="PrisonLabor_Prisoner"><s>Prisoner {0}</s><r>Узник {0}</r></e>
+  <e k="K" key="PrisonLabor_TooSoonInterrogation"><s>{0} needs some time before next interrogation.</s><r>{0} нужно некоторое время перед следующим допросом.</r></e>
+</AutoTranslateCache>
