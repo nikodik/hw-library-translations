@@ -1,0 +1,722 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="vanillaquestsexpanded.dronefactory" name="Vanilla Quests Expanded - Drone Factory" language="Russian" version="1">
+  <e k="D" t="BodyDef" key="VQE_DroneFlying.corePart.parts.5.customLabel"><s>main rotor</s><r>несущий винт</r></e>
+  <e k="D" t="BodyDef" key="VQE_DroneFlying.label"><s>flying drone</s><r>летающий дрон</r></e>
+  <e k="D" t="BodyDef" key="VQE_DroneLegless.corePart.parts.5.customLabel"><s>broken spine</s><r>сломанный позвоночник</r></e>
+  <e k="D" t="BodyDef" key="VQE_DroneLegless.label"><s>crippled drone</s><r>искалеченный дрон</r></e>
+  <e k="D" t="BodyDef" key="VQE_DroneWithLegs.corePart.parts.5.customLabel"><s>left leg</s><r>левая нога</r></e>
+  <e k="D" t="BodyDef" key="VQE_DroneWithLegs.corePart.parts.6.customLabel"><s>right leg</s><r>правая нога</r></e>
+  <e k="D" t="BodyDef" key="VQE_DroneWithLegs.label"><s>bipedal drone</s><r>двуногий дрон</r></e>
+  <e k="D" t="BodyDef" key="VQE_DroneWithSingleWheel.corePart.parts.5.customLabel"><s>wheel</s><r>колесо</r></e>
+  <e k="D" t="BodyDef" key="VQE_DroneWithSingleWheel.label"><s>drone</s><r>дрон</r></e>
+  <e k="D" t="BodyDef" key="VQE_DroneWithTreads.corePart.parts.1.customLabel"><s>front left tread</s><r>передний левый протектор</r></e>
+  <e k="D" t="BodyDef" key="VQE_DroneWithTreads.corePart.parts.2.customLabel"><s>back left tread</s><r>задний левый протектор</r></e>
+  <e k="D" t="BodyDef" key="VQE_DroneWithTreads.corePart.parts.3.customLabel"><s>front right tread</s><r>передний правый протектор</r></e>
+  <e k="D" t="BodyDef" key="VQE_DroneWithTreads.corePart.parts.4.customLabel"><s>back right tread</s><r>задний правый протектор</r></e>
+  <e k="D" t="BodyDef" key="VQE_DroneWithTreads.label"><s>drone</s><r>дрон</r></e>
+  <e k="D" t="BodyDef" key="VQE_DroneWithWheels.corePart.parts.5.customLabel"><s>front left wheel</s><r>переднее левое колесо</r></e>
+  <e k="D" t="BodyDef" key="VQE_DroneWithWheels.corePart.parts.6.customLabel"><s>front right wheel</s><r>переднее правое колесо</r></e>
+  <e k="D" t="BodyDef" key="VQE_DroneWithWheels.corePart.parts.7.customLabel"><s>rear left wheel</s><r>заднее левое колесо</r></e>
+  <e k="D" t="BodyDef" key="VQE_DroneWithWheels.corePart.parts.8.customLabel"><s>rear right wheel</s><r>заднее правое колесо</r></e>
+  <e k="D" t="BodyDef" key="VQE_DroneWithWheels.label"><s>drone</s><r>дрон</r></e>
+  <e k="D" t="BodyPartDef" key="VQE_DroneAntenna.label"><s>antenna</s><r>антенна</r></e>
+  <e k="D" t="BodyPartDef" key="VQE_DroneBrokenSpine.label"><s>broken spine</s><r>сломанный позвоночник</r></e>
+  <e k="D" t="BodyPartDef" key="VQE_DroneChassis.label"><s>chassis</s><r>шасси</r></e>
+  <e k="D" t="BodyPartDef" key="VQE_DroneCoreBodyPart.label"><s>core</s><r>основной</r></e>
+  <e k="D" t="BodyPartDef" key="VQE_DroneEye.label"><s>visual sensor</s><r>визуальный датчик</r></e>
+  <e k="D" t="BodyPartDef" key="VQE_DroneLeg.label"><s>leg</s><r>нога</r></e>
+  <e k="D" t="BodyPartDef" key="VQE_DroneRotor.label"><s>rotor</s><r>ротор</r></e>
+  <e k="D" t="BodyPartDef" key="VQE_DroneShell.label"><s>shell</s><r>оболочка</r></e>
+  <e k="D" t="BodyPartDef" key="VQE_DroneShellSection.label"><s>shell section</s><r>секция оболочки</r></e>
+  <e k="D" t="BodyPartDef" key="VQE_DroneShellSectionWithSpike.label"><s>spiked shell section</s><r>шипованная часть корпуса</r></e>
+  <e k="D" t="BodyPartDef" key="VQE_DroneTreads.label"><s>tread</s><r>ступать</r></e>
+  <e k="D" t="BodyPartDef" key="VQE_DroneWheel.label"><s>wheel</s><r>колесо</r></e>
+  <e k="D" t="BodyPartGroupDef" key="VQE_SpikedShellAttackTool.label"><s>shell spike</s><r>шип панциря</r></e>
+  <e k="D" t="BodyPartGroupDef" key="VQE_SpikedShellAttackTool.labelShort"><s>spike</s><r>шип</r></e>
+  <e k="D" t="DesignationDef" key="VQE_ReactivateDrone.description"><s>Reactivate this drone from standby.</s><r>Повторно активируйте этот дрон из режима ожидания.</r></e>
+  <e k="D" t="DesignationDef" key="VQE_ReactivateDrone.label"><s>reactivate drone</s><r>повторно активировать дрон</r></e>
+  <e k="D" t="DesignationDef" key="VQE_ShutdownDrone.description"><s>Shut down this drone permanently.</s><r>Выключите этот дрон навсегда.</r></e>
+  <e k="D" t="DesignationDef" key="VQE_ShutdownDrone.label"><s>shutdown drone</s><r>выключение дрона</r></e>
+  <e k="D" t="GameConditionDef" key="VQE_DroneStockpileTransmitter.description"><s>Long range drone transmitter is active, which allows ancient drones to raid nearby locations.</s><r>Активен передатчик дронов дальнего действия, что позволяет древним дронам совершать набеги на близлежащие локации.</r></e>
+  <e k="D" t="GameConditionDef" key="VQE_DroneStockpileTransmitter.endMessage"><s>Long range drone transmitter is no longer active.</s><r>Передатчик дрона дальнего действия больше не активен.</r></e>
+  <e k="D" t="GameConditionDef" key="VQE_DroneStockpileTransmitter.label"><s>drone transmitter active</s><r>передатчик дрона активен</r></e>
+  <e k="D" t="GameConditionDef" key="VQE_DroneStockpileTransmitter.startMessage"><s>Long range drone transmitter allows ancient drones to form raiding groups across the world.</s><r>Передатчик дронов дальнего действия позволяет древним дронам формировать рейдовые группы по всему миру.</r></e>
+  <e k="D" t="HediffDef" key="VQE_Broadcaster_Conversion.description"><s>Autobroadcaster is playing ideological rhetoric aimed at prisoners with the purpose of converting their beliefs.</s><r>Автовещатель разыгрывает идеологическую риторику, направленную на заключенных с целью изменить их убеждения.</r></e>
+  <e k="D" t="HediffDef" key="VQE_Broadcaster_Conversion.label"><s>conversion mode</s><r>режим преобразования</r></e>
+  <e k="D" t="HediffDef" key="VQE_Broadcaster_Conversion_Buff.description"><s>Autobroadcaster is playing ideological rhetoric aimed at prisoners with the purpose of converting their beliefs.</s><r>Автовещатель разыгрывает идеологическую риторику, направленную на заключенных с целью изменить их убеждения.</r></e>
+  <e k="D" t="HediffDef" key="VQE_Broadcaster_Conversion_Buff.label"><s>conversion mode</s><r>режим преобразования</r></e>
+  <e k="D" t="HediffDef" key="VQE_Broadcaster_Recruitment.description"><s>Autobroadcaster is playing propaganda messages aimed at prisoners with the purpose of lowering their resistance.</s><r>Автовещатель транслирует пропагандистские сообщения, направленные на заключенных с целью снижения их сопротивления.</r></e>
+  <e k="D" t="HediffDef" key="VQE_Broadcaster_Recruitment.label"><s>recruitment mode</s><r>режим набора</r></e>
+  <e k="D" t="HediffDef" key="VQE_Broadcaster_Recruitment_Buff.description"><s>Autobroadcaster is playing propaganda messages aimed at prisoners with the purpose of lowering their resistance.</s><r>Автовещатель транслирует пропагандистские сообщения, направленные на заключенных с целью снижения их сопротивления.</r></e>
+  <e k="D" t="HediffDef" key="VQE_Broadcaster_Recruitment_Buff.label"><s>recruitment mode</s><r>режим набора</r></e>
+  <e k="D" t="HediffDef" key="VQE_Broadcaster_Relax.description"><s>Autobroadcaster is playing soothing music that makes everyone a little bit more relaxed.</s><r>Автовещательная компания играет успокаивающую музыку, которая заставляет всех немного расслабиться.</r></e>
+  <e k="D" t="HediffDef" key="VQE_Broadcaster_Relax.label"><s>relax mode</s><r>режим релаксации</r></e>
+  <e k="D" t="HediffDef" key="VQE_Broadcaster_Relax_Buff.description"><s>Autobroadcaster is playing soothing music that makes everyone a little bit more relaxed.</s><r>Автовещательная компания играет успокаивающую музыку, которая заставляет всех немного расслабиться.</r></e>
+  <e k="D" t="HediffDef" key="VQE_Broadcaster_Relax_Buff.label"><s>relax mode</s><r>режим релаксации</r></e>
+  <e k="D" t="HediffDef" key="VQE_Broadcaster_WorkMode.description"><s>Autobroadcaster is playing energetic music that makes everyone work a little bit harder.</s><r>Autobroadcaster играет энергичную музыку, которая заставляет всех работать немного усерднее.</r></e>
+  <e k="D" t="HediffDef" key="VQE_Broadcaster_WorkMode.label"><s>work mode</s><r>режим работы</r></e>
+  <e k="D" t="HediffDef" key="VQE_Broadcaster_WorkMode_Buff.description"><s>Autobroadcaster is playing energetic music that makes everyone work a little bit harder.</s><r>Autobroadcaster играет энергичную музыку, которая заставляет всех работать немного усерднее.</r></e>
+  <e k="D" t="HediffDef" key="VQE_Broadcaster_WorkMode_Buff.label"><s>work mode</s><r>режим работы</r></e>
+  <e k="D" t="HediffDef" key="VQE_Overclock.description"><s>Performance increased at the cost of lifespan.</s><r>Повышение производительности за счет увеличения срока службы.</r></e>
+  <e k="D" t="HediffDef" key="VQE_Overclock.label"><s>overclocked</s><r>разогнан</r></e>
+  <e k="D" t="HediffDef" key="VQE_SensorLag.description"><s>Sensor lag causing capacity penalties.</s><r>Задержка датчика приводит к снижению пропускной способности.</r></e>
+  <e k="D" t="HediffDef" key="VQE_SensorLag.label"><s>sensor lag</s><r>задержка датчика</r></e>
+  <e k="D" t="JobDef" key="VQE_CarryDroneToTransmitter.reportString"><s>carrying TargetA to transmitter.</s><r>перенос TargetA на передатчик.</r></e>
+  <e k="D" t="JobDef" key="VQE_DecryptCore.reportString"><s>decrypting drone core.</s><r>расшифровка ядра дрона.</r></e>
+  <e k="D" t="JobDef" key="VQE_EnterStandby.reportString"><s>entering stand-by.</s><r>переход в режим ожидания.</r></e>
+  <e k="D" t="JobDef" key="VQE_GotoPatrolDest.reportString"><s>patrolling.</s><r>патрулирование.</r></e>
+  <e k="D" t="JobDef" key="VQE_ReactivateDrone.reportString"><s>reactivating TargetA.</s><r>повторно активируя TargetA.</r></e>
+  <e k="D" t="JobDef" key="VQE_RepairDrone.reportString"><s>repairing TargetA.</s><r>ремонт TargetA.</r></e>
+  <e k="D" t="JobDef" key="VQE_ShutdownDrone.reportString"><s>shutting down TargetA.</s><r>выключение TargetA.</r></e>
+  <e k="D" t="JobDef" key="VQE_StandOutOfTransmitterRange.reportString"><s>waiting for transmitter signal.</s><r>ожидание сигнала передатчика.</r></e>
+  <e k="D" t="MainButtonDef" key="VQE_Drones.description"><s>Manage your colony's drones.</s><r>Управляйте дронами вашей колонии.</r></e>
+  <e k="D" t="MainButtonDef" key="VQE_Drones.label"><s>Drones</s><r>Дроны</r></e>
+  <e k="D" t="MentalStateDef" key="VQE_ConnectionTimedOut.baseInspectLine"><s>Malfunctioning: Connection timed out</s><r>Неисправность: истекло время соединения.</r></e>
+  <e k="D" t="MentalStateDef" key="VQE_ConnectionTimedOut.label"><s>connection timed out</s><r>время соединения истекло</r></e>
+  <e k="D" t="MentalStateDef" key="VQE_Desync.baseInspectLine"><s>Malfunctioning: Desync</s><r>Неисправность: Рассинхронизация</r></e>
+  <e k="D" t="MentalStateDef" key="VQE_Desync.label"><s>desync</s><r>рассинхронизация</r></e>
+  <e k="D" t="MentalStateDef" key="VQE_DiagnosticLoop.baseInspectLine"><s>Malfunctioning: Diagnostic loop</s><r>Неисправность: Диагностический контур</r></e>
+  <e k="D" t="MentalStateDef" key="VQE_DiagnosticLoop.label"><s>diagnostic loop</s><r>диагностический контур</r></e>
+  <e k="D" t="MentalStateDef" key="VQE_FluidLeak.baseInspectLine"><s>Malfunctioning: Fluid leak</s><r>Неисправность: Утечка жидкости.</r></e>
+  <e k="D" t="MentalStateDef" key="VQE_FluidLeak.label"><s>fluid leak</s><r>утечка жидкости</r></e>
+  <e k="D" t="MentalStateDef" key="VQE_Hardcrash.baseInspectLine"><s>Malfunctioning: Hardcrash</s><r>Неисправность: Хардкраш</r></e>
+  <e k="D" t="MentalStateDef" key="VQE_Hardcrash.label"><s>hardcrash</s><r>хардкраш</r></e>
+  <e k="D" t="MentalStateDef" key="VQE_HardwareFailure.baseInspectLine"><s>Malfunctioning: Hardware failure</s><r>Неисправность: Аппаратный сбой</r></e>
+  <e k="D" t="MentalStateDef" key="VQE_HardwareFailure.label"><s>hardware failure</s><r>аппаратный сбой</r></e>
+  <e k="D" t="MentalStateDef" key="VQE_HoardingLoop.baseInspectLine"><s>Malfunctioning: Hoarding loop</s><r>Неисправность: накопительная петля</r></e>
+  <e k="D" t="MentalStateDef" key="VQE_HoardingLoop.label"><s>hoarding loop</s><r>накопительная петля</r></e>
+  <e k="D" t="MentalStateDef" key="VQE_Indexing.baseInspectLine"><s>Malfunctioning: Indexing</s><r>Неисправность: индексация</r></e>
+  <e k="D" t="MentalStateDef" key="VQE_Indexing.label"><s>indexing</s><r>индексирование</r></e>
+  <e k="D" t="MentalStateDef" key="VQE_Killswitch.baseInspectLine"><s>Malfunctioning: Killswitch</s><r>Неисправность: Killswitch</r></e>
+  <e k="D" t="MentalStateDef" key="VQE_Killswitch.label"><s>killswitch</s><r>аварийный выключатель</r></e>
+  <e k="D" t="MentalStateDef" key="VQE_Overclock.baseInspectLine"><s>Malfunctioning: Overclock</s><r>Неисправность: разгон</r></e>
+  <e k="D" t="MentalStateDef" key="VQE_Overclock.label"><s>overclock</s><r>разогнать</r></e>
+  <e k="D" t="MentalStateDef" key="VQE_Reboot.baseInspectLine"><s>Malfunctioning: Rebooting</s><r>Неисправность: перезагрузка</r></e>
+  <e k="D" t="MentalStateDef" key="VQE_Reboot.label"><s>rebooting</s><r>перезагрузка</r></e>
+  <e k="D" t="MentalStateDef" key="VQE_SelfDecommission.baseInspectLine"><s>Malfunctioning: Self-decommission</s><r>Неисправность: Самовывод</r></e>
+  <e k="D" t="MentalStateDef" key="VQE_SelfDecommission.label"><s>self-decommission</s><r>самовывод</r></e>
+  <e k="D" t="MentalStateDef" key="VQE_SensorLag.baseInspectLine"><s>Malfunctioning: Sensor lag</s><r>Неисправность: запаздывание датчика</r></e>
+  <e k="D" t="MentalStateDef" key="VQE_SensorLag.label"><s>sensor lag</s><r>задержка датчика</r></e>
+  <e k="D" t="NeedDef" key="VQE_Lifespan.description"><s>The remaining operational lifespan of the drone. When this reaches zero, the drone's core will be destroyed.</s><r>Оставшийся срок эксплуатации дрона. Когда оно достигнет нуля, ядро ​​дрона будет уничтожено.</r></e>
+  <e k="D" t="NeedDef" key="VQE_Lifespan.label"><s>lifespan</s><r>продолжительность жизни</r></e>
+  <e k="D" t="PawnColumnDef" key="VQE_AutoRepair.label"><s>Auto repair</s><r>Авторемонт</r></e>
+  <e k="D" t="PawnColumnDef" key="VQE_Draft.label"><s>Draft</s><r>Черновик</r></e>
+  <e k="D" t="PawnColumnDef" key="VQE_Lifespan.label"><s>Lifespan</s><r>Продолжительность жизни</r></e>
+  <e k="D" t="PawnColumnDef" key="VQE_LifespanDrainSpeed.label"><s>Drain speed</s><r>Скорость слива</r></e>
+  <e k="D" t="PawnColumnDef" key="VQE_Standby.label"><s>Standby</s><r>Поддерживать</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_AutobroadcasterDrone.label"><s>autobroadcaster drone</s><r>автовещательный дрон</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_AutobroadcasterDrone.labelPlural"><s>autobroadcaster drones</s><r>автовещательные дроны</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_BattleDrone.label"><s>battle drone</s><r>боевой дрон</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_BattleDrone.labelPlural"><s>battle drones</s><r>боевые дроны</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_CleanerDrone.label"><s>cleaner drone</s><r>дрон-пылесос</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_CleanerDrone.labelPlural"><s>cleaner drones</s><r>дроны-чистильщики</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_CraftingDroneKindDef.label"><s>crafting drone</s><r>создание дрона</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_CraftingDroneKindDef.labelPlural"><s>crafting drones</s><r>создание дронов</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_CrawlerDrone.label"><s>crawler drone</s><r>гусеничный дрон</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_CrawlerDrone.labelPlural"><s>crawler drones</s><r>гусеничные дроны</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_DriverDrone.label"><s>driver drone</s><r>водитель дрона</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_DriverDrone.labelPlural"><s>driver drones</s><r>водитель дронов</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_FarmingDrone.label"><s>farming drone</s><r>сельскохозяйственный дрон</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_FarmingDrone.labelPlural"><s>farming drones</s><r>сельскохозяйственные дроны</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_FirefighterDrone.label"><s>firefighter drone</s><r>пожарный дрон</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_FirefighterDrone.labelPlural"><s>firefighter drones</s><r>пожарные дроны</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_HaulerDrone.label"><s>hauler drone</s><r>дрон-тягач</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_HaulerDrone.labelPlural"><s>hauler drones</s><r>дроны-тягачи</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_HornetDrone.label"><s>hornet drone</s><r>шершень дрон</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_HornetDrone.labelPlural"><s>hornet drones</s><r>дроны-шершни</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_MinerDrone.label"><s>miner drone</s><r>шахтерский дрон</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_MinerDrone.labelPlural"><s>miner drones</s><r>шахтерские дроны</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_PackDrone.label"><s>pack drone</s><r>вьючный дрон</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_PackDrone.labelPlural"><s>pack drones</s><r>упаковка дронов</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_Protolancer.label"><s>protolancer</s><r>протолансер</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_Protolancer.labelPlural"><s>protolancers</s><r>протолансеры</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_RaiderDrone.label"><s>raider drone</s><r>рейдерский дрон</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_RaiderDrone.labelPlural"><s>raider drones</s><r>рейдерские дроны</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_ShufflerDrone.label"><s>shuffler drone</s><r>шаркающий дрон</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_ShufflerDrone.labelPlural"><s>shuffler drones</s><r>шаффлерные дроны</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_StingrayDrone.label"><s>stingray drone</s><r>скат-дрон</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_StingrayDrone.labelPlural"><s>stingray drones</s><r>дроны-скаты</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_TurretDrone.label"><s>turret drone</s><r>турельный дрон</r></e>
+  <e k="D" t="PawnKindDef" key="VQE_TurretDrone.labelPlural"><s>turret drones</s><r>турельные дроны</r></e>
+  <e k="D" t="PawnRenderTreeDef" key="VQE_PackDrone.root.children.1.debugLabel"><s>Carried thing</s><r>Несущая вещь</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleAutobroadcasterDrone.description"><s>Automatically assemble an autobroadcaster drone from steel and components.</s><r>Автоматически соберите дрон-автотранслятор из стали и комплектующих.</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleAutobroadcasterDrone.label"><s>Assemble autobroadcaster drone</s><r>Собрать дрон-автотранслятор</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleAutobroadcasterDrone.labelOverride"><s>Assemble autobroadcaster drone</s><r>Собрать дрон-автотранслятор</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleBattleDrone.description"><s>Automatically assemble a battle drone from steel and components.</s><r>Автоматически соберите боевой дрон из стали и комплектующих.</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleBattleDrone.label"><s>Assemble battle drone</s><r>Собрать боевой дрон</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleBattleDrone.labelOverride"><s>Assemble battle drone</s><r>Собрать боевой дрон</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleCleanerDrone.description"><s>Automatically assemble a cleaner drone from steel and components.</s><r>Автоматически соберите дрон-пылесос из стали и компонентов.</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleCleanerDrone.label"><s>Assemble cleaner drone</s><r>Собрать дрон-пылесос</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleCleanerDrone.labelOverride"><s>Assemble cleaner drone</s><r>Собрать дрон-пылесос</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleFarmingDrone.description"><s>Automatically assemble a farming drone from steel and components.</s><r>Автоматически соберите фермерский дрон из стали и компонентов.</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleFarmingDrone.label"><s>Assemble farming drone</s><r>Собрать сельскохозяйственный дрон</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleFarmingDrone.labelOverride"><s>Assemble farming drone</s><r>Собрать сельскохозяйственный дрон</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleFirefighterDrone.description"><s>Automatically assemble a firefighter drone from steel and components.</s><r>Автоматически соберите пожарный дрон из стали и комплектующих.</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleFirefighterDrone.label"><s>Assemble firefighter drone</s><r>Собрать пожарный дрон</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleFirefighterDrone.labelOverride"><s>Assemble firefighter drone</s><r>Собрать пожарный дрон</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleHaulerDrone.description"><s>Automatically assemble a hauler drone from steel and components.</s><r>Автоматически соберите дрон-тягач из стали и компонентов.</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleHaulerDrone.label"><s>Assemble hauler drone</s><r>Собрать дрон-тягач</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleHaulerDrone.labelOverride"><s>Assemble hauler drone</s><r>Собрать дрон-тягач</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleHornetDrone.description"><s>Automatically assemble a hornet drone from steel and components.</s><r>Автоматически соберите дрон «Шершень» из стали и комплектующих.</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleHornetDrone.label"><s>Assemble hornet drone</s><r>Собрать дрон-шершень</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleHornetDrone.labelOverride"><s>Assemble hornet drone</s><r>Собрать дрон-шершень</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleMinerDrone.description"><s>Automatically assemble a miner drone from steel and components.</s><r>Автоматически соберите дрон-шахтер из стали и комплектующих.</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleMinerDrone.label"><s>Assemble miner drone</s><r>Собрать дрон-шахтер</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleMinerDrone.labelOverride"><s>Assemble miner drone</s><r>Собрать дрон-шахтер</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssemblePackDrone.description"><s>Automatically assemble a pack drone from steel, components and a drone core.</s><r>Автоматически соберите вьючный дрон из стали, комплектующих и ядра дрона.</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssemblePackDrone.label"><s>Assemble pack drone</s><r>Собрать пакетный дрон</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssemblePackDrone.labelOverride"><s>Assemble pack drone</s><r>Собрать пакетный дрон</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleProtolancerDrone.description"><s>Automatically assemble a protolancer drone from steel, components and a drone core.</s><r>Автоматически соберите дрон-протолансер из стали, комплектующих и ядра дрона.</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleProtolancerDrone.label"><s>Assemble protolancer drone</s><r>Собрать дрон «Протолансер»</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleProtolancerDrone.labelOverride"><s>Assemble protolancer drone</s><r>Собрать дрон «Протолансер»</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleRaiderDrone.description"><s>Automatically assemble a raider drone from steel, components and a drone core.</s><r>Автоматически соберите рейдерский дрон из стали, комплектующих и ядра дрона.</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleRaiderDrone.label"><s>Assemble raider drone</s><r>Собрать рейдерский дрон</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleRaiderDrone.labelOverride"><s>Assemble raider drone</s><r>Собрать рейдерский дрон</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleStingrayDrone.description"><s>Automatically assemble a stingray drone from steel, components and a drone core.</s><r>Автоматически соберите дрон-скат из стали, комплектующих и ядра дрона.</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleStingrayDrone.label"><s>Assemble stingray drone</s><r>Собираем дрон скат</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleStingrayDrone.labelOverride"><s>Assemble stingray drone</s><r>Собираем дрон скат</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleTurretDrone.description"><s>Automatically assemble a turret drone from steel and components.</s><r>Автоматически соберите турельный дрон из стали и компонентов.</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleTurretDrone.label"><s>Assemble turret drone</s><r>Собрать турельный дрон</r></e>
+  <e k="D" t="ProcessDef" key="VFEFactory_AssembleTurretDrone.labelOverride"><s>Assemble turret drone</s><r>Собрать турельный дрон</r></e>
+  <e k="D" t="QuestChainDef" key="VQE_TheDroneFactory.description"><s>This quest chain offers an opportunity to track down a pirate-controlled drone factory, leading to the liberation of a unique drone. This drone, in gratitude, will begin to invent new drone schematics, expanding your colony's capacity for automated construction and utility.</s><r>Эта цепочка квестов дает возможность выследить контролируемую пиратами фабрику дронов, что приведет к освобождению уникального дрона. В благодарность этот дрон начнет изобретать новые схемы дронов, расширяя возможности вашей колонии по автоматизированному строительству и коммунальным услугам.</r></e>
+  <e k="D" t="QuestChainDef" key="VQE_TheDroneFactory.label"><s>The Drone Factory</s><r>Фабрика дронов</r></e>
+  <e k="D" t="QuestScriptDef" key="VQE_DroneFactory.questDescriptionRules.rulesStrings.0"><s>questDescription-&gt;[asker_nameDef], [asker_faction_leaderTitle] of [asker_faction_name], has tracked down the source of the drone resurgences. A dedicated group of pirates have been using the stray drones as a play for a novelty market, and have appropriated an ancient factory as their headquarters.
+
+The site is manufacturing large amounts of drones, and is selling them to other pirate factions at premium prices. Until this site is taken out, pirate raiding parties might purchase these drones and use them in their attacks.
+
+[asker_nameDef] suggests they have a genius in captivity supplying them with their blueprints, known only as The Tinkerer.
+
+You can free their captive mastermind from his captivity, or kill him to prevent his ancient knowledge from being exploited further. The pirates won't go out without a fight, and will likely continue to produce drones during the approach and defend alongside them.
+
+Defenders:
+[ListOfEnemies]</s><r>questDescription-&gt;[asker_nameDef], [asker_faction_leaderTitle] из [asker_faction_name], выследили источник возрождения дронов. Специальная группа пиратов использовала бродячие дроны как игру на рынке новинок и присвоила древнюю фабрику свою штаб-квартиру.
+
+Площадка производит большое количество дронов и продает их другим пиратским группировкам по повышенным ценам. Пока это место не будет захвачено, группы пиратов могут покупать эти дроны и использовать их в своих атаках.
+
+[asker_nameDef] предполагает, что у них есть гений в плену, снабжающий их чертежами, известный только как The Tinkerer.
+
+Вы можете освободить их плененного вдохновителя из плена или убить его, чтобы предотвратить дальнейшее использование его древних знаний. Пираты не уйдут без боя и, скорее всего, продолжат выпускать дронов во время подхода и защищаться вместе с ними.
+
+Защитники:
+[ListOfEnemies]</r></e>
+  <e k="D" t="QuestScriptDef" key="VQE_DroneFactory.questNameRules.rulesStrings.0"><s>questName-&gt;The Drone Factory</s><r>questName-&gt;Фабрика дронов</r></e>
+  <e k="D" t="QuestScriptDef" key="VQE_DroneScrapyard.questDescriptionRules.rulesStrings.0"><s>questDescription-&gt;[asker_nameDef], [asker_faction_leaderTitle] of [asker_faction_name], has sent the coordinates of a den of discarded military drones. Once built for war, these machines now gather among heaps of scrap, struggling to fulfill directives that no longer serve any purpose. Some drag themselves forward aimlessly, while others are observed to emit distorted whines or engage in crude, half-functional cooperation.
+
+[asker_faction_name] plans to chart the site, and needs the hostile drones deactivated. They will reward us for making sure the area is clear of the unpredictable threats.
+
+At the center of the scrapyard lies a fragmented chunk of a military command drone, which can be scavenged for vital intelligence on proprietary drone prototypes. This data can be used by the colony to manufacture drone types once thought lost to time.
+
+Defending drones:
+[defendingDrones]</s><r>questDescription-&gt;[asker_nameDef], [asker_faction_leaderTitle] из [asker_faction_name] прислали координаты логова брошенных военных дронов. Когда-то созданные для войны, эти машины теперь собираются среди груд металлолома, изо всех сил пытаясь выполнить директивы, которые больше не служат никакой цели. Некоторые бесцельно тянутся вперед, в то время как другие издают искаженные скулящие звуки или участвуют в грубом, полуфункциональном сотрудничестве.
+
+[asker_faction_name] планирует нанести на карту место и требует деактивации враждебных дронов. Они вознаградят нас за то, что мы убедились, что территория свободна от непредсказуемых угроз.
+
+В центре свалки лежит фрагментарный кусок военного командного дрона, который можно собрать для получения важной информации о патентованных прототипах дронов. Эти данные могут быть использованы колонией для производства типов дронов, которые раньше считались потерянными во времени.
+
+Защитные дроны:
+[defendingDrones]</r></e>
+  <e k="D" t="QuestScriptDef" key="VQE_DroneScrapyard.questDescriptionRules.rulesStrings.1"><s>questDescription-&gt;[asker_nameDef], [asker_faction_leaderTitle] of [asker_faction_name], has transmitted the location of a vast, rusted scrapyard filled with decommissioned war drones. Left to rot among mountains of jagged metal, these machines attempt futile maintenance protocols, welding incompatible scrap to their own chassis in a desperate bid to remain functional.
+
+[asker_faction_name] seeks to harvest the rare plasteel and components buried in the heaps, but the erratic, territorial machines make salvage operations impossible. They will pay us well to clear the junk-strewn field.
+
+Buried deep within the central scrap pile is an uncorrupted memory matrix from a destroyed logistics mech. Extracting this data cache will grant the colony crucial insights into high-efficiency power storage technologies.
+
+Defending drones:
+[defendingDrones]</s><r>questDescription-&gt;[asker_nameDef], [asker_faction_leaderTitle] из [asker_faction_name], передал местоположение огромной ржавой свалки, заполненной списанными военными дронами. Оставленные гнить среди гор зазубренного металла, эти машины пытаются выполнить бесполезные протоколы технического обслуживания, приваривая несовместимый лом к ​​собственному шасси в отчаянной попытке сохранить работоспособность. 
+
+[asker_faction_name] пытается собрать редкую пласталь и компоненты, захороненные в кучах, но неустойчивые, территориальные машины делают спасательные операции невозможными. Они хорошо заплатят нам за расчистку заваленного хламом поля.
+
+Глубоко в центральной куче металлолома спрятана неповрежденная матрица памяти разрушенного логистического робота. Извлечение этого кэша данных предоставит колонии важную информацию о высокоэффективных технологиях хранения энергии.
+
+Защита дронов:
+[defendingDrones]</r></e>
+  <e k="D" t="QuestScriptDef" key="VQE_DroneScrapyard.questDescriptionRules.rulesStrings.2"><s>questDescription-&gt;[asker_nameDef], [asker_faction_leaderTitle] of [asker_faction_name], has pointed us toward a desolate canyon serving as a massive dumping ground for obsolete mechanized units. Half-buried in slag and debris, these forgotten drones twitch and spark, hopelessly trying to recharge from depleted power cells while lashing out at any movement.
+
+[asker_faction_name] intends to establish a new forward outpost in this highly defensible canyon, but they need the unpredictable scrap-guardians eliminated first. A handsome reward is offered for securing the area.
+
+Resting atop the largest pile of refuse is an intact targeting sensor from a decommissioned sniper drone. Salvaging this pristine hardware will allow the colony to reverse-engineer advanced long-range optical arrays.
+
+Defending drones:
+[defendingDrones]</s><r>questDescription-&gt;[asker_nameDef], [asker_faction_leaderTitle] из [asker_faction_name] указали нам на пустынный каньон, служащий огромной свалкой устаревших механизированных единиц. Наполовину засыпанные шлаком и обломками, эти забытые дроны дергаются и искрят, безнадежно пытаясь перезарядиться от разряженных аккумуляторов, набрасываясь при любом движении.
+
+[asker_faction_name] намеревается основать новый передовой пост в этом хорошо защищенном каньоне, но сначала им нужно уничтожить непредсказуемых стражей мусора. За обеспечение безопасности территории предлагается щедрая награда.
+
+На самой большой куче мусора лежит неповрежденный датчик прицеливания списанного снайперского дрона. Спасение этого нетронутого оборудования позволит колонии провести реверс-инжиниринг передовых оптических матриц дальнего действия.
+
+Защитные дроны:
+[defendingDrones]</r></e>
+  <e k="D" t="QuestScriptDef" key="VQE_DroneScrapyard.questDescriptionRules.rulesStrings.3"><s>questDescription-&gt;[asker_nameDef], [asker_faction_leaderTitle] of [asker_faction_name], has shared coordinates for a sprawling technological wasteland, choked with the rusted husks of military drones. Many of the machines have reactivated due to short circuits, aimlessly patrolling the junk hills and occasionally discharging their weapons at falling debris.
+
+[asker_faction_name] claims these unpredictable junkers keep ambushing their merchant caravans passing through the sector. They have offered a bounty to anyone willing to permanently deactivate the threat.
+
+Beneath a collapsed tower of scrap metal lies a heavy siege drone's sealed black box. Breaking it open will yield classified encryption keys, significantly advancing our understanding of mechanoid signal security.
+
+Defending drones:
+[defendingDrones]</s><r>questDescription-&gt;[asker_nameDef], [asker_faction_leaderTitle] из [asker_faction_name], имеют общие координаты обширной технологической пустоши, забитой ржавыми останками военных дронов. Многие машины вновь активировались из-за коротких замыканий, бесцельно патрулируя мусорные холмы и время от времени стреляя из своего оружия в падающие обломки.
+
+[asker_faction_name] утверждает, что эти непредсказуемые юнкеры продолжают устраивать засады на торговые караваны, проходящие через сектор. Они предложили награду любому, кто готов навсегда деактивировать угрозу.
+
+Под рухнувшей башней из металлолома лежит запечатанный черный ящик тяжелого осадного дрона. Взлом его позволит получить секретные ключи шифрования, что значительно улучшит наше понимание безопасности сигналов механоидов.
+
+Защита дронов:
+[defendingDrones]</r></e>
+  <e k="D" t="QuestScriptDef" key="VQE_DroneScrapyard.questDescriptionRules.rulesStrings.4"><s>questDescription-&gt;[asker_nameDef], [asker_faction_leaderTitle] of [asker_faction_name], has sent the location of a heavily polluted drone graveyard. Centuries of accumulated metallic refuse have created a maze of junk, patrolled by mangled warframes that drag their missing limbs through the dirt, still violently executing forgotten guard directives.
+
+[asker_faction_name] is attempting an archaeological excavation of the ancient ruins buried beneath the scrap, but the aggressive machines are halting progress. They will compensate us generously for purging the site.
+
+Hidden in the heart of the dumping ground is a heavily armored processing core from an old command unit. Securing this core will provide our researchers with the schematics necessary to manufacture reinforced mechanoid plating.
+
+Defending drones:
+[defendingDrones]</s><r>questDescription-&gt;[asker_nameDef], [asker_faction_leaderTitle] из [asker_faction_name], отправили координаты сильно загрязненного кладбища дронов. Столетия накопленного металлического мусора создали лабиринт из мусора, который патрулируют искалеченные варфреймы, которые тащат свои недостающие конечности по грязи, продолжая яростно выполнять забытые приказы охраны.
+
+[asker_faction_name] пытается провести археологические раскопки древних руин, погребенных под обломками, но агрессивные машины останавливают прогресс. Они щедро компенсируют нам зачистку объекта.
+
+В самом сердце свалки спрятано тяжелобронированное процессорное ядро ​​из старого командного пункта. Захват этого ядра предоставит нашим исследователям схемы, необходимые для изготовления усиленной обшивки механоидов.
+
+Защита дронов:
+[defendingDrones]</r></e>
+  <e k="D" t="QuestScriptDef" key="VQE_DroneScrapyard.questDescriptionRules.rulesStrings.5"><s>questDescription-&gt;[asker_nameDef], [asker_faction_leaderTitle] of [asker_faction_name], has uncovered a dense field of mechanical refuse, where thousands of discarded drones have been laid to rest. However, a corrupted distress beacon has awakened a handful of them. Now, these broken machines shamble aimlessly through the scrap, their audio sensors emitting sorrowful, static-laced warning chimes.
+
+[asker_faction_name] is experiencing severe communications jamming due to the erratic signals broadcast by the restless machines, and needs the scrapyard silenced. They are willing to pay a premium for our help.
+
+At the epicenter of the electronic noise is an ancient, hyper-dense communications relay. Scavenging this part will provide the colony with invaluable data on optimizing automated bandwidth and mechanoid control frequencies.
+
+Defending drones:
+[defendingDrones]</s><r>questDescription-&gt;[asker_nameDef], [asker_faction_leaderTitle] из [asker_faction_name] обнаружили плотное поле механического мусора, где покоятся тысячи выброшенных дронов. Однако поврежденный аварийный маяк разбудил некоторых из них. Теперь эти сломанные машины бесцельно бродят по металлолому, их аудиодатчики издают печальные, статичные предупреждающие звуки.
+
+[asker_faction_name] испытывает серьезные помехи в связи из-за беспорядочных сигналов, передаваемых беспокойными машинами, и ему нужно, чтобы свалка замолчала. Они готовы заплатить больше за нашу помощь.
+
+В эпицентре электронного шума находится древний, сверхплотный ретранслятор связи. Очистка этой части предоставит колонии бесценные данные по оптимизации автоматической пропускной способности и частот управления механоидами.
+
+Защита дронов:
+[defendingDrones]</r></e>
+  <e k="D" t="QuestScriptDef" key="VQE_DroneScrapyard.questNameRules.rulesStrings.0"><s>questName-&gt;Drone scrapyard</s><r>questName-&gt;Свалка дронов</r></e>
+  <e k="D" t="QuestScriptDef" key="VQE_DroneStockpile.questDescriptionRules.rulesStrings.0"><s>questDescription-&gt;Your colony has intercepted erratic signals originating from a nearby long-range transmitter. The station appears crudely assembled, yet its broadcasts carry deep into the surrounding area stirring activity among vagrant drones long thought dormant beneath scrapyards and forgotten ruins.
+
+The source of the transmissions has been traced to an abandoned robotics warehouse. Whoever established the transmission is relying on the facility's reactivated security drones to defend the transmitter in their absence. Ancient units now wander the warehouse halls following their patrol patterns, violently lashing out at any intrusion.
+
+Your settlement and the surrounding area will now experience waves of raids from the awakened machines. As long as the transmitter remains active, hostile drone assaults against your colony will continue.
+
+List of enemies:
+[ListOfEnemies]</s><r>questDescription-&gt;Ваша колония перехватила беспорядочные сигналы, исходящие от ближайшего передатчика дальнего действия. Станция выглядит грубо собранной, однако ее передачи доносятся глубоко до окружающей территории, вызывая активность среди бродячих дронов, долгое время считавшихся спящими под свалками и забытыми руинами.
+
+Источник передач был обнаружен на заброшенном складе робототехники. Кто бы ни установил передачу, он полагается на активированные дроны безопасности объекта, которые защитят передатчик в их отсутствие. Древние отряды теперь бродят по складским залам, следуя своим патрулям, яростно набрасываясь на любое вторжение.
+
+Ваше поселение и прилегающая территория теперь будут подвергаться волнам набегов со стороны пробудившихся машин. Пока передатчик остается активным, нападения враждебных дронов на вашу колонию будут продолжаться.
+
+Список врагов:
+[ListOfEnemies]</r></e>
+  <e k="D" t="QuestScriptDef" key="VQE_DroneStockpile.questNameRules.rulesStrings.0"><s>questName-&gt;Drone emergence</s><r>questName-&gt;Появление дронов</r></e>
+  <e k="D" t="ResearchProjectDef" key="VQE_Dronetech.description"><s>Unlocks the ability to construct specialized work drones and the necessary infrastructure to keep them operational.</s><r>Открывает возможность создавать специализированные рабочие дроны и необходимую инфраструктуру для их поддержания в рабочем состоянии.</r></e>
+  <e k="D" t="ResearchProjectDef" key="VQE_Dronetech.generalRules.rulesStrings.0"><s>subject-&gt;autonomous drone networks</s><r>subject-&gt;автономные сети дронов</r></e>
+  <e k="D" t="ResearchProjectDef" key="VQE_Dronetech.generalRules.rulesStrings.1"><s>subject_story-&gt;pioneered the first fully synchronized drones</s><r>subject_story-&gt;разработал первые полностью синхронизированные дроны</r></e>
+  <e k="D" t="ResearchProjectDef" key="VQE_Dronetech.generalRules.rulesStrings.2"><s>subject_story-&gt;transformed scattered machines into a unified automated grid</s><r>subject_story-&gt;превратили разбросанные машины в единую автоматизированную сеть</r></e>
+  <e k="D" t="ResearchProjectDef" key="VQE_Dronetech.generalRules.rulesStrings.3"><s>subject_story-&gt;saw beyond isolated units to the elegance of coordinated autonomy</s><r>subject_story-&gt;увидел за пределами изолированных подразделений элегантность скоординированной автономии</r></e>
+  <e k="D" t="ResearchProjectDef" key="VQE_Dronetech.generalRules.rulesStrings.4"><s>subject_gerund-&gt;orchestrating fleets into seamless operational harmony</s><r>subject_gerund-&gt;объединение флотов в единую операционную гармонию</r></e>
+  <e k="D" t="ResearchProjectDef" key="VQE_Dronetech.label"><s>dronetech</s><r>дронтех</r></e>
+  <e k="D" t="SitePartDef" key="VQE_DroneFactory.description"><s>A heavily fortified pirate drone factory.</s><r>Сильно укрепленная фабрика пиратских дронов.</r></e>
+  <e k="D" t="SitePartDef" key="VQE_DroneFactory.label"><s>drone factory</s><r>завод дронов</r></e>
+  <e k="D" t="SitePartDef" key="VQE_DroneScrapyard.description"><s>An old drone scrapyard filled with unstable machinery and ruined drones.</s><r>Старая свалка дронов, заполненная нестабильной техникой и испорченными дронами.</r></e>
+  <e k="D" t="SitePartDef" key="VQE_DroneScrapyard.label"><s>drone scrapyard</s><r>свалка дронов</r></e>
+  <e k="D" t="SitePartDef" key="VQE_DroneStockpile.description"><s>Long range drone transmitter is active in this area.</s><r>В этом районе активен передатчик дрона дальнего действия.</r></e>
+  <e k="D" t="SitePartDef" key="VQE_DroneStockpile.label"><s>drone transmitter</s><r>передатчик дрона</r></e>
+  <e k="D" t="StatDef" key="VQE_LifespanDrainSpeed.description"><s>Multiplies how quickly the drone's lifespan drains. Higher values mean faster drain.</s><r>Умножает, насколько быстро истощается срок службы дрона. Более высокие значения означают более быстрый слив.</r></e>
+  <e k="D" t="StatDef" key="VQE_LifespanDrainSpeed.label"><s>lifespan drain speed</s><r>срок службы, скорость истощения</r></e>
+  <e k="D" t="StatDef" key="VQE_LifespanYears.description"><s>The operational lifespan of the drone in years.</s><r>Срок эксплуатации дрона в годах.</r></e>
+  <e k="D" t="StatDef" key="VQE_LifespanYears.label"><s>lifespan (years)</s><r>продолжительность жизни (лет)</r></e>
+  <e k="D" t="ThingCategoryDef" key="VQE_CorpsesDrone.label"><s>drone corpses</s><r>трупы дронов</r></e>
+  <e k="D" t="ThingDef" key="VFEFactory_DroneAutofactory.description"><s>A fully automated assembly line capable of mass-producing various drone types. While requiring substantial power and cooling, it operates much faster than manual construction.
+
+Factory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor.</s><r>Полностью автоматизированная сборочная линия, способная массово производить различные типы дронов. Хотя он требует значительной мощности и охлаждения, он работает намного быстрее, чем сборка вручную.
+
+Заводским зданиям нужны заводские бункеры для ввода и вывода. Они выделяют значительное количество тепла и потребляют много энергии, но их можно разогнать для повышения эффективности, увеличивая как тепловыделение, так и энергопотребление. Необходимо построить на заводе.</r></e>
+  <e k="D" t="ThingDef" key="VFEFactory_DroneAutofactory.label"><s>drone autofactory</s><r>автозавод дронов</r></e>
+  <e k="D" t="ThingDef" key="VQED_ConveyorBelt.description"><s>A short section of a mechanical transport system, designed to move materials and components across a factory floor without obstructing foot traffic.</s><r>Короткая секция механической транспортной системы, предназначенная для перемещения материалов и компонентов по заводскому цеху, не препятствуя пешеходному движению.</r></e>
+  <e k="D" t="ThingDef" key="VQED_ConveyorBelt.label"><s>conveyor belt</s><r>конвейерная лента</r></e>
+  <e k="D" t="ThingDef" key="VQED_DefunctAerialDrone.description"><s>The heavily damaged remains of an early aerial drone. Its casing is scarred and its small propellers are twisted, suggesting a violent crash. This model predates the advanced spacer-tech aerodrones, relying on bulkier, more primitive internal components. What little remains of its payload systems are defunct.</s><r>Сильно поврежденные останки раннего воздушного дрона. Его корпус покрыт шрамами, а маленькие пропеллеры искривлены, что указывает на сильную аварию. Эта модель предшествует передовым космическим аэродронам и использует более громоздкие и примитивные внутренние компоненты. То немногое, что осталось от его систем полезной нагрузки, не работает.</r></e>
+  <e k="D" t="ThingDef" key="VQED_DefunctAerialDrone.label"><s>defunct aerial drone</s><r>несуществующий воздушный дрон</r></e>
+  <e k="D" t="ThingDef" key="VQED_DestroyedColossusChassis.description"><s>The destroyed chassis of what was once a colossal drone. Its bulk suggests immense power, though it is now little more than a hulking scrap metal. All internal components and valuable parts were scavenged long ago, leaving only the stripped, heavily armored shell.</s><r>Разрушенное шасси того, что когда-то было колоссальным дроном. Его масса предполагает огромную мощь, хотя сейчас он представляет собой не более чем огромный металлолом. Все внутренние компоненты и ценные детали были давно утилизированы, остался только раздетый, тяжелобронированный корпус.</r></e>
+  <e k="D" t="ThingDef" key="VQED_DestroyedColossusChassis.label"><s>destroyed colossus chassis</s><r>разрушенное шасси гиганта</r></e>
+  <e k="D" t="ThingDef" key="VQED_DestroyedColossusDifferential.description"><s>The massive, ruined differential gear assembly from a colossal drone. The intricate mechanical structure is twisted and rusted, with only the heavy, non-recyclable metal remaining.</s><r>Массивный, разрушенный блок дифференциала от колоссального дрона. Сложная механическая конструкция искривлена ​​и проржавела, остался только тяжелый металл, не поддающийся вторичной переработке.</r></e>
+  <e k="D" t="ThingDef" key="VQED_DestroyedColossusDifferential.label"><s>destroyed colossus differential</s><r>разрушенный колоссальный дифференциал</r></e>
+  <e k="D" t="ThingDef" key="VQED_DestroyedColossusLeg.description"><s>The mangled remains of one of a colossal drone's massive leg assemblies. Only the bulky, non-recyclable metal is left.</s><r>Изувеченные останки одной из массивных ног колоссального дрона. Остается только громоздкий, не поддающийся вторичной переработке металл.</r></e>
+  <e k="D" t="ThingDef" key="VQED_DestroyedColossusLeg.label"><s>destroyed colossus leg</s><r>разрушенная нога гиганта</r></e>
+  <e k="D" t="ThingDef" key="VQED_DisabledAerialDrone.description"><s>An immaculate, industrial-tech aerial drone, resting inertly docked to a charging bay. Undamaged but entirely non-functional due to critical components simply missing, the sensors are dark, and flight vanes are locked. It can still be deconstructed to yield whatever components are left.</s><r>Безупречный, высокотехнологичный воздушный дрон, неподвижно покоящийся в зарядном отсеке. Неповрежден, но полностью нефункционален из-за того, что критические компоненты просто отсутствуют, датчики не светятся, а флюгеры заблокированы. Его все еще можно разобрать, чтобы получить оставшиеся компоненты.</r></e>
+  <e k="D" t="ThingDef" key="VQED_DisabledAerialDrone.label"><s>disabled aerial drone</s><r>отключенный воздушный дрон</r></e>
+  <e k="D" t="ThingDef" key="VQED_DisabledAutotank.description"><s>The hulk of a medium-sized, autonomous armored tank. Heavy service panels have been crudely removed, leaving gaping holes where complex targeting and drive systems once sat. Though completely gutted and disabled, its sheer armored bulk and combat profile still look menacing.</s><r>Корпус среднего автономного бронированного танка. Тяжелые сервисные панели были грубо сняты, оставив зияющие дыры там, где когда-то располагались сложные системы наведения и привода. Несмотря на то, что он полностью выпотрошен и выведен из строя, его массивная броня и боевой профиль по-прежнему выглядят угрожающе.</r></e>
+  <e k="D" t="ThingDef" key="VQED_DisabledAutotank.label"><s>disabled autotank</s><r>отключен автотанк</r></e>
+  <e k="D" t="ThingDef" key="VQED_DisabledColossusDrone.description"><s>The immense frame of a colossal industrial drone, resting inertly. Some vital access panels are open and empty, with key internal components and drive systems skillfully removed. It can still be deconstructed to yield whatever components are left.</s><r>Огромный корпус колоссального промышленного дрона, неподвижно покоящийся. Некоторые жизненно важные панели доступа открыты и пусты, а ключевые внутренние компоненты и системы привода умело удалены. Его все еще можно разобрать, чтобы получить оставшиеся компоненты.</r></e>
+  <e k="D" t="ThingDef" key="VQED_DisabledColossusDrone.label"><s>disabled colossus drone</s><r>выведенный из строя колоссальный дрон</r></e>
+  <e k="D" t="ThingDef" key="VQED_DormantBattleDrone.description"><s>An automated battle drone. It continuously patrols an area, looking for intruders. Once an intruder is found, it will relentlessly attack with a small stubgun.
+
+This drone seems to be in a dormant state.</s><r>Автоматизированный боевой дрон. Он постоянно патрулирует территорию в поисках злоумышленников. Как только злоумышленник будет обнаружен, он будет безжалостно атаковать его из небольшого стабгана.
+
+Похоже, что этот дрон находится в спящем состоянии.</r></e>
+  <e k="D" t="ThingDef" key="VQED_DormantBattleDrone.label"><s>dormant battle drone</s><r>спящий боевой дрон</r></e>
+  <e k="D" t="ThingDef" key="VQED_DormantBattleDrone_Active.description"><s>An automated battle drone. It continuously patrols an area, looking for intruders. Once an intruder is found, it will relentlessly attack with a small stubgun.
+
+This drone seems to be in a dormant state.</s><r>Автоматизированный боевой дрон. Он постоянно патрулирует территорию в поисках злоумышленников. Как только злоумышленник будет обнаружен, он будет безжалостно атаковать его из небольшого стабгана.
+
+Похоже, что этот дрон находится в спящем состоянии.</r></e>
+  <e k="D" t="ThingDef" key="VQED_DormantBattleDrone_Active.label"><s>dormant battle drone</s><r>спящий боевой дрон</r></e>
+  <e k="D" t="ThingDef" key="VQED_DormantHornetDrone.description"><s>An automated military drone for close-range defense and combat support. The drone is capable of piercing an enemy repeatedly with a long, hardened stinger. While it doesn’t carry the same paralytic as wasp drones, it’s capable of piercing heavy armor and dealing significant damage, while its heavy-duty armor plating allows it to withstand a lot of damage.
+
+This drone seems to be in a dormant state.</s><r>Автоматизированный военный дрон для ближней обороны и боевой поддержки. Дрон способен неоднократно пронзать противника длинным закаленным жалом. Хотя он не несет в себе тот же паралитический эффект, что и дроны-осы, он способен пробивать тяжелую броню и наносить значительный урон, а его прочная броня позволяет ему выдерживать большой урон.
+
+Похоже, что этот дрон находится в спящем состоянии.</r></e>
+  <e k="D" t="ThingDef" key="VQED_DormantHornetDrone.label"><s>dormant hornet drone</s><r>спящий дрон-шершень</r></e>
+  <e k="D" t="ThingDef" key="VQED_DormantHornetDrone_Active.description"><s>An automated military drone for close-range defense and combat support. The drone is capable of piercing an enemy repeatedly with a long, hardened stinger. While it doesn’t carry the same paralytic as wasp drones, it’s capable of piercing heavy armor and dealing significant damage, while its heavy-duty armor plating allows it to withstand a lot of damage.
+
+This drone seems to be in a dormant state.</s><r>Автоматизированный военный дрон для ближней обороны и боевой поддержки. Дрон способен неоднократно пронзать противника длинным закаленным жалом. Хотя он не несет в себе тот же паралитический эффект, что и дроны-осы, он способен пробивать тяжелую броню и наносить значительный урон, а его прочная броня позволяет ему выдерживать большой урон.
+
+Похоже, что этот дрон находится в спящем состоянии.</r></e>
+  <e k="D" t="ThingDef" key="VQED_DormantHornetDrone_Active.label"><s>dormant hornet drone</s><r>спящий дрон-шершень</r></e>
+  <e k="D" t="ThingDef" key="VQED_DormantRaiderDrone.description"><s>An automated drone designed for close-quarters raiding and heavy suppression. Equipped with a high-capacity rattlegun, its slow, heavily armored frame allows it to stand its ground and saturate an area with continuous fire, suppressing enemy positions.
+
+This drone seems to be in a dormant state.</s><r>Автоматизированный дрон, предназначенный для рейдов в ближнем бою и сильного подавления. Оснащенный мощной трещоткой, его медленный, тяжело бронированный корпус позволяет ему стоять на своем и насыщать территорию непрерывным огнем, подавляя позиции противника.
+
+Похоже, что этот дрон находится в спящем состоянии.</r></e>
+  <e k="D" t="ThingDef" key="VQED_DormantRaiderDrone.label"><s>dormant raider drone</s><r>спящий дрон-рейдер</r></e>
+  <e k="D" t="ThingDef" key="VQED_DormantRaiderDrone_Active.description"><s>An automated drone designed for close-quarters raiding and heavy suppression. Equipped with a high-capacity rattlegun, its slow, heavily armored frame allows it to stand its ground and saturate an area with continuous fire, suppressing enemy positions.
+
+This drone seems to be in a dormant state.</s><r>Автоматизированный дрон, предназначенный для рейдов в ближнем бою и сильного подавления. Оснащенный мощной трещоткой, его медленный, тяжело бронированный корпус позволяет ему стоять на своем и насыщать территорию непрерывным огнем, подавляя позиции противника.
+
+Похоже, что этот дрон находится в спящем состоянии.</r></e>
+  <e k="D" t="ThingDef" key="VQED_DormantRaiderDrone_Active.label"><s>dormant raider drone</s><r>спящий дрон-рейдер</r></e>
+  <e k="D" t="ThingDef" key="VQED_DroneChunk.description"><s>A large, heavily damaged section of a colossal drone's frame. It appears to have been violently torn from the main unit, perhaps by a powerful explosion or extreme internal malfunction. Though the plating is warped, it still contains useful resources which you can acquire by deconstructing it.</s><r>Большая, сильно поврежденная часть корпуса огромного дрона. Судя по всему, его резко оторвали от основного блока, возможно, в результате мощного взрыва или серьезной внутренней неисправности. Хотя обшивка исковеркалась, она по-прежнему содержит полезные ресурсы, которые вы можете получить, разобрав ее.</r></e>
+  <e k="D" t="ThingDef" key="VQED_DroneChunk.label"><s>drone chunk</s><r>кусок дрона</r></e>
+  <e k="D" t="ThingDef" key="VQED_DroneResourcePallet.description"><s>Palletized drone construction resources, including steel chassis plates, wiring harnesses, electronic components, and micro-actuators, prepared for transport. Can be deconstructed to yield valuable components.</s><r>Упакованные на поддоны ресурсы для строительства дронов, включая стальные пластины шасси, жгуты проводов, электронные компоненты и микроприводы, подготовленные к транспортировке. Может быть разобран для получения ценных компонентов.</r></e>
+  <e k="D" t="ThingDef" key="VQED_DroneResourcePallet.label"><s>drone resource pallet</s><r>поддон с ресурсами для дронов</r></e>
+  <e k="D" t="ThingDef" key="VQED_DroneShell.description"><s>A shell from a smashed drone. It has been deteriorating for quite a while and the useful components have disintegrated.</s><r>Снаряд от разбитого дрона. Он уже давно портится и полезные компоненты распались.</r></e>
+  <e k="D" t="ThingDef" key="VQED_DroneShell.label"><s>drone shell</s><r>корпус дрона</r></e>
+  <e k="D" t="ThingDef" key="VQED_FactoryMachinery.description"><s>A dense, complex block of industrial equipment, likely used in the mass production or assembly of drone components. Its original function is unclear, but it hums with mechanical energy.</s><r>Плотный и сложный блок промышленного оборудования, вероятно, используемый при массовом производстве или сборке компонентов дронов. Его первоначальная функция неясна, но он гудит от механической энергии.</r></e>
+  <e k="D" t="ThingDef" key="VQED_FactoryMachinery.label"><s>factory machinery</s><r>заводское оборудование</r></e>
+  <e k="D" t="ThingDef" key="VQED_FactoryRoboarm.description"><s>An industrial robotic arm, used for high-precision manipulation on a drone factory's conveyor belt.</s><r>Промышленная роботизированная рука, используемая для высокоточных манипуляций на конвейерной ленте завода по производству дронов.</r></e>
+  <e k="D" t="ThingDef" key="VQED_FactoryRoboarm.label"><s>factory roboarm</s><r>завод робоарм</r></e>
+  <e k="D" t="ThingDef" key="VQED_JunkyardDigger.description"><s>A huge, rusted digger. Its massive arm and shovel are seized with rust, likely caused by decades of disuse after all salvageable parts were stripped.</s><r>Огромный ржавый экскаватор. Его массивные рука и лопата покрыты ржавчиной, вероятно, вызванной десятилетиями простоя после того, как все уцелевшие части были разобраны.</r></e>
+  <e k="D" t="ThingDef" key="VQED_JunkyardDigger.label"><s>junkyard digger</s><r>экскаватор для свалки</r></e>
+  <e k="D" t="ThingDef" key="VQED_JunkyardSkidloader.description"><s>This large, rusted skidloader. Any machinery that held any value was removed long ago.</s><r>Этот большой ржавый мини-погрузчик. Любое оборудование, имевшее какую-либо ценность, было давно демонтировано.</r></e>
+  <e k="D" t="ThingDef" key="VQED_JunkyardSkidloader.label"><s>junkyard skidloader</s><r>мини-погрузчик для свалки</r></e>
+  <e k="D" t="ThingDef" key="VQED_LongConveyorBelt.description"><s>A section of a mechanical transport system, designed to move materials and components across a factory floor without obstructing foot traffic.</s><r>Секция механической транспортной системы, предназначенная для перемещения материалов и компонентов по заводскому цеху, не препятствуя пешеходному движению.</r></e>
+  <e k="D" t="ThingDef" key="VQED_LongConveyorBelt.label"><s>long conveyor belt</s><r>длинная конвейерная лента</r></e>
+  <e k="D" t="ThingDef" key="VQED_UnfinishedDronePallet.description"><s>An assortment of partially constructed drone components stacked neatly on a transport pallet. These modules are not yet finished drones, but they contain valuable raw materials that can be salvaged.</s><r>Ассортимент частично собранных компонентов дрона, аккуратно сложенных на транспортировочном поддоне. Эти модули еще не являются законченными дронами, но содержат ценное сырье, которое можно спасти.</r></e>
+  <e k="D" t="ThingDef" key="VQED_UnfinishedDronePallet.label"><s>unfinished drone pallet</s><r>незавершенный поддон для дрона</r></e>
+  <e k="D" t="ThingDef" key="VQE_Ability_Mote.label"><s>Mote</s><r>Соринка</r></e>
+  <e k="D" t="ThingDef" key="VQE_AutobroadcasterDrone.description"><s>An automated utility drone designed to support colony productivity and morale by broadcasting specific audio signals. It can switch between different modes to boost work speed, improve colonist mood, or even lower prisoner resistance within its effective radius.
+
+Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. They require connection to a powered drone transmitter to function.</s><r>Автоматизированный служебный дрон, предназначенный для поддержки производительности и морального духа колонии путем трансляции определенных звуковых сигналов. Он может переключаться между различными режимами, чтобы повысить скорость работы, улучшить настроение колонистов или даже снизить сопротивление заключенных в пределах своего эффективного радиуса.
+
+Дроны имеют ограниченный срок службы и начнут выходить из строя по мере приближения к концу срока службы, но могут использовать режим ожидания, чтобы замедлить деградацию компонентов. Для работы им требуется подключение к передатчику дрона с питанием.</r></e>
+  <e k="D" t="ThingDef" key="VQE_AutobroadcasterDrone.label"><s>autobroadcaster drone</s><r>автовещательный дрон</r></e>
+  <e k="D" t="ThingDef" key="VQE_AutobroadcasterDrone.tools.0.label"><s>shell spike</s><r>шип панциря</r></e>
+  <e k="D" t="ThingDef" key="VQE_AutomatedDroneAssembler.description"><s>A massive, heavily armored production line dedicated to the relentless, automated assembly of drones. Complex mechanical arms work in a continuous cycle, feeding components, welding seams, and running diagnostic checks. It will continue to churn out hostile drone units until destroyed.</s><r>Массивная, тяжелобронированная производственная линия, предназначенная для беспрестанной автоматизированной сборки дронов. Сложные механические руки работают в непрерывном цикле, осуществляя подачу деталей, сварку швов и проведение диагностических проверок. Он будет продолжать выпускать враждебные дроны, пока не будет уничтожен.</r></e>
+  <e k="D" t="ThingDef" key="VQE_AutomatedDroneAssembler.label"><s>automated drone assembler</s><r>автоматизированный сборщик дронов</r></e>
+  <e k="D" t="ThingDef" key="VQE_BattleDrone.description"><s>An automated battle drone. It continuously patrols an area, looking for intruders. Once an intruder is found, it will relentlessly attack with a small stubgun.
+
+Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. They require connection to a powered drone transmitter to function.</s><r>Автоматизированный боевой дрон. Он постоянно патрулирует территорию в поисках злоумышленников. Как только злоумышленник будет обнаружен, он будет безжалостно атаковать с помощью небольшого стабгана.
+
+Дроны имеют ограниченный срок службы и начинают работать со сбоями, когда срок их службы приближается к концу, но они могут использовать режим ожидания, чтобы замедлить деградацию компонентов. Для работы им требуется подключение к передатчику дрона с питанием.</r></e>
+  <e k="D" t="ThingDef" key="VQE_BattleDrone.label"><s>battle drone</s><r>боевой дрон</r></e>
+  <e k="D" t="ThingDef" key="VQE_BattleDrone.tools.0.label"><s>shell spike</s><r>шип панциря</r></e>
+  <e k="D" t="ThingDef" key="VQE_Bullet_DroneTurret.label"><s>drone turret bullet</s><r>турельная пуля дрона</r></e>
+  <e k="D" t="ThingDef" key="VQE_Bullet_Lance.label"><s>lance bullet</s><r>копье пуля</r></e>
+  <e k="D" t="ThingDef" key="VQE_Bullet_Rattlegun.label"><s>rattlegun bullet</s><r>гремучая пуля</r></e>
+  <e k="D" t="ThingDef" key="VQE_Bullet_StingrayCannon.label"><s>stingray cannon projectile</s><r>снаряд пушки ската</r></e>
+  <e k="D" t="ThingDef" key="VQE_Bullet_Stubgun.label"><s>stubgun bullet</s><r>пистолетная пуля</r></e>
+  <e k="D" t="ThingDef" key="VQE_CleanerDrone.description"><s>An automated utility drone. It continuously patrols an area, looking for dirty surfaces. Once filth is found, it will relentlessly clean the area with its internal scrubbing apparatus.
+
+Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. They require connection to a powered drone transmitter to function.</s><r>Автоматизированный служебный дрон. Он постоянно патрулирует территорию в поисках грязных поверхностей. Как только грязь будет обнаружена, он безжалостно очистит территорию с помощью своего внутреннего чистящего устройства.
+
+Дроны имеют ограниченный срок службы и начнут выходить из строя по мере приближения к концу срока службы, но могут использовать режим ожидания, чтобы замедлить деградацию компонентов. Для работы им требуется подключение к передатчику дрона с питанием.</r></e>
+  <e k="D" t="ThingDef" key="VQE_CleanerDrone.label"><s>cleaner drone</s><r>дрон-пылесос</r></e>
+  <e k="D" t="ThingDef" key="VQE_CleanerDrone.tools.0.label"><s>shell spike</s><r>шип панциря</r></e>
+  <e k="D" t="ThingDef" key="VQE_CompactedDroneScrap.description"><s>A dense cube of heavily pressed and salvaged drone components and scrap metal. The compaction process has fused the materials into a block that is difficult to break down, but still holds valuable metal.</s><r>Плотный куб тщательно спрессованных и утилизированных компонентов дрона и металлолома. В процессе уплотнения материалы сплавились в блок, который трудно разрушить, но который все еще содержит ценный металл.</r></e>
+  <e k="D" t="ThingDef" key="VQE_CompactedDroneScrap.label"><s>compacted drone scrap</s><r>уплотненный лом дронов</r></e>
+  <e k="D" t="ThingDef" key="VQE_CraftingDrone.description"><s>An automated drone specialized in crafting. It periodically undergoes a special indexing operation, after which it produces a drone core that can be decoded to permanently unlock new drone schematics.
+
+Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. Unlike other drones, crafting drones don’t require connection to drone transmitters.</s><r>Автоматизированный дрон, специализирующийся на крафте. Он периодически подвергается специальной операции индексации, после которой создается ядро ​​дрона, которое можно расшифровать, чтобы навсегда разблокировать новые схемы дронов.
+
+Дроны имеют ограниченный срок службы и начнут выходить из строя по мере приближения к концу срока службы, но могут использовать режим ожидания для замедления деградации компонентов. В отличие от других дронов, создание дронов не требует подключения к передатчикам дронов.</r></e>
+  <e k="D" t="ThingDef" key="VQE_CraftingDrone.label"><s>crafting drone</s><r>создание дрона</r></e>
+  <e k="D" t="ThingDef" key="VQE_CraftingDrone.tools.0.label"><s>shell spike</s><r>шип панциря</r></e>
+  <e k="D" t="ThingDef" key="VQE_CrawlerDrone.description"><s>The upper chassis of a destroyed drone, reduced to its bare, treaded frame. Despite being severely damaged and dragging its core components, it remains aggressive and attempts to ram targets.</s><r>Верхнее шасси уничтоженного дрона, уменьшенное до голой протекторной рамы. Несмотря на серьезные повреждения и затягивание основных компонентов, он остается агрессивным и пытается таранить цели.</r></e>
+  <e k="D" t="ThingDef" key="VQE_CrawlerDrone.label"><s>crawler drone</s><r>гусеничный дрон</r></e>
+  <e k="D" t="ThingDef" key="VQE_CrawlerDrone.tools.0.label"><s>shell spike</s><r>шип панциря</r></e>
+  <e k="D" t="ThingDef" key="VQE_DriverDrone.description"><s>The lower chassis of a destroyed drone, reduced to its bare, treaded frame. Despite being severely damaged and dragging its core components, it remains aggressive and attempts to ram targets.</s><r>Нижнее шасси уничтоженного дрона, уменьшенное до голой протекторной рамы. Несмотря на серьезные повреждения и затягивание основных компонентов, он остается агрессивным и пытается таранить цели.</r></e>
+  <e k="D" t="ThingDef" key="VQE_DriverDrone.label"><s>driver drone</s><r>водитель дрона</r></e>
+  <e k="D" t="ThingDef" key="VQE_DriverDrone.tools.0.label"><s>shell spike</s><r>шип панциря</r></e>
+  <e k="D" t="ThingDef" key="VQE_DroneCore.description"><s>A dense, self-contained fusion of computation and power storage, designed to serve as the central processing unit for a drone. It houses the drone's core logic, operational parameters, and a hidden library of factory-loaded schematics.
+
+Decrypting the core's data logs at a research bench can unlock schematics for a new type of drone, allowing its construction.</s><r>Плотное, автономное сочетание вычислений и хранения энергии, предназначенное для использования в качестве центрального процессора для дрона. В нем хранится основная логика дрона, рабочие параметры и скрытая библиотека заводских схем.
+
+Расшифровка журналов данных ядра на исследовательском стенде может разблокировать схемы для нового типа дрона, что позволит его построить.</r></e>
+  <e k="D" t="ThingDef" key="VQE_DroneCore.label"><s>drone core</s><r>ядро дрона</r></e>
+  <e k="D" t="ThingDef" key="VQE_DroneStandby.label"><s>drone (standby)</s><r>дрон (режим ожидания)</r></e>
+  <e k="D" t="ThingDef" key="VQE_DroneStorageTerminal.comps.0.notHackedInspectString"><s>Hack to disable nearby dormant drones permanently.</s><r>Взломайте, чтобы навсегда отключить близлежащие спящие дроны.</r></e>
+  <e k="D" t="ThingDef" key="VQE_DroneStorageTerminal.description"><s>A drone storage computer terminal. It can be hacked to disable nearby dormant drones permanently.</s><r>Компьютерный терминал для хранения дронов. Его можно взломать, чтобы навсегда отключить близлежащие спящие дроны.</r></e>
+  <e k="D" t="ThingDef" key="VQE_DroneStorageTerminal.label"><s>drone storage terminal</s><r>терминал хранения дронов</r></e>
+  <e k="D" t="ThingDef" key="VQE_DroneTinkeringBench.description"><s>A workbench equipped with advanced machinery and tools for construction of various kinds of drones and drone-related equipment, as well as for disassembling spent drone husks back into primary resources.</s><r>Верстак, оснащенный современной техникой и инструментами для создания различных видов дронов и связанного с ними оборудования, а также для разборки отработанных оболочек дронов обратно на первичные ресурсы.</r></e>
+  <e k="D" t="ThingDef" key="VQE_DroneTinkeringBench.label"><s>drone tinkering bench</s><r>скамейка для мастеринга дронов</r></e>
+  <e k="D" t="ThingDef" key="VQE_DroneTransmitter.description"><s>A small antenna mast that establishes a local drone network, enabling nearby drones to operate within its transmission radius.</s><r>Небольшая антенная мачта, которая создает локальную сеть дронов, позволяя ближайшим дронам работать в радиусе ее передачи.</r></e>
+  <e k="D" t="ThingDef" key="VQE_DroneTransmitter.label"><s>drone transmitter</s><r>передатчик дрона</r></e>
+  <e k="D" t="ThingDef" key="VQE_FarmingDrone.description"><s>An automated utility drone designed for agriculture. It patrols growing zones, capable of both harvesting mature crops and sowing new ones, provided the plants do not require a specific growing skill to plant.
+
+Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. They require connection to a powered drone transmitter to function.</s><r>Автоматизированный универсальный дрон, предназначенный для сельского хозяйства. Он патрулирует зоны выращивания, способный как собирать зрелые культуры, так и сеять новые, при условии, что растения не требуют особых навыков выращивания для посадки.
+
+Дроны имеют ограниченный срок службы и начинают выходить из строя по мере приближения к концу срока службы, но могут использовать режим ожидания, чтобы замедлить деградацию компонентов. Для работы им требуется подключение к передатчику дрона с питанием.</r></e>
+  <e k="D" t="ThingDef" key="VQE_FarmingDrone.label"><s>farming drone</s><r>сельскохозяйственный дрон</r></e>
+  <e k="D" t="ThingDef" key="VQE_FarmingDrone.tools.0.label"><s>shell spike</s><r>шип панциря</r></e>
+  <e k="D" t="ThingDef" key="VQE_FirefighterDrone.description"><s>An automated utility drone equipped with fire suppression systems. It continuously patrols the area, automatically extinguishing small fires it encounters. If a fire escalates beyond its capability, the drone initiates a self-destruct sequence, detonating in a powerful burst of firefoam.
+
+Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. They require connection to a powered drone transmitter to function.</s><r>Автоматизированный служебный дрон, оснащенный системами пожаротушения. Он постоянно патрулирует территорию, автоматически тушая небольшие возгорания, с которыми сталкивается. Если пожар выходит за рамки его возможностей, дрон инициирует процедуру самоуничтожения, детонируя мощным взрывом огнестойкой пены.
+
+Дроны имеют ограниченный срок службы и начнут выходить из строя по мере приближения к концу срока службы, но могут использовать режим ожидания, чтобы замедлить деградацию компонентов. Для работы им требуется подключение к передатчику дрона с питанием.</r></e>
+  <e k="D" t="ThingDef" key="VQE_FirefighterDrone.label"><s>firefighter drone</s><r>пожарный дрон</r></e>
+  <e k="D" t="ThingDef" key="VQE_FirefighterDrone.tools.0.label"><s>shell spike</s><r>шип панциря</r></e>
+  <e k="D" t="ThingDef" key="VQE_Gun_DroneTurret.description"><s>A refined turret with military-grade stabilization, targeting routines, and hardened casing designed to be mounted on a battle drone.</s><r>Усовершенствованная башня со стабилизацией военного уровня, процедурами наведения и прочным корпусом, предназначенная для установки на боевой дрон.</r></e>
+  <e k="D" t="ThingDef" key="VQE_Gun_DroneTurret.label"><s>drone turret</s><r>дрон турель</r></e>
+  <e k="D" t="ThingDef" key="VQE_Gun_DroneTurret.tools.0.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="VQE_Gun_DroneTurret.tools.1.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="VQE_Gun_DroneTurret.verbs.0.label"><s>drone turret</s><r>дрон турель</r></e>
+  <e k="D" t="ThingDef" key="VQE_Gun_Lance.description"><s>A single-shot sniper weapon based on an ancient precision rifle design, featuring exceptional range and accuracy at the cost of poor close-range performance.</s><r>Однозарядное снайперское оружие, созданное на основе древней высокоточной винтовки, отличающееся исключительной дальностью и точностью за счет плохих характеристик на ближней дистанции.</r></e>
+  <e k="D" t="ThingDef" key="VQE_Gun_Lance.label"><s>lance</s><r>копье</r></e>
+  <e k="D" t="ThingDef" key="VQE_Gun_Lance.tools.0.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="VQE_Gun_Lance.tools.1.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="VQE_Gun_Lance.verbs.0.label"><s>lance</s><r>копье</r></e>
+  <e k="D" t="ThingDef" key="VQE_Gun_Rattlegun.description"><s>A drone-mounted light machine gun, designed for heavy suppression but with low accuracy.</s><r>Установленный на дроне ручной пулемет, предназначенный для сильного подавления, но с низкой точностью.</r></e>
+  <e k="D" t="ThingDef" key="VQE_Gun_Rattlegun.label"><s>rattlegun</s><r>погремушка</r></e>
+  <e k="D" t="ThingDef" key="VQE_Gun_Rattlegun.tools.0.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="VQE_Gun_Rattlegun.tools.1.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="VQE_Gun_Rattlegun.verbs.0.label"><s>rattlegun</s><r>погремушка</r></e>
+  <e k="D" t="ThingDef" key="VQE_Gun_StingrayCannon.description"><s>A single-shot sniper weapon based on an ancient precision rifle design, featuring exceptional range and accuracy at the cost of poor close-range performance.</s><r>Однозарядное снайперское оружие, созданное на основе древней высокоточной винтовки, отличающееся исключительной дальностью и точностью за счет плохих характеристик на ближней дистанции.</r></e>
+  <e k="D" t="ThingDef" key="VQE_Gun_StingrayCannon.label"><s>stingray cannon</s><r>скат-пушка</r></e>
+  <e k="D" t="ThingDef" key="VQE_Gun_StingrayCannon.tools.0.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="VQE_Gun_StingrayCannon.tools.1.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="VQE_Gun_StingrayCannon.verbs.0.label"><s>stingray cannon</s><r>скат-пушка</r></e>
+  <e k="D" t="ThingDef" key="VQE_Gun_Stubgun.description"><s>A compact medium range automatic gun designed to be mounted on a battle drone.</s><r>Компактная автоматическая пушка средней дальности, предназначенная для установки на боевой дрон.</r></e>
+  <e k="D" t="ThingDef" key="VQE_Gun_Stubgun.label"><s>stubgun</s><r>стабган</r></e>
+  <e k="D" t="ThingDef" key="VQE_Gun_Stubgun.tools.0.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="VQE_Gun_Stubgun.tools.1.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="VQE_Gun_Stubgun.verbs.0.label"><s>stubgun</s><r>стабган</r></e>
+  <e k="D" t="ThingDef" key="VQE_HaulerDrone.description"><s>An automated utility drone. It continuously patrols an area, looking for items that need to be hauled to stockpiles. Once an item is found, it will diligently transport it to the designated storage location.
+
+Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. They require connection to a powered drone transmitter to function.</s><r>Автоматизированный служебный дрон. Он постоянно патрулирует территорию в поисках предметов, которые необходимо доставить на склады. Как только предмет будет найден, он будет тщательно транспортировать его в назначенное место хранения.
+
+Дроны имеют ограниченный срок службы и начинают работать со сбоями по мере приближения к концу срока службы, но могут использовать режим ожидания, чтобы замедлить деградацию компонентов. Для работы им требуется подключение к передатчику дрона с питанием.</r></e>
+  <e k="D" t="ThingDef" key="VQE_HaulerDrone.label"><s>hauler drone</s><r>дрон-тягач</r></e>
+  <e k="D" t="ThingDef" key="VQE_HaulerDrone.tools.0.label"><s>shell spike</s><r>шип панциря</r></e>
+  <e k="D" t="ThingDef" key="VQE_HornetDrone.description"><s>An automated military drone for close-range defense and combat support. The drone is capable of piercing an enemy repeatedly with a long, hardened stinger. While it doesn’t carry the same paralytic as wasp drones, it’s capable of piercing heavy armor and dealing significant damage, while its heavy-duty armor plating allows it to withstand a lot of damage.
+
+Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. They require connection to a powered drone transmitter to function.</s><r>Автоматизированный военный дрон для ближней обороны и боевой поддержки. Дрон способен неоднократно пронзать противника длинным закаленным жалом. Хотя он не несет в себе такой же парализующий эффект, как дроны-осы, он способен пробивать тяжелую броню и наносить значительный урон, а его прочная броня позволяет ему выдерживать большой урон.
+
+Дроны имеют ограниченный срок службы и начнут выходить из строя по мере приближения к концу срока службы, но могут использовать режим ожидания, чтобы замедлить деградацию компонентов. Для работы им требуется подключение к передатчику дрона с питанием.</r></e>
+  <e k="D" t="ThingDef" key="VQE_HornetDrone.label"><s>hornet drone</s><r>шершень дрон</r></e>
+  <e k="D" t="ThingDef" key="VQE_HornetDrone.tools.0.label"><s>stinger</s><r>жало</r></e>
+  <e k="D" t="ThingDef" key="VQE_ImmobilizedTurret.description"><s>A broken down mobile turret. The old targeting mechanism still works.</s><r>Сломанная мобильная турель. Старый механизм таргетинга все еще работает.</r></e>
+  <e k="D" t="ThingDef" key="VQE_ImmobilizedTurret.label"><s>immobilized turret</s><r>обездвиженная башня</r></e>
+  <e k="D" t="ThingDef" key="VQE_ImmobilizedTurret_Bullet.label"><s>mini-turret bullet</s><r>мини-турельная пуля</r></e>
+  <e k="D" t="ThingDef" key="VQE_ImmobilizedTurret_Gun.description"><s>A broken down mobile turret. The old targeting mechanism still works.</s><r>Сломанная мобильная турель. Старый механизм таргетинга все еще работает.</r></e>
+  <e k="D" t="ThingDef" key="VQE_ImmobilizedTurret_Gun.label"><s>immobilized turret</s><r>обездвиженная башня</r></e>
+  <e k="D" t="ThingDef" key="VQE_ImmobilizedTurret_Gun.verbs.0.label"><s>immobilized turret</s><r>обездвиженная башня</r></e>
+  <e k="D" t="ThingDef" key="VQE_LongRangeDroneTransmitter.comps.1.hackedInspectString"><s>Disabled</s><r>Неполноценный</r></e>
+  <e k="D" t="ThingDef" key="VQE_LongRangeDroneTransmitter.comps.1.hackedMessage"><s>{HACKER_labelShort} has finished hacking the long range drone transmitter.</s><r>{HACKER_labelShort} закончил взлом передатчика дрона дальнего действия.</r></e>
+  <e k="D" t="ThingDef" key="VQE_LongRangeDroneTransmitter.comps.1.notHackedInspectString"><s>Hack to disable the drone transmitter.</s><r>Взломайте, чтобы отключить передатчик дрона.</r></e>
+  <e k="D" t="ThingDef" key="VQE_LongRangeDroneTransmitter.description"><s>A bulky, multi-band antenna array designed to broadcast a drone control signal over an exceptional range. The unit is currently operating, providing operational bandwidth to all nearby drones. It can be temporarily hacked to overload its internal safeguards, rendering it inert and allowing access to its valuable core.</s><r>Громоздкая многодиапазонная антенная решетка, предназначенная для трансляции сигнала управления дроном на исключительно большом расстоянии. В настоящее время устройство работает, обеспечивая оперативную пропускную способность всем близлежащим дронам. Его можно временно взломать, чтобы перегрузить его внутреннюю защиту, сделать его инертным и открыть доступ к его ценному ядру.</r></e>
+  <e k="D" t="ThingDef" key="VQE_LongRangeDroneTransmitter.label"><s>long range drone transmitter</s><r>передатчик дрона дальнего действия</r></e>
+  <e k="D" t="ThingDef" key="VQE_MachiningFluid.description"><s>A smear of flammable machining fluid.</s><r>Пятно воспламеняющейся механической жидкости.</r></e>
+  <e k="D" t="ThingDef" key="VQE_MachiningFluid.label"><s>machining fluid smear</s><r>размазывание рабочей жидкости</r></e>
+  <e k="D" t="ThingDef" key="VQE_MinerDrone.description"><s>An automated utility drone. It continuously patrols an area, looking for designated rock to mine. Once rock is found, it will relentlessly drill into it with its large drill.
+
+Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. They require connection to a powered drone transmitter to function.</s><r>Автоматизированный служебный дрон. Он постоянно патрулирует территорию в поисках предназначенных для добычи камней. Как только камень будет обнаружен, он будет безжалостно сверлить его своим большим сверлом.
+
+ Дроны имеют ограниченный срок службы и начнут выходить из строя по мере приближения к концу срока службы, но могут использовать режим ожидания, чтобы замедлить деградацию компонентов. Для работы им требуется подключение к передатчику дрона с питанием.</r></e>
+  <e k="D" t="ThingDef" key="VQE_MinerDrone.label"><s>miner drone</s><r>шахтерский дрон</r></e>
+  <e k="D" t="ThingDef" key="VQE_MinerDrone.tools.0.label"><s>shell spike</s><r>шип панциря</r></e>
+  <e k="D" t="ThingDef" key="VQE_PackDrone.description"><s>An automated utility drone designed primarily for heavy hauling and caravan support. Its large frame and high carrying capacity allow it to transport bulk resources in a caravan.
+
+Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. Unlike other drones, pack drones don’t require connection to drone transmitters.</s><r>Автоматизированный служебный дрон, предназначенный в первую очередь для перевозки тяжелых грузов и поддержки караванов. Его большой корпус и высокая грузоподъемность позволяют ему перевозить большие объемы ресурсов в караване.
+
+Дроны имеют ограниченный срок службы и начинают выходить из строя по мере приближения к концу срока службы, но могут использовать режим ожидания, чтобы замедлить деградацию компонентов. В отличие от других дронов, вьючные дроны не требуют подключения к передатчикам дронов.</r></e>
+  <e k="D" t="ThingDef" key="VQE_PackDrone.label"><s>pack drone</s><r>вьючный дрон</r></e>
+  <e k="D" t="ThingDef" key="VQE_PackDrone.tools.0.label"><s>shell spike</s><r>шип панциря</r></e>
+  <e k="D" t="ThingDef" key="VQE_Protolancer.description"><s>An automated sniper drone purpose-built for medium and long-range engagement. It utilizes a powerful, single-shot lance sniper weapon to dispose of enemies from afar. Its lightweight construction allows for quick repositioning but makes it highly vulnerable to close-range attacks and melee combat.
+
+Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. Unlike other drones, protolancers don’t require connection to drone transmitters.</s><r>Автоматизированный снайперский дрон, специально созданный для ведения боя на средних и дальних дистанциях. Он использует мощное снайперское оружие с одиночным выстрелом, чтобы уничтожать врагов издалека. Его легкая конструкция позволяет быстро перемещать его, но делает его очень уязвимым для атак на близком расстоянии и в рукопашном бою.
+
+Дроны имеют ограниченный срок службы и начинают выходить из строя по мере приближения к концу срока службы, но могут использовать режим ожидания, чтобы замедлить деградацию компонентов. В отличие от других дронов, протолансерам не требуется подключение к передатчикам дронов.</r></e>
+  <e k="D" t="ThingDef" key="VQE_Protolancer.label"><s>protolancer</s><r>протолансер</r></e>
+  <e k="D" t="ThingDef" key="VQE_Protolancer.tools.0.label"><s>shell spike</s><r>шип панциря</r></e>
+  <e k="D" t="ThingDef" key="VQE_RaiderDrone.description"><s>An automated drone designed for close-quarters raiding and heavy suppression. Equipped with a high-capacity rattlegun, its slow, heavily armored frame allows it to stand its ground and saturate an area with continuous fire, suppressing enemy positions.
+
+Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. Unlike other drones, raider drones don’t require connection to drone transmitters.</s><r>Автоматизированный дрон, предназначенный для рейдов в ближнем бою и сильного подавления. Оснащенный мощной трещоткой, его медленный, тяжелобронированный корпус позволяет ему стоять на своем и насыщать территорию непрерывным огнем, подавляя позиции противника.
+
+Дроны имеют ограниченный срок службы и начнут выходить из строя по мере приближения к концу срока службы, но могут использовать режим ожидания, чтобы замедлить деградацию компонентов. В отличие от других дронов, рейдерские дроны не требуют подключения к передатчикам дронов.</r></e>
+  <e k="D" t="ThingDef" key="VQE_RaiderDrone.label"><s>raider drone</s><r>рейдерский дрон</r></e>
+  <e k="D" t="ThingDef" key="VQE_RaiderDrone.tools.0.label"><s>shell spike</s><r>шип панциря</r></e>
+  <e k="D" t="ThingDef" key="VQE_SalvageableDroneWreck.description"><s>A massive, battered section of a military drone with extreme combat damage. Though exposed wiring is visible, the valuable drone core remains sealed inside, likely intact and salvageable. If you could extract the drone core, you could decrypt it to unlock a new drone schematic. The drone's incendiary ammunition stash is intact but unstable, and will likely detonate after you do some damage.</s><r>Массивная, потрепанная часть военного дрона с огромными боевыми повреждениями. Хотя оголенная проводка видна, ценное ядро ​​дрона остается запечатанным внутри, вероятно, нетронутым и пригодным для восстановления. Если бы вам удалось извлечь ядро ​​дрона, вы могли бы расшифровать его, чтобы разблокировать новую схему дрона. Запас зажигательных боеприпасов дрона не поврежден, но нестабилен и, скорее всего, взорвется после того, как вы нанесете некоторый урон.</r></e>
+  <e k="D" t="ThingDef" key="VQE_SalvageableDroneWreck.label"><s>salvageable drone wreck</s><r>спасаемый обломок дрона</r></e>
+  <e k="D" t="ThingDef" key="VQE_ShufflerDrone.description"><s>A broken, decommissioned sentry drone. Its fried sensors and failing components cause it to shuffle aimlessly. Despite its derelict state, it will attack any tagrets it sees. Upon taking severe damage, its chassis splits into two smaller, relentless attacking drone units.</s><r>Сломанный, списанный сторожевой дрон. Подгоревшие датчики и вышедшие из строя компоненты заставляют его бесцельно трястись. Несмотря на свое заброшенное состояние, он будет атаковать любых тагретов, которых увидит. При серьезном повреждении его шасси разделяется на два меньших, безжалостно атакующих дрона.</r></e>
+  <e k="D" t="ThingDef" key="VQE_ShufflerDrone.label"><s>shuffler drone</s><r>шаркающий дрон</r></e>
+  <e k="D" t="ThingDef" key="VQE_ShufflerDrone.tools.0.label"><s>shell spike</s><r>шип панциря</r></e>
+  <e k="D" t="ThingDef" key="VQE_StingrayDrone.description"><s>An automated heavy assault drone built on a large, armored aerial platform. It is equipped with a powerful, short-range incendiary cannon that fires a blast of superheated gel, causing area-of-effect flame damage. 
+
+Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. Unlike other drones, stingray drones don’t require connection to drone transmitters.</s><r>Автоматизированный тяжелый штурмовой дрон, построенный на большой бронированной воздушной платформе. Он оснащен мощной зажигательной пушкой ближнего действия, которая выпускает заряд перегретого геля, нанося урон пламенем по площади. 
+
+Дроны имеют ограниченный срок службы и начинают давать сбои по мере приближения к концу срока службы, но могут использовать режим ожидания, чтобы замедлить деградацию компонентов. В отличие от других дронов, дроны «Скат» не требуют подключения к передатчикам дронов.</r></e>
+  <e k="D" t="ThingDef" key="VQE_StingrayDrone.label"><s>stingray drone</s><r>скат-дрон</r></e>
+  <e k="D" t="ThingDef" key="VQE_StingrayDrone.tools.0.label"><s>stinger</s><r>жало</r></e>
+  <e k="D" t="ThingDef" key="VQE_TinkererHoldingPlatform.comps.0.hackedInspectString"><s>Released</s><r>Выпущенный</r></e>
+  <e k="D" t="ThingDef" key="VQE_TinkererHoldingPlatform.comps.0.hackedMessage"><s>{HACKER_labelShort} has finished hacking and released the tinkerer.</s><r>{HACKER_labelShort} завершил взлом и выпустил тинкера.</r></e>
+  <e k="D" t="ThingDef" key="VQE_TinkererHoldingPlatform.comps.0.notHackedInspectString"><s>Hack to release the tinkerer.</s><r>Взломайте, чтобы освободить тинкера.</r></e>
+  <e k="D" t="ThingDef" key="VQE_TinkererHoldingPlatform.description"><s>A specialized docking and recharge platform used for high-value, non-combat drone like the Tinkerer. Its durable construction is designed to secure and protect the drone. The platform can be destroyed to recover its resources, or it can be hacked to override its security protocols and release the Tinkerer, which will be reprogrammed to immediately join your colony.</s><r>Специализированная платформа для стыковки и перезарядки, используемая для дорогостоящих небоевых дронов, таких как Tinkerer. Его прочная конструкция предназначена для обеспечения безопасности и защиты дрона. Платформу можно уничтожить, чтобы вернуть ее ресурсы, или ее можно взломать, чтобы обойти ее протоколы безопасности и освободить Тинкерера, который будет перепрограммирован, чтобы немедленно присоединиться к вашей колонии.</r></e>
+  <e k="D" t="ThingDef" key="VQE_TinkererHoldingPlatform.label"><s>tinkerer holding platform</s><r>платформа для тинкереров</r></e>
+  <e k="D" t="ThingDef" key="VQE_TurretDrone.description"><s>An automated military drone designed for static defense. It is equipped with a twin-barrel turret mounted on a heavily armored, treaded platform. Though slow, it can reposition itself when needed.
+
+Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. They require connection to a powered drone transmitter to function.</s><r>Автоматизированный военный дрон, предназначенный для статической защиты. Он оснащен двухствольной башней, установленной на тяжелобронированной гусеничной платформе. Хотя он и медленный, при необходимости он может менять свое положение.
+
+Дроны имеют ограниченный срок службы и начинают выходить из строя по мере приближения к концу срока службы, но могут использовать режим ожидания для замедления деградации компонентов. Для работы им требуется подключение к передатчику дрона с питанием.</r></e>
+  <e k="D" t="ThingDef" key="VQE_TurretDrone.label"><s>turret drone</s><r>турельный дрон</r></e>
+  <e k="D" t="ThingDef" key="VQE_TurretDrone.tools.0.label"><s>shell spike</s><r>шип панциря</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDrone.description"><s>An unfinished drone.</s><r>Недоделанный дрон.</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDrone.label"><s>unfinished drone</s><r>незаконченный дрон</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDroneSpawner_AutobroadcasterDrone.description"><s>An unfinished drone. This will deploy into a drone.</s><r>Недоделанный дрон. Это будет развернуто в дроне.</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDroneSpawner_AutobroadcasterDrone.label"><s>autobroadcaster drone</s><r>автовещательный дрон</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDroneSpawner_BattleDrone.description"><s>An unfinished drone. This will deploy into a drone.</s><r>Недоделанный дрон. Это будет развернуто в дроне.</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDroneSpawner_BattleDrone.label"><s>battle drone</s><r>боевой дрон</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDroneSpawner_CleanerDrone.description"><s>An unfinished drone. This will deploy into a drone.</s><r>Недоделанный дрон. Это будет развернуто в дроне.</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDroneSpawner_CleanerDrone.label"><s>cleaner drone</s><r>дрон-пылесос</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDroneSpawner_FarmingDrone.description"><s>An unfinished drone. This will deploy into a drone.</s><r>Недоделанный дрон. Это будет развернуто в дроне.</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDroneSpawner_FarmingDrone.label"><s>farming drone</s><r>сельскохозяйственный дрон</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDroneSpawner_FirefighterDrone.description"><s>An unfinished drone. This will deploy into a drone.</s><r>Недоделанный дрон. Это будет развернуто в дроне.</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDroneSpawner_FirefighterDrone.label"><s>firefighter drone</s><r>пожарный дрон</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDroneSpawner_HaulerDrone.description"><s>An unfinished drone. This will deploy into a drone.</s><r>Недоделанный дрон. Это будет развернуто в дроне.</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDroneSpawner_HaulerDrone.label"><s>hauler drone</s><r>дрон-тягач</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDroneSpawner_HornetDrone.description"><s>An unfinished drone. This will deploy into a drone.</s><r>Недоделанный дрон. Это будет развернуто в дроне.</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDroneSpawner_HornetDrone.label"><s>hornet drone</s><r>шершень дрон</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDroneSpawner_MinerDrone.description"><s>An unfinished drone. This will deploy into a drone.</s><r>Недоделанный дрон. Это будет развернуто в дроне.</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDroneSpawner_MinerDrone.label"><s>miner drone</s><r>шахтерский дрон</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDroneSpawner_PackDrone.description"><s>An unfinished drone. This will deploy into a drone.</s><r>Недоделанный дрон. Это будет развернуто в дроне.</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDroneSpawner_PackDrone.label"><s>pack drone</s><r>вьючный дрон</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDroneSpawner_Protolancer.description"><s>An unfinished drone. This will deploy into a drone.</s><r>Недоделанный дрон. Это будет развернуто в дроне.</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDroneSpawner_Protolancer.label"><s>protolancer drone</s><r>протолансер дрон</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDroneSpawner_RaiderDrone.description"><s>An unfinished drone. This will deploy into a drone.</s><r>Недоделанный дрон. Это будет развернуто в дроне.</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDroneSpawner_RaiderDrone.label"><s>raider drone</s><r>рейдерский дрон</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDroneSpawner_StingrayDrone.description"><s>An unfinished drone. This will deploy into a drone.</s><r>Недоделанный дрон. Это будет развернуто в дроне.</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDroneSpawner_StingrayDrone.label"><s>stingray drone</s><r>скат-дрон</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDroneSpawner_TurretDrone.description"><s>An unfinished drone. This will deploy into a drone.</s><r>Недоделанный дрон. Это будет развернуто в дроне.</r></e>
+  <e k="D" t="ThingDef" key="VQE_UnfinishedDroneSpawner_TurretDrone.label"><s>turret drone</s><r>турельный дрон</r></e>
+  <e k="D" t="ThoughtDef" key="VQE_Broadcaster_Relax_Buff.stages.0.description"><s>Autobroadcaster plays my favourite jam!</s><r>Автовещатель крутит мой любимый джем!</r></e>
+  <e k="D" t="ThoughtDef" key="VQE_Broadcaster_Relax_Buff.stages.0.label"><s>relaxing music</s><r>расслабляющая музыка</r></e>
+  <e k="D" t="WorkGiverDef" key="VQE_DoBillsDroneBench.gerund"><s>fabricating drones at</s><r>изготовление дронов в</r></e>
+  <e k="D" t="WorkGiverDef" key="VQE_DoBillsDroneBench.label"><s>fabricate drones</s><r>изготавливать дроны</r></e>
+  <e k="D" t="WorkGiverDef" key="VQE_DoBillsDroneBench.verb"><s>fabricate drones at</s><r>изготавливать дроны в</r></e>
+  <e k="D" t="WorkGiverDef" key="VQE_DroneGrowerHarvest.gerund"><s>harvesting</s><r>сбор урожая</r></e>
+  <e k="D" t="WorkGiverDef" key="VQE_DroneGrowerHarvest.label"><s>harvest crops</s><r>собирать урожай</r></e>
+  <e k="D" t="WorkGiverDef" key="VQE_DroneGrowerHarvest.verb"><s>harvest</s><r>урожай</r></e>
+  <e k="D" t="WorkGiverDef" key="VQE_DroneGrowerSow.gerund"><s>sowing</s><r>посев</r></e>
+  <e k="D" t="WorkGiverDef" key="VQE_DroneGrowerSow.label"><s>sow crops</s><r>сеять урожай</r></e>
+  <e k="D" t="WorkGiverDef" key="VQE_DroneGrowerSow.verb"><s>sow</s><r>сеять</r></e>
+  <e k="D" t="WorkGiverDef" key="VQE_ReactivateDrone.gerund"><s>reactivating</s><r>реактивация</r></e>
+  <e k="D" t="WorkGiverDef" key="VQE_ReactivateDrone.label"><s>reactivate drones</s><r>реактивировать дроны</r></e>
+  <e k="D" t="WorkGiverDef" key="VQE_ReactivateDrone.verb"><s>reactivate</s><r>реактивировать</r></e>
+  <e k="D" t="WorkGiverDef" key="VQE_RepairDrone.gerund"><s>repairing</s><r>ремонт</r></e>
+  <e k="D" t="WorkGiverDef" key="VQE_RepairDrone.label"><s>repair drones</s><r>ремонт дронов</r></e>
+  <e k="D" t="WorkGiverDef" key="VQE_RepairDrone.verb"><s>repair</s><r>ремонт</r></e>
+  <e k="D" t="WorkGiverDef" key="VQE_ShutdownDrone.gerund"><s>shutting down</s><r>выключение</r></e>
+  <e k="D" t="WorkGiverDef" key="VQE_ShutdownDrone.label"><s>shutdown drones</s><r>выключение дронов</r></e>
+  <e k="D" t="WorkGiverDef" key="VQE_ShutdownDrone.verb"><s>shutdown</s><r>неисправность</r></e>
+  <e k="K" key="VQED_Reset"><s>Reset</s><r>Перезагрузить</r></e>
+  <e k="K" key="VQE_BroadcasterMode"><s>{0} mode</s><r>режим {0}</r></e>
+  <e k="K" key="VQE_BroadcasterModeDesc_Conversion"><s>Autobroadcaster plays ideological rhetoric aimed at prisoners with the purpose of lowering their certainty.</s><r>Автовещатель разыгрывает идеологическую риторику, направленную на заключенных с целью снизить их уверенность.</r></e>
+  <e k="K" key="VQE_BroadcasterModeDesc_Recruitment"><s>Autobroadcaster plays propaganda messages aimed at prisoners with the purpose of lowering their resistance.</s><r>Автовещательная компания транслирует пропагандистские сообщения, направленные на заключенных с целью снижения их сопротивления.</r></e>
+  <e k="K" key="VQE_BroadcasterModeDesc_Relax"><s>Autobroadcaster plays soothing music that makes everyone a little bit more relaxed.</s><r>Автовещатель играет успокаивающую музыку, которая заставляет всех немного расслабиться.</r></e>
+  <e k="K" key="VQE_BroadcasterModeDesc_Work"><s>Autobroadcaster plays energetic music that makes everyone work a little bit harder.</s><r>Autobcaster играет энергичную музыку, которая заставляет всех работать немного усерднее.</r></e>
+  <e k="K" key="VQE_CannotUseConnectionTimedOut"><s>Cannot use while connection timed out</s><r>Невозможно использовать, пока истекло время соединения</r></e>
+  <e k="K" key="VQE_CannotUseDesynchronised"><s>Cannot use while desynchronised</s><r>Невозможно использовать при десинхронизации</r></e>
+  <e k="K" key="VQE_CannotUseHardwareFailure"><s>Cannot use during hardware failure</s><r>Невозможно использовать во время аппаратного сбоя</r></e>
+  <e k="K" key="VQE_CannotUseInStandby"><s>Cannot use while in standby</s><r>Невозможно использовать в режиме ожидания</r></e>
+  <e k="K" key="VQE_CannotUseIndexing"><s>Cannot use while indexing</s><r>Невозможно использовать во время индексации</r></e>
+  <e k="K" key="VQE_CannotUseOverclocked"><s>Cannot use while overclocked</s><r>Невозможно использовать при разгоне</r></e>
+  <e k="K" key="VQE_CannotUseRebooting"><s>Cannot use while rebooting</s><r>Невозможно использовать во время перезагрузки</r></e>
+  <e k="K" key="VQE_CarryDroneToTransmitter"><s>Carry {0} to nearest transmitter</s><r>Перенесите {0} до ближайшего передатчика</r></e>
+  <e k="K" key="VQE_ConsumeLifespanOnRepair"><s>Consume lifespan when repairing drones</s><r>Расходуйте время жизни при ремонте дронов.</r></e>
+  <e k="K" key="VQE_ConsumeLifespanOnRepairDesc"><s>When enabled, repairing drones will consume their lifespan. Disable to prevent lifespan drain during repairs.</s><r>Если эта функция включена, ремонт дронов будет потреблять их срок службы. Отключите, чтобы предотвратить истощение срока службы во время ремонта.</r></e>
+  <e k="K" key="VQE_CoreDecryptedDesc"><s>Decoding the drone core unlocked a new drone schematic. From now on, you can craft the following drone type: {0}.
+
+{1}.</s><r>Расшифровка ядра дрона открыла новую схему дрона. С этого момента вы можете создавать дроны следующего типа: {0}.
+
+{1}.</r></e>
+  <e k="K" key="VQE_CoreDecryptedLetter"><s>Drone unlocked: {0}</s><r>Дрон разблокирован: {0}</r></e>
+  <e k="K" key="VQE_DecryptCore"><s>Decrypt {0} to unlock a new drone recipe</s><r>Расшифруйте {0}, чтобы разблокировать новый рецепт дрона.</r></e>
+  <e k="K" key="VQE_DroneMalfunction"><s>{DRONE} is undergoing {1} malfunction</s><r>{DRONE} испытывает {1} неисправность</r></e>
+  <e k="K" key="VQE_DroneMalfunction_Death"><s>, after which it will cease to work.</s><r>, после чего он перестанет работать.</r></e>
+  <e k="K" key="VQE_DroneSpawningIn"><s>{0} construction completes in {1}.</s><r>Строительство {0} завершается через {1}.</r></e>
+  <e k="K" key="VQE_DroneStockpileRaid"><s>Raid: Ancient drones</s><r>Рейд: Древние дроны</r></e>
+  <e k="K" key="VQE_DroneStockpileRaidDesc"><s>Combat drones from the nearby drone stockpile have arrived nearby.
+
+They are attacking immediately.
+
+Destroy the drone stockpile to stop the drones from attacking you.</s><r>Боевые дроны из ближайшего склада дронов прибыли поблизости.
+
+Они атакуют немедленно.
+
+Уничтожьте склад дронов, чтобы дроны не атаковали вас.</r></e>
+  <e k="K" key="VQE_DroneWorkspeedStatOffset"><s>Drone work speed offset</s><r>Смещение скорости работы дрона</r></e>
+  <e k="K" key="VQE_EnterStandby"><s>Stand-by</s><r>Поддерживать</r></e>
+  <e k="K" key="VQE_EnterStandbyDesc"><s>Initiate the stand-by mode. The drone will turn off, reducing the lifespan loss by 90%. It will not respond to any tasks or damage, and will need to be reactivated before it can engage again.</s><r>Включите режим ожидания. Дрон выключится, что сократит потерю срока службы на 90%. Он не будет реагировать на какие-либо задачи или повреждения, и его необходимо будет повторно активировать, прежде чем он сможет снова включиться.</r></e>
+  <e k="K" key="VQE_ExtremeMalfunctionRisk"><s>Extreme malfunction risk</s><r>Экстремальный риск неисправности</r></e>
+  <e k="K" key="VQE_HardcrashLetter"><s>Hardcrash: {DRONE}</s><r>Хардкраш: {DRONE}</r></e>
+  <e k="K" key="VQE_HardcrashLetterDesc"><s>{DRONE} is undergoing the hardcrash malfunction.
+
+It will try to clear sensor obstruction by repeatedly crashing into buildings and furniture, potentially destroying them in the process.
+
+This has occurred because {DRONE} is reaching the end of its lifespan.</s><r>{DRONE} претерпевает жёсткую аварию.
+
+Он попытается устранить препятствие для датчиков, неоднократно врезаясь в здания и мебель, потенциально разрушая их в процессе.
+
+Это произошло потому, что срок службы {DRONE} подходит к концу.</r></e>
+  <e k="K" key="VQE_IndexingLetter"><s>Indexing: {DRONE}</s><r>Индексация: {DRONE}</r></e>
+  <e k="K" key="VQE_IndexingLetterDesc"><s>{DRONE} is undergoing the indexing malfunction.
+
+It will study another drone, or another colonist if drones are not present, and will code a special schematic onto a drone core. After the malfunction passes, a drone core will be produced. It can be decoded to permanently unlock a new drone type.
+
+This has occurred because {DRONE} is programmed to undergo indexing malfunctions from time to time.</s><r>{DRONE} происходит сбой индексации.
+
+Он изучит другого дрона или другого колониста, если дронов нет, и закодирует специальную схему в ядре дрона. После устранения неисправности будет произведено ядро ​​дрона. Его можно декодировать, чтобы навсегда разблокировать новый тип дрона.
+
+Это произошло потому, что {DRONE} запрограммирован на то, чтобы время от времени подвергаться сбоям при индексации.</r></e>
+  <e k="K" key="VQE_JumpToDroneTransmitter"><s>Click to jump to the drone transmitter</s><r>Нажмите, чтобы перейти к передатчику дрона.</r></e>
+  <e k="K" key="VQE_KillswitchLetter"><s>Killswitch: {DRONE}</s><r>Киллсвитч: {DRONE}</r></e>
+  <e k="K" key="VQE_KillswitchLetterDesc"><s>{DRONE} is undergoing the killswitch malfunction.
+
+It will attack anyone that gets close to it.
+
+This has occurred because {DRONE} is reaching the end of its lifespan.</s><r>У {DRONE} произошел сбой аварийного выключателя.
+
+Он нападет на любого, кто приблизится к нему.
+
+Это произошло потому, что срок службы {DRONE} подходит к концу.</r></e>
+  <e k="K" key="VQE_LifespanMultiplier"><s>Drone lifespan multiplier</s><r>Множитель срока службы дрона</r></e>
+  <e k="K" key="VQE_LifespanMultiplierDesc"><s>A multiplier on the lifespan of drones. For example, a value of x2 will double the lifespan of all drones. Bear in mind this will not change the current lifespan of already built drones.</s><r>Множитель срока службы дронов. Например, значение х2 удвоит срок службы всех дронов. Имейте в виду, что это не изменит текущий срок службы уже построенных дронов.</r></e>
+  <e k="K" key="VQE_LifespanMultiplierModOptions"><s>Drone lifespan multiplier in mod settings: {0}</s><r>Множитель срока службы дронов в настройках мода: {0}</r></e>
+  <e k="K" key="VQE_Malfunction"><s>Malfunction</s><r>Неисправность</r></e>
+  <e k="K" key="VQE_NoUnlockableRecipes"><s>There are no more drone recipes left to decrypt!</s><r>Больше не осталось рецептов дронов, которые можно было бы расшифровать!</r></e>
+  <e k="K" key="VQE_OutsideTransmitterRange"><s>Outside transmitter range</s><r>Вне диапазона передатчика</r></e>
+  <e k="K" key="VQE_Reactivate"><s>Reactivate</s><r>Повторно активировать</r></e>
+  <e k="K" key="VQE_ReactivateDesc"><s>Reactivate the drone. A colonist will need to approach the drone and flick it back on.</s><r>Повторно активируйте дрон. Колонисту нужно будет подойти к дрону и снова включить его.</r></e>
+  <e k="K" key="VQE_SelfDecommissionLetter"><s>Self-decommission: {DRONE}</s><r>Самосписание: {DRONE}</r></e>
+  <e k="K" key="VQE_SelfDecommissionLetterDesc"><s>{DRONE} is undergoing the self-decommission malfunction.
+
+It has determined that its service life has ended and will ignore all commands as it leaves the local area to shut down somewhere in the wild.
+
+This has occurred because {DRONE} is reaching the end of its lifespan.</s><r>{DRONE} происходит сбой самовывода.
+
+Он определил, что срок его службы закончился, и будет игнорировать все команды, покидая локальную зону и отключаясь где-нибудь в дикой природе.
+
+Это произошло потому, что срок службы {DRONE} подходит к концу.</r></e>
+  <e k="K" key="VQE_Shutdown"><s>Shut down</s><r>Неисправность</r></e>
+  <e k="K" key="VQE_ShutdownDesc"><s>Shut down the drone permanently.</s><r>Выключите дрон навсегда.</r></e>
+  <e k="K" key="VQE_Standby"><s>Standby</s><r>Поддерживать</r></e>
+  <e k="K" key="VQE_TransmitterRadius"><s>Transmitter radius</s><r>Радиус передатчика</r></e>
+  <e k="K" key="VQE_TransmitterRadiusDesc"><s>The radius around a transmitter in which drones that need it will be able to operate. 15 tiles by default (actually 14.9 due to the way the game works).</s><r>Радиус вокруг передатчика, в котором смогут работать дроны, которым он нужен. По умолчанию 15 плиток (на самом деле 14,9 из-за особенностей игры).</r></e>
+</AutoTranslateCache>
