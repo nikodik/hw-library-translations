@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="mlie.showmeyourhands" name="Show Me Your Hands" language="Russian" version="1">
+  <e k="D" t="ThingDef" key="21stCenturyArsenal_HandsSettings.label"><s>Weapon hand settings</s><r>Настройки рук с оружием</r></e>
+  <e k="D" t="ThingDef" key="ClutterHandsSettings_CombatExtended.label"><s>Weapon hand settings</s><r>Настройки рук с оружием</r></e>
+  <e k="D" t="ThingDef" key="ClutterHandsSettings_Core_VanillaTexturesExpanded.label"><s>Weapon hand settings</s><r>Настройки рук с оружием</r></e>
+  <e k="D" t="ThingDef" key="ClutterHandsSettings_VanillaBrewingExpanded.label"><s>Weapon hand settings</s><r>Настройки рук с оружием</r></e>
+  <e k="D" t="ThingDef" key="ClutterHandsSettings_VanillaFactionsExpandedClassical.label"><s>Weapon hand settings</s><r>Настройки рук с оружием</r></e>
+  <e k="D" t="ThingDef" key="ClutterHandsSettings_VanillaFactionsExpandedEmpire.label"><s>Weapon hand settings</s><r>Настройки рук с оружием</r></e>
+  <e k="D" t="ThingDef" key="ClutterHandsSettings_VanillaFactionsExpandedPirates.label"><s>Weapon hand settings</s><r>Настройки рук с оружием</r></e>
+  <e k="D" t="ThingDef" key="ClutterHandsSettings_VanillaFactionsExpandedSettlers.label"><s>Weapon hand settings</s><r>Настройки рук с оружием</r></e>
+  <e k="D" t="UpdateFeatureDef" key="ShowMeYourHands_1_0_14_0.content"><s>img:resize|caption:There is now an option for resizing the hands depending on the drawsize of the pawn. This should make it look nicer for large or small pawns.
+	
+There is also an option for coloring the hands the same color as worn apparel or armor that covers the hands. It tries to pick the main color of the armor but it is a tricky process so it may not always work.
+|Each update of the mod can also contain more hand-placements for weapons, more customized than the automatic placements. You can see this in the mod options where the color of the weapon in the list shows if it uses the automatic placement, definitions added by this or another mod, or your own custom setting.</s><r>img:resize|caption:Теперь есть возможность изменять размер рук в зависимости от размера пешки. Это должно сделать его более привлекательным для больших или маленьких пешек.
+ 
+Существует также возможность покрасить руки в тот же цвет, что и изношенная одежда или доспехи, закрывающие руки. Он пытается выбрать основной цвет брони, но это сложный процесс, поэтому он может не всегда работать.
+|Каждое обновление мода также может содержать больше ручных размещений для оружия, более настраиваемых, чем автоматическое размещение. Вы можете увидеть это в настройках мода, где цвет оружия в списке показывает, использует ли оно автоматическое размещение, определения, добавленные тем или иным модом, или ваши собственные настройки.</r></e>
+  <e k="D" t="UpdateFeatureDef" key="ShowMeYourHands_1_0_15_0.content"><s>Added support for Yayos combat 3 and the Dual Wield-mod. So now hands will follow the weapon even during the extra animations. Should also be easier to add support for other mods that changes the weapon rendering since the code for the hand-placement has been rewritten.
+</s><r>Добавлена ​​поддержка Yayos Combat 3 и мода Dual Wield. Так что теперь руки будут следовать за оружием даже во время дополнительных анимаций. Также должно быть проще добавить поддержку других модов, которые меняют рендеринг оружия, поскольку код для размещения рук был переписан.
+</r></e>
+  <e k="D" t="UpdateFeatureDef" key="ShowMeYourHands_1_0_33_0.content"><s>The mod should now support the adopted 1.3 version of Yayos Combat 3 as well as the Enable Oversized Weapons-mod. Arcanant have also been busy and there are now 138 mods that have individual hand-positioning.
+</s><r>Мод теперь должен поддерживать принятую версию Yayos Combat 3 1.3, а также мод Enable Oversized Weapons. Arcanant также был занят, и теперь существует 138 модов с индивидуальным расположением рук.
+</r></e>
+  <e k="D" t="UpdateFeatureDef" key="ShowMeYourHands_1_0_37_0.content"><s>There is now an option to enable hands when pawns are carrying stuff. It does not take the objects size into account yetbut I am working on that. 
+I also found some memory leaks and hopefully fixed them.
+Hope its appreciated and report any issues on the mod-page or on the Discord-server!
+</s><r>Теперь есть возможность включить руки, когда пешки несут вещи. Размер объектов пока не учитывается, но я над этим работаю. 
+Я также обнаружил некоторые утечки памяти и, надеюсь, исправил их.
+Надеюсь, это оценено и сообщаю о любых проблемах на странице мода или на сервере Discord!
+</r></e>
+  <e k="D" t="UpdateFeatureDef" key="ShowMeYourHands_1_0_39_0.content"><s>There is now an option to hide the second hand of pawns that are missing a hand. They will hold two-handed weapons with the main hand only and carry stuff with only one hand. Hope this will add to the immersion!
+</s><r>Теперь есть возможность скрыть вторую руку пешек, у которых отсутствует рука. Двуручное оружие они будут держать только основной рукой, а вещи переносить только одной рукой. Надеюсь, это добавит погружения!
+</r></e>
+  <e k="D" t="UpdateFeatureDef" key="ShowMeYourHands_1_0_40_0.content"><s>Okay, so I found a way to show the hands at all times. Added an option for that too. They will be shown at the sides of the pawn. It was requested so I hope its more or less what you wanted :)
+</s><r>Хорошо, я нашел способ всегда показывать руки. Добавлена ​​опция и для этого. Они будут показаны по бокам пешки. Это было запрошено, поэтому я надеюсь, что это более или менее то, что вы хотели :)
+</r></e>
+</AutoTranslateCache>
