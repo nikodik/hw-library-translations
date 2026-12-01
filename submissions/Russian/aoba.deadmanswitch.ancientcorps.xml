@@ -1,0 +1,1059 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="aoba.deadmanswitch.ancientcorps" name="The Dead Man's Switch - AncientCorps" language="Russian" version="1">
+  <e k="D" t="AbilityDef" key="DMSAC_Ability_MGPod.description"><s>Spray a cone of 7.62 fire from the pod mounted on the module rack.</s><r>Выпустите конус огня калибра 7,62 из капсулы, установленной на стойке модуля.</r></e>
+  <e k="D" t="AbilityDef" key="DMSAC_Ability_MGPod.label"><s>machine gun pod</s><r>пулеметная капсула</r></e>
+  <e k="D" t="AbilityDef" key="DMSAC_Ability_SmokeSalvo.description"><s>Fire a short salvo of airburst smoke shells, laying down a screen along the chosen direction.</s><r>Выпустите короткий залп дымовыми снарядами воздушного взрыва, установив завесу в выбранном направлении.</r></e>
+  <e k="D" t="AbilityDef" key="DMSAC_Ability_SmokeSalvo.label"><s>smoke salvo</s><r>дымовой залп</r></e>
+  <e k="D" t="AbilityDef" key="DMSAC_FoamSpray.description"><s>Discharge a burst of firefighting foam from the maintenance tank, smothering fires and covering the ground in foam.</s><r>Выпустить из бака для технического обслуживания порцию огнетушащей пены, потушив пожар и покрыв пеной землю.</r></e>
+  <e k="D" t="AbilityDef" key="DMSAC_FoamSpray.label"><s>firefighting foam</s><r>пена для пожаротушения</r></e>
+  <e k="D" t="AmmoSetDef" key="AmmoSet_125mmTC.label"><s>125mmTC cannon shells</s><r>снаряды 125-мм пушки ТК</r></e>
+  <e k="D" t="BackstoryDef" key="AMC_CivilianChild01.description"><s>[PAWN_nameDef] is a baseliner human being mass-produced through artificial embryos. Although the humans produced by this technology are not much different from baseline humans, their immune systems have inevitable flaws. [PAWN_pronoun] spent his childhood receiving military training and education alongside thousands of his similar-looking brothers and sisters, preparing for the all-out war they would be involved in years later.</s><r>[PAWN_nameDef] — это базовый человек, массово производимый с помощью искусственных эмбрионов. Хотя люди, созданные с помощью этой технологии, мало чем отличаются от обычных людей, их иммунная система имеет неизбежные недостатки. [PAWN_pronoun] провел свое детство, проходя военную подготовку и образование вместе с тысячами своих похожих на него братьев и сестер, готовясь к тотальной войне, в которой они будут участвовать годы спустя.</r></e>
+  <e k="D" t="BackstoryDef" key="AMC_CivilianChild01.title"><s>produced child</s><r>произведенный ребенок</r></e>
+  <e k="D" t="BackstoryDef" key="AMC_CivilianChild01.titleShort"><s>vat kid</s><r>парень из чана</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.0.customLabel"><s>auxiliary loading platform</s><r>вспомогательная погрузочная платформа</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.0.parts.0.customLabel"><s>autoloader control sensor</s><r>датчик управления автозагрузчиком</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.0.parts.2.customLabel"><s>remote turret sensor</s><r>датчик удаленной турели</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.0.parts.3.customLabel"><s>left hearing sensor</s><r>левый слуховой датчик</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.0.parts.4.customLabel"><s>right hearing sensor</s><r>правый слуховой датчик</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.0.parts.6.customLabel"><s>sentry turret mount</s><r>сторожевая турельная установка</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.0.parts.6.parts.0.customLabel"><s>horizontal rotor</s><r>горизонтальный ротор</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.0.parts.6.parts.0.parts.0.customLabel"><s>vertical rotor</s><r>вертикальный ротор</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.0.parts.6.parts.0.parts.0.parts.0.customLabel"><s>ammo feeder</s><r>устройство подачи боеприпасов</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.0.parts.6.parts.0.parts.0.parts.1.customLabel"><s>range finder</s><r>дальномер</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.0.parts.6.parts.0.parts.0.parts.2.customLabel"><s>trigger safty</s><r>триггер безопасности</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.0.parts.6.parts.0.parts.0.parts.3.customLabel"><s>mount lock</s><r>крепление замка</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.10.customLabel"><s>secondary battery array</s><r>вторичная батарея</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.11.customLabel"><s>main hydraulic system</s><r>главная гидравлическая система</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.12.customLabel"><s>secondary hydraulic system</s><r>вторичная гидравлическая система</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.2.customLabel"><s>main weapon mount</s><r>основное оружейное крепление</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.2.parts.0.customLabel"><s>horizontal hydraulic mount</s><r>горизонтальная гидравлическая опора</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.2.parts.0.parts.0.customLabel"><s>vertical hydraulic mount</s><r>вертикальная гидравлическая опора</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.2.parts.0.parts.0.parts.0.customLabel"><s>ammo feeder</s><r>устройство подачи боеприпасов</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.2.parts.0.parts.0.parts.1.customLabel"><s>range finder</s><r>дальномер</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.2.parts.0.parts.0.parts.2.customLabel"><s>hydraulic retractor</s><r>гидравлический ретрактор</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.2.parts.0.parts.0.parts.3.customLabel"><s>mount lock</s><r>крепление замка</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.3.customLabel"><s>left walker leg</s><r>левая ходунковая нога</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.3.parts.0.customLabel"><s>left walker armour</s><r>броня левого ходока</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.3.parts.1.customLabel"><s>left foot</s><r>левая нога</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.4.customLabel"><s>right leg</s><r>правая нога</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.4.parts.0.customLabel"><s>right walker armour</s><r>правая броня ходока</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.4.parts.1.customLabel"><s>right foot</s><r>правая нога</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.5.customLabel"><s>left stationary claw</s><r>левый неподвижный коготь</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.5.parts.0.customLabel"><s>left claw armour plate</s><r>броневая пластина левой когти</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.5.parts.1.customLabel"><s>left leg armour plate</s><r>бронелист левой ноги</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.5.parts.2.customLabel"><s>left hydraulic joint</s><r>левый гидравлический шарнир</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.5.parts.3.customLabel"><s>left hydraulic pile</s><r>левая гидравлическая свая</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.6.customLabel"><s>right stationary claw</s><r>правый неподвижный коготь</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.6.parts.0.customLabel"><s>right claw armour plate</s><r>броневая пластина правого когтя</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.6.parts.1.customLabel"><s>right leg armour plate</s><r>бронелист на правой ноге</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.6.parts.2.customLabel"><s>right hydraulic joint</s><r>правый гидравлический шарнир</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.6.parts.3.customLabel"><s>right hydraulic pile</s><r>правая гидравлическая свая</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.7.customLabel"><s>left armour plates</s><r>левые броневые листы</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.8.customLabel"><s>right armour plates</s><r>правые бронеплиты</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.corePart.parts.9.customLabel"><s>main battery array</s><r>основная батарея</r></e>
+  <e k="D" t="BodyDef" key="DMS_LandCrab.label"><s>terrestrial</s><r>земной</r></e>
+  <e k="D" t="BossgroupDef" key="DMSAC_Boss_ArmedRecon.leaderDescription"><s>This squad were one of automatroid squad deployed as a reconnaissance forces for the Colonial Forces hundreds of years ago. It has been out of command due to the loss of its operator for an unknown amount of time and gone feral.</s><r>Этот отряд был одним из отрядов автоматоидов, развернутых в качестве разведывательных сил Колониальных войск сотни лет назад. Он вышел из-под контроля из-за потери оператора на неизвестное время и одичал.</r></e>
+  <e k="D" t="BossgroupDef" key="DMS_Krepost.leaderDescription"><s>This {LEADERKIND_label} was one of machines deployed as a vanguard for the Colonial Forces hundreds of years ago. It has been out of command due to the loss of its operator for an unknown amount of time and gone feral.</s><r>Этот {LEADERKIND_label} был одной из машин, использовавшихся в качестве авангарда Колониальных сил сотни лет назад. Он вышел из-под контроля из-за потери оператора на неизвестное время и одичал.</r></e>
+  <e k="D" t="ColorDef" key="DMSAC_Structure_Green.label"><s>teal</s><r>бирюзовый</r></e>
+  <e k="D" t="ColorDef" key="DMSAC_Structure_Olive.label"><s>olive</s><r>оливковый</r></e>
+  <e k="D" t="ColorDef" key="DMSAC_Structure_Rust.label"><s>rust red</s><r>ржаво-красный</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_AntipersonnelTeam_2.description"><s>A unit equipped with a large amount of supporting firepower</s><r>Подразделение, оснащенное большой вспомогательной огневой мощью.</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_AntipersonnelTeam_2.label"><s>Antipersonnel Team</s><r>Противопехотная группа</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_AntipersonnelTeam_2.raidLetterLabel"><s>DMSAC_CompanyRaid</s><r>DMSAC_CompanyRaid</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_AntipersonnelTeam_2.raidLetterText"><s>DMSAC_CompanyRaid_Desc</s><r>DMSAC_CompanyRaid_Desc</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_AntipersonnelTeam_3.description"><s>A unit equipped with a large amount of supporting firepower</s><r>Подразделение, оснащенное большой вспомогательной огневой мощью.</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_AntipersonnelTeam_3.label"><s>Antipersonnel Team</s><r>Противопехотная группа</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_AntipersonnelTeam_3.raidLetterLabel"><s>DMSAC_CompanyRaid</s><r>DMSAC_CompanyRaid</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_AntipersonnelTeam_3.raidLetterText"><s>DMSAC_CompanyRaid_Desc</s><r>DMSAC_CompanyRaid_Desc</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_AntipersonnelTeam_4.description"><s>A unit equipped with a large amount of supporting firepower</s><r>Подразделение, оснащенное большой вспомогательной огневой мощью.</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_AntipersonnelTeam_4.label"><s>Antipersonnel Team</s><r>Противопехотная группа</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_AntipersonnelTeam_4.raidLetterLabel"><s>DMSAC_CompanyRaid</s><r>DMSAC_CompanyRaid</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_AntipersonnelTeam_4.raidLetterText"><s>DMSAC_CompanyRaid_Desc</s><r>DMSAC_CompanyRaid_Desc</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_AntitankTeam_2.description"><s>An anti-armor mobile combat force equipped with a large number of anti-tank missiles</s><r>Противотанковая мобильная боевая группа, оснащенная большим количеством противотанковых ракет.</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_AntitankTeam_2.label"><s>Anti-tank Team</s><r>Противотанковая команда</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_AntitankTeam_2.raidLetterLabel"><s>DMSAC_CompanyRaid</s><r>DMSAC_CompanyRaid</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_AntitankTeam_2.raidLetterText"><s>DMSAC_CompanyRaid_Desc</s><r>DMSAC_CompanyRaid_Desc</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_AntitankTeam_3.description"><s>An anti-armor mobile combat force equipped with a large number of anti-tank missiles</s><r>Противотанковая мобильная боевая группа, оснащенная большим количеством противотанковых ракет.</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_AntitankTeam_3.label"><s>Antitank Team</s><r>Противотанковая команда</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_AntitankTeam_3.raidLetterLabel"><s>DMSAC_CompanyRaid</s><r>DMSAC_CompanyRaid</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_AntitankTeam_3.raidLetterText"><s>DMSAC_CompanyRaid_Desc</s><r>DMSAC_CompanyRaid_Desc</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_AntitankTeam_4.description"><s>An anti-armor mobile combat force equipped with a large number of anti-tank missiles</s><r>Противотанковая мобильная боевая группа, оснащенная большим количеством противотанковых ракет.</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_AntitankTeam_4.label"><s>Anti-tank Team</s><r>Противотанковая команда</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_AntitankTeam_4.raidLetterLabel"><s>DMSAC_CompanyRaid</s><r>DMSAC_CompanyRaid</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_AntitankTeam_4.raidLetterText"><s>DMSAC_CompanyRaid_Desc</s><r>DMSAC_CompanyRaid_Desc</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_ArtilleryTeam.description"><s>An artillery battery equipped with heavy self-propelled artillery.</s><r>Артиллерийская батарея, оснащенная тяжелой самоходной артиллерией.</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_ArtilleryTeam.label"><s>artillery battery</s><r>артиллерийская батарея</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_ArtilleryTeam.raidLetterLabel"><s>DMSAC_CompanyRaid</s><r>DMSAC_CompanyRaid</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_ArtilleryTeam.raidLetterText"><s>DMSAC_CompanyRaid_Desc</s><r>DMSAC_CompanyRaid_Desc</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_GrenadierTeam_1.description"><s>An engineering company equipped with various explosive weapons and flamethrowers</s><r>Инженерная рота, оснащенная различным взрывным оружием и огнеметами.</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_GrenadierTeam_1.label"><s>Grenadier team</s><r>Гренадерская команда</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_GrenadierTeam_1.raidLetterLabel"><s>DMSAC_CompanyRaid</s><r>DMSAC_CompanyRaid</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_GrenadierTeam_1.raidLetterText"><s>DMSAC_CompanyRaid_Desc</s><r>DMSAC_CompanyRaid_Desc</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_GrenadierTeam_4.description"><s>An engineering company equipped with various explosive weapons and flamethrowers</s><r>Инженерная рота, оснащенная различным взрывным оружием и огнеметами.</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_GrenadierTeam_4.label"><s>Mortar grenadier team</s><r>Минометно-гренадерская команда</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_GrenadierTeam_4.raidLetterLabel"><s>DMSAC_CompanyRaid</s><r>DMSAC_CompanyRaid</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_GrenadierTeam_4.raidLetterText"><s>DMSAC_CompanyRaid_Desc</s><r>DMSAC_CompanyRaid_Desc</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_HeavyArmourTeam_5.description"><s>A mixed equipment troops temporarily formed for missions</s><r>Временно сформированные для выполнения задач смешанные войска</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_HeavyArmourTeam_5.label"><s>Heavy Armour Team</s><r>Команда Тяжелой Брони</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_HeavyArmourTeam_5.raidLetterLabel"><s>DMSAC_CompanyRaid</s><r>DMSAC_CompanyRaid</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_HeavyArmourTeam_5.raidLetterText"><s>DMSAC_CompanyRaid_Desc</s><r>DMSAC_CompanyRaid_Desc</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_HeavyMixedTeam_51.description"><s>A mixed equipment troops temporarily formed for missions</s><r>Временно сформированные для выполнения задач смешанные войска</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_HeavyMixedTeam_51.label"><s>Heavy Mixed Team</s><r>Тяжелая смешанная команда</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_HeavyMixedTeam_51.raidLetterLabel"><s>DMSAC_CompanyRaid</s><r>DMSAC_CompanyRaid</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_HeavyMixedTeam_51.raidLetterText"><s>DMSAC_CompanyRaid_Desc</s><r>DMSAC_CompanyRaid_Desc</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_HeavyMixedTeam_52.description"><s>A mixed equipment troops temporarily formed for missions</s><r>Временно сформированные для выполнения задач смешанные войска</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_HeavyMixedTeam_52.label"><s>Heavy Mixed Team</s><r>Тяжелая смешанная команда</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_HeavyMixedTeam_52.raidLetterLabel"><s>DMSAC_CompanyRaid</s><r>DMSAC_CompanyRaid</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_HeavyMixedTeam_52.raidLetterText"><s>DMSAC_CompanyRaid_Desc</s><r>DMSAC_CompanyRaid_Desc</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_MediumMixedTeam_4.description"><s>A mixed equipment troops temporarily formed for missions</s><r>Временно сформированные для выполнения задач смешанные войска</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_MediumMixedTeam_4.label"><s>Medium Mixed Team</s><r>Средняя смешанная команда</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_MediumMixedTeam_4.raidLetterLabel"><s>DMSAC_CompanyRaid</s><r>DMSAC_CompanyRaid</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_MediumMixedTeam_4.raidLetterText"><s>DMSAC_CompanyRaid_Desc</s><r>DMSAC_CompanyRaid_Desc</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_MortarTeam.description"><s>A mortar battery equipped with several mortar teams.</s><r>Минометная батарея, укомплектованная несколькими минометными расчетами.</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_MortarTeam.label"><s>mortar battery</s><r>минометная батарея</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_MortarTeam.raidLetterLabel"><s>DMSAC_CompanyRaid</s><r>DMSAC_CompanyRaid</r></e>
+  <e k="D" t="CompanyDef" key="DMSAC_MortarTeam.raidLetterText"><s>DMSAC_CompanyRaid_Desc</s><r>DMSAC_CompanyRaid_Desc</r></e>
+  <e k="D" t="ConceptDef" key="DMSAC_Hacking.helpText"><s>You discovered a mech that is not yet activated. If you have a mechanitor colonists capable of hacking it, you may be able to claim it as your own.</s><r>Вы обнаружили механизм, который еще не активирован. Если у вас есть колонисты-механики, способные взломать его, вы можете объявить его своим.</r></e>
+  <e k="D" t="ConceptDef" key="DMSAC_Hacking.label"><s>hacking deactivated mech</s><r>взломанный деактивированный механизм</r></e>
+  <e k="D" t="FactionDef" key="DMS_AncientCorps.description"><s>An armored automatroid division used by a colonial fleet for executing full-scale planetary warfare. However for reasons unknown, despite their past victories against something unknown, the previous colonial fleet decided to seal this army in scattered underground facilities on this planet. It was recently reactivated for unknown reasons.</s><r>Бронированная дивизия автоматоидов, используемая колониальным флотом для ведения полномасштабной планетарной войны. Однако по неизвестным причинам, несмотря на свои прошлые победы над чем-то неизвестным, предыдущий колониальный флот решил запечатать эту армию в разрозненных подземных сооружениях на этой планете. Недавно он был возобновлен по неизвестным причинам.</r></e>
+  <e k="D" t="FactionDef" key="DMS_AncientCorps.label"><s>Ancient corps</s><r>Древний корпус</r></e>
+  <e k="D" t="FactionDef" key="DMS_AncientCorps.leaderTitle"><s>leader</s><r>лидер</r></e>
+  <e k="D" t="FactionDef" key="DMS_AncientCorps.messageDefendersAttacking"><s>{0} from {1} are attacking your {2}.</s><r>{0} из {1} атакуют ваш {2}.</r></e>
+  <e k="D" t="FactionDef" key="DMS_AncientCorps.pawnSingular"><s>automatroid</s><r>автоматоид</r></e>
+  <e k="D" t="FactionDef" key="DMS_AncientCorps.pawnsPlural"><s>automatroids</s><r>автоматоиды</r></e>
+  <e k="D" t="HediffDef" key="DMSAC_Mod_ExtraMount.description"><s>An empty pylon rack and power bus.</s><r>Пустая стойка пилона и силовая шина.</r></e>
+  <e k="D" t="HediffDef" key="DMSAC_Mod_ExtraMount.label"><s>extra mount rack</s><r>дополнительная стойка для крепления</r></e>
+  <e k="D" t="HediffDef" key="DMSAC_Mod_Flamer.description"><s>A vehicle flamethrower projector on the module rack.</s><r>Автомобильный огнеметный проектор на стойке модуля.</r></e>
+  <e k="D" t="HediffDef" key="DMSAC_Mod_Flamer.label"><s>flamer module</s><r>модуль огнемета</r></e>
+  <e k="D" t="HediffDef" key="DMSAC_Mod_Kornet.description"><s>A 9M133 Kornet tube on the module rack.</s><r>Трубка 9М133 Корнет на стойке модуля.</r></e>
+  <e k="D" t="HediffDef" key="DMSAC_Mod_Kornet.label"><s>Kornet launcher mount</s><r>Пусковая установка Корнет</r></e>
+  <e k="D" t="HediffDef" key="DMSAC_Mod_MGPod.description"><s>A 7.62 machine gun pod on the module rack.</s><r>Пулеметная установка калибра 7,62 на стойке модуля.</r></e>
+  <e k="D" t="HediffDef" key="DMSAC_Mod_MGPod.label"><s>machine gun pod</s><r>пулеметная капсула</r></e>
+  <e k="D" t="HediffDef" key="DMSAC_Mod_RocketNest.description"><s>A nine-tube cluster rocket nest on the module rack.</s><r>Гнездо кассетной ракеты из девяти труб на стойке модуля.</r></e>
+  <e k="D" t="HediffDef" key="DMSAC_Mod_RocketNest.label"><s>cluster rocket nest</s><r>гнездо кассетной ракеты</r></e>
+  <e k="D" t="HediffDef" key="DMSAC_Mod_SmokePod.description"><s>A five-tube 73mm smoke rocket pod on the module rack.</s><r>Пятитрубная 73-мм дымовая ракетная установка на стойке модуля.</r></e>
+  <e k="D" t="HediffDef" key="DMSAC_Mod_SmokePod.label"><s>smoke rocket pod</s><r>дымовая ракетная установка</r></e>
+  <e k="D" t="HediffDef" key="DMSAC_StructuralDamage.description"><s>A permanent structural damage to a mechanical part. these are caused by fatal damage or long-term service, which will affect the operation and are difficult to repair from the outside. it can only be effectively repaired through thorough factory disassembly. But usually it's more cost-effective to produce a new one.</s><r>Постоянное структурное повреждение механической части. они вызваны фатальным повреждением или длительным сроком эксплуатации, которые влияют на работу и которые трудно отремонтировать снаружи. его можно эффективно отремонтировать только путем тщательной заводской разборки. Но обычно экономически выгоднее изготовить новый.</r></e>
+  <e k="D" t="HediffDef" key="DMSAC_StructuralDamage.label"><s>structural damage</s><r>структурное повреждение</r></e>
+  <e k="D" t="HediffDef" key="DMSAC_StructuralDamage.labelNoun"><s>A permanent structural damage on mechanical part.</s><r>Постоянное структурное повреждение механической части.</r></e>
+  <e k="D" t="HuntdownDef" key="DMSAC_Huntdown.alertExplanation"><s>DMSAC_Huntdown_AlertDesc</s><r>DMSAC_Huntdown_AlertDesc</r></e>
+  <e k="D" t="HuntdownDef" key="DMSAC_Huntdown.alertExplanationCritical"><s>DMSAC_Huntdown_AlertCriticalDesc</s><r>DMSAC_Huntdown_AlertCriticalDesc</r></e>
+  <e k="D" t="HuntdownDef" key="DMSAC_Huntdown.alertLabel"><s>DMSAC_Huntdown_AlertLabel</s><r>DMSAC_Huntdown_AlertLabel</r></e>
+  <e k="D" t="HuntdownDef" key="DMSAC_Huntdown.alertLabelCritical"><s>DMSAC_Huntdown_AlertCritical</s><r>DMSAC_Huntdown_AlertCritical</r></e>
+  <e k="D" t="HuntdownDef" key="DMSAC_Huntdown.letterLabel"><s>DMSAC_Huntdown_LetterLabel</s><r>DMSAC_Huntdown_LetterLabel</r></e>
+  <e k="D" t="HuntdownDef" key="DMSAC_Huntdown.letterText"><s>DMSAC_Huntdown_LetterText</s><r>DMSAC_Huntdown_LetterText</r></e>
+  <e k="D" t="MapGeneratorDef" key="DMSAC_UndergroundFacility.label"><s>underground facility</s><r>подземное сооружение</r></e>
+  <e k="D" t="PawnKindDef" key="DMS_Mech_BattleWalker.label"><s>battle walker</s><r>боевой ходок</r></e>
+  <e k="D" t="PawnKindDef" key="DMS_Mech_CommandWalker.label"><s>relay walker</s><r>эстафета ходунки</r></e>
+  <e k="D" t="PawnKindDef" key="DMS_Mech_Gorod.label"><s>BR-4 &quot;Gorod&quot;</s><r>BR-4 &quot;Gorod&quot;</r></e>
+  <e k="D" t="PawnKindDef" key="DMS_Mech_Gorod_Cornetist.label"><s>BR-4/UKS &quot;Cornetist&quot;</s><r>БР-4/УКС от &quot;Корнета&quot;</r></e>
+  <e k="D" t="PawnKindDef" key="DMS_Mech_Gorod_Organist.label"><s>BR-4/MMR &quot;Organist&quot;</s><r>БР-4/ММР «Органист»</r></e>
+  <e k="D" t="PawnKindDef" key="DMS_Mech_Gorod_Piper.label"><s>BR-4/HR &quot;Piper&quot;</s><r>БР-4/HR «Пайпер»</r></e>
+  <e k="D" t="PawnKindDef" key="DMS_Mech_Krepost.label"><s>BR-6 &quot;Krepost&quot;</s><r>БР-6 «Крепость»</r></e>
+  <e k="D" t="PawnKindDef" key="DMS_Mech_Krepost_Sweeper.label"><s>BR-6/GP &quot;Bashnya&quot;</s><r>BR-6/GP &quot;Bashnya&quot;</r></e>
+  <e k="D" t="PawnKindDef" key="DMS_Mech_Molot.label"><s>BR-3 &quot;Molot&quot;</s><r>БР-3 «Молот»</r></e>
+  <e k="D" t="PawnKindDef" key="DMS_Mech_Molot_Kamin.label"><s>BR-3/FG &quot;Kamin&quot;</s><r>БР-3/ФГ «Камин»</r></e>
+  <e k="D" t="PawnKindDef" key="DMS_Mech_Molot_Mosta.label"><s>BR-3/MK &quot;Mosta&quot;</s><r>BR-3/MK &quot;Mosta&quot;</r></e>
+  <e k="D" t="PawnKindDef" key="DMS_Mech_Molot_Reservoir.label"><s>BR-3/GP &quot;Reservoir&quot;</s><r>БР-3/ГП «Резервуар»</r></e>
+  <e k="D" t="PawnKindDef" key="DMS_Mech_Mushketer_AR.label"><s>mushketer</s><r>mushketer</r></e>
+  <e k="D" t="PawnKindDef" key="DMS_Mech_Mushketer_SAR.label"><s>harquebusier</s><r>аркебузир</r></e>
+  <e k="D" t="PawnKindDef" key="DMS_Mech_Pravda.label"><s>2S95 &quot;Pravda&quot;</s><r>2С95 «Правда»</r></e>
+  <e k="D" t="PawnKindDef" key="DMS_Mech_Saray.label"><s>saray</s><r>дворец</r></e>
+  <e k="D" t="PawnKindDef" key="DMS_Mech_Tsvetnik.label"><s>SR-4/2B9 &quot;Tsvetnik&quot;</s><r>СР-4/2Б9 «Цветник»</r></e>
+  <e k="D" t="PawnKindDef" key="DMS_Mech_Zabor.label"><s>BR-4U &quot;Zabor&quot;</s><r>БР-4У «Забор»</r></e>
+  <e k="D" t="PawnKindDef" key="DMS_Mech_Zabor_Pirate.label"><s>Daddy red</s><r>Папочка красный</r></e>
+  <e k="D" t="PawnKindDef" key="DMS_Mech_Zabor_Shkatulka.label"><s>BR-4U/FG &quot;Shkatulka&quot;</s><r>БР-4У/ФГ «Шкатулка»</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Boss.questContentRules.rulesStrings.0"><s>bossDefeatedLetterLabel-&gt;[escortees0_label] defeated</s><r>bossDefeatedLetterLabel-&gt;[escortees0_label] побежден</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Boss.questContentRules.rulesStrings.3"><s>defeated-&gt;The corps' [escortees0_label] has been defeated and has dropped a [reward_label]!</s><r>defeated-&gt;Корпус [escortees0_label] потерпел поражение и потерял [reward_label]!</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Boss.questContentRules.rulesStrings.4"><s>manufacture-&gt;
+
+Unless it was destroyed in the fight, you should be able to find the [reward_label] among the wreckage.</s><r>manufacture-&gt;
+
+Если он не был уничтожен в бою, вы сможете найти [reward_label] среди обломков.</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Boss.questContentRules.rulesStrings.5"><s>study-&gt;
+
+Studying the [reward_label] will unlock further research.</s><r>study-&gt;
+
+Изучение [reward_label] откроет доступ к дальнейшим исследованиям.</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Boss.questDescriptionRules.rulesStrings.0"><s>questDescription-&gt;bossgroup</s><r>questDescription-&gt;боссгруппа</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Boss.questNameRules.rulesStrings.0"><s>questName-&gt;bossgroup</s><r>questName-&gt;боссгруппа</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Facility.questDescriptionRules.rulesStrings.0"><s>questDescription-&gt;The surface shaft of a [siteFactionName] underground facility has been found. Military supplies are staged around the shaft, guarded by (*Threat)[enemiesCount] [enemiesLabel](/Threat).
+
+The lift leads down into the facility itself. Its command core runs an alarm network and can lock the lifts once the alert is full.
+
+The position fix expires in [siteTimeout].
+
+Caution: entering the site counts as an attack on the corps. Once you arrive, its monitoring network will call in reinforcements after a countdown.</s><r>questDescription-&gt;Обнаружена наземная шахта подземного сооружения [siteFactionName]. Военные припасы расположены вокруг шахты, которую охраняют (*Threat)[enemiesCount] [enemiesLabel](/Threat).
+
+Лифт ведет вниз, в сам объект. Его командное ядро ​​управляет сетью сигнализации и может заблокировать лифты, как только тревога будет заполнена.
+
+ Срок действия определения местоположения истекает через [siteTimeout].
+
+Внимание: вход на объект считается нападением на корпус. Как только вы прибудете, его сеть мониторинга вызовет подкрепление после обратного отсчета.</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Facility.questNameRules.rulesStrings.0"><s>questName-&gt;The [facility]</s><r>questName-&gt;[facility]</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Facility.questNameRules.rulesStrings.1"><s>facility-&gt;buried facility</s><r>facility-&gt;захороненный объект</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Facility.questNameRules.rulesStrings.2"><s>facility-&gt;sealed installation</s><r>facility-&gt;герметичная установка</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Facility.questNameRules.rulesStrings.3"><s>facility-&gt;corps shaft</s><r>facility-&gt;корпусной вал</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Field.questDescriptionRules.rulesStrings.0"><s>questDescription(installation==DMSAC_Graveyard)-&gt;Intercepted corps traffic points to an automatroid graveyard held by [siteFactionName]. Decommissioned machines are piled across the field, and scavengers have been stripping them for parts, so the corps posted a guard: (*Threat)[enemiesCount] [enemiesLabel](/Threat).
+
+Some of the hulks may still be recoverable, and the guard post keeps its supplies on site.
+
+The position fix expires in [siteTimeout].
+
+Caution: entering the graveyard counts as an attack on the corps. Once you arrive, its monitoring network will call in reinforcements after a countdown.</s><r>questDescription(installation==DMSAC_Graveyard)-&gt;Перехваченный трафик корпуса указывает на кладбище автоматоидов, принадлежащее [siteFactionName]. Списанные машины сложены по полю, а мусорщики разбирают их на запчасти, поэтому корпус выставил охрану: (*Threat)[enemiesCount] [enemiesLabel](/Threat).
+
+Некоторые из останков еще можно восстановить, а пост охраны хранит все запасы на месте.
+
+ Срок действия фиксации позиции истекает через [siteTimeout].
+
+Внимание: вход на кладбище считается атакой на корпус. Как только вы прибудете, его сеть мониторинга вызовет подкрепление после обратного отсчета.</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Field.questDescriptionRules.rulesStrings.1"><s>questDescription(installation==DMSAC_Garage)-&gt;A [siteFactionName] field maintenance base has been located. It services frontline units and moves with the task forces, so it will not stay put for long. It is defended by (*Threat)[enemiesCount] [enemiesLabel](/Threat), and machines in for repair may be among them.
+
+The workshop holds spare parts and stock for the units it maintains.
+
+The base is expected to relocate in [siteTimeout].
+
+Caution: entering the base counts as an attack on the corps. Once you arrive, its monitoring network will call in reinforcements after a countdown.</s><r>questDescription(installation==DMSAC_Garage)-&gt;Обнаружена полевая база технического обслуживания [siteFactionName]. Он обслуживает передовые части и перемещается вместе с оперативными группами, поэтому надолго на месте не задержится. Ее защищают (*Threat)[enemiesCount] [enemiesLabel](/Threat), и среди них могут быть машины, находящиеся в ремонте.
+
+В мастерской хранятся запасные части и инвентарь для обслуживаемых ею единиц.
+
+Ожидается, что база будет перенесена в [siteTimeout].
+
+Осторожно: вход на базу считается атакой на корпус. Как только вы прибудете, его сеть мониторинга вызовет подкрепление после обратного отсчета.</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Field.questDescriptionRules.rulesStrings.2"><s>questDescription(installation==DMSAC_FacilityEnterance)-&gt;The surface shaft of a [siteFactionName] underground facility has been found. Military supplies are staged around the shaft, guarded by (*Threat)[enemiesCount] [enemiesLabel](/Threat).
+
+The lift leads down into the facility itself. Its command core runs an alarm network and can lock the lifts once the alert is full.
+
+The position fix expires in [siteTimeout].
+
+Caution: entering the site counts as an attack on the corps. Once you arrive, its monitoring network will call in reinforcements after a countdown.</s><r>questDescription(installation==DMSAC_FacilityEnterance)-&gt;Обнаружена наземная шахта подземного сооружения [siteFactionName]. Военные припасы расположены вокруг шахты, которую охраняют (*Threat)[enemiesCount] [enemiesLabel](/Threat).
+
+Лифт ведет вниз, в сам объект. Его командное ядро ​​управляет сетью сигнализации и может заблокировать лифты, как только тревога будет заполнена.
+
+ Срок действия определения местоположения истекает через [siteTimeout].
+
+Внимание: вход на объект считается нападением на корпус. Как только вы прибудете, его сеть мониторинга вызовет подкрепление после обратного отсчета.</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Field.questNameRules.rulesStrings.0"><s>questName(installation==DMSAC_Graveyard)-&gt;The [graveyard]</s><r>questName(installation==DMSAC_Graveyard)-&gt;[graveyard]</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Field.questNameRules.rulesStrings.1"><s>graveyard-&gt;automatroid graveyard</s><r>graveyard-&gt;кладбище автоматоидов</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Field.questNameRules.rulesStrings.10"><s>facility-&gt;sealed installation</s><r>facility-&gt;герметичная установка</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Field.questNameRules.rulesStrings.11"><s>facility-&gt;corps shaft</s><r>facility-&gt;корпусной вал</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Field.questNameRules.rulesStrings.2"><s>graveyard-&gt;scrap field</s><r>graveyard-&gt;поле металлолома</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Field.questNameRules.rulesStrings.3"><s>graveyard-&gt;hulk yard</s><r>graveyard-&gt;халк двор</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Field.questNameRules.rulesStrings.4"><s>questName(installation==DMSAC_Garage)-&gt;The [garage]</s><r>questName(installation==DMSAC_Garage)-&gt;[garage]</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Field.questNameRules.rulesStrings.5"><s>garage-&gt;field maintenance base</s><r>garage-&gt;полевая ремонтная база</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Field.questNameRules.rulesStrings.6"><s>garage-&gt;repair yard</s><r>garage-&gt;ремонтная площадка</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Field.questNameRules.rulesStrings.7"><s>garage-&gt;forward workshop</s><r>garage-&gt;передовая мастерская</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Field.questNameRules.rulesStrings.8"><s>questName(installation==DMSAC_FacilityEnterance)-&gt;The [facility]</s><r>questName(installation==DMSAC_FacilityEnterance)-&gt;[facility]</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Field.questNameRules.rulesStrings.9"><s>facility-&gt;buried facility</s><r>facility-&gt;захороненный объект</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Logistic.questDescriptionRules.rulesStrings.0"><s>questDescription(installation==DMSAC_LogisticTerminal)-&gt;A [siteFactionName] logistic terminal has been located. It is an automated supply point where company-level squads rearm and drop off damaged machines, defended by turrets and a small guard of (*Threat)[enemiesCount] [enemiesLabel](/Threat).
+
+The terminal's stock is still on site.
+
+The terminal's position holds for [siteTimeout].
+
+Caution: entering the terminal counts as an attack on the corps. Once you arrive, its monitoring network will call in reinforcements after a countdown.</s><r>questDescription(installation==DMSAC_LogisticTerminal)-&gt;Обнаружен логистический терминал [siteFactionName]. Это автоматизированный пункт снабжения, где отряды ротного уровня перевооружаются и высаживают поврежденные машины, защищенные турелями и небольшой охраной из (*Threat)[enemiesCount] [enemiesLabel](/Threat).
+
+Запасы терминала все еще находятся на месте.
+
+Позиция терминала сохраняется в течение [siteTimeout].
+
+Осторожно: вход в терминал считается атакой на корпус. Как только вы прибудете, его сеть мониторинга вызовет подкрепление после обратного отсчета.</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Logistic.questDescriptionRules.rulesStrings.1"><s>questDescription(installation==DMSAC_Checkpoint)-&gt;A [siteFactionName] checkpoint sits on a road nearby. It doubles as a transit station for the corps' patrols and is held by (*Threat)[enemiesCount] [enemiesLabel](/Threat).
+
+The station keeps supplies for the patrols that pass through.
+
+The checkpoint's position holds for [siteTimeout].
+
+Caution: entering the checkpoint counts as an attack on the corps. Once you arrive, its monitoring network will call in reinforcements after a countdown.</s><r>questDescription(installation==DMSAC_Checkpoint)-&gt;Контрольно-пропускной пункт [siteFactionName] находится на дороге неподалеку. Он также служит транзитной станцией для патрулей корпуса и удерживается (*Threat)[enemiesCount] [enemiesLabel](/Threat).
+
+Станция хранит припасы для проходящих патрулей.
+
+Положение контрольно-пропускного пункта сохраняется в течение [siteTimeout].
+
+Осторожно: вход в блокпост считается атакой на корпус. Как только вы прибудете, его сеть мониторинга вызовет подкрепление после обратного отсчета.</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Logistic.questNameRules.rulesStrings.0"><s>questName(installation==DMSAC_LogisticTerminal)-&gt;The [terminal]</s><r>questName(installation==DMSAC_LogisticTerminal)-&gt;[terminal]</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Logistic.questNameRules.rulesStrings.1"><s>terminal-&gt;logistic terminal</s><r>terminal-&gt;логистический терминал</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Logistic.questNameRules.rulesStrings.2"><s>terminal-&gt;supply terminal</s><r>terminal-&gt;терминал снабжения</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Logistic.questNameRules.rulesStrings.3"><s>terminal-&gt;ammunition point</s><r>terminal-&gt;точка боеприпасов</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Logistic.questNameRules.rulesStrings.4"><s>questName(installation==DMSAC_Checkpoint)-&gt;The [checkpoint]</s><r>questName(installation==DMSAC_Checkpoint)-&gt;[checkpoint]</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Logistic.questNameRules.rulesStrings.5"><s>checkpoint-&gt;corps checkpoint</s><r>checkpoint-&gt;КПП корпуса</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Logistic.questNameRules.rulesStrings.6"><s>checkpoint-&gt;road block</s><r>checkpoint-&gt;блокпост</r></e>
+  <e k="D" t="QuestScriptDef" key="DMSAC_Installation_Logistic.questNameRules.rulesStrings.7"><s>checkpoint-&gt;patrol station</s><r>checkpoint-&gt;патрульная станция</r></e>
+  <e k="D" t="ReadinessDef" key="DMSAC_Defcon.dropLetterLabel"><s>DMSAC_Level_Down</s><r>DMSAC_Level_Down</r></e>
+  <e k="D" t="ReadinessDef" key="DMSAC_Defcon.dropLetterText"><s>DMSAC_Level_Down_Desc</s><r>DMSAC_Level_Down_Desc</r></e>
+  <e k="D" t="ReadinessDef" key="DMSAC_Defcon.label"><s>DEFCON</s><r>ДЕФКОН</r></e>
+  <e k="D" t="ReadinessDef" key="DMSAC_Defcon.levels.0.description"><s>DMSAC_Level.0</s><r>DMSAC_Level.0</r></e>
+  <e k="D" t="ReadinessDef" key="DMSAC_Defcon.levels.0.label"><s>DMSAC_Level_Label.0</s><r>DMSAC_Level_Label.0</r></e>
+  <e k="D" t="ReadinessDef" key="DMSAC_Defcon.levels.1.description"><s>DMSAC_Level.1</s><r>DMSAC_Level.1</r></e>
+  <e k="D" t="ReadinessDef" key="DMSAC_Defcon.levels.1.label"><s>DMSAC_Level_Label.1</s><r>DMSAC_Level_Label.1</r></e>
+  <e k="D" t="ReadinessDef" key="DMSAC_Defcon.levels.2.description"><s>DMSAC_Level.2</s><r>DMSAC_Level.2</r></e>
+  <e k="D" t="ReadinessDef" key="DMSAC_Defcon.levels.2.label"><s>DMSAC_Level_Label.2</s><r>DMSAC_Level_Label.2</r></e>
+  <e k="D" t="ReadinessDef" key="DMSAC_Defcon.levels.3.description"><s>DMSAC_Level.3</s><r>DMSAC_Level.3</r></e>
+  <e k="D" t="ReadinessDef" key="DMSAC_Defcon.levels.3.label"><s>DMSAC_Level_Label.3</s><r>DMSAC_Level_Label.3</r></e>
+  <e k="D" t="ReadinessDef" key="DMSAC_Defcon.levels.4.description"><s>DMSAC_Level.4</s><r>DMSAC_Level.4</r></e>
+  <e k="D" t="ReadinessDef" key="DMSAC_Defcon.levels.4.label"><s>DMSAC_Level_Label.4</s><r>DMSAC_Level_Label.4</r></e>
+  <e k="D" t="ReadinessDef" key="DMSAC_Defcon.levels.5.description"><s>DMSAC_Level.5</s><r>DMSAC_Level.5</r></e>
+  <e k="D" t="ReadinessDef" key="DMSAC_Defcon.levels.5.label"><s>DMSAC_Level_Label.5</s><r>DMSAC_Level_Label.5</r></e>
+  <e k="D" t="ReadinessDef" key="DMSAC_Defcon.permanentHostilityLetterLabel"><s>DMSAC_PermanentHostility</s><r>DMSAC_PermanentHostility</r></e>
+  <e k="D" t="ReadinessDef" key="DMSAC_Defcon.permanentHostilityLetterText"><s>DMSAC_PermanentHostility_Desc</s><r>DMSAC_PermanentHostility_Desc</r></e>
+  <e k="D" t="ReadinessDef" key="DMSAC_Defcon.riseLetterLabel"><s>DMSAC_Level_Rise</s><r>DMSAC_Level_Rise</r></e>
+  <e k="D" t="ReadinessDef" key="DMSAC_Defcon.riseLetterText"><s>DMSAC_Level_Rise_Desc</s><r>DMSAC_Level_Rise_Desc</r></e>
+  <e k="D" t="ReadinessDef" key="DMSAC_Defcon.takeoverLetterLabel"><s>DMSAC_World_Takeover</s><r>DMSAC_World_Takeover</r></e>
+  <e k="D" t="ReadinessDef" key="DMSAC_Defcon.takeoverLetterText"><s>DMSAC_World_Takeover_Desc</s><r>DMSAC_World_Takeover_Desc</r></e>
+  <e k="D" t="ReadinessDef" key="DMSAC_Defcon.warLetterLabel"><s>DMSAC_World_Declaration</s><r>DMSAC_World_Declaration</r></e>
+  <e k="D" t="ReadinessDef" key="DMSAC_Defcon.warLetterText"><s>DMSAC_World_Declaration_Desc</s><r>DMSAC_World_Declaration_Desc</r></e>
+  <e k="D" t="ReadinessDef" key="DMSAC_Defcon.warOverLetterLabel"><s>DMSAC_World_WarOver</s><r>DMSAC_World_WarOver</r></e>
+  <e k="D" t="ReadinessDef" key="DMSAC_Defcon.warOverLetterText"><s>DMSAC_World_WarOver_Desc</s><r>DMSAC_World_WarOver_Desc</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_AntiTank.rulePack.rulesStrings.0"><s>r_name-&gt;[Num] [BrigadeType] [Brigade] company</s><r>r_name-&gt;[Num] [BrigadeType] [Brigade] компания</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_AntiTank.rulePack.rulesStrings.1"><s>BrigadeType-&gt;anti-tank</s><r>BrigadeType-&gt;противотанковый</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_AntiTank.rulePack.rulesStrings.10"><s>Brigade-&gt;pioneer</s><r>Brigade-&gt;пионер</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_AntiTank.rulePack.rulesStrings.11"><s>Brigade-&gt;grenadier</s><r>Brigade-&gt;гренадер</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_AntiTank.rulePack.rulesStrings.12"><s>Brigade-&gt;harpooneer</s><r>Brigade-&gt;гарпунер</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_AntiTank.rulePack.rulesStrings.13"><s>Num-&gt;1st</s><r>Num-&gt;1-й</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_AntiTank.rulePack.rulesStrings.14"><s>Num-&gt;2nd</s><r>Num-&gt;2-й</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_AntiTank.rulePack.rulesStrings.15"><s>Num-&gt;3rd</s><r>Num-&gt;3-й</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_AntiTank.rulePack.rulesStrings.16"><s>Num-&gt;4th</s><r>Num-&gt;4-й</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_AntiTank.rulePack.rulesStrings.17"><s>Num-&gt;5th</s><r>Num-&gt;5-е место</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_AntiTank.rulePack.rulesStrings.18"><s>Num-&gt;6th</s><r>Num-&gt;6-е место</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_AntiTank.rulePack.rulesStrings.19"><s>Num-&gt;7th</s><r>Num-&gt;7-е место</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_AntiTank.rulePack.rulesStrings.2"><s>BrigadeType-&gt;task</s><r>BrigadeType-&gt;задача</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_AntiTank.rulePack.rulesStrings.20"><s>Num-&gt;8th</s><r>Num-&gt;8-е место</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_AntiTank.rulePack.rulesStrings.21"><s>Num-&gt;9th</s><r>Num-&gt;9-е</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_AntiTank.rulePack.rulesStrings.3"><s>BrigadeType-&gt;strike</s><r>BrigadeType-&gt;ударять</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_AntiTank.rulePack.rulesStrings.4"><s>BrigadeType-&gt;patrol</s><r>BrigadeType-&gt;патруль</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_AntiTank.rulePack.rulesStrings.5"><s>BrigadeType-&gt;missile</s><r>BrigadeType-&gt;ракета</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_AntiTank.rulePack.rulesStrings.6"><s>BrigadeType-&gt;rocket</s><r>BrigadeType-&gt;ракета</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_AntiTank.rulePack.rulesStrings.7"><s>BrigadeType-&gt;guided</s><r>BrigadeType-&gt;управляемый</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_AntiTank.rulePack.rulesStrings.8"><s>BrigadeType-&gt;automatic</s><r>BrigadeType-&gt;автоматический</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_AntiTank.rulePack.rulesStrings.9"><s>Brigade-&gt;hunter</s><r>Brigade-&gt;охотник</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Antipersonnel.rulePack.rulesStrings.0"><s>r_name-&gt;[Num] [BrigadeType] [Brigade] company</s><r>r_name-&gt;[Num] [BrigadeType] [Brigade] компания</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Antipersonnel.rulePack.rulesStrings.1"><s>BrigadeType-&gt;machinegun</s><r>BrigadeType-&gt;пулемет</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Antipersonnel.rulePack.rulesStrings.10"><s>Brigade-&gt;schuzen</s><r>Brigade-&gt;щузень</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Antipersonnel.rulePack.rulesStrings.11"><s>Num-&gt;1st</s><r>Num-&gt;1-й</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Antipersonnel.rulePack.rulesStrings.12"><s>Num-&gt;2nd</s><r>Num-&gt;2-й</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Antipersonnel.rulePack.rulesStrings.13"><s>Num-&gt;3rd</s><r>Num-&gt;3-й</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Antipersonnel.rulePack.rulesStrings.14"><s>Num-&gt;4th</s><r>Num-&gt;4-й</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Antipersonnel.rulePack.rulesStrings.15"><s>Num-&gt;5th</s><r>Num-&gt;5-е место</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Antipersonnel.rulePack.rulesStrings.16"><s>Num-&gt;6th</s><r>Num-&gt;6-е место</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Antipersonnel.rulePack.rulesStrings.17"><s>Num-&gt;7th</s><r>Num-&gt;7-е место</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Antipersonnel.rulePack.rulesStrings.18"><s>Num-&gt;8th</s><r>Num-&gt;8-е место</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Antipersonnel.rulePack.rulesStrings.19"><s>Num-&gt;9th</s><r>Num-&gt;9-е</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Antipersonnel.rulePack.rulesStrings.2"><s>BrigadeType-&gt;task</s><r>BrigadeType-&gt;задача</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Antipersonnel.rulePack.rulesStrings.3"><s>BrigadeType-&gt;storm</s><r>BrigadeType-&gt;шторм</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Antipersonnel.rulePack.rulesStrings.4"><s>BrigadeType-&gt;suppress</s><r>BrigadeType-&gt;подавлять</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Antipersonnel.rulePack.rulesStrings.5"><s>BrigadeType-&gt;armour</s><r>BrigadeType-&gt;броня</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Antipersonnel.rulePack.rulesStrings.6"><s>BrigadeType-&gt;automatic</s><r>BrigadeType-&gt;автоматический</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Antipersonnel.rulePack.rulesStrings.7"><s>Brigade-&gt;fireteam</s><r>Brigade-&gt;огневая группа</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Antipersonnel.rulePack.rulesStrings.8"><s>Brigade-&gt;vanguard</s><r>Brigade-&gt;авангард</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Antipersonnel.rulePack.rulesStrings.9"><s>Brigade-&gt;gunner</s><r>Brigade-&gt;наводчик</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Combine.rulePack.rulesStrings.0"><s>r_name-&gt;[Num] [BrigadeType] [Brigade] company</s><r>r_name-&gt;[Num] [BrigadeType] [Brigade] компания</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Combine.rulePack.rulesStrings.1"><s>BrigadeType-&gt;mechanoid</s><r>BrigadeType-&gt;механоид</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Combine.rulePack.rulesStrings.10"><s>Num-&gt;1st</s><r>Num-&gt;1-й</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Combine.rulePack.rulesStrings.11"><s>Num-&gt;2nd</s><r>Num-&gt;2-й</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Combine.rulePack.rulesStrings.12"><s>Num-&gt;3rd</s><r>Num-&gt;3-й</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Combine.rulePack.rulesStrings.13"><s>Num-&gt;4th</s><r>Num-&gt;4-й</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Combine.rulePack.rulesStrings.14"><s>Num-&gt;5th</s><r>Num-&gt;5-е место</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Combine.rulePack.rulesStrings.15"><s>Num-&gt;6th</s><r>Num-&gt;6-е место</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Combine.rulePack.rulesStrings.16"><s>Num-&gt;7th</s><r>Num-&gt;7-е место</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Combine.rulePack.rulesStrings.17"><s>Num-&gt;8th</s><r>Num-&gt;8-е место</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Combine.rulePack.rulesStrings.18"><s>Num-&gt;9th</s><r>Num-&gt;9-е</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Combine.rulePack.rulesStrings.2"><s>BrigadeType-&gt;armoured</s><r>BrigadeType-&gt;бронированный</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Combine.rulePack.rulesStrings.3"><s>BrigadeType-&gt;combined</s><r>BrigadeType-&gt;комбинированный</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Combine.rulePack.rulesStrings.4"><s>BrigadeType-&gt;temporal</s><r>BrigadeType-&gt;временный</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Combine.rulePack.rulesStrings.5"><s>BrigadeType-&gt;automatic</s><r>BrigadeType-&gt;автоматический</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Combine.rulePack.rulesStrings.6"><s>Brigade-&gt;robot</s><r>Brigade-&gt;робот</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Combine.rulePack.rulesStrings.7"><s>Brigade-&gt;automata</s><r>Brigade-&gt;автоматы</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Combine.rulePack.rulesStrings.8"><s>Brigade-&gt;automatroid</s><r>Brigade-&gt;автоматоид</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Combine.rulePack.rulesStrings.9"><s>Brigade-&gt;enforcer</s><r>Brigade-&gt;исполнитель</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Grenadier.rulePack.rulesStrings.0"><s>r_name-&gt;[Num] [BrigadeType] [Brigade] company</s><r>r_name-&gt;[Num] [BrigadeType] [Brigade] компания</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Grenadier.rulePack.rulesStrings.1"><s>BrigadeType-&gt;task</s><r>BrigadeType-&gt;задача</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Grenadier.rulePack.rulesStrings.10"><s>Brigade-&gt;grenadier</s><r>Brigade-&gt;гренадер</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Grenadier.rulePack.rulesStrings.11"><s>Brigade-&gt;engineer</s><r>Brigade-&gt;инженер</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Grenadier.rulePack.rulesStrings.12"><s>Num-&gt;1st</s><r>Num-&gt;1-й</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Grenadier.rulePack.rulesStrings.13"><s>Num-&gt;2nd</s><r>Num-&gt;2-й</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Grenadier.rulePack.rulesStrings.14"><s>Num-&gt;3rd</s><r>Num-&gt;3-й</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Grenadier.rulePack.rulesStrings.15"><s>Num-&gt;4th</s><r>Num-&gt;4-й</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Grenadier.rulePack.rulesStrings.16"><s>Num-&gt;5th</s><r>Num-&gt;5-е место</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Grenadier.rulePack.rulesStrings.17"><s>Num-&gt;6th</s><r>Num-&gt;6-е место</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Grenadier.rulePack.rulesStrings.18"><s>Num-&gt;7th</s><r>Num-&gt;7-е место</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Grenadier.rulePack.rulesStrings.19"><s>Num-&gt;8th</s><r>Num-&gt;8-е место</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Grenadier.rulePack.rulesStrings.2"><s>BrigadeType-&gt;strike</s><r>BrigadeType-&gt;ударять</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Grenadier.rulePack.rulesStrings.20"><s>Num-&gt;9th</s><r>Num-&gt;9-е</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Grenadier.rulePack.rulesStrings.3"><s>BrigadeType-&gt;patrol</s><r>BrigadeType-&gt;патруль</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Grenadier.rulePack.rulesStrings.4"><s>BrigadeType-&gt;combined</s><r>BrigadeType-&gt;комбинированный</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Grenadier.rulePack.rulesStrings.5"><s>BrigadeType-&gt;rocket</s><r>BrigadeType-&gt;ракета</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Grenadier.rulePack.rulesStrings.6"><s>BrigadeType-&gt;support</s><r>BrigadeType-&gt;поддерживать</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Grenadier.rulePack.rulesStrings.7"><s>BrigadeType-&gt;automatic</s><r>BrigadeType-&gt;автоматический</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Grenadier.rulePack.rulesStrings.8"><s>Brigade-&gt;sapper</s><r>Brigade-&gt;сапер</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Grenadier.rulePack.rulesStrings.9"><s>Brigade-&gt;pioneer</s><r>Brigade-&gt;пионер</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Mortar.rulePack.rulesStrings.0"><s>r_name-&gt;[Num] [BrigadeType] [Brigade] squad</s><r>r_name-&gt;[Num] [BrigadeType] [Brigade] отряд</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Mortar.rulePack.rulesStrings.1"><s>BrigadeType-&gt;motorized</s><r>BrigadeType-&gt;моторизованный</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Mortar.rulePack.rulesStrings.10"><s>Num-&gt;3rd</s><r>Num-&gt;3-й</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Mortar.rulePack.rulesStrings.11"><s>Num-&gt;4th</s><r>Num-&gt;4-й</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Mortar.rulePack.rulesStrings.12"><s>Num-&gt;5th</s><r>Num-&gt;5-е место</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Mortar.rulePack.rulesStrings.13"><s>Num-&gt;6th</s><r>Num-&gt;6-е место</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Mortar.rulePack.rulesStrings.14"><s>Num-&gt;7th</s><r>Num-&gt;7-е место</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Mortar.rulePack.rulesStrings.15"><s>Num-&gt;8th</s><r>Num-&gt;8-е место</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Mortar.rulePack.rulesStrings.16"><s>Num-&gt;9th</s><r>Num-&gt;9-е</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Mortar.rulePack.rulesStrings.2"><s>BrigadeType-&gt;field</s><r>BrigadeType-&gt;поле</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Mortar.rulePack.rulesStrings.3"><s>BrigadeType-&gt;artillery</s><r>BrigadeType-&gt;артиллерия</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Mortar.rulePack.rulesStrings.4"><s>BrigadeType-&gt;support</s><r>BrigadeType-&gt;поддерживать</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Mortar.rulePack.rulesStrings.5"><s>Brigade-&gt;mortar</s><r>Brigade-&gt;ступка</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Mortar.rulePack.rulesStrings.6"><s>Brigade-&gt;automata</s><r>Brigade-&gt;автоматы</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Mortar.rulePack.rulesStrings.7"><s>Brigade-&gt;cannonier</s><r>Brigade-&gt;канонир</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Mortar.rulePack.rulesStrings.8"><s>Num-&gt;1st</s><r>Num-&gt;1-й</r></e>
+  <e k="D" t="RulePackDef" key="DMSAC_Namer_Mortar.rulePack.rulesStrings.9"><s>Num-&gt;2nd</s><r>Num-&gt;2-й</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientArmy.rulePack.rulesStrings.10"><s>Code-&gt;hotel</s><r>Code-&gt;отель</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientArmy.rulePack.rulesStrings.11"><s>Code-&gt;india</s><r>Code-&gt;индия</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientArmy.rulePack.rulesStrings.12"><s>Code-&gt;junker</s><r>Code-&gt;юнкер</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientArmy.rulePack.rulesStrings.13"><s>Code-&gt;kilo</s><r>Code-&gt;килограмм</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientArmy.rulePack.rulesStrings.14"><s>Code-&gt;lima</s><r>Code-&gt;лима</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientArmy.rulePack.rulesStrings.15"><s>Code-&gt;mike</s><r>Code-&gt;майк</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientArmy.rulePack.rulesStrings.16"><s>Code-&gt;nova</s><r>Code-&gt;новая звезда</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientArmy.rulePack.rulesStrings.17"><s>Code-&gt;oscar</s><r>Code-&gt;оскар</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientArmy.rulePack.rulesStrings.18"><s>Code-&gt;pela</s><r>Code-&gt;для</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientArmy.rulePack.rulesStrings.19"><s>Code-&gt;quiet</s><r>Code-&gt;тихий</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientArmy.rulePack.rulesStrings.20"><s>Code-&gt;rotor</s><r>Code-&gt;ротор</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientArmy.rulePack.rulesStrings.21"><s>Code-&gt;sierra</s><r>Code-&gt;сьерра</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientArmy.rulePack.rulesStrings.22"><s>Code-&gt;tango</s><r>Code-&gt;танго</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientArmy.rulePack.rulesStrings.23"><s>Code-&gt;uniform</s><r>Code-&gt;униформа</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientArmy.rulePack.rulesStrings.24"><s>Code-&gt;vega</s><r>Code-&gt;вега</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientArmy.rulePack.rulesStrings.25"><s>Code-&gt;whiskey</s><r>Code-&gt;виски</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientArmy.rulePack.rulesStrings.26"><s>Code-&gt;xeno</s><r>Code-&gt;ксено</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientArmy.rulePack.rulesStrings.27"><s>Code-&gt;yezi</s><r>Code-&gt;из этих</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientArmy.rulePack.rulesStrings.28"><s>Code-&gt;zulu</s><r>Code-&gt;зулусский</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientArmy.rulePack.rulesStrings.3"><s>Code-&gt;alpha</s><r>Code-&gt;альфа</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientArmy.rulePack.rulesStrings.4"><s>Code-&gt;bravo</s><r>Code-&gt;браво</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientArmy.rulePack.rulesStrings.5"><s>Code-&gt;charlie</s><r>Code-&gt;чарли</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientArmy.rulePack.rulesStrings.6"><s>Code-&gt;delta</s><r>Code-&gt;дельта</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientArmy.rulePack.rulesStrings.7"><s>Code-&gt;echo</s><r>Code-&gt;эхо</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientArmy.rulePack.rulesStrings.8"><s>Code-&gt;foxtrot</s><r>Code-&gt;фокстрот</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientArmy.rulePack.rulesStrings.9"><s>Code-&gt;golf</s><r>Code-&gt;гольф</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientFaction.rulePack.rulesStrings.0"><s>r_name-&gt;[BrigadeNum0][BrigadeNum1][BrigadeNum2] [BrigadeType] Division</s><r>r_name-&gt;[BrigadeNum0][BrigadeNum1][BrigadeNum2] [BrigadeType] Отдел</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientFaction.rulePack.rulesStrings.1"><s>BrigadeType-&gt;Battle</s><r>BrigadeType-&gt;Боевой</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientFaction.rulePack.rulesStrings.2"><s>BrigadeType-&gt;Landing</s><r>BrigadeType-&gt;Посадка</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientFaction.rulePack.rulesStrings.26"><s>BrigadeNum2-&gt;0th</s><r>BrigadeNum2-&gt;0-й</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientFaction.rulePack.rulesStrings.27"><s>BrigadeNum2-&gt;1st</s><r>BrigadeNum2-&gt;1-й</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientFaction.rulePack.rulesStrings.28"><s>BrigadeNum2-&gt;2nd</s><r>BrigadeNum2-&gt;2-й</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientFaction.rulePack.rulesStrings.29"><s>BrigadeNum2-&gt;3rd</s><r>BrigadeNum2-&gt;3-й</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientFaction.rulePack.rulesStrings.3"><s>BrigadeType-&gt;Task</s><r>BrigadeType-&gt;Задача</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientFaction.rulePack.rulesStrings.30"><s>BrigadeNum2-&gt;4th</s><r>BrigadeNum2-&gt;4-й</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientFaction.rulePack.rulesStrings.31"><s>BrigadeNum2-&gt;5th</s><r>BrigadeNum2-&gt;5-е место</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientFaction.rulePack.rulesStrings.32"><s>BrigadeNum2-&gt;6th</s><r>BrigadeNum2-&gt;6-е место</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientFaction.rulePack.rulesStrings.33"><s>BrigadeNum2-&gt;7th</s><r>BrigadeNum2-&gt;7-е место</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientFaction.rulePack.rulesStrings.34"><s>BrigadeNum2-&gt;8th</s><r>BrigadeNum2-&gt;8-е место</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientFaction.rulePack.rulesStrings.35"><s>BrigadeNum2-&gt;9th</s><r>BrigadeNum2-&gt;9-е</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientFaction.rulePack.rulesStrings.4"><s>BrigadeType-&gt;Strike</s><r>BrigadeType-&gt;Ударять</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientFaction.rulePack.rulesStrings.5"><s>BrigadeType-&gt;Automatron</s><r>BrigadeType-&gt;Автоматрон</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientFaction.rulePack.rulesStrings.6"><s>BrigadeType-&gt;Combined</s><r>BrigadeType-&gt;Комбинированный</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.1"><s>MechType-&gt;Pivot</s><r>MechType-&gt;Вращаться</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.10"><s>BrigadeNum0-&gt;Five</s><r>BrigadeNum0-&gt;Пять</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.11"><s>BrigadeNum0-&gt;Six</s><r>BrigadeNum0-&gt;Шесть</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.12"><s>BrigadeNum0-&gt;Seven</s><r>BrigadeNum0-&gt;Семь</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.13"><s>BrigadeNum0-&gt;Eight</s><r>BrigadeNum0-&gt;Восемь</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.14"><s>BrigadeNum0-&gt;Niner</s><r>BrigadeNum0-&gt;Найнер</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.15"><s>BrigadeNum1-&gt;O</s><r>BrigadeNum1-&gt;О</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.16"><s>BrigadeNum1-&gt;One</s><r>BrigadeNum1-&gt;Один</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.17"><s>BrigadeNum1-&gt;Two</s><r>BrigadeNum1-&gt;Два</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.18"><s>BrigadeNum1-&gt;Three</s><r>BrigadeNum1-&gt;Три</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.19"><s>BrigadeNum1-&gt;Four</s><r>BrigadeNum1-&gt;Четыре</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.2"><s>MechType-&gt;Heavy</s><r>MechType-&gt;Тяжелый</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.20"><s>BrigadeNum1-&gt;Five</s><r>BrigadeNum1-&gt;Пять</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.21"><s>BrigadeNum1-&gt;Six</s><r>BrigadeNum1-&gt;Шесть</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.22"><s>BrigadeNum1-&gt;Seven</s><r>BrigadeNum1-&gt;Семь</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.23"><s>BrigadeNum1-&gt;Eight</s><r>BrigadeNum1-&gt;Восемь</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.24"><s>BrigadeNum1-&gt;Nine</s><r>BrigadeNum1-&gt;Девять</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.25"><s>Callsign-&gt;Alfa</s><r>Callsign-&gt;Альфа</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.26"><s>Callsign-&gt;Beta</s><r>Callsign-&gt;Бета</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.27"><s>Callsign-&gt;Detla</s><r>Callsign-&gt;Вот и все</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.28"><s>Callsign-&gt;Gamma</s><r>Callsign-&gt;Гамма</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.29"><s>Callsign-&gt;Arrow head</s><r>Callsign-&gt;Стрелка</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.3"><s>MechType-&gt;Armored</s><r>MechType-&gt;Бронированный</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.30"><s>Callsign-&gt;Hammer</s><r>Callsign-&gt;Молоток</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.31"><s>Callsign-&gt;Wolfram</s><r>Callsign-&gt;Вольфрам</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.32"><s>Callsign-&gt;Stainless</s><r>Callsign-&gt;Нержавеющая сталь</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.33"><s>Callsign-&gt;Silver</s><r>Callsign-&gt;Серебро</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.34"><s>Callsign-&gt;Railway</s><r>Callsign-&gt;Железная дорога</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.35"><s>Callsign-&gt;Breach head</s><r>Callsign-&gt;Проломная головка</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.36"><s>Callsign-&gt;Fortress</s><r>Callsign-&gt;Крепость</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.37"><s>Callsign-&gt;Citadel</s><r>Callsign-&gt;Цитадель</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.38"><s>Callsign-&gt;Baston</s><r>Callsign-&gt;Трость</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.39"><s>Callsign-&gt;Dragon</s><r>Callsign-&gt;Дракон</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.4"><s>MechType-&gt;Fulcrum</s><r>MechType-&gt;Точка опоры</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.40"><s>Callsign-&gt;Snail</s><r>Callsign-&gt;Улитка</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.41"><s>Callsign-&gt;Rhino</s><r>Callsign-&gt;Носорог</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.42"><s>Callsign-&gt;Tiger</s><r>Callsign-&gt;Тигр</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.43"><s>Callsign-&gt;Eniac</s><r>Callsign-&gt;Эниак</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.44"><s>Callsign-&gt;Enigma</s><r>Callsign-&gt;Энигма</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.45"><s>Callsign-&gt;Automata</s><r>Callsign-&gt;Автоматы</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.5"><s>MechType-&gt;Fortified</s><r>MechType-&gt;Укрепленный</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.6"><s>BrigadeNum0-&gt;One</s><r>BrigadeNum0-&gt;Один</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.7"><s>BrigadeNum0-&gt;Two</s><r>BrigadeNum0-&gt;Два</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.8"><s>BrigadeNum0-&gt;Three</s><r>BrigadeNum0-&gt;Три</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechHeavy.rulePack.rulesStrings.9"><s>BrigadeNum0-&gt;Four</s><r>BrigadeNum0-&gt;Четыре</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.1"><s>MechType-&gt;Standard</s><r>MechType-&gt;Стандартный</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.10"><s>BrigadeNum0-&gt;Six</s><r>BrigadeNum0-&gt;Шесть</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.11"><s>BrigadeNum0-&gt;Seven</s><r>BrigadeNum0-&gt;Семь</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.12"><s>BrigadeNum0-&gt;Eight</s><r>BrigadeNum0-&gt;Восемь</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.13"><s>BrigadeNum0-&gt;Niner</s><r>BrigadeNum0-&gt;Найнер</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.14"><s>BrigadeNum1-&gt;O</s><r>BrigadeNum1-&gt;О</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.15"><s>BrigadeNum1-&gt;One</s><r>BrigadeNum1-&gt;Один</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.16"><s>BrigadeNum1-&gt;Two</s><r>BrigadeNum1-&gt;Два</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.17"><s>BrigadeNum1-&gt;Three</s><r>BrigadeNum1-&gt;Три</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.18"><s>BrigadeNum1-&gt;Four</s><r>BrigadeNum1-&gt;Четыре</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.19"><s>BrigadeNum1-&gt;Five</s><r>BrigadeNum1-&gt;Пять</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.2"><s>MechType-&gt;Army</s><r>MechType-&gt;Армия</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.20"><s>BrigadeNum1-&gt;Six</s><r>BrigadeNum1-&gt;Шесть</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.21"><s>BrigadeNum1-&gt;Seven</s><r>BrigadeNum1-&gt;Семь</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.22"><s>BrigadeNum1-&gt;Eight</s><r>BrigadeNum1-&gt;Восемь</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.23"><s>BrigadeNum1-&gt;Nine</s><r>BrigadeNum1-&gt;Девять</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.24"><s>Callsign-&gt;Skull</s><r>Callsign-&gt;Череп</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.25"><s>Callsign-&gt;Shield</s><r>Callsign-&gt;Щит</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.26"><s>Callsign-&gt;Iron</s><r>Callsign-&gt;Железо</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.27"><s>Callsign-&gt;Stone</s><r>Callsign-&gt;Камень</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.28"><s>Callsign-&gt;Helmet</s><r>Callsign-&gt;Шлем</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.29"><s>Callsign-&gt;Bulk</s><r>Callsign-&gt;Масса</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.3"><s>MechType-&gt;Combat</s><r>MechType-&gt;Бой</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.30"><s>Callsign-&gt;Wolf</s><r>Callsign-&gt;Волк</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.31"><s>Callsign-&gt;Fox</s><r>Callsign-&gt;Лиса</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.32"><s>Callsign-&gt;Hound</s><r>Callsign-&gt;Гончая</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.33"><s>Callsign-&gt;Lynx</s><r>Callsign-&gt;Рысь</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.34"><s>Callsign-&gt;Skelton</s><r>Callsign-&gt;Скелтон</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.35"><s>Code-&gt;Alfa</s><r>Code-&gt;Альфа</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.36"><s>Code-&gt;Bravo</s><r>Code-&gt;Браво</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.37"><s>Code-&gt;Charlie</s><r>Code-&gt;Чарли</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.38"><s>Code-&gt;Delta</s><r>Code-&gt;Дельта</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.39"><s>Code-&gt;Echo</s><r>Code-&gt;Эхо</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.4"><s>MechType-&gt;Unit</s><r>MechType-&gt;Единица</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.40"><s>Code-&gt;Foxtrot</s><r>Code-&gt;Фокстрот</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.41"><s>Code-&gt;Golf</s><r>Code-&gt;Гольф</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.42"><s>Code-&gt;Hotel</s><r>Code-&gt;Отель</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.43"><s>Code-&gt;India</s><r>Code-&gt;Индия</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.44"><s>Code-&gt;Juliett</s><r>Code-&gt;Джульетта</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.45"><s>Code-&gt;Kilo</s><r>Code-&gt;Кило</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.46"><s>Code-&gt;Lima</s><r>Code-&gt;Лима</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.47"><s>Code-&gt;Mike</s><r>Code-&gt;Майк</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.48"><s>Code-&gt;November</s><r>Code-&gt;Ноябрь</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.49"><s>Code-&gt;Oscar</s><r>Code-&gt;Оскар</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.5"><s>BrigadeNum0-&gt;One</s><r>BrigadeNum0-&gt;Один</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.50"><s>Code-&gt;Papa</s><r>Code-&gt;Папа</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.51"><s>Code-&gt;Quebec</s><r>Code-&gt;Квебек</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.52"><s>Code-&gt;Romeo</s><r>Code-&gt;Ромео</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.53"><s>Code-&gt;Sierra</s><r>Code-&gt;Сьерра</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.54"><s>Code-&gt;Tango</s><r>Code-&gt;Танго</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.55"><s>Code-&gt;Uniform</s><r>Code-&gt;Униформа</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.56"><s>Code-&gt;Victor</s><r>Code-&gt;Виктор</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.57"><s>Code-&gt;Whiskey</s><r>Code-&gt;Виски</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.58"><s>Code-&gt;X-ray</s><r>Code-&gt;Рентген</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.59"><s>Code-&gt;Yankee</s><r>Code-&gt;Янки</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.6"><s>BrigadeNum0-&gt;Two</s><r>BrigadeNum0-&gt;Два</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.60"><s>Code-&gt;Zulu</s><r>Code-&gt;Зулу</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.7"><s>BrigadeNum0-&gt;Three</s><r>BrigadeNum0-&gt;Три</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.8"><s>BrigadeNum0-&gt;Four</s><r>BrigadeNum0-&gt;Четыре</r></e>
+  <e k="D" t="RulePackDef" key="DMS_AncientMechStandard.rulePack.rulesStrings.9"><s>BrigadeNum0-&gt;Five</s><r>BrigadeNum0-&gt;Пять</r></e>
+  <e k="D" t="SitePartDef" key="DMSAC_Checkpoint.approachOrderString"><s>Investigate {0}</s><r>Расследовать {0}</r></e>
+  <e k="D" t="SitePartDef" key="DMSAC_Checkpoint.approachingReportString"><s>Investigate {0}</s><r>Расследовать {0}</r></e>
+  <e k="D" t="SitePartDef" key="DMSAC_Checkpoint.description"><s>A military checkpoint on the path, also serves as a transit station for the automatroid patrols, several automatroid garrisons are protecting this position.</s><r>Военный блокпост на пути, также служит перевалочной станцией для патрулей автоматоидов, эту позицию охраняют несколько гарнизонов автоматоидов.</r></e>
+  <e k="D" t="SitePartDef" key="DMSAC_Checkpoint.label"><s>military checkpoint</s><r>военный контрольно-пропускной пункт</r></e>
+  <e k="D" t="SitePartDef" key="DMSAC_FacilityEnterance.approachOrderString"><s>Investigate {0}</s><r>Расследовать {0}</r></e>
+  <e k="D" t="SitePartDef" key="DMSAC_FacilityEnterance.approachingReportString"><s>Investigate {0}</s><r>Расследовать {0}</r></e>
+  <e k="D" t="SitePartDef" key="DMSAC_FacilityEnterance.description"><s>A ground entrance shaft to an underground complex, which may not be it's only exit, but the exterior of the shaft facility contains a large amount of military supplies waiting to be circulated.</s><r>Наземная входная шахта в подземный комплекс, которая, возможно, не единственный выход, но снаружи шахты содержится большое количество военных припасов, ожидающих распространения.</r></e>
+  <e k="D" t="SitePartDef" key="DMSAC_FacilityEnterance.label"><s>underground facility</s><r>подземное сооружение</r></e>
+  <e k="D" t="SitePartDef" key="DMSAC_Garage.approachOrderString"><s>Investigate {0}</s><r>Расследовать {0}</r></e>
+  <e k="D" t="SitePartDef" key="DMSAC_Garage.approachingReportString"><s>Investigate {0}</s><r>Расследовать {0}</r></e>
+  <e k="D" t="SitePartDef" key="DMSAC_Garage.description"><s>A temporary field repair workshop and logistic center to offer maintenance for frontline operations. maintenance stations like this will constantly change locations as the Corps division moves their task forces.
+
+Depending on their importance, some long-term maintenance stations will have reinforced fortifications and garrisons.</s><r>Временная полевая ремонтная мастерская и логистический центр для обслуживания операций на передовой. подобные станции технического обслуживания будут постоянно менять местоположение по мере того, как дивизия Корпуса перемещает свои оперативные группы.
+
+В зависимости от их важности, некоторые станции долгосрочного технического обслуживания будут иметь усиленные укрепления и гарнизоны.</r></e>
+  <e k="D" t="SitePartDef" key="DMSAC_Garage.label"><s>field maintenance base</s><r>полевая ремонтная база</r></e>
+  <e k="D" t="SitePartDef" key="DMSAC_GarrisonSite.approachOrderString"><s>Attack {0}</s><r>Атака {0}</r></e>
+  <e k="D" t="SitePartDef" key="DMSAC_GarrisonSite.approachingReportString"><s>Attacking {0}</s><r>Атака {0}</r></e>
+  <e k="D" t="SitePartDef" key="DMSAC_GarrisonSite.arrivedLetter"><s>There is an enemy outpost in this area.</s><r>В этом районе находится вражеский форпост.</r></e>
+  <e k="D" t="SitePartDef" key="DMSAC_GarrisonSite.description"><s>A heavily armed force is stationed here and is ready to launch their operations at any time. It is wise to annihilate them before they form a battle formation, but perhaps a wiser choice is to stay as far away as possible.</s><r>Здесь размещены тяжеловооруженные силы, готовые начать операцию в любой момент. Разумно уничтожить их до того, как они сформируют боевой порядок, но, возможно, более разумным решением будет оставаться как можно дальше.</r></e>
+  <e k="D" t="SitePartDef" key="DMSAC_GarrisonSite.label"><s>garrison camp</s><r>гарнизонный лагерь</r></e>
+  <e k="D" t="SitePartDef" key="DMSAC_Graveyard.approachOrderString"><s>Investigate {0}</s><r>Расследовать {0}</r></e>
+  <e k="D" t="SitePartDef" key="DMSAC_Graveyard.approachingReportString"><s>Investigate {0}</s><r>Расследовать {0}</r></e>
+  <e k="D" t="SitePartDef" key="DMSAC_Graveyard.description"><s>An open graveyard with a large number of decommissioned automatroids from the Corp piled up.
+
+Local scavengers and raiders often sneaked in and stole parts to repair their automatroids, so the Corp deployed an automatroid garrison.</s><r>На открытом кладбище скопилось большое количество списанных автоматоидов Корпорации.
+
+Местные мусорщики и рейдеры часто пробирались туда и крали детали для ремонта своих автоматоидов, поэтому Корпорация развернула гарнизон автоматоидов.</r></e>
+  <e k="D" t="SitePartDef" key="DMSAC_Graveyard.label"><s>Automatroid graveyard</s><r>Кладбище автоматоидов</r></e>
+  <e k="D" t="SitePartDef" key="DMSAC_LogisticTerminal.approachOrderString"><s>Investigate {0}</s><r>Расследовать {0}</r></e>
+  <e k="D" t="SitePartDef" key="DMSAC_LogisticTerminal.approachingReportString"><s>Investigate {0}</s><r>Расследовать {0}</r></e>
+  <e k="D" t="SitePartDef" key="DMSAC_LogisticTerminal.description"><s>An automatically operated frontline supply terminal, defended by automatic turrets and automatroid patrols. Such small terminals are used by company-level automatroid squads to replenish ammunition and recycle damaged automatroids.</s><r>Автоматически управляемый передовой терминал снабжения, защищенный автоматическими турелями и патрулями-автотроидами. Такие небольшие терминалы используются отрядами автоматоидов ротного уровня для пополнения боеприпасов и переработки поврежденных автоматоидов.</r></e>
+  <e k="D" t="SitePartDef" key="DMSAC_LogisticTerminal.label"><s>logistic terminal</s><r>логистический терминал</r></e>
+  <e k="D" t="SongDef" key="DMSAC_Boss_A.label"><s>Black knight</s><r>Черный рыцарь</r></e>
+  <e k="D" t="StructureAugmentDef" key="DMSAC_EarlyWarningNet.label"><s>corps early-warning net</s><r>корпусная сеть раннего предупреждения</r></e>
+  <e k="D" t="TerrainDef" key="DMSAC_RCFloor.label"><s>reinforced concrete floor</s><r>железобетонный пол</r></e>
+  <e k="D" t="ThingCategoryDef" key="Ammo125mmTC.label"><s>125mm cannon shell</s><r>снаряд 125-мм пушки</r></e>
+  <e k="D" t="ThingDef" key="Ammo_125mmTC_HE.label"><s>125mm 3OF26 cannon shell (HE)</s><r>Снаряд 125-мм пушки 3ОФ26 (ОФ)</r></e>
+  <e k="D" t="ThingDef" key="Ammo_Ru125mmTC_HEAT.label"><s>125mm 3BK18M cannon shell (HEAT)</s><r>Снаряд 125-мм пушки 3БК18М (кумулятивный)</r></e>
+  <e k="D" t="ThingDef" key="Ammo_Ru125mmTC_Sabot.label"><s>125mm 3BM60 cannon shell (APFSDS)</s><r>Снаряд 125-мм пушки 3БМ60 (АПФСДС)</r></e>
+  <e k="D" t="ThingDef" key="Bullet_125mmTC_HE.label"><s>125mm 3OF26 cannon shell (HE)</s><r>Снаряд 125-мм пушки 3ОФ26 (ОФ)</r></e>
+  <e k="D" t="ThingDef" key="Bullet_DMS_AtlantLauncher.label"><s>grenade round</s><r>граната</r></e>
+  <e k="D" t="ThingDef" key="Bullet_DMS_CombatShotgun.description"><s>A hardened steel slug seated in a 23mm case. It was the round the weapon was designed around, and it will go through plating that a pellet load only scuffs.</s><r>Пуля из закаленной стали, помещенная в гильзу диаметром 23 мм. Это был патрон, на основе которого было спроектировано оружие, и он пройдет через покрытие, которое дробь только царапает.</r></e>
+  <e k="D" t="ThingDef" key="Bullet_DMS_CombatShotgun.label"><s>solid slug</s><r>твердая пуля</r></e>
+  <e k="D" t="ThingDef" key="Bullet_DMS_Subsonic_Pistol.label"><s>subsonic bullet</s><r>дозвуковая пуля</r></e>
+  <e k="D" t="ThingDef" key="Bullet_DMS_Subsonic_Rifle.label"><s>subsonic bullet</s><r>дозвуковая пуля</r></e>
+  <e k="D" t="ThingDef" key="Bullet_DMS_Subsonic_Sniper.label"><s>subsonic bullet</s><r>дозвуковая пуля</r></e>
+  <e k="D" t="ThingDef" key="Bullet_DMS_VladimirovMG.label"><s>vladimirov HMG bullet</s><r>vladimirov HMG bullet</r></e>
+  <e k="D" t="ThingDef" key="Bullet_Ru125mmTC_HEAT.label"><s>125mm 3BK18M cannon shell (HEAT)</s><r>Снаряд 125-мм пушки 3БК18М (кумулятивный)</r></e>
+  <e k="D" t="ThingDef" key="Bullet_Ru125mmTC_Sabot.label"><s>125mm 3BM60 cannon shell (APFSDS)</s><r>Снаряд 125-мм пушки 3БМ60 (АПФСДС)</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_ArcFurnace.description"><s>A heavy machinery that recycles all sort of metallic pieces into steel, will generates a lot of heat.</s><r>Тяжелое оборудование, перерабатывающее все виды металлических деталей в сталь, выделяет много тепла.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_ArcFurnace.label"><s>electirc arc furnace</s><r>электродуговая печь</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_BandNode.description"><s>An array machine processes the received signal and directs it to a specific mechanitor. This adds 4 bandwidth to that mechanitor's total, allowing them to control more mechanoids.
+
+Once a process array is constructed, it can be quickly tuned to a mechanitor. However, returning a band node to a different mechanitor takes significantly longer.
+
+This Device follows the N.A.C.S. protocol so only Mechlinks with following the protocol can receieve the service.</s><r>Массивная машина обрабатывает полученный сигнал и направляет его конкретному механору. Это добавляет 4 полосы пропускания к общей пропускной способности этого механатора, позволяя им управлять большим количеством механоидов.
+
+Как только массив процессов построен, его можно быстро настроить на механоид. Однако возврат узла группы в другой механизм занимает значительно больше времени.
+
+Это устройство соответствует требованиям N.A.C.S. протокол, поэтому только Mechlinks, соблюдающие этот протокол, могут получить услугу.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_BandNode.label"><s>Process Array</s><r>Массив процессов</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_BossCaller.comps.2.useLabel"><s>Transmit fire mission</s><r>Передать огневую задачу</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_BossCaller.description"><s>A captured corps fire-mission beacon rebuilt to transmit a forged Shkatulka call sign. Using it puts a BR-4U/FG &quot;Shkatulka&quot; and her Zabor escorts on the ground next to you; the corps never asks who called.
+
+The Shkatulka carries thermobaric rockets. Do not use it indoors. Do not use it next to the chemfuel store. If you do use it, have an exit.</s><r>Захваченный корпусной огневой маяк, переоборудованный для передачи поддельного позывного «Шкатулка». При его использовании БР-4У/ФГ «Шкатулка» и ее эскорт «Забор» опускаются на землю рядом с вами; корпус никогда не спрашивает, кто звонил.
+
+Шкатулка несет термобарические ракеты. Не используйте его в помещении. Не используйте его рядом с магазином химического топлива. Если вы его используете, имейте выход.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_BossCaller.label"><s>fire mission beacon</s><r>маяк пожарной миссии</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_AirFan.description"><s>An active ventilation fan,it seems to be used to discharge heat from underground spaces.</s><r>Вентилятор активной вентиляции, похоже, используется для отвода тепла из подземных помещений.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_AirFan.label"><s>ventilation fan</s><r>вентилятор</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_BarrierGate.description"><s>A barrier gate.</s><r>Барьерные ворота.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_BarrierGate.label"><s>Barrier Gate</s><r>Барьерные ворота</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_DeactivatedLargeMech.description"><s>a derelict automatroid that has decommissioned due to severe aging or heavy damage. its instruments were partially removed. waiting for people to discover its remaining value.</s><r>заброшенный автоматоид, выведенный из эксплуатации из-за сильного старения или серьезного повреждения. его инструменты были частично удалены. ожидая, пока люди обнаружат его оставшуюся ценность.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_DeactivatedLargeMech.label"><s>large automatroid derelict</s><r>большой заброшенный автоматоид</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_DeactivatedMediumMech.description"><s>a derelict automatroid that has decommissioned due to severe aging or heavy damage. its instruments were partially removed. waiting for people to discover its remaining value.</s><r>заброшенный автоматоид, выведенный из эксплуатации из-за сильного старения или серьезного повреждения. его инструменты были частично удалены. ожидая, пока люди обнаружат его оставшуюся ценность.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_DeactivatedMediumMech.label"><s>medium automatroid derelict</s><r>средний автоматоид, заброшенный</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_DeactivatedSmallMech.description"><s>a derelict automatroid that has decommissioned due to severe aging or heavy damage. its instruments were partially removed. waiting for people to discover its remaining value.</s><r>заброшенный автоматоид, выведенный из эксплуатации из-за сильного старения или серьезного повреждения. его инструменты были частично удалены. ожидая, пока люди обнаружат его оставшуюся ценность.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_DeactivatedSmallMech.label"><s>small automatroid derelict</s><r>маленький автоматоид, заброшенный</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_DerelictMech_Alligator.description"><s>a derelict automatroid that has decommissioned due to severe aging or heavy damage. its instruments were mostly removed. waiting for people to discover its remaining value.</s><r>заброшенный автоматоид, выведенный из эксплуатации из-за сильного старения или серьезного повреждения. его инструменты по большей части были удалены. ожидая, пока люди обнаружат его оставшуюся ценность.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_DerelictMech_Alligator.label"><s>large automatroid derelict</s><r>большой заброшенный автоматоид</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_DerelictMech_Large.description"><s>a derelict automatroid that has decommissioned due to severe aging or heavy damage. its instruments were mostly removed. waiting for people to discover its remaining value.</s><r>заброшенный автоматоид, выведенный из эксплуатации из-за сильного старения или серьезного повреждения. его инструменты по большей части были удалены. ожидая, пока люди обнаружат его оставшуюся ценность.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_DerelictMech_Large.label"><s>large automatroid derelict</s><r>большой заброшенный автоматоид</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_DerelictMech_Medium.description"><s>a derelict automatroid that has decommissioned due to severe aging or heavy damage. its instruments were mostly removed. waiting for people to discover its remaining value.</s><r>заброшенный автоматоид, выведенный из эксплуатации из-за сильного старения или серьезного повреждения. его инструменты по большей части были удалены. ожидая, пока люди обнаружат его оставшуюся ценность.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_DerelictMech_Medium.label"><s>medium automatroid derelict</s><r>средний автоматоид, заброшенный</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_DerelictMech_Small.description"><s>a derelict automatroid that has decommissioned due to severe aging or heavy damage. its instruments were mostly removed. waiting for people to discover its remaining value.</s><r>заброшенный автоматоид, выведенный из эксплуатации из-за сильного старения или серьезного повреждения. его инструменты по большей части были удалены. ожидая, пока люди обнаружат его оставшуюся ценность.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_DerelictMech_Small.label"><s>small automatroid derelict</s><r>маленький автоматоид, заброшенный</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_FuelBarrel.description"><s>A barrel filled with fuel.</s><r>Бочка, наполненная топливом.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_FuelBarrel.label"><s>fuel barrel</s><r>топливная бочка</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_InactivatedLargeMech.description"><s>an automatroid that has been completely shut down for maintenance, with most of its parts intact and ready for use.</s><r>автоматоид, который был полностью остановлен на техническое обслуживание, при этом большинство его частей не повреждены и готовы к использованию.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_InactivatedLargeMech.label"><s>large inactivated automatroid</s><r>большой инактивированный автоматоид</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_InactivatedMediumMech.description"><s>an automatroid that has been completely shut down for maintenance, with most of its parts intact and ready for use.</s><r>автоматоид, который был полностью остановлен на техническое обслуживание, при этом большинство его частей не повреждены и готовы к использованию.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_InactivatedMediumMech.label"><s>medium inactivated automatroid</s><r>средний инактивированный автоматоид</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_InactivatedSmallMech.description"><s>an automatroid that has been completely shut down for maintenance, with most of its parts intact and ready for use.</s><r>автоматоид, который был полностью остановлен на техническое обслуживание, при этом большинство его частей не повреждены и готовы к использованию.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_InactivatedSmallMech.label"><s>small inactivated automatroid</s><r>маленький инактивированный автоматоид</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_LiftShaft.description"><s>A large elevator shaft leads to the underground area, large enough to transport vehicles, but apparently there is no way to activate it.</s><r>Большая шахта лифта ведет в подземную зону, достаточно большую для перевозки транспортных средств, но активировать ее, судя по всему, невозможно.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_LiftShaft.label"><s>lift shaft</s><r>лифтовая шахта</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_LiftShaft_Bottom.description"><s>A large elevator shaft leads to the underground area, large enough to transport vehicles, but apparently there is no way to activate it.</s><r>Большая шахта лифта ведет в подземную зону, достаточно большую для перевозки транспортных средств, но активировать ее, судя по всему, невозможно.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_LiftShaft_Bottom.label"><s>lift Shaft</s><r>лифтовый вал</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_RoadBlock.description"><s>A road barrier designed to block vehicle, it also provides cover on gun fighting.</s><r>Дорожный барьер, предназначенный для блокирования транспортных средств, а также обеспечивает прикрытие во время перестрелок.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Building_RoadBlock.label"><s>road barrier</s><r>дорожный барьер</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Bullet_80mmS8DF_Thermobaric.label"><s>80mm S8DF rocket (Thermobaric)</s><r>80-мм ракета С8ДФ (термобарическая)</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Cargo.description"><s>A standard issue container containing military supplies.</s><r>Стандартный контейнер с военными припасами.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Cargo.label"><s>cargo container</s><r>грузовой контейнер</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Crate.description"><s>A standard issue equipmet crate containing military supplies.These equipment and boxes seemed to have been produced recently and sent to various locations along with the missions.</s><r>Стандартный ящик со снаряжением, содержащий военные припасы. Похоже, это снаряжение и коробки были произведены недавно и отправлены в различные места вместе с миссиями.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Crate.label"><s>military crate</s><r>военный ящик</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_FloorLamp.description"><s>An emergency floor light with built-in energy source that can illuminate a small area.</s><r>Аварийный напольный светильник со встроенным источником энергии, способный осветить небольшую площадь.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_FloorLamp.label"><s>facility floor lamp</s><r>торшер для объекта</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_GestaltEngine.comps.2.useLabel"><s>disable local command</s><r>отключить локальную команду</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_GestaltEngine.comps.9.hackedLetterLabel"><s>Command core hacked</s><r>Командное ядро ​​взломано</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_GestaltEngine.comps.9.hackedLetterText"><s>The command core has been overridden. The facility's lockdown controller is disarmed, and the lifts will keep working.
+
+The corps will notice, eventually.</s><r>Командное ядро ​​было переопределено. Контроллер блокировки объекта отключен, и лифты продолжат работать.
+
+В конце концов, корпус это заметит.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_GestaltEngine.comps.9.hackedMessage"><s>The command core accepted the override; the facility lockdown is disarmed.</s><r>Командное ядро ​​приняло отмену; блокировка объекта снята с охраны.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_GestaltEngine.description"><s>A command core used to coordinate large-scaled automatroid squads, it have the ability to independently command and support an entire combined combat brigade without any further assist.</s><r>Командное ядро, используемое для координации крупномасштабных отрядов автоматоидов, оно способно самостоятельно командовать и поддерживать целую объединенную боевую бригаду без какой-либо дополнительной помощи.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_GestaltEngine.label"><s>Centralized Command Core</s><r>Централизованное командное ядро</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Grenade_Stugna.label"><s>stugna turret</s><r>коттеджная башенка</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Gun_StugnaATGM.description"><s>A Stugna anti-tank missile system mounted on a remote aiming platform.</s><r>Противотанковый ракетный комплекс «Стугна», установленный на платформе дистанционного прицеливания.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Gun_StugnaATGM.label"><s>Stugna ATGM</s><r>ПТУР «Стугна»</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Gun_StugnaATGM.verbs.0.label"><s>Stugna ATGM</s><r>ПТУР «Стугна»</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_HeavyChem.description"><s>A heavy machinery that recycles all sort of organic pieces into chemfuel, will generates a lot of heat.</s><r>Тяжелая техника, перерабатывающая всевозможные органические частицы в химическое топливо, будет выделять много тепла.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_HeavyChem.label"><s>pyrolysis plant</s><r>пиролизная установка</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Hole_Empty.description"><s>A structure flooring with a opened hole, commonly found in underground facilities.</s><r>Конструкция перекрытия с открытым отверстием, обычно встречающаяся в подземных сооружениях.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Hole_Empty.label"><s>facility dormer</s><r>мансардное окно объекта</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Hole_PowerGen.description"><s>A large power generation facility half buried in the structure, commonly found in underground facilities.</s><r>Крупная электростанция, наполовину заглубленная в сооружение, обычно встречающаяся в подземных сооружениях.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Hole_PowerGen.label"><s>facility power generator</s><r>электрогенератор объекта</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Mod_ExtraMount.comps.1.useLabel"><s>Use {0_label}</s><r>Используйте {0_label}</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Mod_ExtraMount.description"><s>A bare pylon set and power bus for hanging more mass on the chassis: more cargo, another weapon, whatever the field workshop can weld on. It carries nothing by itself.</s><r>Комплект голых пилонов и силовая шина для навешивания большей массы на шасси: больше груза, другое вооружение, все, что приварит полевая мастерская. Само по себе оно ничего не несет.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Mod_ExtraMount.label"><s>extra mount rack</s><r>дополнительная стойка для крепления</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Mod_Flamer.comps.1.useLabel"><s>Use {0_label}</s><r>Используйте {0_label}</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Mod_Flamer.description"><s>A pressure tank and projector taken from a vehicle flamethrower, mounted on the module rack. The fuel is carried as a gunpowder-ignited charge, so the projector throws a single long tongue of burning fuel rather than a steady stream.</s><r>Напорный бак и прожектор, взятые от автомобильного огнемета, установлены на стойке модуля. Топливо переносится в виде заряда, воспламеняемого порохом, поэтому проектор выбрасывает один длинный язык горящего топлива, а не постоянный поток.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Mod_Flamer.label"><s>flamer module</s><r>модуль огнемета</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Mod_Kornet.comps.1.useLabel"><s>Use {0_label}</s><r>Используйте {0_label}</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Mod_Kornet.description"><s>A single 9M133 Kornet tube bolted to the module rack, wired into the chassis fire control chain. Two guided anti-tank missiles are carried; once they are gone the mount is dead weight until the next refit.
+
+The tube is heavy and the backblast is enormous, so the chassis pays for it in walking pace and cargo room.</s><r>Одиночная труба 9М133 «Корнет», прикрепленная болтами к стойке модуля, подключена к цепи управления огнем шасси. Несут две управляемые противотанковые ракеты; как только они исчезнут, крепление станет мертвым грузом до следующего ремонта.
+
+Труба тяжелая, а обратная струя огромна, поэтому шасси окупается за это пешеходной скоростью и грузовым пространством.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Mod_Kornet.label"><s>Kornet launcher mount</s><r>Пусковая установка Корнет</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Mod_MGPod.comps.1.useLabel"><s>Use {0_label}</s><r>Используйте {0_label}</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Mod_MGPod.description"><s>A 7.62 machine gun in a slim pod on the module rack, fed from a linkless magazine. It is not accurate, but nothing in its arc wants to stand in it.</s><r>Пулемет калибра 7,62 в тонкой капсуле на модульной стойке с питанием из бесзвенного магазина. Это неточно, но ничто в его дуге не хочет в ней стоять.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Mod_MGPod.label"><s>machine gun pod</s><r>пулеметная капсула</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Mod_RocketNest.comps.1.useLabel"><s>Use {0_label}</s><r>Используйте {0_label}</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Mod_RocketNest.description"><s>The helicopter-derived cluster rocket nest, adapted to a walker's module rack. Nine tubes fire in a single ripple, covering a wide arc in front of the machine.
+
+The nest is the single heaviest thing you can bolt onto these chassis, and the machine walks like it knows.</s><r>Гнездо кассетной ракеты на базе вертолета, приспособленное к стойке модуля шагохода. Девять стволов стреляют единой рябью, охватывая широкую дугу перед машиной.
+
+Гнездо — это самая тяжелая вещь, которую можно прикрепить к этому шасси, и машина ходит так, как знает.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Mod_RocketNest.label"><s>cluster rocket nest</s><r>гнездо кассетной ракеты</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Mod_SmokePod.comps.1.useLabel"><s>Use {0_label}</s><r>Используйте {0_label}</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Mod_SmokePod.description"><s>A light five-tube pod of 73mm airburst smoke rockets, meant to break contact or cover an advance. The smoke is laid along the direction of fire, not around the chassis.</s><r>Легкая пятитрубная установка с 73-мм дымовыми ракетами воздушного взрыва, предназначенная для разрыва контакта или прикрытия наступления. Дым укладывается по направлению огня, а не вокруг шасси.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Mod_SmokePod.label"><s>smoke rocket pod</s><r>дымовая ракетная установка</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_PackCrate.description"><s>A Standard issue parcel containing supplies for military logistics. These parcel seemed to have been produced recently and sent to various locations.</s><r>Стандартная посылка с припасами для военной логистики. Судя по всему, эти посылки были изготовлены недавно и отправлены в разные места.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_PackCrate.label"><s>military parcel</s><r>военная посылка</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_RCdoor.description"><s>A door that divides rooms. People pass through it without slowing down.</s><r>Дверь, разделяющая комнаты. Люди проходят через него, не замедляя скорости.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_RCdoor.label"><s>facility door</s><r>дверь объекта</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_RecoverTransmitter.comps.1.useLabel"><s>Attract armed recon threat</s><r>Привлечь угрозу вооруженной разведки</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_RecoverTransmitter.description"><s>A simple antenna group can intercept the return signal from the supply station after broadcasting the signal, but such a signal transmission without encryption request is bound to attract detection by the reconnaissance team.</s><r>Простая группа антенн может перехватить обратный сигнал от станции снабжения после его трансляции, но такая передача сигнала без запроса на шифрование неизбежно приведет к обнаружению разведывательной группы.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_RecoverTransmitter.label"><s>Recover Transmitter</s><r>Восстановить передатчик</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_StugnaATGM.comps.2.chargeNoun"><s>charge</s><r>заряжать</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_StugnaATGM.comps.2.cooldownGerund"><s>on cooldown</s><r>на перезарядке</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_StugnaATGM.description"><s>A single-use anti-tank guided missile designed to be fired and discarded. effective against heavy mechs and even tanks. however to lock on target, it requires a long aiming time and clear line of sight.</s><r>Одноразовая противотанковая управляемая ракета, предназначенная для выстрела и выбрасывания. эффективен против тяжелых мехов и даже танков. однако для захвата цели требуется длительное время прицеливания и прямая видимость.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_StugnaATGM.label"><s>Stugna missile launcher</s><r>Ракетная установка Стугна</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_StugnaATGM.verbs.1.label"><s>deploy turret</s><r>развернуть турель</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Turret_StugnaATGM.comps.3.fuelGizmoLabel"><s>loaded missile</s><r>заряженная ракета</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Turret_StugnaATGM.comps.3.fuelLabel"><s>missile shots</s><r>ракетные выстрелы</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Turret_StugnaATGM.comps.3.outOfFuelMessage"><s>Cannot fire: Needs missile round.</s><r>Невозможно стрелять: нужен ракетный снаряд.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Turret_StugnaATGM.comps.4.labelOverride"><s>Battery power</s><r>Мощность аккумулятора</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Turret_StugnaATGM.comps.4.tooltipOverride"><s>This turret has a limited battery life. Once it runs out, it will stop working entirely.</s><r>Эта турель имеет ограниченный срок службы батареи. Как только он закончится, он полностью перестанет работать.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Turret_StugnaATGM.description"><s>An anti-tank missile launcher platform that can be deployed and operated remotely. It will stop functioning once its battery runs out or no available rounds. If damaged sufficiently, it may explode.</s><r>Платформа для установки противотанковых ракет, которую можно развертывать и управлять ею дистанционно. Он перестанет работать, если у него разрядится батарея или закончатся патроны. При достаточном повреждении он может взорваться.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Turret_StugnaATGM.label"><s>skif remote platform</s><r>удаленная платформа скиф</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_WallLamp.description"><s>A wall-mounted lamp that lights an area using electricity. It is less powerful than a standing lamp, but can be mounted on walls.</s><r>Настенный светильник, освещающий пространство с помощью электричества. Он менее мощный, чем торшер, но его можно крепить на стену.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_WallLamp.label"><s>facility wall lamp</s><r>настенный светильник для объекта</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Wall_A.description"><s>A reinforced concrete structural wall with a composite coating, commonly found in underground facilities. It was built to carry the structure around it, and is effectively indestructible.</s><r>Железобетонная конструкционная стена с композитным покрытием, обычно встречающаяся в подземных сооружениях. Он был построен, чтобы нести конструкцию вокруг себя, и фактически не поддается разрушению.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Wall_A.label"><s>facility interior wall</s><r>внутренняя стена объекта</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Wall_B.description"><s>A reinforced concrete structural wall with a composite coating, commonly found in underground facilities. It was built to carry the structure around it, and is effectively indestructible.</s><r>Железобетонная конструкционная стена с композитным покрытием, обычно встречающаяся в подземных сооружениях. Он был построен, чтобы нести конструкцию вокруг себя, и фактически не поддается разрушению.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Wall_B.label"><s>facility interior wall</s><r>внутренняя стена объекта</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Wall_C.description"><s>A reinforced concrete structural wall with a composite coating, commonly found in underground facilities. It was built to carry the structure around it, and is effectively indestructible.</s><r>Железобетонная конструкционная стена с композитным покрытием, обычно встречающаяся в подземных сооружениях. Он был построен, чтобы нести конструкцию вокруг себя, и фактически не поддается разрушению.</r></e>
+  <e k="D" t="ThingDef" key="DMSAC_Wall_C.label"><s>facility interior wall</s><r>внутренняя стена объекта</r></e>
+  <e k="D" t="ThingDef" key="DMS_AerialAutocannon.description"><s>An automatroid weapon based on a lightweight aircraft cannon, adapted to fire 30mm cannon rounds. While it is versatile across multiple platforms, overheating issues limit its ground use to only burst shots.</s><r>Автоматоидное оружие, созданное на основе легкой авиационной пушки, приспособленное для стрельбы 30-мм пушечными снарядами. Несмотря на то, что он универсален для различных платформ, проблемы с перегревом ограничивают его наземное использование только серийными выстрелами.</r></e>
+  <e k="D" t="ThingDef" key="DMS_AerialAutocannon.label"><s>Aerial autocannon</s><r>Воздушная автопушка</r></e>
+  <e k="D" t="ThingDef" key="DMS_AerialAutocannon.tools.0.label"><s>stock</s><r>запас</r></e>
+  <e k="D" t="ThingDef" key="DMS_AerialAutocannon.tools.1.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_AerialAutocannon.tools.2.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMS_AerialAutocannon.tools.3.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_AerialAutocannon.tools.4.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMS_AerialAutocannon.verbs.0.label"><s>Aerial autocannon</s><r>Воздушная автопушка</r></e>
+  <e k="D" t="ThingDef" key="DMS_AncientDecoyRadio.comps.0.useLabel"><s>Attract krepost threat</s><r>Привлечь угрозу крепости</r></e>
+  <e k="D" t="ThingDef" key="DMS_AncientDecoyRadio.description"><s>A modified signal transponder which is rigged to send a high power burst transmission. Once activated it puts out a powerful decoy signal which will attract a feral group of automatroid forces to attack your colony. If you can defeat them, you can collect the advanced technology from their corpses. The signal pulse burns out the transmitter, so this building can only be used once.</s><r>Модифицированный транспондер сигналов, предназначенный для передачи импульсов высокой мощности. После активации он подает мощный сигнал-ловушку, который привлечет дикую группу автоматоидов для нападения на вашу колонию. Если вы сможете победить их, вы сможете собрать передовые технологии с их трупов. Импульс сигнала выжигает передатчик, поэтому это здание можно использовать только один раз.</r></e>
+  <e k="D" t="ThingDef" key="DMS_AncientDecoyRadio.label"><s>Ancient Decoy Antenna</s><r>Древняя антенна-приманка</r></e>
+  <e k="D" t="ThingDef" key="DMS_AtlantGrenadeLauncher.description"><s>A fully automatic grenade launcher designed for handheld use, highly lethal against soft targets concealed behind cover. However, due to the intense recoil from continuous firing, it is typically not used in full-auto mode.</s><r>Полностью автоматический гранатомет, предназначенный для ручного использования и обладающий высокой смертоносностью против мягких целей, спрятанных за укрытием. Однако из-за сильной отдачи при непрерывной стрельбе он обычно не используется в полностью автоматическом режиме.</r></e>
+  <e k="D" t="ThingDef" key="DMS_AtlantGrenadeLauncher.label"><s>Atlant Grenade Launcher</s><r>Гранатомет Атлант</r></e>
+  <e k="D" t="ThingDef" key="DMS_AtlantGrenadeLauncher.tools.0.label"><s>stock</s><r>запас</r></e>
+  <e k="D" t="ThingDef" key="DMS_AtlantGrenadeLauncher.tools.1.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_AtlantGrenadeLauncher.tools.2.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMS_AtlantGrenadeLauncher.verbs.0.label"><s>Atlant Grenade Launcher</s><r>Гранатомет Атлант</r></e>
+  <e k="D" t="ThingDef" key="DMS_Bullet_Electronic.label"><s>electronic jamming</s><r>электронные помехи</r></e>
+  <e k="D" t="ThingDef" key="DMS_Bullet_EmperoExplosive.label"><s>high-explosive shell</s><r>осколочно-фугасный снаряд</r></e>
+  <e k="D" t="ThingDef" key="DMS_Bullet_JusticeGavel.label"><s>armor piercing sabot</s><r>бронебойный подкалиберный</r></e>
+  <e k="D" t="ThingDef" key="DMS_Bullet_KS23K_Shrapnel.description"><s>A 23mm case filled with hardened pellets instead of a single slug. It empties a magazine faster than anything else the weapon accepts and stops being relevant past a dozen paces.</s><r>Гильза диаметром 23 мм, наполненная закаленными пулями вместо одиночной пули. Он разряжает магазин быстрее, чем все остальное, что принимает оружие, и перестает быть актуальным после дюжины шагов.</r></e>
+  <e k="D" t="ThingDef" key="DMS_Bullet_KS23K_Shrapnel.label"><s>23mm shrapnel shot</s><r>23-мм шрапнельный выстрел</r></e>
+  <e k="D" t="ThingDef" key="DMS_Bullet_KS23K_Volna.description"><s>A 23mm rubber slug loaded to a reduced charge. At this calibre a less-lethal round still breaks ribs, which the manuals describe as compliance.</s><r>Резиновая пуля диаметром 23 мм, заряженная уменьшенным зарядом. В этом калибре менее смертоносный снаряд все равно ломает ребра, что в руководствах описано как соответствие.</r></e>
+  <e k="D" t="ThingDef" key="DMS_Bullet_KS23K_Volna.label"><s>23mm rubber slug</s><r>Резиновая пробка диаметром 23 мм.</r></e>
+  <e k="D" t="ThingDef" key="DMS_Bullet_KS23K_Zvezda.description"><s>A 23mm flash-bang shell with an impact fuze. It wounds nothing and stops everything within a couple of paces of where it lands, friend and enemy alike, for just long enough to close the distance.</s><r>Светошумовый снаряд калибра 23 мм с ударным взрывателем. Он ничего не ранит и останавливает все в паре шагов от места приземления, как друга, так и врага, на время, достаточное для сокращения дистанции.</r></e>
+  <e k="D" t="ThingDef" key="DMS_Bullet_KS23K_Zvezda.label"><s>23mm stun shell</s><r>23-мм светошумовый снаряд</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gsh30Gatlinggun.description"><s>A lightweight multi-barrel gatling gun originally designed for aircraft, modified for ground-based platforms. It boasts an extremely high rate of fire for rapid enemy suppression, but the lack of an effective rapid cooling system prevents it from sustaining fire for extended periods.</s><r>Легкая многоствольная пушка Гатлинга, изначально разработанная для самолетов, модифицированная для наземных платформ. Он может похвастаться чрезвычайно высокой скорострельностью для быстрого подавления противника, но отсутствие эффективной системы быстрого охлаждения не позволяет ему вести огонь в течение длительного времени.</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gsh30Gatlinggun.label"><s>Gsh30-6 &quot;Flogger&quot;</s><r>Гш30-6 «Флоггер»</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gsh30Gatlinggun.tools.0.label"><s>stock</s><r>запас</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gsh30Gatlinggun.tools.1.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gsh30Gatlinggun.tools.2.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gsh30Gatlinggun.tools.3.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gsh30Gatlinggun.tools.4.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gsh30Gatlinggun.verbs.0.label"><s>Gsh30-6 &quot;Flogger&quot;</s><r>Гш30-6 «Флоггер»</r></e>
+  <e k="D" t="ThingDef" key="DMS_GshG762Gatlinggun.description"><s>A four-barreled, gas-driven machine gun that unleashes overwhelming firepower. The GShG uses high-pressure gunpowder gas to drive the barrel rotation and loading, so it can achieve a devastating rate of fire without the need for external power input. This is especially appreciated on platforms that lacks extra power supply.</s><r>Четырехствольный газовый пулемет, обладающий подавляющей огневой мощью. В ГШГ используется пороховой газ под высоким давлением для вращения ствола и заряжания, поэтому он может достигать разрушительной скорострельности без необходимости использования внешней энергии. Это особенно ценно на платформах, где отсутствует дополнительный источник питания.</r></e>
+  <e k="D" t="ThingDef" key="DMS_GshG762Gatlinggun.label"><s>GshG-7.62 gatlinggun</s><r>Гатлинговое ружье ГШГ-7,62</r></e>
+  <e k="D" t="ThingDef" key="DMS_GshG762Gatlinggun.tools.0.label"><s>stock</s><r>запас</r></e>
+  <e k="D" t="ThingDef" key="DMS_GshG762Gatlinggun.tools.1.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_GshG762Gatlinggun.tools.2.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMS_GshG762Gatlinggun.tools.3.label"><s>stock</s><r>запас</r></e>
+  <e k="D" t="ThingDef" key="DMS_GshG762Gatlinggun.tools.4.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_GshG762Gatlinggun.tools.5.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMS_GshG762Gatlinggun.verbs.0.label"><s>GshG-7.62 gatlinggun</s><r>Гатлинговое ружье ГШГ-7,62</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_ECMSystem.description"><s>A mounted pulse energy weapon that disables electronic equipment in the direction it is pointed at through directional electromagnetic interference. When working, it will cause the target to generate high temperatures, so it can also shock the enemy by igniting it. 
+
+This equipment was first developed after the Europa conflict in response to NATO's &quot;Wyvern swarms&quot;, several armed helicopter squadrons which are completely unmanned. The power of this air force was so prominent during World War III that there are no military weapon platforms with a height higher than four meters, because they have no cover to hide from these predators.</s><r>Установленное импульсно-энергетическое оружие, которое выводит из строя электронное оборудование в том направлении, на которое оно направлено, посредством направленных электромагнитных помех. При работе он заставит цель нагреваться до высоких температур, поэтому он также может шокировать врага, поджигая его. 
+
+Это оборудование было впервые разработано после конфликта в Европе в ответ на «рои виверн» НАТО, несколько полностью беспилотных вооруженных вертолетных эскадрилий. Мощь этих военно-воздушных сил была настолько велика во время Третьей мировой войны, что здесь нет военных оружейных платформ высотой более четырех метров, потому что им негде спрятаться от этих хищников.</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_ECMSystem.label"><s>ECM system</s><r>ECM-система</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_ECMSystem.tools.0.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_ECMSystem.tools.1.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_ECMSystem.verbs.0.label"><s>ECM system</s><r>ECM-система</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_Empero.description"><s>A long-range heavy cannon with a very high muzzle velocity that uses reduced ammunition to ensure indirect fire at close ranges, but still with high accuracy.</s><r>Тяжелая пушка дальнего действия с очень высокой начальной скоростью, использующая уменьшенный боезапас для обеспечения огня с закрытых позиций на близких дистанциях, но при этом с высокой точностью.</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_Empero.label"><s>2S3M2 &quot;Empero&quot;</s><r>2С3М2 «Однако»</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_Empero.verbs.0.label"><s>2S3M2 &quot;Empero&quot;</s><r>2С3М2 «Однако»</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_IzhmalRifle.description"><s>An assault rifle manufactured by the Ishmael weapon company known for its military export after World War 3. This gun is chambered for the powerful 7.62×54R full-power rifle ammunition. It is one of the individual weapon systems designed by the Russian Federation for military humanoid robots and tactical exoskeletons in the mechanical soldier project. The heavy receiver and reinforced structure make it more durable than ordinary assault rifles. It is heavy, but it makes up for it in accuracy and penetration.</s><r>Автомат, произведенный оружейной компанией Ishmael, известной своим военным экспортом после Третьей мировой войны. Этот пистолет рассчитан на мощные винтовочные боеприпасы полной мощности 7,62×54R. Это одна из индивидуальных систем вооружения, разработанных Российской Федерацией для военных человекоподобных роботов и тактических экзоскелетов в проекте «Механический солдат». Тяжелая ствольная коробка и усиленная конструкция делают ее более прочной, чем обычные штурмовые винтовки. Он тяжелый, но компенсирует его точностью и пробивной способностью.</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_IzhmalRifle.label"><s>Izhmal autorifle</s><r>Ижмальская автоматическая винтовка</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_IzhmalRifle.tools.0.label"><s>stock</s><r>запас</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_IzhmalRifle.tools.1.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_IzhmalRifle.tools.2.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_IzhmalRifle.tools.3.label"><s>stock</s><r>запас</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_IzhmalRifle.tools.4.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_IzhmalRifle.tools.5.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_IzhmalRifle.verbs.0.label"><s>Izhmal autorifle</s><r>Ижмальская автоматическая винтовка</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_JusticeGavel.description"><s>A semi-automatic anti-tank cannon carried by ultra-heavy automatrons, known for its simple and reliable structure. It is widely used on various armored platforms to engage heavily armed and armored targets such as tanks and heavy mechs.</s><r>Полуавтоматическая противотанковая пушка на базе сверхтяжелых автоматронов, известная своей простой и надежной конструкцией. Он широко используется на различных бронированных платформах для поражения тяжеловооруженных и бронированных целей, таких как танки и тяжелые мехи.</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_JusticeGavel.label"><s>2A46M &quot;Justice Gavel&quot;</s><r>2А46М «Молоток правосудия»</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_JusticeGavel.tools.0.label"><s>stock</s><r>запас</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_JusticeGavel.tools.1.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_JusticeGavel.tools.2.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_JusticeGavel.tools.3.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_JusticeGavel.tools.4.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_JusticeGavel.verbs.0.label"><s>2A46M &quot;Justice Gavel&quot;</s><r>2А46М «Молоток правосудия»</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_KordTurret.description"><s>A reliable standard-issue machine gun, capable of effectively penetrating the armor of most small to medium-sized targets and inflicting suppression during long-range engagements.</s><r>Надежный штатный пулемет, способный эффективно пробивать броню большинства целей малого и среднего размера и подавлять их в бою на дальних дистанциях.</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_KordTurret.label"><s>Kord HMG</s><r>Корд HMG</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_KordTurret.tools.0.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_KordTurret.tools.1.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_MobileMortar.description"><s>An ancient design of rapid fire indirect artillery piece capabler of firing four mortar rounds in one burst.</s><r>Древняя конструкция скорострельного артиллерийского орудия непрямой наводки, способного произвести четыре минометных выстрела за одну очередь.</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_MobileMortar.label"><s>2B9MS vasilek</s><r>2B9MS vasilek</r></e>
+  <e k="D" t="ThingDef" key="DMS_Gun_MobileMortar.verbs.0.label"><s>2B9MS vasilek</s><r>2B9MS vasilek</r></e>
+  <e k="D" t="ThingDef" key="DMS_KS23K.description"><s>A modernized large-caliber shotgun, fed by detachable box magazines to deliver sustained fire suppression. The metal slugs it uses are remarkably effective even against heavily armored targets.</s><r>Модернизированное крупнокалиберное ружье с отъемными коробчатыми магазинами для обеспечения устойчивого подавления огня. Используемые им металлические пули чрезвычайно эффективны даже против тяжелобронированных целей.</r></e>
+  <e k="D" t="ThingDef" key="DMS_KS23K.label"><s>Tula combat shotgun</s><r>Тульское боевое ружье</r></e>
+  <e k="D" t="ThingDef" key="DMS_KS23K.tools.0.label"><s>stock</s><r>запас</r></e>
+  <e k="D" t="ThingDef" key="DMS_KS23K.tools.1.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_KS23K.tools.2.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMS_KS23K.verbs.0.label"><s>Tula combat shotgun</s><r>Тульское боевое ружье</r></e>
+  <e k="D" t="ThingDef" key="DMS_KordMachineGun.description"><s>A reliable standard-issue machine gun, capable of effectively penetrating the armor of most small to medium-sized targets and inflicting suppression during long-range engagements.</s><r>Надежный штатный пулемет, способный эффективно пробивать броню большинства целей малого и среднего размера и подавлять их в бою на дальних дистанциях.</r></e>
+  <e k="D" t="ThingDef" key="DMS_KordMachineGun.label"><s>Kord Machinegun</s><r>Пулемет Корд</r></e>
+  <e k="D" t="ThingDef" key="DMS_KordMachineGun.tools.0.label"><s>stock</s><r>запас</r></e>
+  <e k="D" t="ThingDef" key="DMS_KordMachineGun.tools.1.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_KordMachineGun.tools.2.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMS_KordMachineGun.tools.3.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_KordMachineGun.tools.4.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMS_KordMachineGun.verbs.0.label"><s>Kord Machinegun</s><r>Пулемет Корд</r></e>
+  <e k="D" t="ThingDef" key="DMS_Krepost_ECMSystem.description"><s>A mounted energy weapon that disables electronic equipment through directional electromagnetic interference. When working, it will generate high temperature on the target, so it can also kill the enemy by igniting it.</s><r>Установленное энергетическое оружие, которое выводит из строя электронное оборудование посредством направленных электромагнитных помех. При работе он создает высокую температуру цели, поэтому также может убить врага, поджег его.</r></e>
+  <e k="D" t="ThingDef" key="DMS_Krepost_ECMSystem.label"><s>ECM system</s><r>ECM-система</r></e>
+  <e k="D" t="ThingDef" key="DMS_Krepost_ECMSystem.verbs.0.label"><s>ECM system</s><r>ECM-система</r></e>
+  <e k="D" t="ThingDef" key="DMS_Krepost_KordMG.description"><s>heavy machine gun for mech soldier or infantry support platform.
+
+This weapon is designed specially for mounted use, so only specific unit can equip it.</s><r>тяжелый пулемет для солдата-механика или платформы поддержки пехоты.
+
+Это оружие разработано специально для конного использования, поэтому его может оснастить только определенное подразделение.</r></e>
+  <e k="D" t="ThingDef" key="DMS_Krepost_KordMG.label"><s>Kord HMG turret</s><r>Башня Корд HMG</r></e>
+  <e k="D" t="ThingDef" key="DMS_Krepost_KordMG.verbs.0.label"><s>Kord HMG turret</s><r>Башня Корд HMG</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Gorod.description"><s>6M29 / BR4 &quot;Gorod&quot;, NATO nicknamed &quot;ChunkSteel&quot;. It is a burly, heavily armored automatroid, designed as a cost-effective and durable mechanical infantry. Thanks to its outstanding systems engineering, modernized variants of this model continue to serve in many Midworld militaries today. It has also become a highly sought-after model for replication and production by local warlords and pirates in the Rimworld.</s><r>6М29/БР4 «Город», по прозвищу НАТО «ChunkSteel». Это массивный, тяжелобронированный автоматоид, созданный как экономичная и прочная механическая пехота. Благодаря выдающимся системным разработкам модернизированные варианты этой модели продолжают служить во многих армиях Среднего мира и сегодня. Он также стал очень востребованной моделью для копирования и производства местными военачальниками и пиратами в Rimworld.</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Gorod.label"><s>gorod</s><r>город</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Gorod.tools.0.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Gorod.tools.1.label"><s>left fist</s><r>левый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Gorod.tools.2.label"><s>right fist</s><r>правый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Krepost.description"><s>6M41 / BR-6 &quot;Krepost&quot; NATO nicknamed &quot;TankHead&quot;. Huge and bulky walker, used as a bridgehead and mobile battery to maintain frontal battlefield firepower, Krepost is equipped with several active protection system and reactive armors to resist incoming projectiles. Even if the shields are exhausted, its huge size and weapon systems are sufficient at holding off incoming enemies until reinforcements arrive.</s><r>6М41/БР-6 «Крепость» НАТО по прозвищу «ТанкГолова». Огромный и громоздкий шагоход, используемый в качестве плацдарма и мобильной батареи для поддержания огневой мощи на фронтальном поле боя, «Крепость» оснащен несколькими системами активной защиты и реактивной броней для противодействия приближающимся снарядам. Даже если щиты исчерпаны, его огромных размеров и систем вооружения достаточно, чтобы сдерживать приближающихся врагов до прибытия подкрепления.</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Krepost.label"><s>Krepost</s><r>Достоинство</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Krepost.tools.0.label"><s>left leg</s><r>левая нога</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Krepost.tools.1.label"><s>right leg</s><r>правая нога</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Krepost.tools.2.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Molot.description"><s>A medium-sized automatroid capable of equipping and utilizing light to medium infantry weapons. Designed in an era marked by the rapid increase in armored unmanned systems, it was conceived as an infantry combat platform within armored units. It boasts excellent combat capabilities, a simple structure, and superior weapon-loading capacity.</s><r>Автоматоид среднего размера, способный оснащать и использовать легкое и среднее пехотное оружие. Разработанный в эпоху быстрого роста количества бронированных беспилотных систем, он задумывался как боевая платформа пехоты в составе бронетанковых подразделений. Он может похвастаться отличными боевыми возможностями, простой конструкцией и превосходной грузоподъемностью.</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Molot.label"><s>Molot</s><r>Molot</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Molot.tools.0.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Molot.tools.1.label"><s>left fist</s><r>левый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Molot.tools.2.label"><s>right fist</s><r>правый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Pravda.description"><s>Originally designed to breach fortified zones and expansive no-man's lands, this all-terrain unmanned assault gun is armed with a 155mm cannon to strike permanent fortifications from long distances. It relies on rocket-deployed explosive charges to clear safe paths through minefields.</s><r>Первоначально предназначенный для прорыва укрепленных зон и обширных нейтральных зон, этот вездеходный беспилотный штурмовой пулемет вооружен 155-мм пушкой и позволяет поражать постоянные укрепления с больших расстояний. Для расчистки безопасных путей через минные поля используются ракетные взрывные устройства.</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Pravda.label"><s>Pravda</s><r>Правда</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Pravda.tools.0.label"><s>left leg</s><r>левая нога</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Pravda.tools.1.label"><s>right leg</s><r>правая нога</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Pravda.tools.2.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Saray.description"><s>RGM-4 &quot;Saray&quot; (NATO: Worker Bee) is the light-armed logistics variant of the same unmanned tracked platform family as the RGM-3. Built in enormous numbers during the war, most of them were converted back to second-line and maintenance duties in peacetime: patrolling unmanned facilities, moving parts, and keeping the rest of the corps running.
+
+With only a remote weapon station and light armour, a Saray is no line combatant. It is, however, cheap, patient, and still armed when something walks into the depot it was told to watch.</s><r>РГМ-4 «Сарай» (НАТО: Рабочая пчела) — это легкий логистический вариант того же семейства беспилотных гусеничных платформ, что и РГМ-3. Построенные в огромных количествах во время войны, большинство из них были преобразованы обратно во вторую линию и выполняли функции по техническому обслуживанию в мирное время: патрулирование беспилотных объектов, движущихся частей и поддержание работоспособности остальной части корпуса. Однако он дешев, терпелив и по-прежнему вооружен, когда кто-то входит в депо, и ему приказано наблюдать.</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Saray.label"><s>saray</s><r>дворец</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Saray.tools.0.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Tsvetnik.description"><s>A medium-sized automatroid capable of equipping and utilizing light to medium infantry weapons. Designed in an era marked by the rapid increase in armored unmanned systems, it was conceived as an infantry combat platform within armored units. It boasts excellent combat capabilities, a simple structure, and superior weapon-loading capacity.</s><r>Автоматоид среднего размера, способный оснащать и использовать легкое и среднее пехотное оружие. Разработанный в эпоху быстрого роста количества бронированных беспилотных систем, он задумывался как боевая платформа пехоты в составе бронетанковых подразделений. Он может похвастаться отличными боевыми возможностями, простой конструкцией и превосходной грузоподъемностью.</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Tsvetnik.label"><s>Tsvetnik</s><r>Tsvetnik</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Tsvetnik.tools.0.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Tsvetnik.tools.1.label"><s>left fist</s><r>левый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Tsvetnik.tools.2.label"><s>right fist</s><r>правый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Zabor.description"><s>6M29U / BR4G &quot;Zabor&quot;, NATO nicknamed &quot;Incisor&quot;. It is an armored automatroid with extra frontial armour, designed as a cost-effective and durable mechanical infantry. Thanks to its outstanding systems engineering, modernized variants of this model continue to serve in many Midworld militaries today. It has also become a highly sought-after model for replication and production by local warlords and pirates in the Rimworld.</s><r>6М29У/БР4Г «Забор», по натовскому прозвищу «Резец». Это бронированный автоматоид с дополнительной лобовой броней, созданный как экономичная и прочная механическая пехота. Благодаря выдающимся системным разработкам модернизированные варианты этой модели продолжают служить во многих армиях Среднего мира и сегодня. Он также стал очень востребованной моделью для копирования и производства местными военачальниками и пиратами в Rimworld.</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Zabor.label"><s>zabor</s><r>мусор</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Zabor.tools.0.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Zabor.tools.1.label"><s>left fist</s><r>левый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Zabor.tools.2.label"><s>right fist</s><r>правый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Zabor_Pirate.description"><s>6M29U / BR4G &quot;Zabor&quot;, NATO nicknamed &quot;Incisor&quot;. It is an armored automatroid with extra frontial armour, designed as a cost-effective and durable mechanical infantry. Thanks to its outstanding systems engineering, modernized variants of this model continue to serve in many Midworld militaries today. It has also become a highly sought-after model for replication and production by local warlords and pirates in the Rimworld.</s><r>6М29У/БР4Г «Забор», по натовскому прозвищу «Резец». Это бронированный автоматоид с дополнительной лобовой броней, созданный как экономичная и прочная механическая пехота. Благодаря выдающимся системным разработкам модернизированные варианты этой модели продолжают служить во многих армиях Среднего мира и сегодня. Он также стал очень востребованной моделью для копирования и производства местными военачальниками и пиратами в Rimworld.</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Zabor_Pirate.label"><s>zabor</s><r>мусор</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Zabor_Pirate.tools.0.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Zabor_Pirate.tools.1.label"><s>left fist</s><r>левый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMS_Mech_Zabor_Pirate.tools.2.label"><s>right fist</s><r>правый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMS_PKM.description"><s>A lightweight machine gun utilizing a bullpup design, which can be effortlessly operated even by humans, providing prolonged and effective fire suppression against numerous lightly armored targets.</s><r>Легкий пулемет по схеме «булл-пап», которым может легко управлять даже человек, обеспечивая длительное и эффективное подавление огня по многочисленным легкобронированным целям.</r></e>
+  <e k="D" t="ThingDef" key="DMS_PKM.label"><s>Mikhail Machinegun</s><r>Михаил Пулемет</r></e>
+  <e k="D" t="ThingDef" key="DMS_PKM.tools.0.label"><s>stock</s><r>запас</r></e>
+  <e k="D" t="ThingDef" key="DMS_PKM.tools.1.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_PKM.tools.2.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMS_PKM.verbs.0.label"><s>Mikhail Machinegun</s><r>Михаил Пулемет</r></e>
+  <e k="D" t="ThingDef" key="DMS_VladimirovMachineGun.description"><s>A large-caliber heavy machine gun named after its designer, deployed as a standard weapon by colonial fleets in full-scale wars against various interstellar threats. It ensures that automatroid units can deliver effective and immediate lethal damage to most hostile lifeforms and machines.</s><r>Крупнокалиберный крупнокалиберный пулемет, названный в честь своего создателя, используемый в качестве стандартного оружия колониальными флотами в полномасштабных войнах против различных межзвездных угроз. Это гарантирует, что отряды автоматоидов смогут нанести эффективный и немедленный смертельный урон большинству враждебных форм жизни и машин.</r></e>
+  <e k="D" t="ThingDef" key="DMS_VladimirovMachineGun.label"><s>Vladimirov HMG</s><r>Vladimirov HMG</r></e>
+  <e k="D" t="ThingDef" key="DMS_VladimirovMachineGun.tools.0.label"><s>stock</s><r>запас</r></e>
+  <e k="D" t="ThingDef" key="DMS_VladimirovMachineGun.tools.1.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_VladimirovMachineGun.tools.2.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMS_VladimirovMachineGun.tools.3.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_VladimirovMachineGun.tools.4.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMS_VladimirovMachineGun.verbs.0.label"><s>Vladimirov HMG</s><r>Vladimirov HMG</r></e>
+  <e k="D" t="ThingDef" key="DMS_VykhlopRifle.description"><s>A lightweight, large-caliber suppressed rifle capable of penetrating lightly armored and body armored targets at long range. A special silencer that occupies the entire length of the barrel ensures its concealment.</s><r>Легкая крупнокалиберная винтовка с глушителем, способная пробивать легкобронированные и бронебронированные цели на больших дистанциях. Специальный глушитель, занимающий всю длину ствола, обеспечивает его скрытность.</r></e>
+  <e k="D" t="ThingDef" key="DMS_VykhlopRifle.label"><s>Vykhlop rifle</s><r>Vykhlop rifle</r></e>
+  <e k="D" t="ThingDef" key="DMS_VykhlopRifle.tools.0.label"><s>stock</s><r>запас</r></e>
+  <e k="D" t="ThingDef" key="DMS_VykhlopRifle.tools.1.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_VykhlopRifle.tools.2.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMS_VykhlopRifle.verbs.0.label"><s>Vykhlop rifle</s><r>Vykhlop rifle</r></e>
+  <e k="D" t="ThingDef" key="DMS_YAKBGatlinggun.description"><s>A heavy and violent Soviet large-caliber rotary machine gun, used in large numbers on ground vehicles and aircraft. The Yak-B operates at high speed using a gas-driven rotation mechanism and therefore does not rely on an external power supply, which especially appreciated on platforms that lacks of it.</s><r>Тяжелый и мощный советский крупнокалиберный роторный пулемет, в большом количестве использовавшийся на наземной технике и самолетах. Як-Б работает на высокой скорости с использованием газового механизма вращения и поэтому не зависит от внешнего источника питания, что особенно ценно на платформах, где его нет.</r></e>
+  <e k="D" t="ThingDef" key="DMS_YAKBGatlinggun.label"><s>YAK-B gatlinggun</s><r>Гатлингган ЯК-Б</r></e>
+  <e k="D" t="ThingDef" key="DMS_YAKBGatlinggun.tools.0.label"><s>stock</s><r>запас</r></e>
+  <e k="D" t="ThingDef" key="DMS_YAKBGatlinggun.tools.1.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_YAKBGatlinggun.tools.2.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMS_YAKBGatlinggun.tools.3.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_YAKBGatlinggun.tools.4.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMS_YAKBGatlinggun.tools.5.label"><s>stock</s><r>запас</r></e>
+  <e k="D" t="ThingDef" key="DMS_YAKBGatlinggun.tools.6.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_YAKBGatlinggun.tools.7.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMS_YAKBGatlinggun.verbs.0.label"><s>YAK-B gatlinggun</s><r>Гатлингган ЯК-Б</r></e>
+  <e k="D" t="ThingDef" key="DMS_YekaterinRifle.description"><s>A bullpup anti-materiel rifle, designed to enable law enforcement units to neutralize heavy automatroid. Its structure is greatly simplified to ensure that even non-enhanced humans can carry and operate this rifle.</s><r>Противоматериальная винтовка булл-пап, разработанная для того, чтобы подразделения правоохранительных органов могли нейтрализовать тяжелый автоматоид. Ее конструкция значительно упрощена, чтобы гарантировать, что даже люди без улучшенных способностей смогут носить и управлять этой винтовкой.</r></e>
+  <e k="D" t="ThingDef" key="DMS_YekaterinRifle.label"><s>Yekaterin Rifle</s><r>Екатерининская Винтовка</r></e>
+  <e k="D" t="ThingDef" key="DMS_YekaterinRifle.tools.0.label"><s>stock</s><r>запас</r></e>
+  <e k="D" t="ThingDef" key="DMS_YekaterinRifle.tools.1.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_YekaterinRifle.tools.2.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMS_YekaterinRifle.verbs.0.label"><s>Yekaterin Rifle</s><r>Екатерининская Винтовка</r></e>
+  <e k="D" t="ThingDef" key="DMS_ZlobinRevolver.description"><s>A hunting revolver named after its designer, it uses large-caliber subsonic ammunition that is enough to stop large animals with a single shot. Its more stable recoil than other weapons of the same caliber makes it very popular among explorers and pirate groups on the edge of the world.</s><r>Охотничий револьвер, названный в честь своего создателя, использует дозвуковые боеприпасы большого калибра, которых достаточно, чтобы остановить крупных животных с одного выстрела. Его более стабильная отдача, чем у другого оружия того же калибра, делает его очень популярным среди исследователей и пиратских группировок на краю света.</r></e>
+  <e k="D" t="ThingDef" key="DMS_ZlobinRevolver.label"><s>Zlobin Revolver</s><r>Злобин Револьвер</r></e>
+  <e k="D" t="ThingDef" key="DMS_ZlobinRevolver.tools.0.label"><s>stock</s><r>запас</r></e>
+  <e k="D" t="ThingDef" key="DMS_ZlobinRevolver.tools.1.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_ZlobinRevolver.tools.2.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMS_ZlobinRevolver.verbs.0.label"><s>Zlobin Revolver</s><r>Злобин Револьвер</r></e>
+  <e k="D" t="ThingDef" key="DMS_ZlobinRifle.description"><s>A special assault rifle named after its designer. during urban combat, it is capable of effectively penetrating the armor of most small and medium-sized mechanoids and causing damage.. However, its long-range accuracy is quite limited due to its speciallized subsonic bullet.
+
+It also equipped with an underbarrel launcher capable of firing small-caliber grenades.</s><r>Специальный автомат, названный в честь своего создателя. во время городского боя он способен эффективно пробивать броню большинства механоидов малого и среднего размера и наносить повреждения. Однако его точность на больших дистанциях весьма ограничена из-за специализированной дозвуковой пули.
+
+Он также оснащен подствольной пусковой установкой, способной стрелять гранатами малого калибра.</r></e>
+  <e k="D" t="ThingDef" key="DMS_ZlobinRifle.label"><s>Zlobin rifle</s><r>Злые джинсы</r></e>
+  <e k="D" t="ThingDef" key="DMS_ZlobinRifle.tools.0.label"><s>stock</s><r>запас</r></e>
+  <e k="D" t="ThingDef" key="DMS_ZlobinRifle.tools.1.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_ZlobinRifle.tools.2.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMS_ZlobinRifle.verbs.0.label"><s>Zlobin rifle</s><r>Злые джинсы</r></e>
+  <e k="D" t="ThingDef" key="Fragment_APFSDS.label"><s>Fragments</s><r>Фрагменты</r></e>
+  <e k="D" t="WorldObjectDef" key="DMSAC_FacilityEnterance.comps.3.letterLabel"><s>DMSAC_PatrolSquad</s><r>DMSAC_PatrolSquad</r></e>
+  <e k="D" t="WorldObjectDef" key="DMSAC_FacilityEnterance.comps.3.letterText"><s>DMSAC_PatrolSquadDesc</s><r>DMSAC_PatrolSquadDesc</r></e>
+  <e k="D" t="WorldObjectDef" key="DMSAC_FacilityEnterance.label"><s>underground facility</s><r>подземное сооружение</r></e>
+  <e k="D" t="WorldObjectDef" key="DMSAC_Garrison.comps.1.letterLabel"><s>DMSAC_PatrolSquad</s><r>DMSAC_PatrolSquad</r></e>
+  <e k="D" t="WorldObjectDef" key="DMSAC_Garrison.comps.1.letterText"><s>DMSAC_PatrolSquadDesc</s><r>DMSAC_PatrolSquadDesc</r></e>
+  <e k="D" t="WorldObjectDef" key="DMSAC_Garrison.label"><s>garrison camp</s><r>гарнизонный лагерь</r></e>
+  <e k="D" t="WorldObjectDef" key="DMSAC_Graveyard.comps.3.letterLabel"><s>DMSAC_PatrolSquad</s><r>DMSAC_PatrolSquad</r></e>
+  <e k="D" t="WorldObjectDef" key="DMSAC_Graveyard.comps.3.letterText"><s>DMSAC_PatrolSquadDesc</s><r>DMSAC_PatrolSquadDesc</r></e>
+  <e k="D" t="WorldObjectDef" key="DMSAC_Graveyard.label"><s>automatroid graveyard</s><r>кладбище автоматоидов</r></e>
+  <e k="D" t="WorldObjectDef" key="DMSAC_LogisticTerminal.comps.3.letterLabel"><s>DMSAC_PatrolSquad</s><r>DMSAC_PatrolSquad</r></e>
+  <e k="D" t="WorldObjectDef" key="DMSAC_LogisticTerminal.comps.3.letterText"><s>DMSAC_PatrolSquadDesc</s><r>DMSAC_PatrolSquadDesc</r></e>
+  <e k="D" t="WorldObjectDef" key="DMSAC_LogisticTerminal.label"><s>logistic terminal</s><r>логистический терминал</r></e>
+  <e k="K" key="AncientCorps.DeactivatedMech_CannotHack"><s>Cannot hacking</s><r>Не могу взломать</r></e>
+  <e k="K" key="AncientCorps.DeactivatedMech_Disable"><s>deactivate Mech</s><r>деактивировать мех</r></e>
+  <e k="K" key="AncientCorps.DeactivatedMech_TryHack"><s>Try hacking {0}</s><r>Попробуйте взломать {0}</r></e>
+  <e k="K" key="AncientCorps.Reason_NoEnoughBandwidth"><s>need bandwidth:{0}</s><r>нужна пропускная способность:{0}</r></e>
+  <e k="K" key="AncientCorps.Reason_NotMechanitor"><s>not a mechanitor</s><r>не механик</r></e>
+  <e k="K" key="AncientCorps.Reason_WorkTypeDisabled"><s>work type disabled</s><r>тип работы отключен</r></e>
+  <e k="K" key="DMSAC_Company.Desc"><s>This is a {1} affiliated with {0},</s><r>Это {1}, связанный с {0},</r></e>
+  <e k="K" key="DMSAC_Company.NoTarget"><s>their targets are unknown</s><r>их цели неизвестны</r></e>
+  <e k="K" key="DMSAC_Company.Target"><s>their targets are likely to be {0} within their combat radius</s><r>их цели, вероятно, будут находиться в {0} в пределах их боевого радиуса.</r></e>
+  <e k="K" key="DMSAC_CompanyRaid"><s>Attack: {0}</s><r>Атака: {0}</r></e>
+  <e k="K" key="DMSAC_CompanyRaid_Desc"><s>A company of automatroids belonging to {0} has surrounded your colony. They are {1}. These automatroids commanded by relay-commanders will launch attacks on colonies and purposefully disarm illegal forces to discourage attacks on their military facilities.</s><r>Рота автоматоидов, принадлежащая {0}, окружила вашу колонию. Они {1}. Эти автоматоиды под командованием командиров-ретрансляторов будут атаковать колонии и целенаправленно разоружать незаконные силы, чтобы препятствовать нападениям на их военные объекты.</r></e>
+  <e k="K" key="DMSAC_CorpAlly"><s>Communication</s><r>Коммуникация</r></e>
+  <e k="K" key="DMSAC_CorpAllyDesc"><s>&quot;Code 5, registered personal identified.&quot;
+&quot;This is {0}, if you require any resources, please formally submit a military surplus requisition form to the {0} logistics office.&quot;
+
+Out of trust in {1}, the ancient automatroid command system turned a blind eye to the colonists' actions but issued a warning as per protocol.</s><r>«Код 5, зарегистрированный личный идентификатор». 
+ «Это {0}, если вам нужны какие-либо ресурсы, пожалуйста, официально отправьте форму заявки на военные излишки в офис материально-технического обеспечения {0}». 
+
+Из-за доверия к {1} древняя система командования автоматоидов закрывала глаза на действия колонистов, но выдала предупреждение в соответствии с протоколом.</r></e>
+  <e k="K" key="DMSAC_CorpAllyDown"><s>Communication</s><r>Коммуникация</r></e>
+  <e k="K" key="DMSAC_CorpAllyDownDesc"><s>&quot;Code 5, registered personal identified.&quot;
+&quot;This is {0}, paying tribute to the Slayer of Zalta and thanking you for your contributions to the colonization project.&quot;
+
+This ancient automatroid command system recognized {1}'s identity. Out of respect for {1}, it has authorized the colonists to operate freely in this area.</s><r>«Код 5, зарегистрированная личность». 
+ «Это {0}, я отдаю дань уважения Истребителю Залты и благодарю вас за ваш вклад в проект колонизации». 
+
+Эта древняя система управления автоматоидами распознала личность {1}. Из уважения к {1} он разрешил колонистам свободно действовать в этой области.</r></e>
+  <e k="K" key="DMSAC_CorpHostile"><s>Reinforcement</s><r>Армирование</r></e>
+  <e k="K" key="DMSAC_CorpHostileDesc"><s>An automatroid patrol has discovered colonists intruding into a military facility. After a brief preparation period, they will attempt to expel your colonists.
+
+Based on intercepted communication frequency fluctuations, nearby automatroid patrols in this area may be on their way to reinforcement.</s><r>Патруль автоматоидов обнаружил колонистов, вторгшихся на военный объект. После короткого периода подготовки они попытаются изгнать ваших колонистов.
+
+Судя по перехваченным колебаниям частоты связи, ближайшие патрули автоматоидов в этой области могут быть на пути к подкреплению.</r></e>
+  <e k="K" key="DMSAC_CorpNeutral"><s>Communication</s><r>Коммуникация</r></e>
+  <e k="K" key="DMSAC_CorpNeutralDesc"><s>&quot;Code 5, registered personal identified.&quot;
+&quot;This is {0}, IFF codes synchronized, cease fire.&quot;
+
+This ancient automatroid command system recognized {1}'s identity. Out of respect for {1}, it has temporarily halted hostilities to your colonists.</s><r>«Код 5, зарегистрированная личность идентифицирована». 
+ «Это {0}, коды IFF синхронизированы, прекращение огня». 
+
+Эта древняя система управления автоматоидами распознала личность {1}. Из уважения к {1} он временно прекратил военные действия по отношению к вашим колонистам.</r></e>
+  <e k="K" key="DMSAC_HackFailed"><s>Hacking failed</s><r>Взлом не удался</r></e>
+  <e k="K" key="DMSAC_HackFailedDesc"><s>Due to {0}'s mistakes, mech was not getting controlled as expected.</s><r>Из-за ошибок {0} механизм не контролировался должным образом.</r></e>
+  <e k="K" key="DMSAC_Huntdown_AlertCritical"><s>Huntdown: troops on the strike lane</s><r>Huntdown: войска на линии удара</r></e>
+  <e k="K" key="DMSAC_Huntdown_AlertCriticalDesc"><s>The huntdown wave is on the strike lane and can appear at the map edge at any moment.</s><r>Волна выслеживания находится на полосе удара и может появиться на краю карты в любой момент.</r></e>
+  <e k="K" key="DMSAC_Huntdown_AlertDesc"><s>At DEFCON 5 the division has fixed on this colony. Its first wave is assembling and will arrive when the countdown ends.</s><r>На DEFCON 5 дивизия сосредоточила внимание на этой колонии. Его первая волна собирается и придет, когда закончится обратный отсчет.</r></e>
+  <e k="K" key="DMSAC_Huntdown_AlertLabel"><s>Huntdown: the first wave is coming</s><r>Huntdown: приближается первая волна</r></e>
+  <e k="K" key="DMSAC_Huntdown_LetterLabel"><s>The corps is hunting you</s><r>Корпус охотится за тобой</r></e>
+  <e k="K" key="DMSAC_Huntdown_LetterText"><s>The automatroid division has logged your colony as a target for liquidation. Command listed every incursion into its facilities on the broadcast, and announced that its units have left patrol rotation.
+
+First comes the warning. Then comes the corps.</s><r>Подразделение автоматоидов зарегистрировало вашу колонию как цель для ликвидации. Командование перечислило в трансляции каждое вторжение на свои объекты и объявило, что его подразделения покинули ротацию патрулирования.
+
+Сначала следует предупреждение. Затем идет корпус.</r></e>
+  <e k="K" key="DMSAC_Level.0"><s>Level O   {0} retained a minimum number of facility patrols and recalled the medium-sized automatroids in the unit and returned them to their bases for maintenance.</s><r>Уровень O {0} сохранил минимальное количество патрулей объектов, отозвал автоматоиды среднего размера из подразделения и вернул их на базы для обслуживания.</r></e>
+  <e k="K" key="DMSAC_Level.1"><s>Level I   {0} deployed all-weather patrols between its ground facilities to shorten the reinforcement intervals for attacked facilities, and deployed medium-sized automatroids in the patrol teams.</s><r>Уровень I {0} развернул всепогодные патрули между своими наземными объектами, чтобы сократить интервалы между подкреплениями для атакуемых объектов, а также развернул в патрульных группах автоматоиды среднего размера.</r></e>
+  <e k="K" key="DMSAC_Level.2"><s>Level II  Based on the current situation, {0} will restart some of its large automatroids and mobilize them at any time, and organize a small number of armored platoons as a task force to reinforce ground facilities.</s><r>Уровень II. Учитывая текущую ситуацию, {0} перезапустит некоторые из своих крупных автоматоидов и мобилизует их в любое время, а также организует небольшое количество бронетанковых взводов в качестве оперативной группы для усиления наземных объектов.</r></e>
+  <e k="K" key="DMSAC_Level.3"><s>Level III Due to the recent tense situation, ultra-heavy automatroids have been put on combat readiness and deployed in various areas to provide reinforcement at any time. {0} will carry out armed expulsion of neighboring illegal military sites in accordance with the Colonial Fleet Convention's alert status regulations.</s><r>Уровень III В связи с недавней напряженной ситуацией сверхтяжелые автоматроиды были приведены в боевую готовность и развернуты в различных районах для обеспечения подкрепления в любой момент. {0} будет осуществлять вооруженное изгнание соседних незаконных военных объектов в соответствии с положениями о состоянии боевой готовности Конвенции колониального флота.</r></e>
+  <e k="K" key="DMSAC_Level.4"><s>Level IV  {0} confirmed that the First Hague Convention was no longer applicable to the current situation and issued a formal declaration of war in accordance with the Third Hague Convention. 
+
+In addition, according to Article 2 of the Second Hague Convention, civilians in non-occupied areas who take up arms against {0} forces will be considered combatants as defined by the laws of war.</s><r>Уровень IV {0} подтвердил, что Первая Гаагская конвенция больше не применима к текущей ситуации, и официально объявил войну в соответствии с Третьей Гаагской конвенцией. 
+
+Кроме того, согласно статье 2 Второй Гаагской конвенции, гражданские лица на неоккупированных территориях, которые поднимают оружие против сил {0}, будут считаться комбатантами, как это определено законами войны.</r></e>
+  <e k="K" key="DMSAC_Level.5"><s>Level V   In accordance with the Colonial Fleet Convention's alert regulations, {0} has determined that conditions have been met to warrant an offensive and the mobilization of a heavy armored brigade to conduct the operation. 
+
+{0} will occupy and take over identified hostile-controlled areas in compliance with international humanitarian law and the Rome Statute, and strike back at hostile forces that attack facilities in a proportional manner.</s><r>Уровень V. В соответствии с правилами боевой готовности Конвенции колониального флота, {0} определил, что были соблюдены условия, оправдывающие наступление и мобилизацию тяжелой бронетанковой бригады для проведения операции. 
+
+{0} будет оккупировать и захватывать определенные контролируемые противником территории в соответствии с международным гуманитарным правом и Римским статутом, а также наносить ответный удар по враждебным силам, которые атакуют объекты, в пропорциональном порядке.</r></e>
+  <e k="K" key="DMSAC_Level_Down"><s>lowered Defcon</s><r>понижен дефкон</r></e>
+  <e k="K" key="DMSAC_Level_Down_Desc"><s>Based on recent changes in observed activity, {0} Command has lowered its internal alert level. Their Defcon level is now</s><r>Основываясь на недавних изменениях в наблюдаемой активности, командование {0} снизило уровень внутренней тревоги. Их уровень Defcon теперь</r></e>
+  <e k="K" key="DMSAC_Level_Label.0"><s>DEFCON 0</s><r>ДЕФКОН 0</r></e>
+  <e k="K" key="DMSAC_Level_Label.1"><s>DEFCON I</s><r>ДЕФКОН I</r></e>
+  <e k="K" key="DMSAC_Level_Label.2"><s>DEFCON II</s><r>ДЕФКОН II</r></e>
+  <e k="K" key="DMSAC_Level_Label.3"><s>DEFCON III</s><r>ДЕФКОН III</r></e>
+  <e k="K" key="DMSAC_Level_Label.4"><s>DEFCON IV</s><r>ДЕФКОН IV</r></e>
+  <e k="K" key="DMSAC_Level_Label.5"><s>DEFCON V</s><r>ДЕФКОН V</r></e>
+  <e k="K" key="DMSAC_Level_Rise"><s>raised Defcon</s><r>поднял Defcon</r></e>
+  <e k="K" key="DMSAC_Level_Rise_Desc"><s>Due to recent events, the {0} command has raised the defend condition level of its units. Their Defcon level is now</s><r>В связи с недавними событиями командование {0} повысило уровень защиты своих подразделений. Их уровень Defcon теперь</r></e>
+  <e k="K" key="DMSAC_PatrolSquad"><s>Reinforcements</s><r>Подкрепления</r></e>
+  <e k="K" key="DMSAC_PatrolSquadDesc"><s>A patrol squad has reached the facility. Follow-up units will arrive in shorter intervals now.</s><r>К объекту прибыл патрульный отряд. Последующие подразделения теперь будут прибывать через более короткие промежутки времени.</r></e>
+  <e k="K" key="DMSAC_PermanentHostility"><s>Permanent enemy</s><r>Постоянный враг</r></e>
+  <e k="K" key="DMSAC_PermanentHostility_Desc"><s>{0} command has classified your colony as a hostile military power under the Colonial Fleet Convention, a final ruling that allows no ceasefire, negotiation or review.
+
+Only someone the command still recognizes might change its mind.</s><r>{0}командование классифицировало вашу колонию как враждебную военную державу в соответствии с Конвенцией колониального флота, окончательным решением, которое не допускает прекращения огня, переговоров или пересмотра.
+
+Только тот, кого командование все еще признает, может изменить свое мнение.</r></e>
+  <e k="K" key="DMSAC_Site_ClearedLabel"><s>Corps site cleared</s><r>Территория корпуса очищена</r></e>
+  <e k="K" key="DMSAC_Site_ClearedText"><s>The corps garrison at the site has been destroyed. Whatever it was guarding is yours to take, until the next patrol comes by.</s><r>Гарнизон корпуса на объекте уничтожен. Что бы он ни охранял, вы заберете его, пока не придет следующий патруль.</r></e>
+  <e k="K" key="DMSAC_Site_EntryCountdownLabel"><s>Corps monitoring alerted</s><r>Мониторинг корпуса предупрежден</r></e>
+  <e k="K" key="DMSAC_Site_EntryCountdownText"><s>The site's monitoring network has logged your arrival and reported it to the corps. Reinforcements will arrive in {0}.
+
+Finish what you came for and leave before they do, or be ready to hold.</s><r>Сеть мониторинга объекта зафиксировала ваше прибытие и сообщила об этом в корпус. Подкрепления прибудут в {0}.
+
+Завершите то, за чем пришли, и уходите до того, как они это сделают, или будьте готовы удержаться.</r></e>
+  <e k="K" key="DMSAC_Site_ExpiredLabel"><s>Corps site lost</s><r>Сайт корпуса потерян</r></e>
+  <e k="K" key="DMSAC_Site_ExpiredText"><s>Intercepted communications indicate the site has moved or been claimed by others. Its position is lost.</s><r>Перехваченные сообщения указывают на то, что сайт был перемещен или на него претендуют другие. Его позиции потеряны.</r></e>
+  <e k="K" key="DMSAC_World_Declaration"><s>War declared</s><r>Объявлена ​​война</r></e>
+  <e k="K" key="DMSAC_World_Declaration_Desc"><s>According to the latest news, {0} broadcast a declaration of war against the local faction {1}, and mentioned that all military operations in areas controlled by {1} will be carried out in compliance with the laws of war. 
+
+We don't yet know what impact this will have.</s><r>Согласно последним новостям, {0} транслировал объявление войны местной фракции {1} и упомянул, что все военные действия в районах, контролируемых {1}, будут проводиться в соответствии с законами войны. 
+
+Мы пока не знаем, какое влияние это окажет.</r></e>
+  <e k="K" key="DMSAC_World_Takeover"><s>takeover</s><r>перенимать</r></e>
+  <e k="K" key="DMSAC_World_Takeover_Desc"><s>According to the latest news, a force belonging to {0} took over {2}, which originally belonged to {1}, and now the base has been renamed {3}</s><r>Согласно последним новостям, отряд, принадлежащий {0}, захватил {2}, который изначально принадлежал {1}, а теперь база переименована в {3}.</r></e>
+  <e k="K" key="DMSAC_World_WarOver"><s>War ended</s><r>Война закончилась</r></e>
+  <e k="K" key="DMSAC_World_WarOver_Desc"><s>After taking over the last base, {0} announced that the military operation against {1} had been successfully completed. As a result of the operation, {1}'s influence on the planet was completely eradicated. 
+
+According to intelligence, this army has returned to its original patrol mode after completing its mission. 
+The war is over...
+
+For now.</s><r>Захватив последнюю базу, {0} объявил, что военная операция против {1} успешно завершена. В результате операции влияние {1} на планету было полностью искоренено. 
+
+По данным разведки, эта армия вернулась в исходный режим патрулирования после завершения своей миссии. 
+Война окончена...
+
+На данный момент.</r></e>
+</AutoTranslateCache>
