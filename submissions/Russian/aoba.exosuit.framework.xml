@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="aoba.exosuit.framework" name="Exosuit Framework" language="Russian" version="1">
+  <e k="D" t="ApparelLayerDef" key="ExosuitLayer_Attach.label"><s>attachment modules</s><r>модули крепления</r></e>
+  <e k="D" t="ApparelLayerDef" key="ExosuitLayer_Core.label"><s>core modules</s><r>основные модули</r></e>
+  <e k="D" t="ApparelLayerDef" key="ExosuitLayer_Utility.label"><s>utility modules</s><r>служебные модули</r></e>
+  <e k="D" t="ConceptDef" key="WG_Frame_Capture.helpText"><s>It's impossible to imprison a frame pilot, they can just break out the door with ease. select your pawn, and right-click a downed enemy frame to make a job to disassemble it so you can remove the pilot from their frame.</s><r>Рамочного пилота невозможно посадить, им легко выломать дверь. выберите свою пешку и щелкните правой кнопкой мыши по сбитому корпусу противника, чтобы разобрать его и удалить пилота из его корпуса.</r></e>
+  <e k="D" t="ConceptDef" key="WG_Frame_Capture.label"><s>capture a downed pilot</s><r>поймать сбитого пилота</r></e>
+  <e k="D" t="ConceptDef" key="WG_Frame_PilotSchedule.helpText"><s>You can designate a pawn to automatically pilot by setting their time schedule to &quot;Pilot&quot; and assigning them a gantry or parking spot, if a pilot has time assignment to neither &quot;Pilot&quot; nor &quot;Any&quot;, they will try to dock their frame to any available spot or gantry.</s><r>Вы можете назначить пешку для автоматического пилотирования, установив для ее расписания значение «Пилот» и назначив ей портал или место для парковки. Если у пилота нет назначенного времени ни на «Пилот», ни на «Любой», он попытается пристыковать свою раму к любому доступному месту или порталу.</r></e>
+  <e k="D" t="ConceptDef" key="WG_Frame_PilotSchedule.label"><s>Pilot schedule</s><r>Пилотный график</r></e>
+  <e k="D" t="ConceptDef" key="WG_Frame_Wreckage.helpText"><s>When the structure point is empty, frame will be totally disabled and turn into a wreckage, this doesn't mean the pilot is dead, you can still rescue them by ordering your pawn to open it.</s><r>Когда точка структуры пуста, рама будет полностью отключена и превратится в обломки. Это не означает, что пилот мертв, вы все равно можете спасти их, приказав своей пешке открыть ее.</r></e>
+  <e k="D" t="ConceptDef" key="WG_Frame_Wreckage.label"><s>Disabled frame</s><r>Отключенный кадр</r></e>
+  <e k="D" t="ConceptDef" key="WG_Gantry_LinkBuilding.helpText"><s>The gantry will only show modules from connected module storage, so make sure you have module storage connected before opening the customization menu.</s><r>На портале будут отображаться только модули из подключенного хранилища модулей, поэтому перед открытием меню настройки убедитесь, что у вас подключено хранилище модулей.</r></e>
+  <e k="D" t="ConceptDef" key="WG_Gantry_LinkBuilding.label"><s>Module storage</s><r>Модуль хранения</r></e>
+  <e k="D" t="ConceptDef" key="WG_Gantry_LoadModule.helpText"><s>By right click slot, a floating menu will show you what's available to this slot, and some of the slots can make more slots available, and some may disable other slots.</s><r>При щелчке правой кнопкой мыши по слоту плавающее меню покажет вам, что доступно для этого слота, и некоторые слоты могут сделать доступными дополнительные слоты, а некоторые могут отключить другие слоты.</r></e>
+  <e k="D" t="ConceptDef" key="WG_Gantry_LoadModule.label"><s>Loading module</s><r>Загрузочный модуль</r></e>
+  <e k="D" t="ConceptDef" key="WG_Gantry_Overloaded.helpText"><s>If the loaded weight is more than the frame can handle, then the frame will be overloaded, you can still pilot it but it means you have no carrying capacity also with only 50% of the moving speed.</s><r>Если загруженный вес больше, чем может выдержать рама, то рама будет перегружена, вы все равно сможете ею управлять, но это означает, что у вас нет грузоподъемности даже при скорости движения всего 50%.</r></e>
+  <e k="D" t="ConceptDef" key="WG_Gantry_Overloaded.label"><s>Overloaded</s><r>Перегружен</r></e>
+  <e k="D" t="ConceptDef" key="WG_Gantry_PayloadCapacity.helpText"><s>Every core frame had a maximum amount of power output, in short as payload capacity. every assembled module will be taking this capacity.</s><r>Каждый основной кадр имел максимальную выходную мощность, короче говоря, грузоподъемность. каждый собранный модуль будет иметь эту емкость.</r></e>
+  <e k="D" t="ConceptDef" key="WG_Gantry_PayloadCapacity.label"><s>Payload Capacity</s><r>Грузоподъемность</r></e>
+  <e k="D" t="ConceptDef" key="WG_Gantry_Repair.helpText"><s>Pawn with crafting work will repair assembled modules at the gantry if auto repair is enabled, but this will take a longer working duration.</s><r>Пешка с ремесленными работами будет ремонтировать собранные модули на портале, если включен автоматический ремонт, но это займет больше времени.</r></e>
+  <e k="D" t="ConceptDef" key="WG_Gantry_Repair.label"><s>Repairing at gantry</s><r>Ремонт на портале</r></e>
+  <e k="D" t="ConceptDef" key="WG_ModuleItem.helpText"><s>It looks like you acquired a module box, these types of items will only be useful when you have a gantry to assemble them, but you can also recycle them at the smelter if you have no technology to make good use of it.</s><r>Похоже, вы приобрели модульный ящик. Эти типы предметов будут полезны только тогда, когда у вас есть портал для их сборки, но вы также можете переработать их на плавильной печи, если у вас нет технологии, позволяющей эффективно их использовать.</r></e>
+  <e k="D" t="ConceptDef" key="WG_ModuleItem.label"><s>Module</s><r>Модуль</r></e>
+  <e k="D" t="ConceptDef" key="WG_Module_Repair.helpText"><s>Pawn with crafting work will take jobs to repair damaged modules, the repair speed is affected by pawn's work speed.</s><r>Пешка с крафтом возьмет на себя работу по ремонту поврежденных модулей, скорость ремонта зависит от скорости работы пешки.</r></e>
+  <e k="D" t="ConceptDef" key="WG_Module_Repair.label"><s>Repairing module</s><r>Ремонт модуля</r></e>
+  <e k="D" t="ConceptDef" key="WG_ParkingSpot.helpText"><s>this is a parking spot for temporary parking your frame. While working in the caravan site, it has no tools to repair the damaged parts but the pilot can get proper rest and medical treatment.</s><r>это место для временной стоянки вашего каркаса. Во время работы на стоянке караванов у него нет инструментов для ремонта поврежденных частей, но пилот может получить полноценный отдых и медицинскую помощь.</r></e>
+  <e k="D" t="ConceptDef" key="WG_ParkingSpot.label"><s>Parking spot</s><r>Парковочное место</r></e>
+  <e k="D" t="ConceptDef" key="WG_WalkerFrame.helpText"><s>It looks like you acquired the tech to produce a type of heavy exosuit, these suits are different from regular suits, and require a specific building to assemble and gear up or gear down.</s><r>Похоже, вы приобрели технологию для производства тяжелого экзокостюма. Эти костюмы отличаются от обычных костюмов и требуют специального здания для сборки и экипировки или демонтажа.</r></e>
+  <e k="D" t="ConceptDef" key="WG_WalkerFrame.label"><s>Walker Frame</s><r>Уокер Фрейм</r></e>
+  <e k="D" t="DesignatorDropdownGroupDef" key="WG_BaseScaffold.label"><s>scaffold</s><r>строительные леса</r></e>
+  <e k="D" t="HediffDef" key="MF_FuelCellBoost.description"><s>The fuel cell is providing additional power to the exosuit systems, boosting workspeed.</s><r>Топливный элемент обеспечивает дополнительную мощность систем экзокостюма, повышая скорость работы.</r></e>
+  <e k="D" t="HediffDef" key="MF_FuelCellBoost.label"><s>fuel cell boost</s><r>повышение топливных элементов</r></e>
+  <e k="D" t="JobDef" key="WG_ClearAmmoBackpack.reportString"><s>unloading ammo backpack.</s><r>разгрузка рюкзака с боеприпасами.</r></e>
+  <e k="D" t="JobDef" key="WG_DisassembleWalkerCore.reportString"><s>disassembling</s><r>разборка</r></e>
+  <e k="D" t="JobDef" key="WG_GetInEjector.reportString"><s>entering catapult</s><r>вход в катапульту</r></e>
+  <e k="D" t="JobDef" key="WG_GetInWalkerCore.reportString"><s>entering mecha suit</s><r>вход в механический костюм</r></e>
+  <e k="D" t="JobDef" key="WG_GetInWalkerCore_NonDrafted.reportString"><s>entering mecha suit</s><r>вход в механический костюм</r></e>
+  <e k="D" t="JobDef" key="WG_GetOffWalkerCore.reportString"><s>heading back to bay</s><r>возвращаемся в бухту</r></e>
+  <e k="D" t="JobDef" key="WG_InstallModuleAtGantry.reportString"><s>installing module on TargetA.</s><r>установка модуля на TargetA.</r></e>
+  <e k="D" t="JobDef" key="WG_ReloadAtGantry.reportString"><s>reloading for TargetA.</s><r>перезагрузка на TargetA.</r></e>
+  <e k="D" t="JobDef" key="WG_RemoveModuleAtGantry.reportString"><s>removing module from TargetA.</s><r>удаление модуля из TargetA.</r></e>
+  <e k="D" t="JobDef" key="WG_RepairAtGantry.reportString"><s>repairing TargetA.</s><r>ремонт TargetA.</r></e>
+  <e k="D" t="JobDef" key="WG_RepairComponent.reportString"><s>repairing TargetA.</s><r>ремонт TargetA.</r></e>
+  <e k="D" t="JobDef" key="WG_ReturnToBay.reportString"><s>heading back to bay</s><r>возвращаемся в бухту</r></e>
+  <e k="D" t="JobDef" key="WG_SleepInWalkerCore.reportString"><s>sleeping in mecha suit</s><r>спать в механическом костюме</r></e>
+  <e k="D" t="JobDef" key="WG_TakeToMaintenanceBay.reportString"><s>heading back to bay</s><r>возвращаемся в бухту</r></e>
+  <e k="D" t="PawnRenderTreeDef" key="Dummy.root.children.0.children.0.debugLabel"><s>Apparel root</s><r>Корень одежды</r></e>
+  <e k="D" t="PawnRenderTreeDef" key="Dummy.root.children.1.debugLabel"><s>Head stump</s><r>Обрубок головы</r></e>
+  <e k="D" t="PawnRenderTreeDef" key="Dummy.root.children.2.children.0.debugLabel"><s>Apparel root</s><r>Корень одежды</r></e>
+  <e k="D" t="ResearchProjectDef" key="WG_HeavyExoskeleton.description"><s>A primitive and bulky heavy-duty exoskeleton, known as Exosuit. Although such heavy exoskeletons have been repeatedly invented since the 22nd century, their design and technical foundations are interoperable.
+
+The application environment of powered frames in the military is close to small mechas or some genetically modified large humanoid soldiers. Still, its degree of automation is low and requires pilot to use full body control, and relies on a specialized maintenance platform to put on and take off.</s><r>Примитивный и громоздкий сверхпрочный экзоскелет, известный как экзокостюм. Хотя такие тяжелые экзоскелеты неоднократно изобретались, начиная с 22-го века, их конструкция и технические основы совместимы.
+
+Среда применения силовых каркасов в армии близка к небольшим мехам или некоторым генетически модифицированным большим солдатам-гуманоидам. Тем не менее, степень его автоматизации низка и требует от пилота полного управления телом, а для надевания и взлета используется специализированная платформа обслуживания.</r></e>
+  <e k="D" t="ResearchProjectDef" key="WG_HeavyExoskeleton.label"><s>walker frame</s><r>рама ходунка</r></e>
+  <e k="D" t="SlotDef" key="ArmLeft.description"><s>The utility slot. have a rack that can attach tools or equipment.</s><r>Служебный слот. иметь стойку, на которую можно прикрепить инструменты или оборудование.</r></e>
+  <e k="D" t="SlotDef" key="ArmLeft.label"><s>Left Arm</s><r>Левая рука</r></e>
+  <e k="D" t="SlotDef" key="ArmRight.description"><s>The equipment slot. Exosuit has a robotic arm for equipment holding and capable to do some complex duty.</s><r>Слот для оборудования. Экзокостюм имеет роботизированную руку для удержания оборудования и способен выполнять сложные задачи.</r></e>
+  <e k="D" t="SlotDef" key="ArmRight.label"><s>Right Arm</s><r>Правая рука</r></e>
+  <e k="D" t="SlotDef" key="Attachment.description"><s>The attachment slot, also called the pack slot is located on the rear side of Exosuit, and has many useful modules from an additional power supply to the escape Pod launcher.</s><r>Слот для крепления, также называемый слотом для рюкзака, расположен на задней стороне экзокостюма и имеет множество полезных модулей, от дополнительного источника питания до пусковой установки спасательной капсулы.</r></e>
+  <e k="D" t="SlotDef" key="Attachment.label"><s>Attachment</s><r>Вложение</r></e>
+  <e k="D" t="SlotDef" key="Core.description"><s>The core frame of an Exosuit, which is the most important part to be operation-ready.</s><r>Основной каркас экзокостюма, который является наиболее важной частью готовности к работе.</r></e>
+  <e k="D" t="SlotDef" key="Core.label"><s>Core</s><r>Основной</r></e>
+  <e k="D" t="SlotDef" key="Head.description"><s>The sensor module slot. not always a helmet but its located on the top of an Exosuit.</s><r>Слот сенсорного модуля. не всегда шлем, но он находится на верхней части экзокостюма.</r></e>
+  <e k="D" t="SlotDef" key="Head.label"><s>Head</s><r>Голова</r></e>
+  <e k="D" t="SlotDef" key="MountLeft.description"><s>The ability gear slot, which can hold launchers or special device modules that can play a role beyond expectations in the right situation.</s><r>Слот для снаряжения способностей, в котором могут храниться пусковые установки или специальные модули устройств, которые в правильной ситуации могут сыграть роль, превосходящую все ожидания.</r></e>
+  <e k="D" t="SlotDef" key="MountLeft.label"><s>Left Mount</s><r>Левое крепление</r></e>
+  <e k="D" t="SlotDef" key="MountRight.description"><s>The right shoulder mount slot, it ususally capable to hold an automatic turret, or support a large pack with pack module.</s><r>Правый слот для крепления на плече, обычно в нем можно разместить автоматическую турель или большой ранец с ранцевым модулем.</r></e>
+  <e k="D" t="SlotDef" key="MountRight.label"><s>Right Mount</s><r>Правое крепление</r></e>
+  <e k="D" t="StatCategoryDef" key="MF_ModuleStats.description"><s>Stats related to modules for Exosuit.</s><r>Статистика, связанная с модулями для Exosuit.</r></e>
+  <e k="D" t="StatCategoryDef" key="MF_ModuleStats.label"><s>Module</s><r>Модуль</r></e>
+  <e k="D" t="StatDef" key="ExosuitMoveSpeed.description"><s>Movement speed provided by exosuit modules.</s><r>Скорость передвижения обеспечивается модулями экзокостюма.</r></e>
+  <e k="D" t="StatDef" key="ExosuitMoveSpeed.formatString"><s>{0} c/s</s><r>{0} к/с</r></e>
+  <e k="D" t="StatDef" key="ExosuitMoveSpeed.label"><s>Exosuit move speed</s><r>Скорость передвижения экзокостюма</r></e>
+  <e k="D" t="StatDef" key="MF_FlightRange.description"><s>The maximum flight distance.</s><r>Максимальная дальность полета.</r></e>
+  <e k="D" t="StatDef" key="MF_FlightRange.label"><s>Flight range</s><r>Дальность полета</r></e>
+  <e k="D" t="StatDef" key="MF_Stat_Module.description"><s>the taken slot of this module, a module might take multiple slots.</s><r>занятого слота этого модуля, модуль может занимать несколько слотов.</r></e>
+  <e k="D" t="StatDef" key="MF_Stat_Module.label"><s>module slot</s><r>слот модуля</r></e>
+  <e k="D" t="StatDef" key="MF_Stat_Slot.description"><s>the modules using this slot, will include module that taken multiple slots.</s><r>модули, использующие этот слот, будут включать модуль, занимающий несколько слотов.</r></e>
+  <e k="D" t="StatDef" key="MF_Stat_Slot.label"><s>slot user</s><r>пользователь слота</r></e>
+  <e k="D" t="ThingCategoryDef" key="MF_Module.label"><s>Exosuit module</s><r>Он ушел с дороги</r></e>
+  <e k="D" t="ThingDef" key="Dummy.description"><s>A baseline human, mostly unmodified by gene engineering and mostly unchanged by evolutionary pressures on non-Earth planets.</s><r>Базовый человек, в основном не модифицированный генной инженерией и в основном не измененный эволюционным давлением на планетах, отличных от Земли.</r></e>
+  <e k="D" t="ThingDef" key="Dummy.label"><s>human</s><r>человек</r></e>
+  <e k="D" t="ThingDef" key="Dummy.tools.0.label"><s>left fist</s><r>левый кулак</r></e>
+  <e k="D" t="ThingDef" key="Dummy.tools.1.label"><s>right fist</s><r>правый кулак</r></e>
+  <e k="D" t="ThingDef" key="Dummy.tools.2.label"><s>teeth</s><r>зубы</r></e>
+  <e k="D" t="ThingDef" key="Dummy.tools.3.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="MF_Apparel_FuelCell.description"><s>A high-capacity fuel cell that provides additional power to exosuit systems.</s><r>Топливный элемент большой емкости, обеспечивающий дополнительную мощность систем экзокостюма.</r></e>
+  <e k="D" t="ThingDef" key="MF_Apparel_FuelCell.label"><s>fuel cell module</s><r>модуль топливных элементов</r></e>
+  <e k="D" t="ThingDef" key="MF_Building_AutoRepairArm.description"><s>An automated repair arm that can automatically repair exosuits on the maintenance gantry it faces. Place it so that its wide side faces the gantry. Requires power to operate.</s><r>Автоматизированная ремонтная рука, которая может автоматически ремонтировать экзокостюмы на портале технического обслуживания, перед которым она стоит. Разместите его так, чтобы его широкая сторона была обращена к порталу. Требует мощности для работы.</r></e>
+  <e k="D" t="ThingDef" key="MF_Building_AutoRepairArm.label"><s>auto repair arm</s><r>рука по ремонту автомобилей</r></e>
+  <e k="D" t="ThingDef" key="MF_Building_ComponentStorage.description"><s>a module storage rack, pawn can repair damaged module on it. and the maintenance bay can only select modules storaged in connected storage shelve.</s><r>стойка для хранения модулей, на ней залог может отремонтировать поврежденный модуль. а отсек обслуживания может выбирать только модули, хранящиеся на подключенной полке хранения.</r></e>
+  <e k="D" t="ThingDef" key="MF_Building_ComponentStorage.label"><s>module shelve</s><r>модульная полка</r></e>
+  <e k="D" t="ThingDef" key="MF_Building_MaintenanceBay.description"><s>A place for walker frame storage and maintenance, it has a gantry that allows you to do mechsuit loadout modification but requires at least one connected module storage shelve.</s><r>Место для хранения и обслуживания рамы шагоходов, оно имеет портал, который позволяет вам модифицировать загрузку мехкостюма, но требует как минимум одной подключенной полки для хранения модулей.</r></e>
+  <e k="D" t="ThingDef" key="MF_Building_MaintenanceBay.label"><s>maintenance Gantry</s><r>портал технического обслуживания</r></e>
+  <e k="D" t="ThingDef" key="MF_Building_ParkingSpot.description"><s>A point designated for temporary parking the frame. suppose the frame is designed to be able to disembark temporarily. the pilot can leave the frame here and rest or receive treatment. However, due to the lack of relevant equipment, it can not unload the module for maintenance or repair and requires a longer boarding time.</s><r>Точка, предназначенная для временной парковки рамы. Предположим, что рама спроектирована так, чтобы ее можно было временно высадить. пилот может покинуть кадр здесь и отдохнуть или пройти курс лечения. Однако из-за отсутствия соответствующего оборудования невозможно выгрузить модуль для обслуживания или ремонта и требуется более длительное время посадки.</r></e>
+  <e k="D" t="ThingDef" key="MF_Building_ParkingSpot.label"><s>dock point</s><r>точка причала</r></e>
+  <e k="D" t="ThingDef" key="MF_Building_PayloadStorage.description"><s>A storage shelf for inventory management, Pawn will take items automatically when boarding the exosuit. And when docking the exosuit, acceptable items for this shelf will automatically unload.</s><r>Полка для хранения инвентаря. Pawn автоматически забирает предметы при посадке в экзокостюм. А при стыковке экзокостюма автоматически выгрузятся приемлемые для этой полки предметы.</r></e>
+  <e k="D" t="ThingDef" key="MF_Building_PayloadStorage.label"><s>payload shelve</s><r>полка полезной нагрузки</r></e>
+  <e k="D" t="ThingDef" key="MF_Building_Scaffold.description"><s>Metal scaffolding used to facilitate maintenance and disassembly during mecha maintenance, which can effectively reduce the work time of installation and disassembly. Each rack can be connected to up to 4 scaffolds.</s><r>Металлические леса используются для облегчения технического обслуживания и разборки во время технического обслуживания механизмов, что позволяет эффективно сократить время установки и разборки. К каждой стойке можно подключить до 4 лесов.</r></e>
+  <e k="D" t="ThingDef" key="MF_Building_Scaffold.label"><s>scaffold</s><r>строительные леса</r></e>
+  <e k="D" t="ThingDef" key="MF_Building_ScaffoldStair.description"><s>Metal scaffolding used to facilitate maintenance and disassembly during mecha maintenance, which can effectively reduce the work time of installation and disassembly. Each rack can be connected to up to 4 scaffolds.</s><r>Металлические леса используются для облегчения технического обслуживания и разборки во время технического обслуживания механизмов, что позволяет эффективно сократить время установки и разборки. К каждой стойке можно подключить до 4 лесов.</r></e>
+  <e k="D" t="ThingDef" key="MF_Building_ScaffoldStair.label"><s>scaffold stair</s><r>лестница на эшафот</r></e>
+  <e k="D" t="ThingDef" key="MF_Building_Wreckage.label"><s>wreckage</s><r>обломки</r></e>
+  <e k="D" t="ThingDef" key="MF_Module_FuelCell.description"><s>A high-capacity fuel cell that provides additional power to exosuit systems. When fueled with chemfuel, it boosts the pilot's movement speed and work efficiency. The fuel cell automatically activates when installed and has fuel.</s><r>Топливный элемент большой емкости, обеспечивающий дополнительную мощность систем экзокостюма. При заправке химтопливом он повышает скорость передвижения пилота и эффективность работы. Топливный элемент автоматически активируется при установке и имеет топливо.</r></e>
+  <e k="D" t="ThingDef" key="MF_Module_FuelCell.label"><s>fuel cell module</s><r>модуль топливных элементов</r></e>
+  <e k="D" t="ThingDef" key="WG_PawnFlyer.label"><s>flying</s><r>летающий</r></e>
+  <e k="D" t="ThoughtDef" key="SleptInMechGear.stages.0.description"><s>Sleeping in a mecha is cool, but the space is too cramped</s><r>Спать в мехе классно, но места слишком тесно</r></e>
+  <e k="D" t="ThoughtDef" key="SleptInMechGear.stages.0.label"><s>slept in the MechGear</s><r>спал в MechGear</r></e>
+  <e k="D" t="TimeAssignmentDef" key="WG_WorkWithFrame.label"><s>Pilot</s><r>Пилот</r></e>
+  <e k="D" t="ToolCapacityDef" key="WG_HeavySweep.label"><s>heavy sweep</s><r>тяжелая развертка</r></e>
+  <e k="D" t="WorkGiverDef" key="WG_MaintainComponent.gerund"><s>repairing</s><r>ремонт</r></e>
+  <e k="D" t="WorkGiverDef" key="WG_MaintainComponent.label"><s>repair damaged things</s><r>ремонтировать поврежденные вещи</r></e>
+  <e k="D" t="WorkGiverDef" key="WG_MaintainComponent.verb"><s>repair</s><r>ремонт</r></e>
+  <e k="D" t="WorkGiverDef" key="WG_ModuleAtGantry.gerund"><s>installing module</s><r>установка модуля</r></e>
+  <e k="D" t="WorkGiverDef" key="WG_ModuleAtGantry.label"><s>install or remove module at gantry</s><r>установить или удалить модуль на портале</r></e>
+  <e k="D" t="WorkGiverDef" key="WG_ModuleAtGantry.verb"><s>install</s><r>установить</r></e>
+  <e k="D" t="WorkGiverDef" key="WG_RepairAtGantry.gerund"><s>repairing</s><r>ремонт</r></e>
+  <e k="D" t="WorkGiverDef" key="WG_RepairAtGantry.label"><s>repair module at gantry</s><r>ремонтный модуль на портале</r></e>
+  <e k="D" t="WorkGiverDef" key="WG_RepairAtGantry.verb"><s>repair</s><r>ремонт</r></e>
+  <e k="K" key="MF_ModuleEjected"><s>{0} was depleted and jettisoned from {1}'s exosuit.</s><r>{0} был истощен и выброшен из экзокостюма {1}.</r></e>
+  <e k="K" key="WG_ApparelLayerTaken"><s>{0} refused to take off gear that does not fit in this Exosuit</s><r>{0} отказался снимать снаряжение, которое не помещается в этот экзокостюм.</r></e>
+  <e k="K" key="WG_ArmorCapacity"><s>Payload capacity:</s><r>Грузоподъемность:</r></e>
+  <e k="K" key="WG_ArmorDeadWeight"><s>Dead weight:</s><r>Собственный вес:</r></e>
+  <e k="K" key="WG_ArmorSpeed"><s>Exosuit moving speed:</s><r>Скорость движения экзокостюма:</r></e>
+  <e k="K" key="WG_AssignPilot"><s>assign pilot</s><r>назначить пилота</r></e>
+  <e k="K" key="WG_AutoRepair"><s>Auto repair</s><r>Авторемонт</r></e>
+  <e k="K" key="WG_AutoRepair_Desc"><s>Toggles whether colonists should automatically repair damaged modules in this gantry.</s><r>Включает, должны ли колонисты автоматически ремонтировать поврежденные модули на этом портале.</r></e>
+  <e k="K" key="WG_AutoRepair_NoCore"><s>Target gantry has no exosuit</s><r>Target на портале нет экзокостюма</r></e>
+  <e k="K" key="WG_AutoRepair_NoDamage"><s>Exosuit fully repaired</s><r>Экзокостюм полностью отремонтирован.</r></e>
+  <e k="K" key="WG_AutoRepair_NoTarget"><s>No maintenance gantry detected</s><r>Портал обслуживания не обнаружен</r></e>
+  <e k="K" key="WG_AutoRepair_SideOccupied"><s>This side already has a repair arm</s><r>У этой стороны уже есть ремонтная группа</r></e>
+  <e k="K" key="WG_AutoRepair_Working"><s>Repairing...</s><r>Ремонт...</r></e>
+  <e k="K" key="WG_AvailableModuleForThisSlot"><s>Available modules for this slot</s><r>Доступные модули для этого слота</r></e>
+  <e k="K" key="WG_BareHands"><s>none</s><r>никто</r></e>
+  <e k="K" key="WG_BayHasNoCore"><s>No core frame</s><r>Нет основного каркаса</r></e>
+  <e k="K" key="WG_BayOccupied"><s>Bay occupied</s><r>Залив занят</r></e>
+  <e k="K" key="WG_BayTip"><s>Click core slot to access modules in linked shelves</s><r>Нажмите основной слот, чтобы получить доступ к модулям на связанных полках.</r></e>
+  <e k="K" key="WG_CancelCoreWork"><s>Cancel core work</s><r>Отменить основную работу</r></e>
+  <e k="K" key="WG_CancelInstall"><s>Cancel install: {0}</s><r>Отменить установку: {0}</r></e>
+  <e k="K" key="WG_CancelRemove"><s>Cancel remove: {0}</s><r>Отменить удаление: {0}</r></e>
+  <e k="K" key="WG_CancelReplace"><s>Cancel replace: {0}</s><r>Отменить замену: {0}</r></e>
+  <e k="K" key="WG_ChangeModuleColor"><s>Change module color</s><r>Изменить цвет модуля</r></e>
+  <e k="K" key="WG_CommandManualAttack"><s>Manual Attack ({0})</s><r>Ручная атака ({0})</r></e>
+  <e k="K" key="WG_CommandManualAttackDesc"><s>Order this turret to attack a specific target.</s><r>Прикажите этой турели атаковать конкретную цель.</r></e>
+  <e k="K" key="WG_CommandStopAttack"><s>Stop attacking</s><r>Хватит атаковать</r></e>
+  <e k="K" key="WG_CommandStopAttackDesc"><s>Stop the current forced attack and return to auto-fire mode.</s><r>Остановите текущую принудительную атаку и вернитесь в режим автоматического огня.</r></e>
+  <e k="K" key="WG_CommandToggleTurret"><s>toggle turret</s><r>переключить турель</r></e>
+  <e k="K" key="WG_CommandToggleTurretDesc"><s>Command toggle turret</s><r>Командная турель</r></e>
+  <e k="K" key="WG_CoreWorkInProgress"><s>Core work in progress, cannot operate</s><r>Основная работа продолжается, не может работать</r></e>
+  <e k="K" key="WG_Disabled_AlreadyHasCoreFrame"><s>{0} already piloting</s><r>{0} уже пилотируется</r></e>
+  <e k="K" key="WG_Disabled_NeedControlledAndDrafted"><s>Cannot use: Need Drafted</s><r>Невозможно использовать: Требуется составление</r></e>
+  <e k="K" key="WG_Disabled_NoCoreFrame"><s>No frame at this gantry</s><r>На этом портале нет рамы</r></e>
+  <e k="K" key="WG_Disabled_NoMaintenanceBay"><s>Cannot carry: No available gantry</s><r>Невозможно переносить: нет доступного портала.</r></e>
+  <e k="K" key="WG_Disabled_VictimInWalkerCore"><s>Cannot rescue: injury in Exosuit.</s><r>Невозможно спасти: травма в экзокостюме.</r></e>
+  <e k="K" key="WG_EjectToTile"><s>Aerial long range launch</s><r>Воздушный запуск на дальнюю дистанцию</r></e>
+  <e k="K" key="WG_EmergencyEject"><s>Emergency Eject</s><r>Аварийный выброс</r></e>
+  <e k="K" key="WG_EmergencyEject_Desc"><s>Activating the escape protocol, solid propellant rockets will eject pilot to a designated location within range and destroyed the frame.</s><r>Активировав протокол эвакуации, твердотопливные ракеты катапультируют пилота в указанное место в пределах досягаемости и уничтожают корпус.</r></e>
+  <e k="K" key="WG_Finalized"><s>Finalized</s><r>Завершено</r></e>
+  <e k="K" key="WG_FuelCell_Fuel"><s>Fuel</s><r>Топливо</r></e>
+  <e k="K" key="WG_FuelCell_FuelCapacity"><s>Fuel capacity</s><r>Запас топлива</r></e>
+  <e k="K" key="WG_FuelCell_FuelCapacity_Desc"><s>Maximum fuel capacity that can be stored in the module.</s><r>Максимальный запас топлива, который может храниться в модуле.</r></e>
+  <e k="K" key="WG_FuelCell_FuelConsumptionPerDay"><s>Daily fuel consumption</s><r>Суточный расход топлива</r></e>
+  <e k="K" key="WG_FuelCell_FuelConsumptionPerDay_Desc"><s>Amount of fuel consumed per day while operating.</s><r>Количество топлива, потребляемого за сутки во время работы.</r></e>
+  <e k="K" key="WG_FuelCell_FuelPerUnit"><s>Refill per unit</s><r>Пополнение за единицу</r></e>
+  <e k="K" key="WG_FuelCell_FuelPerUnit_Desc"><s>Fuel value that can be refilled per unit of fuel.</s><r>Стоимость топлива, которое можно заправить на единицу топлива.</r></e>
+  <e k="K" key="WG_FuelCell_FuelPercent"><s>Fuel amount</s><r>Количество топлива</r></e>
+  <e k="K" key="WG_FuelCell_FuelPercent_Desc"><s>Current remaining fuel percentage in the module.</s><r>Текущий процент оставшегося топлива в модуле.</r></e>
+  <e k="K" key="WG_FuelCell_Hediff"><s>Status effect</s><r>Эффект статуса</r></e>
+  <e k="K" key="WG_FuelCell_Hediff_Desc"><s>Hediff applied when this module is enabled.</s><r>Hediff применяется, когда этот модуль включен.</r></e>
+  <e k="K" key="WG_FuelCell_MoveSpeedOffset_Desc"><s>Movement speed bonus provided by this exosuit module when fuel is sufficient.</s><r>Бонус к скорости передвижения, обеспечиваемый этим модулем экзокостюма при достаточном количестве топлива.</r></e>
+  <e k="K" key="WG_FuelCell_Tip"><s>Fuel cell provides extra energy for the exosuit, consumed while piloting.
+Colonists will automatically haul chemfuel to refill it.</s><r>Топливный элемент обеспечивает экзокостюм дополнительной энергией, которая расходуется во время пилотирования.
+Колонисты будут автоматически подвозить химическое топливо для его пополнения.</r></e>
+  <e k="K" key="WG_GetIn"><s>Pilot</s><r>Пилот</r></e>
+  <e k="K" key="WG_GetInAssigned"><s>get in gantry</s><r>попасть на портал</r></e>
+  <e k="K" key="WG_GetInDesc"><s>Order this assigned pilot to walk to their maintenance bay and gear up - the exosuit is donned automatically on arrival.</s><r>Прикажите этому назначенному пилоту пройти в отсек технического обслуживания и подготовиться — экзокостюм надевается автоматически по прибытии.</r></e>
+  <e k="K" key="WG_GetOff"><s>Return to bay</s><r>Вернуться в бухту</r></e>
+  <e k="K" key="WG_GetOffDesc"><s>Order this pilot to walk back to their assigned maintenance bay - the exosuit is doffed automatically on arrival.</s><r>Прикажите этому пилоту вернуться в назначенный ему отсек технического обслуживания — экзокостюм автоматически снимается по прибытии.</r></e>
+  <e k="K" key="WG_HasMechWeapon"><s>Module on armed</s><r>Модуль на вооружении</r></e>
+  <e k="K" key="WG_Job_DisassembleFrame"><s>Disassemble downed Exosuit</s><r>Разобрать сбитый экзокостюм</r></e>
+  <e k="K" key="WG_Job_TakeToMaintenanceBay"><s>Haul to gantry</s><r>Перевезти на портал</r></e>
+  <e k="K" key="WG_MechSolution"><s>Customize</s><r>Настроить</r></e>
+  <e k="K" key="WG_ModuleInfo_Load"><s>Payload: {0}</s><r>Полезная нагрузка: {0}</r></e>
+  <e k="K" key="WG_ModuleInfo_LoadTip"><s>Module mass: {0} kg
+Payload after install: {1} / {2}</s><r>Масса модуля: {0} кг
+Полезная нагрузка после установки: {1} / {2}</r></e>
+  <e k="K" key="WG_ModuleInfo_OverloadWarning"><s>Warning: Will exceed payload capacity!</s><r>Предупреждение: Грузоподъемность превысит!</r></e>
+  <e k="K" key="WG_ModuleInfo_Slots"><s>Will replace: {0}</s><r>Заменит: {0}</r></e>
+  <e k="K" key="WG_NoAvailablePilot"><s>No pilot available</s><r>Нет доступного пилота</r></e>
+  <e k="K" key="WG_NoModuleForSlot"><s>No available module</s><r>Нет доступного модуля</r></e>
+  <e k="K" key="WG_Occupied"><s>Occupied</s><r>Оккупированный</r></e>
+  <e k="K" key="WG_OverallArmor"><s>Structure point</s><r>Структурная точка</r></e>
+  <e k="K" key="WG_Pending"><s>Pending</s><r>В ожидании</r></e>
+  <e k="K" key="WG_PendingRemove"><s>Removing</s><r>Удаление</r></e>
+  <e k="K" key="WG_PendingReplace"><s>Replacing</s><r>Замена</r></e>
+  <e k="K" key="WG_Performance"><s>Payload capacity:</s><r>Грузоподъемность:</r></e>
+  <e k="K" key="WG_PilotExosuitMoveSpeed"><s>Pilot exosuit move speed:</s><r>Скорость движения экзокостюма пилота:</r></e>
+  <e k="K" key="WG_PilotInBuilding"><s>Pilot:</s><r>Пилот:</r></e>
+  <e k="K" key="WG_PilotingFrame"><s>Piloting Exosuit</s><r>Пилотный экзокостюм</r></e>
+  <e k="K" key="WG_PreferMeleeModuleWeapon_Desc"><s>When both melee and ranged module weapons are installed, choose which one to equip on mount.</s><r>Когда установлены модули оружия ближнего и дальнего боя, выберите, какой из них установить на скакуна.</r></e>
+  <e k="K" key="WG_PreferMeleeModuleWeapon_Hover_ToMelee"><s>Switch to melee module</s><r>Переключиться на модуль ближнего боя</r></e>
+  <e k="K" key="WG_PreferMeleeModuleWeapon_Hover_ToRanged"><s>Switch to ranged module</s><r>Переключиться на модуль дальнего боя</r></e>
+  <e k="K" key="WG_PreferMeleeModuleWeapon_Idle_Melee"><s>Default: melee module</s><r>По умолчанию: модуль ближнего боя.</r></e>
+  <e k="K" key="WG_PreferMeleeModuleWeapon_Idle_Ranged"><s>Default: ranged module</s><r>По умолчанию: модуль дальнего боя.</r></e>
+  <e k="K" key="WG_PreferModuleWeapon_Desc"><s>When the pilot mounts the exosuit, choose which weapon to equip by default. </s><r>Когда пилот монтирует экзокостюм, выберите, какое оружие использовать по умолчанию. </r></e>
+  <e k="K" key="WG_PreferModuleWeapon_Hover_ToModule"><s>Switch to module weapon</s><r>Переключиться на модульное оружие</r></e>
+  <e k="K" key="WG_PreferModuleWeapon_Hover_ToPilot"><s>Switch to pilot weapon</s><r>Переключиться на пилотное оружие</r></e>
+  <e k="K" key="WG_PreferModuleWeapon_Idle_Module"><s>Default: module weapon</s><r>По умолчанию: модульное оружие.</r></e>
+  <e k="K" key="WG_PreferModuleWeapon_Idle_Pilot"><s>Default: pilot weapon</s><r>По умолчанию: пилотное оружие.</r></e>
+  <e k="K" key="WG_RequestInstall"><s>Request install: {0}</s><r>Запросить установку: {0}</r></e>
+  <e k="K" key="WG_RequestRemove"><s>Request remove: {0}</s><r>Запрос на удаление: {0}</r></e>
+  <e k="K" key="WG_RequestReplace"><s>Request replace: {0}</s><r>Запросить замену: {0}</r></e>
+  <e k="K" key="WG_RequestReplaceCoreKeepModules"><s>Replace core (keep modules): {0}</s><r>Заменить ядро ​​(оставить модули): {0}</r></e>
+  <e k="K" key="WG_RequestReplaceCoreRemoveAll"><s>Replace core (remove all modules): {0}</s><r>Заменить ядро ​​(удалить все модули): {0}</r></e>
+  <e k="K" key="WG_RequireBionic"><s>{0} doesn't have the proper implant to pilot this Exosuit</s><r>У {0} нет подходящего имплантата для пилотирования этого экзокостюма.</r></e>
+  <e k="K" key="WG_RequireMechsuit"><s>Require Exosuit</s><r>Спросите Exoutit</r></e>
+  <e k="K" key="WG_RequirePilotSuit"><s>{0} doesn't wearing a proper pilot suit for this Exosuit</s><r>{0} не носит подходящий костюм пилота для этого экзокостюма.</r></e>
+  <e k="K" key="WG_SafetyLock"><s>Safty lock</s><r>Безопасный замок</r></e>
+  <e k="K" key="WG_SafetyLock_Desc"><s>Safety device to prevent misuse</s><r>Защитное устройство для предотвращения неправильного использования</r></e>
+  <e k="K" key="WG_Stats_DisableSlotsOf"><s>Disabled module slot(s):</s><r>Слот(а) отключенного модуля:</r></e>
+  <e k="K" key="WG_Stats_TakingSlotsOf"><s>Occupied module slot(s):</s><r>Занятые слоты модуля:</r></e>
+  <e k="K" key="WG_StructurePoint"><s>Structural integrity</s><r>Структурная целостность</r></e>
+  <e k="K" key="WG_StructurePoint.Tooltip"><s>The overall structure point of an Exosuit, which negates damage effects on hits to protect Exosuit pilot. But if it is lower than 25%, there is a 25% chance of penetrating the outer armor and causing damage to pilot. Once the structure value drops to zero, the Exosuit will completely disabled and trap its pilot in the destroyed wreckage. 
+
+To restore structural points, the Exosuit needs to be docked at a maintenance gantry. Colonists with crafting capabilities will be able to repair damaged core frame and sub-modules.</s><r>Общая точка структуры экзокостюма, которая сводит на нет урон при попаданиях и защищает пилота экзокостюма. Но если оно ниже 25%, вероятность пробить внешнюю броню и нанести вред пилоту составляет 25%. Как только значение структуры упадет до нуля, экзокостюм полностью выйдет из строя и заманит своего пилота в ловушку среди разрушенных обломков. 
+
+Для восстановления структурных точек экзокостюм необходимо пристыковать к порталу технического обслуживания. Колонисты, обладающие навыками крафта, смогут ремонтировать поврежденный основной каркас и субмодули.</r></e>
+  <e k="K" key="WG_SubTurret"><s>sub turret</s><r>подводная башня</r></e>
+  <e k="K" key="WG_SubTurretDesc"><s>a sub turret attached on this frame</s><r>к этому корпусу прикреплена дополнительная башня</r></e>
+  <e k="K" key="WG_TabMechGear"><s>Exosuit</s><r>Он вышел</r></e>
+  <e k="K" key="WG_ToggleModuleWeapon"><s>Switch module weapon</s><r>Переключить модуль оружия</r></e>
+  <e k="K" key="WG_TooBigForPilot"><s>{0} is too bulky to pilot this Exosuit</s><r>{0} слишком громоздкий, чтобы пилотировать этот экзокостюм.</r></e>
+  <e k="K" key="WG_TooYoungToPilot"><s>{0} is too young to pilot this Exosuit</s><r>{0} слишком молод, чтобы пилотировать этот экзокостюм.</r></e>
+  <e k="K" key="WG_WeaponDropped"><s>After leaving the frame, {0} cannot equip and dropped the weapon.</s><r>Покинув кадр, {0} не может экипировать и уронил оружие.</r></e>
+  <e k="K" key="WG_WeaponModule"><s>Weapon</s><r>Оружие</r></e>
+  <e k="K" key="WG_WeaponModule_Desc"><s>Weapon provided by this module, can be switch when exosuit is in active.</s><r>Оружие, предоставляемое этим модулем, можно переключать, когда экзокостюм активен.</r></e>
+</AutoTranslateCache>
