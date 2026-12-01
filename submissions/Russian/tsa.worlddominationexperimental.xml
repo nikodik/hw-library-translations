@@ -1,0 +1,1024 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="tsa.worlddominationexperimental" name="World Domination 2.0" language="Russian" version="1">
+  <e k="D" t="QuestScriptDef" key="TSA_WD_FortifySettlement.questDescriptionRules.rulesStrings.0"><s>questDescription-&gt;[faction_name] wants you to strengthen [allySettlement_label].
+
+Send a player caravan to an adjacent tile and use Fortify (scales with Crafting; adds defensive strength). You have 8 days.</s><r>questDescription-&gt;[faction_name] хочет, чтобы вы усилили [allySettlement_label].
+
+Отправьте караван игроков на соседнюю клетку и используйте «Укрепление» (масштабируется с помощью крафта; добавляет защитную силу). У вас есть 8 дней.</r></e>
+  <e k="D" t="QuestScriptDef" key="TSA_WD_FortifySettlement.questNameRules.rulesStrings.0"><s>questName-&gt;Fortify [allySettlement_label]</s><r>questName-&gt;Укрепить [allySettlement_label]</r></e>
+  <e k="D" t="QuestScriptDef" key="TSA_WD_FortifySettlement.questNameRules.rulesStrings.1"><s>questName-&gt;Aid for [allySettlement_label]</s><r>questName-&gt;Помощь для [allySettlement_label]</r></e>
+  <e k="D" t="QuestScriptDef" key="TSA_WD_FortifySettlement.questNameRules.rulesStrings.2"><s>questName-&gt;Strengthen [allySettlement_label]</s><r>questName-&gt;Укрепить [allySettlement_label]</r></e>
+  <e k="D" t="QuestScriptDef" key="TSA_WD_FortifySettlement.root.nodes.3.label.slateRef"><s>Quest failed: [resolvedQuestName]</s><r>Квест провален: [resolvedQuestName]</r></e>
+  <e k="D" t="QuestScriptDef" key="TSA_WD_FortifySettlement.root.nodes.3.text.slateRef"><s>[faction_name] became hostile. The fortify request has failed.</s><r>[faction_name] стал враждебным. Запрос на усиление не выполнен.</r></e>
+  <e k="D" t="QuestScriptDef" key="TSA_WD_FortifySettlement.root.nodes.6.node.nodes.0.label.slateRef"><s>Quest expired: [resolvedQuestName]</s><r>Срок действия квеста истек: [resolvedQuestName]</r></e>
+  <e k="D" t="QuestScriptDef" key="TSA_WD_FortifySettlement.root.nodes.6.node.nodes.0.text.slateRef"><s>Time ran out on the request from [faction_name] to fortify [allySettlement_label].</s><r>На запрос от [faction_name] об укреплении [allySettlement_label] истекло время.</r></e>
+  <e k="D" t="QuestScriptDef" key="TSA_WD_ScoutWorldMap.questDescriptionRules.rulesStrings.0"><s>questDescription-&gt;[faction_name] at [askerSettlement_label] wants you to start scouting the world map.
+
+Use Scout from a colony or outpost Build menu while Fog of War tracking is on, then confirm waypoints. Completing it lifts colony mood for a few days. You have 10 days.</s><r>questDescription-&gt;[faction_name] в [askerSettlement_label] хочет, чтобы вы начали исследовать карту мира. 
+
+Используйте Разведчик из меню строительства колонии или аванпоста, пока включено отслеживание Тумана войны, затем подтвердите путевые точки. Его завершение поднимет настроение колонии на несколько дней. У вас есть 10 дней.</r></e>
+  <e k="D" t="QuestScriptDef" key="TSA_WD_ScoutWorldMap.questNameRules.rulesStrings.0"><s>questName-&gt;Scout the world for [askerSettlement_label]</s><r>questName-&gt;Исследуйте мир на предмет [askerSettlement_label]</r></e>
+  <e k="D" t="QuestScriptDef" key="TSA_WD_ScoutWorldMap.questNameRules.rulesStrings.1"><s>questName-&gt;Explore beyond [askerSettlement_label]</s><r>questName-&gt;Исследуйте пределы [askerSettlement_label]</r></e>
+  <e k="D" t="QuestScriptDef" key="TSA_WD_ScoutWorldMap.questNameRules.rulesStrings.2"><s>questName-&gt;Map scouts: [askerSettlement_label]</s><r>questName-&gt;Карта разведчиков: [askerSettlement_label]</r></e>
+  <e k="D" t="QuestScriptDef" key="TSA_WD_ScoutWorldMap.root.nodes.2.label.slateRef"><s>Quest failed: [resolvedQuestName]</s><r>Квест провален: [resolvedQuestName]</r></e>
+  <e k="D" t="QuestScriptDef" key="TSA_WD_ScoutWorldMap.root.nodes.2.text.slateRef"><s>[faction_name] became hostile. The scouting request has failed.</s><r>[faction_name] стал враждебным. Запрос на разведку не удался.</r></e>
+  <e k="D" t="QuestScriptDef" key="TSA_WD_ScoutWorldMap.root.nodes.5.node.nodes.0.label.slateRef"><s>Quest expired: [resolvedQuestName]</s><r>Срок действия квеста истек: [resolvedQuestName]</r></e>
+  <e k="D" t="QuestScriptDef" key="TSA_WD_ScoutWorldMap.root.nodes.5.node.nodes.0.text.slateRef"><s>Time ran out on the request from [faction_name] at [askerSettlement_label] to start scouting the world map.</s><r>Время истекло по просьбе [faction_name] в [askerSettlement_label] начать исследование карты мира.</r></e>
+  <e k="D" t="QuestScriptDef" key="TSA_WD_SpyOpsSettlement.questDescriptionRules.rulesStrings.0"><s>questDescription-&gt;[faction_name] wants you to weaken [enemySettlement_label], a shared enemy, without needing to destroy it.
+
+Send a player caravan to an adjacent tile and use Spread Disinformation (scales with Social) or Sabotage (scales with Crafting). You have 8 days.</s><r>questDescription-&gt;[faction_name] хочет, чтобы вы ослабили [enemySettlement_label], общего врага, без необходимости его уничтожения. 
+
+Отправьте караван игроков на соседнюю клетку и используйте «Распространение дезинформации» (масштабируется с помощью «Социального общения») или «Саботажа» (масштабируется с помощью «Крафтинга»). У вас есть 8 дней.</r></e>
+  <e k="D" t="QuestScriptDef" key="TSA_WD_SpyOpsSettlement.questNameRules.rulesStrings.0"><s>questName-&gt;Whispers against [enemySettlement_label]</s><r>questName-&gt;Шепот против [enemySettlement_label]</r></e>
+  <e k="D" t="QuestScriptDef" key="TSA_WD_SpyOpsSettlement.questNameRules.rulesStrings.1"><s>questName-&gt;Weaken [enemySettlement_label]</s><r>questName-&gt;Ослабление [enemySettlement_label]</r></e>
+  <e k="D" t="QuestScriptDef" key="TSA_WD_SpyOpsSettlement.questNameRules.rulesStrings.2"><s>questName-&gt;Spy work: [enemySettlement_label]</s><r>questName-&gt;Шпионская работа: [enemySettlement_label]</r></e>
+  <e k="D" t="QuestScriptDef" key="TSA_WD_SpyOpsSettlement.root.nodes.3.label.slateRef"><s>Quest failed: [resolvedQuestName]</s><r>Квест провален: [resolvedQuestName]</r></e>
+  <e k="D" t="QuestScriptDef" key="TSA_WD_SpyOpsSettlement.root.nodes.3.text.slateRef"><s>[faction_name] became hostile. The spy-ops request has failed.</s><r>[faction_name] стал враждебным. Запрос шпионской службы не удался.</r></e>
+  <e k="D" t="QuestScriptDef" key="TSA_WD_SpyOpsSettlement.root.nodes.6.node.nodes.0.label.slateRef"><s>Quest expired: [resolvedQuestName]</s><r>Срок действия квеста истек: [resolvedQuestName]</r></e>
+  <e k="D" t="QuestScriptDef" key="TSA_WD_SpyOpsSettlement.root.nodes.6.node.nodes.0.text.slateRef"><s>Time ran out on the request from [faction_name] to weaken [enemySettlement_label].</s><r>Время истекло на запрос от [faction_name] до ослабления [enemySettlement_label].</r></e>
+  <e k="D" t="RoadDef" key="TSA_WD_GlitterRoad.label"><s>glitter road</s><r>блестящая дорога</r></e>
+  <e k="D" t="ThingDef" key="TSA_WD_RemotePowerSpot.description"><s>Designates where power from World Domination power plant outposts enters your colony grid. Wire it into a power net (within conduit range). Relative share weights split that power among connected spots. Without a remote power spot, the colony won't receive any energy from power plant outposts.</s><r>Обозначает, где энергия от электростанций Мирового Господства поступает в сеть вашей колонии. Подключите его к электросети (в пределах зоны действия кабелепровода). Относительные веса акций распределяют эту власть между связанными точками. Без удаленной точки питания колония не будет получать никакой энергии от аванпостов электростанций.</r></e>
+  <e k="D" t="ThingDef" key="TSA_WD_RemotePowerSpot.label"><s>WD remote power spot</s><r>Удаленная точка питания WD</r></e>
+  <e k="D" t="ThoughtDef" key="TSA_WD_StartedScouting.stages.0.description"><s>We have begun exploring the wider world. That feels hopeful.</s><r>Мы начали исследовать более широкий мир. Это обнадеживает.</r></e>
+  <e k="D" t="ThoughtDef" key="TSA_WD_StartedScouting.stages.0.label"><s>started scouting</s><r>начал разведку</r></e>
+  <e k="D" t="WdRoadTierDef" key="TSA_WdRoad_Glitter.label"><s>glitter road</s><r>блестящая дорога</r></e>
+  <e k="D" t="WorldObjectDef" key="TSA_WD_PlayerWatchTower.description"><s>A wooden lookout that extends Fog of War sight around this tile.</s><r>Деревянная смотровая площадка, расширяющая обзор «Тумана войны» вокруг этой плитки.</r></e>
+  <e k="D" t="WorldObjectDef" key="TSA_WD_PlayerWatchTower.label"><s>Watch Tower</s><r>Сторожевая Башня</r></e>
+  <e k="D" t="WorldObjectDef" key="TSA_WD_Traveler_Scout.label"><s>Scout Caravan</s><r>Караван разведчиков</r></e>
+  <e k="K" key="TSA_AutoUpdateNote_Power"><s>
+
+Recalculates when outposts or power settings change (with a quiet fingerprint check each power pulse).</s><r>
+
+Пересчитывается при изменении аванпостов или настроек питания (тихим отпечатком пальца проверяйте каждый импульс питания).</r></e>
+  <e k="K" key="TSA_Logistics_ResetAllocationTip_Power"><s>Switch to Manual and clear all power sent from this plant to other outposts. Residual Keep still feeds the colony.</s><r>Переключитесь в ручной режим и отключите всю энергию, передаваемую с этого завода на другие аванпосты. Остаточная крепость по-прежнему кормит колонию.</r></e>
+  <e k="K" key="TSA_Logistics_SectionOtherOutposts_Power"><s>Distribute surplus power to outposts in range:</s><r>Распределите излишки энергии по аванпостам в радиусе действия:</r></e>
+  <e k="K" key="TSA_PowerDeficitTooltip"><s>1) Cover every reachable outpost up to full demand (worst shortages first), using surplus from all Smart power plants in range together.
+2) Leftover generation stays as Keep and feeds the colony power grid.</s><r>1) Покрыть каждый доступный аванпост до полного спроса (сначала наихудший дефицит), используя излишки всех интеллектуальных электростанций в радиусе действия вместе. 
+2) Оставшаяся генерация остается в качестве Keep и питает электросеть колонии.</r></e>
+  <e k="K" key="TSA_WD_ATIntel_Headline"><s>Intel: {0}</s><r>Интел: {0}</r></e>
+  <e k="K" key="TSA_WD_ATIntel_TabLabel"><s>Intel</s><r>Интел</r></e>
+  <e k="K" key="TSA_WD_Alert_NoRemotePowerSpot"><s>WD: No Remote Power Spot</s><r>WD: Нет удаленного источника питания</r></e>
+  <e k="K" key="TSA_WD_Alert_NoRemotePowerSpotDesc"><s>You need to build at least one remote power spot on your colony map to receive the electricity from your power plant outpost. Place it like a normal generator connected to the power grid. Configure per spot how much electricity (share) it should get.</s><r>Вам необходимо построить хотя бы одну удаленную точку электропитания на карте вашей колонии, чтобы получать электричество от вашей электростанции. Разместите его как обычный генератор, подключенный к электросети. Настройте для каждой точки, сколько электроэнергии (доли) она должна получать.</r></e>
+  <e k="K" key="TSA_WD_AllInventory_SkipSameDestLine"><s>- {0}x {1}</s><r>- {0}х {1}</r></e>
+  <e k="K" key="TSA_WD_AllyRadius_BreakdownLeader"><s>World leader debuff: ally pull radius {0}</s><r>Дебафф мирового лидера: радиус притяжения союзника {0}</r></e>
+  <e k="K" key="TSA_WD_AllyRadius_BreakdownNimble"><s>Nimble buff: ally pull radius {0}</s><r>Усиление ловкости: радиус притяжения союзника {0}</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment"><s>Equipment</s><r>Оборудование</r></e>
+  <e k="K" key="TSA_WD_Armory_EquipmentTip"><s>Actions apply to selected pawns and selected store gear only. Check occupants and store rows, then strip worn gear or inventory, or auto-assign checked weapons, apparel, and drugs.</s><r>Действия применяются только к выбранным пешкам и выбранному снаряжению из магазина. Проверьте пассажиров и ряды магазинов, затем снимите изношенное снаряжение или инвентарь или автоматически назначьте проверенное оружие, одежду и наркотики.</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_AutoAssign"><s>Auto Assign Gear</s><r>Автоматическое назначение передач</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_AutoAssignDrugs"><s>Auto Assign Drugs</s><r>Автоматическое назначение лекарств</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_AutoAssignDrugsDone"><s>Assigned {0} drug item(s) from Armory stock.</s><r>Присвоено {0} лекарств из запасов Оружейной.</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_AutoAssignDrugsNone"><s>No drugs assigned. Stock may be empty, selected pawns may be teetotalers, or they cannot carry more.</s><r>Никаких препаратов не назначено. Запас может быть пуст, выбранные пешки могут быть трезвенниками или не могут нести больше.</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_AutoAssignDrugsTip"><s>Share Armory drugs evenly across selected occupants (up to 5 items each). Skips pawns with the teetotaler trait. Only checked pawns receive drugs.</s><r>Равномерно распределите наркотики из Оружейной между выбранными обитателями (до 5 предметов каждому). Пропускает пешки с чертой трезвенника. Наркотики получают только проверенные пешки.</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_AutoAssignTip"><s>Uses the better of Melee vs Shooting: that skill sets priority and weapon type (Shooting higher → ranged, Melee higher → melee). Within that type, the most expensive selected gear by silver goes to the highest-skilled occupants first. Falls back to the other weapon type only if none of the preferred type remain. Also fills free apparel layers with selected armor and clothing (highest silver first). Does not strip or replace worn gear. Only checked pawns and checked store gear are used.</s><r>Использует лучшее из ближнего боя и стрельбы: этот навык устанавливает приоритет и тип оружия (выше стрельба → дальний бой, выше ближний бой → ближний бой). В этом типе самое дорогое снаряжение, выбранное серебром, в первую очередь достается самым опытным пассажирам. Возвращается к другому типу оружия только в том случае, если не осталось ни одного предпочтительного типа. Также заполняет свободные слои одежды выбранными доспехами и одеждой (сначала самое высокое серебро). Не снимает и не заменяет изношенную шестерню. Используются только проверенные пешки и проверенные магазинные снасти.</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_EquipDone"><s>Equipped {0} weapon(s) and {1} apparel piece(s).</s><r>Оборудовано {0} оружия(ов) и {1} предметов одежды.</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_EquipNone"><s>Nothing equipped. Occupants may already be armed and clothed, or no free slots match the selected store gear.</s><r>Ничего не оборудовано. Возможно, пассажиры уже вооружены и одеты, или нет свободных мест, соответствующих выбранному снаряжению в магазине.</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_StripApparel"><s>Strip apparel</s><r>Раздевание одежды</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_StripApparelDone"><s>Moved {0} apparel piece(s) into the Armory.</s><r>Перемещено {0} предметов одежды в Адмиралтейство.</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_StripApparelNone"><s>No non-armor apparel to strip on the checked occupants.</s><r>На проверенных пассажирах не допускается надевать неброневую одежду.</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_StripApparelTip"><s>Move worn non-armor apparel from selected occupants into the Armory. Only checked pawns are affected.</s><r>Перенесите изношенную неброневую одежду выбранных пассажиров в Оружейную. Затрагиваются только проверенные пешки.</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_StripArmor"><s>Strip armor</s><r>Полосовая броня</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_StripArmorDone"><s>Moved {0} armor piece(s) into the Armory.</s><r>Перемещено {0} частей брони в Адмиралтейство.</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_StripArmorNone"><s>No worn armor to strip on the checked occupants.</s><r>Никакой изношенной брони, которую можно было бы снять с проверенных пассажиров.</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_StripArmorTip"><s>Move worn armor from selected occupants into the Armory. Only checked pawns are affected.</s><r>Переместите изношенную броню выбранных пассажиров в Оружейную. Затрагиваются только проверенные пешки.</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_StripDrugs"><s>Strip drugs</s><r>Стрип-наркотики</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_StripDrugsDone"><s>Moved {0} drug stack(s) into the Armory.</s><r>Перемещено {0} стопок лекарств в Адмиралтейство.</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_StripDrugsNone"><s>No drugs to strip on the checked occupants.</s><r>Никаких наркотиков, которые можно раздевать на проверенных пассажирах.</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_StripDrugsTip"><s>Move drugs from selected occupants into the Armory. Only checked pawns are affected.</s><r>Перенесите наркотики от выбранных обитателей в Оружейную. Затрагиваются только проверенные пешки.</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_StripOtherInventory"><s>Strip other inventory</s><r>Удалить другой инвентарь</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_StripOtherInventoryDone"><s>Moved {0} other inventory stack(s) into the Armory.</s><r>Перемещено {0} других стопок инвентаря в Оружейную.</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_StripOtherInventoryNone"><s>No Other Inventory items to strip on the checked occupants.</s><r>Никаких других предметов инвентаря, которые можно было бы раздеть на проверенных пассажирах.</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_StripOtherInventoryTip"><s>Move Other Inventory pack items from selected occupants into the Armory (not food, drugs, ammo, or medicine). Only checked pawns are affected.</s><r>Переместите другие предметы из инвентаря выбранных пассажиров в Оружейную (не еду, лекарства, боеприпасы или лекарства). Затрагиваются только проверенные пешки.</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_StripWeapons"><s>Strip weapons</s><r>Раздеть оружие</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_StripWeaponsDone"><s>Moved {0} weapon(s) into the Armory.</s><r>Перемещено {0} оружия в Адмиралтейство.</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_StripWeaponsNone"><s>No equipped weapons to strip on the checked occupants.</s><r>Никакого оружия, которым можно было бы раздеть проверенных пассажиров.</r></e>
+  <e k="K" key="TSA_WD_Armory_Equipment_StripWeaponsTip"><s>Move equipped weapons from selected occupants into the Armory. Only checked pawns are affected.</s><r>Перенесите экипированное оружие выбранных пассажиров в Оружейную. Затрагиваются только проверенные пешки.</r></e>
+  <e k="K" key="TSA_WD_Armory_StoresMoreTypes"><s>and {0} more item types</s><r>и {0} другие типы предметов</r></e>
+  <e k="K" key="TSA_WD_BtnAppearanceAndSound"><s>Appearance and Sound</s><r>Внешний вид и звук</r></e>
+  <e k="K" key="TSA_WD_BtnIntelLos"><s>Intel and Line of Sight</s><r>Разведка и прямая видимость</r></e>
+  <e k="K" key="TSA_WD_BtnPollution"><s>Pollution</s><r>Загрязнение</r></e>
+  <e k="K" key="TSA_WD_BtnQualityOfLife"><s>Quality of Life</s><r>Качество жизни</r></e>
+  <e k="K" key="TSA_WD_BtnQuests"><s>Quests</s><r>Квесты</r></e>
+  <e k="K" key="TSA_WD_BuildAndScout"><s>Build &amp; Scout</s><r>Стройте и разведывайте</r></e>
+  <e k="K" key="TSA_WD_BuildPlayerWatchTower"><s>Build Watch Tower</s><r>Построить сторожевую башню</r></e>
+  <e k="K" key="TSA_WD_BuildReq_MaterialLine"><s>  - {0} x{1}</s><r>  - {0} х{1}</r></e>
+  <e k="K" key="TSA_WD_CancelPlayerWatchTower"><s>Cancel Watch Tower</s><r>Отменить Сторожевую Башню</r></e>
+  <e k="K" key="TSA_WD_CancelPlayerWatchTowerDesc"><s>Abort the Watch Tower project and destroy any crew already en route. No strength refund.</s><r>Прервите проект «Сторожевая башня» и уничтожьте весь экипаж, уже находящийся в пути. Никакого возврата сил.</r></e>
+  <e k="K" key="TSA_WD_CaravanClash_LoserWiped"><s>{0} wiped out.</s><r>{0} уничтожено.</r></e>
+  <e k="K" key="TSA_WD_CaravanClash_Winner"><s>{0} won</s><r>{0} выиграл</r></e>
+  <e k="K" key="TSA_WD_CaravanClash_WinnerLoss"><s>Winner lost {0}% strength ({1} of {2}, remnant {3}).</s><r>Победитель потерял {0}% силы ({1} из {2}, остаток {3}).</r></e>
+  <e k="K" key="TSA_WD_Caravans_CaravanTrapPathAvoidPenalty"><s>Non-scout trap pathfinding difficulty</s><r>Сложность поиска пути ловушки для неразведчиков</r></e>
+  <e k="K" key="TSA_WD_Caravans_CaravanTrapPathAvoidPenaltyTip"><s>Extra pathfinding cost on hostile spike-trap tiles for non-scout WD travelers and for real player caravans, when their toggle above is on. Pathfinding only. Set to 0 to ignore traps when routing.</s><r>Дополнительная стоимость поиска пути на враждебных плитках с шипами-ловушками для путешественников WD, не являющихся разведчиками, и для караванов реальных игроков, когда их переключатель выше включен. Только поиск пути. Установите значение 0, чтобы игнорировать ловушки при маршрутизации.</r></e>
+  <e k="K" key="TSA_WD_Caravans_HeaderPathfinding"><s>Pathfinding Adjustments</s><r>Корректировки поиска пути</r></e>
+  <e k="K" key="TSA_WD_Caravans_HeaderTraderInfra"><s>Trader infrastructure (at cap)</s><r>Трейдерская инфраструктура (по пределу)</r></e>
+  <e k="K" key="TSA_WD_Caravans_HostileSiteAvoidPenaltyInner"><s>Innermost pathfinding difficulty</s><r>Сокровенная трудность поиска пути</r></e>
+  <e k="K" key="TSA_WD_Caravans_HostileSiteAvoidPenaltyInnerTip"><s>Extra pathfinding cost on the hostile site tile itself. Always at least as high as the outermost value. Compare to road-block movement flats if you rely on funnels. Destination sites are exempt.</s><r>Дополнительные затраты на поиск пути на самой клетке враждебного объекта. Всегда не ниже крайнего значения. Если вы полагаетесь на воронки, сравните их с плоскостями движения с блокировкой дорог. Целевые сайты освобождены от налога.</r></e>
+  <e k="K" key="TSA_WD_Caravans_HostileSiteAvoidPenaltyOuter"><s>Outermost pathfinding difficulty</s><r>Крайняя сложность поиска пути</r></e>
+  <e k="K" key="TSA_WD_Caravans_HostileSiteAvoidPenaltyOuterTip"><s>Extra pathfinding cost at the outer ring of the avoid radius. Rings between center and edge lerp from innermost to this value. Pathfinding only.</s><r>Дополнительные затраты на поиск пути на внешнем кольце радиуса обхода. Кольца между центром и краем перемещаются от самого внутреннего до этого значения. Только поиск пути.</r></e>
+  <e k="K" key="TSA_WD_Caravans_HostileSiteAvoidRadius"><s>Hostile site avoid radius</s><r>Враждебный сайт: избегать радиуса действия</r></e>
+  <e k="K" key="TSA_WD_Caravans_HostileSiteAvoidRadiusTip"><s>How many tiles around each known hostile settlement (and, for NPC movers, player outpost) get the pathfinding cost below. 0 is the site tile only. Keep this low if you funnel raiders with road blocks near your outposts.</s><r>Сколько плиток вокруг каждого известного враждебного поселения (и, для перемещения NPC, аванпоста игрока) получает стоимость поиска пути, указанную ниже. 0 — только плитка сайта. Держите это значение на низком уровне, если вы направляете рейдеров через блокпосты возле ваших аванпостов.</r></e>
+  <e k="K" key="TSA_WD_Caravans_InfraT1"><s>Infrastructure chance (T1)</s><r>Шанс инфраструктуры (T1)</r></e>
+  <e k="K" key="TSA_WD_Caravans_InfraT1Tip"><s>Additive with tier-up. After a successful WD trade at the T1 strength ceiling, this chance instantly places a tier-matched advanced building, or a Light AT turret if none can be placed. Rolls independently of tier promotion.</s><r>Присадка с повышением уровня. После успешной торговли WD при достижении потолка силы T1 этот шанс мгновенно размещает продвинутое здание соответствующего уровня или легкую противотанковую турель, если ни одну невозможно разместить. Выполняется независимо от повышения уровня.</r></e>
+  <e k="K" key="TSA_WD_Caravans_InfraT2"><s>Infrastructure chance (T2)</s><r>Шанс инфраструктуры (T2)</r></e>
+  <e k="K" key="TSA_WD_Caravans_InfraT2Tip"><s>Same as T1 infrastructure, for settlements at the T2 strength ceiling (Light AT fallback).</s><r>То же, что и инфраструктура Т1, для поселений с потолком прочности Т2 (резервный вариант Light AT).</r></e>
+  <e k="K" key="TSA_WD_Caravans_InfraT3"><s>Infrastructure chance (T3)</s><r>Шанс инфраструктуры (T3)</r></e>
+  <e k="K" key="TSA_WD_Caravans_InfraT3Tip"><s>Same as T1 infrastructure, for settlements at the T3 strength ceiling (Medium AT fallback).</s><r>То же, что и инфраструктура Т1, для поселений с потолком силы Т3 (резервный вариант Среднего АТ).</r></e>
+  <e k="K" key="TSA_WD_Caravans_NpcWdPathfinding"><s>Apply to NPC WD caravans</s><r>Применить к караванам NPC WD</r></e>
+  <e k="K" key="TSA_WD_Caravans_NpcWdPathfindingTip"><s>NPC World Domination travelers (raid forces, traders, construction crews, and similar strength pools). When on, they use the trap and hostile-settlement pathfinding biases below, including avoiding known player outposts. Destination sites are never avoided, so road-block funnels still work.</s><r>Путешественники NPC World Domination (рейдовые силы, торговцы, строительные бригады и аналогичные группы сил). Когда эта функция включена, они используют указанные ниже предубеждения в отношении ловушек и враждебных поселений, в том числе избегают известных аванпостов игроков. Целевые сайты никогда не избегаются, поэтому воронки с блокировкой все еще работают.</r></e>
+  <e k="K" key="TSA_WD_Caravans_PlayerPawnCaravanPathfinding"><s>Apply to real player caravans</s><r>Применить к караванам реальных игроков</r></e>
+  <e k="K" key="TSA_WD_Caravans_PlayerPawnCaravanPathfindingTip"><s>Vanilla player caravans with real pawns on the world map. When on, their route finder prefers detours around hostile spike traps and known hostile settlements using the values below. Does not change how fast they walk. Turn off for unaltered RimWorld caravan routing.</s><r>Ванильные караваны игроков с настоящими пешками на карте мира. Когда функция включена, их система поиска маршрутов предпочитает обходить враждебные ловушки с шипами и известные враждебные поселения, используя приведенные ниже значения. Не меняет скорость их ходьбы. Отключите, чтобы маршрут каравана RimWorld не изменился.</r></e>
+  <e k="K" key="TSA_WD_Caravans_PlayerWdPathfinding"><s>Apply to player WD caravans</s><r>Применить к караванам WD игроков</r></e>
+  <e k="K" key="TSA_WD_Caravans_PlayerWdPathfindingTip"><s>Player World Domination travelers (strength pools on the world map: scouts, deliveries, construction crews, and similar). When on, they use the trap and hostile-settlement pathfinding biases below. Not the same as real-pawn caravans.</s><r>Путешественники World Domination (группы сил на карте мира: разведчики, поставки, строительные бригады и тому подобное). Когда эта функция включена, они используют ловушки и предубеждения поиска путей к враждебным поселениям, указанные ниже. Это не то же самое, что настоящие караваны-ломбарды.</r></e>
+  <e k="K" key="TSA_WD_Caravans_ScoutTrapPathAvoidPenalty"><s>Scout trap pathfinding difficulty</s><r>Сложность поиска пути ловушки разведчика</r></e>
+  <e k="K" key="TSA_WD_Caravans_ScoutTrapPathAvoidPenaltyTip"><s>Extra pathfinding cost on hostile spike-trap tiles for scout WD travelers (NPC scouts and nimble player scouts), when the matching WD toggle above is on. Pathfinding only. Scout hop destinations still never land on hostile traps.</s><r>Дополнительная стоимость поиска пути на враждебных плитках с шипами-ловушками для путешественников-разведчиков WD (разведчиков NPC и ловких игроков-разведчиков), когда включен соответствующий переключатель WD выше. Только поиск пути. Пункты назначения разведчиков по-прежнему никогда не попадают в ловушки противника.</r></e>
+  <e k="K" key="TSA_WD_Caravans_TributeCollectorChance"><s>Chance of Tribute Collectors</s><r>Шанс сборщиков дани</r></e>
+  <e k="K" key="TSA_WD_Caravans_TributeCollectorChanceTip"><s>When a WD trader caravan from the Empire arrives at your colony, this is the chance that Royalty Tribute Collectors spawn instead of a normal trader caravan. Only applies to the Empire faction and only if the Royalty DLC is active. Player-ordered traders always spawn the requested trader kind. World strength and goodwill rewards still apply either way.</s><r>Когда караван торговцев WD из Империи прибывает в вашу колонию, есть шанс, что вместо обычного каравана торговцев появятся сборщики дани. Применяется только к фракции Империи и только в том случае, если активно DLC «Роялти». Торговцы по приказу игрока всегда создают требуемый тип торговцев. Награды за мировую силу и добрую волю по-прежнему применимы в любом случае.</r></e>
+  <e k="K" key="TSA_WD_DescAppearanceAndSound"><s>Always-show world-map icons regardless of zoom, and WD world-map combat sounds.</s><r>Всегда отображайте значки карты мира независимо от масштаба и звуки боя на карте мира WD.</r></e>
+  <e k="K" key="TSA_WD_DescIntelLos"><s>Limit what you and factions know on the world map: hidden sites, scouting, and uncertain raid planning.</s><r>Ограничьте то, что вы и фракции знаете о карте мира: скрытые места, разведка и неопределенное планирование рейдов.</r></e>
+  <e k="K" key="TSA_WD_DescPollution"><s>Traveler pollution exit damage, pathfinding avoidance, and related Biotech world-map pollution rules.</s><r>Ущерб от загрязнения путешественниками при выходе, предотвращение поиска пути и соответствующие правила загрязнения биотехнологической карты мира.</r></e>
+  <e k="K" key="TSA_WD_DescQualityOfLife"><s>World-map overlay hold key, auto-add arrivals, travel food on pawn transfer, outpost sim preview in the WD menu, and colony world Build (roads / blocks / traps).</s><r>Клавиша удержания наложения карты мира, автоматическое добавление прибытия, еда для путешествий при передаче пешки, предварительный просмотр сима аванпоста в меню WD и построение мира колонии (дороги / блоки / ловушки).</r></e>
+  <e k="K" key="TSA_WD_DescQuests"><s>Enable or disable WD quest offers (first outpost, spy-ops, fortify, common enemy, colony road link, and World Domination victory).</s><r>Включите или отключите предложения квестов WD (первая застава, шпионские операции, укрепление, общий враг, дорога к колонии и победа в мировом господстве).</r></e>
+  <e k="K" key="TSA_WD_Establish_FortificationOccupied"><s>A fortification or trench already occupies this tile.</s><r>Укрепление или траншея уже занимают этот квадрат.</r></e>
+  <e k="K" key="TSA_WD_Establish_NeedLakeOrRiver"><s>Fishing outposts need a coast, lake, or river on the tile.</s><r>Рыболовным аванпостам нужен берег, озеро или река на тайле.</r></e>
+  <e k="K" key="TSA_WD_FactionColor_DisabledTip"><s>Defeated factions cannot change color.</s><r>Побежденные фракции не могут менять цвет.</r></e>
+  <e k="K" key="TSA_WD_FactionColor_Tip"><s>Left-click to pick this faction's color (world map, icons, travelers). Right-click to restore the default spectrum color.</s><r>Щелкните левой кнопкой мыши, чтобы выбрать цвет этой фракции (карта мира, значки, путешественники). Щелкните правой кнопкой мыши, чтобы восстановить цвет спектра по умолчанию.</r></e>
+  <e k="K" key="TSA_WD_FortifyQuest_LetterLabelExpired"><s>Quest expired: [resolvedQuestName]</s><r>Срок действия квеста истек: [resolvedQuestName]</r></e>
+  <e k="K" key="TSA_WD_FortifyQuest_LetterLabelFailed"><s>Quest failed: [resolvedQuestName]</s><r>Квест провален: [resolvedQuestName]</r></e>
+  <e k="K" key="TSA_WD_FortifyQuest_LetterLabelTargetGone"><s>Quest failed: {0}</s><r>Квест провален: {0}</r></e>
+  <e k="K" key="TSA_WD_FortifyQuest_LetterTextExpired"><s>Time ran out on the request from [faction_name] to fortify [allySettlement_label].</s><r>На запрос от [faction_name] об укреплении [allySettlement_label] истекло время.</r></e>
+  <e k="K" key="TSA_WD_FortifyQuest_LetterTextHostile"><s>[faction_name] became hostile. The fortify request has failed.</s><r>[faction_name] стал враждебным. Запрос на усиление не выполнен.</r></e>
+  <e k="K" key="TSA_WD_FortifyQuest_LetterTextTargetGone"><s>{0} wanted you to fortify {1}, but that town is gone. The request has failed.</s><r>{0} хотел, чтобы вы укрепили {1}, но этого города больше нет. Запрос не удался.</r></e>
+  <e k="K" key="TSA_WD_Fortify_ClearOwnPathBlocks"><s>Send crews to remove road blocks between those towns</s><r>Отправьте бригады для снятия блокпостов между этими городами.</r></e>
+  <e k="K" key="TSA_WD_Fortify_ClearOwnPathBlocksTip"><s>When the same conditions apply, Fortify sends a small traveler to take down an existing road block on a connecting tile (usually one tile). Cheap strength cost. Crews only go if the path is still free of enemies. Nothing is removed instantly.</s><r>Когда применяются те же условия, Fortify отправляет маленького путешественника разрушить существующий блокпост на соединительной плитке (обычно одной плитке). Дешевая стоимость прочности. Экипажи идут только в том случае, если путь еще свободен от врагов. Ничего не удаляется моментально.</r></e>
+  <e k="K" key="TSA_WD_Fortify_ClearPathCrewsMax"><s>Max remove crews per Fortify</s><r>Максимальное удаление экипажей за Fortify</r></e>
+  <e k="K" key="TSA_WD_Fortify_ClearPathCrewsMaxTip"><s>How many remove travelers may leave when one settlement fortifies. Usually one is enough. Shares the Fortify crew budget (clear first, then place).</s><r>Сколько путников смогут уйти, когда одно поселение укрепится. Обычно одного достаточно. Разделяет бюджет команды Fortify (сначала очистите, затем разместите).</r></e>
+  <e k="K" key="TSA_WD_Fortify_KeepOwnPathsOpen"><s>Leave roads open between nearby own settlements</s><r>Оставлять открытыми дороги между близлежащими собственными поселениями.</r></e>
+  <e k="K" key="TSA_WD_Fortify_KeepOwnPathsOpenTip"><s>When two settlements of the same faction are close and no enemy settlement sits between them, Fortify does not place road blocks on the tiles that connect them. Towns that stand alone or face enemies nearby still build a full ring of defenses.</s><r>Когда два поселения одной фракции находятся близко и между ними нет вражеского поселения, Fortify не размещает блокпосты на соединяющих их плитках. Города, которые стоят в одиночку или сталкиваются с врагами поблизости, по-прежнему создают полное кольцо обороны.</r></e>
+  <e k="K" key="TSA_WD_Gizmo_HighlightWatchTowers"><s>Highlight Watch Towers</s><r>Выделите сторожевые башни</r></e>
+  <e k="K" key="TSA_WD_Gizmo_HighlightWatchTowersDesc"><s>Draw cyan lines from this site to each Watch Tower it built.</s><r>Нарисуйте голубые линии от этого места до каждой построенной им Сторожевой башни.</r></e>
+  <e k="K" key="TSA_WD_Gizmo_ShowSightRadius"><s>Show line of sight</s><r>Показать линию видимости</r></e>
+  <e k="K" key="TSA_WD_Gizmo_ShowSightRadiusDesc"><s>Hex fill over fog.
+
+Line of sight: {0} tiles
+Awareness range: {1} tiles
+
+You see everything within Line of sight. At Awareness range you still spot Tier 3+ settlements and WD caravans with {2}+ strength (Tier 2 sites need Line of sight). AT turrets and advanced buildings need Line of sight.</s><r>Шестигранная заливка тумана.
+
+Линия видимости: {0} плиток
+Диапазон осведомленности: {1} плиток
+
+Вы видите все в пределах прямой видимости. На расстоянии осведомленности вы по-прежнему обнаруживаете поселения уровня 3+ и караваны WD с силой {2}+ (для объектов уровня 2 требуется прямая видимость). ПТ-башням и продвинутым зданиям нужна прямая видимость.</r></e>
+  <e k="K" key="TSA_WD_Gizmo_ShowSightRadiusDescPlayer"><s>Hex fill over fog for this outpost.
+
+Line of sight: {0} tiles
+Awareness range: {1} tiles
+
+You see everything within Line of sight. At Awareness range you still spot Tier 3+ settlements and WD caravans with {2}+ strength (Tier 2 sites need Line of sight). Undiscovered sites can stay hidden.</s><r>Для этого аванпоста гексагональная заливка тумана.
+
+Линия видимости: {0} плиток
+Диапазон осведомленности: {1} плиток
+
+Вы видите все в пределах прямой видимости. На расстоянии осведомленности вы по-прежнему обнаруживаете поселения уровня 3+ и караваны WD с силой {2}+ (для объектов уровня 2 требуется прямая видимость). Неоткрытые сайты могут оставаться скрытыми.</r></e>
+  <e k="K" key="TSA_WD_Gizmo_ShowSightRadiusDescPlayerColony"><s>Hex fill over fog for your colony.
+
+Line of sight: {0} tiles
+Awareness range: {1} tiles
+
+You see everything within Line of sight. At Awareness range you still spot Tier 3+ settlements and WD caravans with {2}+ strength (Tier 2 sites need Line of sight).</s><r>Шестигранник заполняет туман для вашей колонии.
+
+Линия обзора: {0} плиток
+Диапазон осведомленности: {1} плиток
+
+Вы видите все в пределах прямой видимости. На расстоянии осведомленности вы по-прежнему обнаруживаете поселения уровня 3+ и караваны WD с силой {2}+ (для объектов уровня 2 требуется прямая видимость).</r></e>
+  <e k="K" key="TSA_WD_Gizmo_SightRadiusBandsLegend"><s>Bright gold = Line of sight ({0} tiles): clear tiles, bright icons, discover anything.
+Softer gold = Awareness range ({1} tiles): grey shroud, dim icons, Tier 3+ sites and WD caravans with {2}+ strength.</s><r>Яркое золото = линия видимости (плитки {0}): четкие плитки, яркие значки, открывайте что угодно. 
+Более мягкое золото = диапазон осведомленности (плитки {1}): серая пелена, тусклые значки, места уровня 3+ и караваны WD с силой {2}+.</r></e>
+  <e k="K" key="TSA_WD_Gizmo_SightScale_Pawns"><s>Each pawn adds {0} Line of sight and {1} Awareness range (before age and Late-stage growth).</s><r>Каждая пешка добавляет {0} линию обзора и {1} дальность осведомленности (до возраста и поздней стадии роста).</r></e>
+  <e k="K" key="TSA_WD_Gizmo_SightScale_ScoutMobile"><s>Uses fixed scout Awareness range (twice that while airborne, same as WD drop pods). Not scaled by pawn count or settlement tier.</s><r>Использует фиксированную дальность видимости разведчика (вдвое больше в воздухе, как и у десантных капсул WD). Не масштабируется в зависимости от количества пешек или уровня поселения.</r></e>
+  <e k="K" key="TSA_WD_Gizmo_SightScale_SettlementTier"><s>NPC settlement Awareness range uses its tier baseline (Line of sight is the LOS percent of that). Age and Late stage can grow both further.</s><r>Диапазон осведомленности о поселении NPC использует базовый уровень (прямая видимость — это процент LOS от этого). Возраст и поздняя стадия могут расти и дальше.</r></e>
+  <e k="K" key="TSA_WD_GlitterRoad_MinTech"><s>Glitter roads: min NPC tech level</s><r>Блестящие дороги: минимальный технический уровень NPC</r></e>
+  <e k="K" key="TSA_WD_GlitterRoad_MinTechTip"><s>Only non-player factions at this tech level or higher may auto-build or be ordered to build Glitter roads (also requires a T4 settlement). Spacer is the default. Player outposts use Advanced Fabrication research and materials instead.</s><r>Только неигровые фракции на этом технологическом уровне или выше могут строить автоматически или получать заказы на строительство Блестящих дорог (также требуется поселение T4). Проставка стоит по умолчанию. Вместо этого аванпосты игроков используют исследования и материалы Advanced Fabrication.</r></e>
+  <e k="K" key="TSA_WD_Growth_ClusterRadius"><s>Cluster radius</s><r>Радиус кластера</r></e>
+  <e k="K" key="TSA_WD_Growth_ClusterRadiusTooltip"><s>Tile radius for local max tier caps, pyramid upgrade support counts, and blocking further expansion when too many T1s are nearby.</s><r>Радиус плитки для локальных ограничений максимального уровня, количества поддержки обновлений пирамиды и блокировки дальнейшего расширения, когда поблизости слишком много T1.</r></e>
+  <e k="K" key="TSA_WD_Inspect_PlayerWatchTowerStatus"><s>Watch Tower: {0}% → {1}</s><r>Сторожевая башня: {0}% → {1}</r></e>
+  <e k="K" key="TSA_WD_Intel_BurnTriggerRatio"><s>GotBurned trigger ratio</s><r>Коэффициент триггера GotBurned</r></e>
+  <e k="K" key="TSA_WD_Intel_BurnTriggerRatioTip"><s>If true defender strength exceeds the fogged estimate by this ratio, stamp Got Burned on the attacker.</s><r>Если истинная сила защитника превышает затуманенную оценку по этому соотношению, нанесите штамп «Сгорел» на атакующего.</r></e>
+  <e k="K" key="TSA_WD_Intel_BurnedHiddenPct"><s>GotBurned hidden strength inflate</s><r>GotBurned скрытая сила накачивается</r></e>
+  <e k="K" key="TSA_WD_Intel_BurnedHiddenPctTip"><s>After a raid undercounts defenders, the next plan against that target inflates known defender strength by this percent (caution only; no free neighbor discovery).</s><r>После того, как в рейде количество защитников занижается, следующий план против этой цели увеличивает известную силу защитников на этот процент (только осторожность: открытие свободных соседей невозможно).</r></e>
+  <e k="K" key="TSA_WD_Intel_DisableRestartTip"><s>Fog of War disabled. Reload the save if FoW overlays linger.</s><r>Туман войны отключен. Перезагрузите сохранение, если оверлеи FoW не исчезли.</r></e>
+  <e k="K" key="TSA_WD_Intel_EnableSettlementIntel"><s>Enable Fog of War mechanic</s><r>Включить механику тумана войны</r></e>
+  <e k="K" key="TSA_WD_Intel_EnableSettlementIntelTip"><s>Off: full map knowledge. On: undiscovered sites and travelers stay hidden until spotted, and NPC scouts can run. Activates (below) only gates when raids use imperfect knowledge. Disabling mid-game may need a reload if overlays linger.</s><r>Выкл: полное знание карты. Включено: необнаруженные места и путешественники остаются скрытыми, пока их не обнаружат, а разведчики NPC могут бежать. Активирует (ниже) только врата, когда в рейдах используются несовершенные знания. Отключение в середине игры может потребовать перезагрузки, если оверлеи не исчезнут.</r></e>
+  <e k="K" key="TSA_WD_Intel_GateSettlementIntelTip"><s>Never turns the feature off even if Fog of War is enabled. Always, From Mid, or From Late: discovery and scouts from day 0; raid knowledge fog starts when that stage is reached.</s><r>Никогда не выключайте эту функцию, даже если включен Fog of War. Всегда, С середины или С конца: открытие и разведка с 0-го дня; Туман рейдовых знаний начинается, когда достигается этот этап.</r></e>
+  <e k="K" key="TSA_WD_Intel_GotBurnedDays"><s>GotBurned duration (days)</s><r>Продолжительность GotBurned (дни)</r></e>
+  <e k="K" key="TSA_WD_Intel_GotBurnedDaysTip"><s>How long the Got Burned caution lasts on a target before it expires.</s><r>Как долго действует на цели предупреждение «Обожжен» до истечения срока его действия.</r></e>
+  <e k="K" key="TSA_WD_Intel_HeaderFeatureGate"><s>When it applies</s><r>Когда это применимо</r></e>
+  <e k="K" key="TSA_WD_Intel_HeaderFeatureGateTip"><s>Turn on Fog of War above. Map fog, discovery, and scouts start right away when enabled. Activates only controls when raids use imperfect knowledge.</s><r>Включите Туман войны выше. Туман на карте, открытия и разведка запускаются сразу после включения. Активирует элементы управления только тогда, когда в рейдах используются несовершенные знания.</r></e>
+  <e k="K" key="TSA_WD_Intel_HeaderGotBurned"><s>Got Burned</s><r>Обгорел</r></e>
+  <e k="K" key="TSA_WD_Intel_HeaderGotBurnedTip"><s>After a raid undercounts defenders, the next plan against that same target inflates known defender strength (caution only).</s><r>После того, как в рейде количество защитников занижается, следующий план против той же цели увеличивает известную силу защитников (только осторожность).</r></e>
+  <e k="K" key="TSA_WD_Intel_HeaderScoutsStrategic"><s>Scouts</s><r>Скауты</r></e>
+  <e k="K" key="TSA_WD_Intel_HeaderScoutsStrategicTip"><s>NPC scouts launch when Fog of War is enabled. Strategic Expand settings live under Growth and Expansion.</s><r>Разведчики NPC запускаются, когда включен «Туман войны». Настройки стратегического расширения находятся в разделе «Рост и расширение».</r></e>
+  <e k="K" key="TSA_WD_Intel_HeaderSettlementLos"><s>Settlement / outpost sight range</s><r>Дальность видимости поселения/заставы</r></e>
+  <e k="K" key="TSA_WD_Intel_HeaderSettlementLosTip"><s>NPC settlements use their tier for Awareness range (Line of sight is the percent below of that). Your colony and outposts grow both ranges with each free colonist or occupant. Age and game stage then scale Awareness range up to the multiplier below. Expert attack-range bonuses do not apply.</s><r>Поселения NPC используют свой уровень для диапазона осведомленности (прямая видимость — это процент ниже этого). Ваша колония и аванпосты расширяют оба диапазона с каждым свободным колонистом или жителем. Возраст и стадия игры, затем масштабируйте диапазон осведомленности до множителя, указанного ниже. Экспертные бонусы за дальность атаки не применяются.</r></e>
+  <e k="K" key="TSA_WD_Intel_HeaderSightRings"><s>Line of sight and Awareness range</s><r>Диапазон прямой видимости и осведомленности</r></e>
+  <e k="K" key="TSA_WD_Intel_HeaderSightRingsTip"><s>Every observer has two distances. Line of sight: clear tiles, bright icons, and discover anything. Awareness range: grey explored tiles, dim icons, and discover Tier 3+ settlements plus stronger WD caravans. Same rules for settlements, travelers, scouts, and your colony.</s><r>У каждого наблюдателя есть два расстояния. Прямая видимость: четкие плитки, яркие значки и возможность обнаружить что угодно. Диапазон осведомленности: серые исследованные плитки, тусклые значки и открытие поселений уровня 3+, а также более сильных караванов WD. Те же правила для поселений, путешественников, разведчиков и вашей колонии.</r></e>
+  <e k="K" key="TSA_WD_Intel_HeaderTargetRings"><s>Target size rings</s><r>кольца размера Target</r></e>
+  <e k="K" key="TSA_WD_Intel_HeaderTargetRingsTip"><s>Fraction of an observer's MaxLOS at which each target class is spotted. Big targets use the outer edge; small targets only the inner rings. Shared by settlements, travelers, and scouts.</s><r>Доля MaxLOS наблюдателя, при которой обнаружен каждый класс цели. Большие цели используют внешний край; небольшие цели только внутренние кольца. Доступно поселениям, путешественникам и разведчикам.</r></e>
+  <e k="K" key="TSA_WD_Intel_HeaderTravelerLos"><s>Traveler sight range</s><r>Дальность обзора путешественника</r></e>
+  <e k="K" key="TSA_WD_Intel_HeaderTravelerLosTip"><s>Traveler Awareness range and size class come from departure strength. Attrition never changes class. Medium+ travelers (T2 strength and up) can be spotted from Awareness range; weaker ones only inside Line of sight.</s><r>Диапазон осведомленности путешественников и размерный класс зависят от интенсивности отправления. Истощение никогда не меняет класс. Путешественников среднего+ (сила T2 и выше) можно заметить с расстояния осведомленности; более слабые только внутри прямой видимости.</r></e>
+  <e k="K" key="TSA_WD_Intel_ListUndiscoveredTravelers"><s>List undiscovered travelers in WD tabs</s><r>Список неоткрытых путешественников во вкладках WD</r></e>
+  <e k="K" key="TSA_WD_Intel_ListUndiscoveredTravelersTip"><s>When off, Active Travelers and similar lists hide hostile travelers you have not discovered. Your own travelers always show.</s><r>Если параметр «Активные путешественники» и подобные списки отключены, они скрывают враждебных путешественников, которых вы не обнаружили. Ваши собственные путешественники всегда показывают.</r></e>
+  <e k="K" key="TSA_WD_Intel_LosFrac"><s>Line of sight (% of Awareness range)</s><r>Линия видимости (% от диапазона осведомленности)</r></e>
+  <e k="K" key="TSA_WD_Intel_LosFracTip"><s>Line of sight as a share of Awareness range. Inside LOS you spot everything. Between LOS and Awareness range you only spot Tier 3+ settlements and WD caravans at or above the T2 strength slider (Tier 2 sites need Line of sight).</s><r>Линия обзора как доля дальности осведомленности. Внутри LOS вы видите все. Между диапазоном видимости и осведомленности вы обнаружите только поселения уровня 3+ и караваны WD на уровне ползунка силы T2 или выше (для сайтов уровня 2 требуется прямая видимость).</r></e>
+  <e k="K" key="TSA_WD_Intel_NotifyJumpUndiscovered"><s>Notifications may point to undiscovered settlements</s><r>Уведомления могут указывать на необнаруженные поселения.</r></e>
+  <e k="K" key="TSA_WD_Intel_NotifyJumpUndiscoveredTip"><s>When off, letters name faction and ETA only and do not jump to undiscovered origins on the map. When on, full labels and map jumps are allowed.</s><r>Когда этот параметр отключен, буквы обозначают только фракцию и расчетное время прибытия и не переходят к неоткрытым местам происхождения на карте. Если эта опция включена, разрешены полные метки и переходы по карте.</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerCaravanMaxLos"><s>Player caravan sight range (tiles)</s><r>Дальность обзора каравана игрока (клетки)</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerCaravanMaxLosTip"><s>Unused. Player caravans use Scout Awareness range.</s><r>Неиспользованный. Караваны игроков используют диапазон осведомленности разведчика.</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerColoniesAlwaysKnown"><s>Player colony always known to all factions</s><r>Колония игроков всегда известна всем фракциям.</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerColoniesAlwaysKnownTip"><s>When off, other factions must discover your colony through line of sight from settlements, travelers, or scouts. When on, your colony stays known to every faction.</s><r>Если этот параметр отключен, другие фракции должны обнаружить вашу колонию в пределах прямой видимости поселений, путешественников или разведчиков. Когда этот параметр включен, ваша колония остается известной каждой фракции.</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerFogOfWar"><s>Activate FoW for the Player</s><r>Активируйте FoW для игрока</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerFogOfWarTip"><s>When off, the player has full vision and can interact with undiscovered sites (mortar, quests, lists). NPC raid knowledge and fog for other factions stay unchanged. Exploration still runs so re-enabling FoW uses existing memory. Not a permanent discovery wipe.</s><r>Когда выключено, игрок имеет полный обзор и может взаимодействовать с неоткрытыми объектами (миномет, квесты, списки). Знания NPC о рейдах и туман для других фракций остаются неизменными. Исследование все еще выполняется, поэтому при повторном включении FoW используется существующая память. Не постоянное удаление открытий.</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScoutMaxLifetimeDays"><s>Player scout max lifetime (days)</s><r>Максимальное время жизни разведчика игрока (дни)</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScoutMaxLifetimeDaysTip"><s>How long a player scout caravan may stay on the world map before it is removed. Outpost upgrades can add bonus days later.</s><r>Как долго караван игроков-разведчиков может оставаться на карте мира, прежде чем он будет удален. Улучшения аванпоста могут добавить бонусные дни спустя.</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_AlreadyActive"><s>Only one scout may be active at a time from this colony or outpost.</s><r>В этой колонии или заставе одновременно может быть активен только один разведчик.</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_BuildTip"><s>Click a tile for the first scout destination. Shift+click more waypoints; click to confirm muster.</s><r>Нажмите на плитку первого пункта назначения разведки. Shift+щелкните дополнительные путевые точки; нажмите, чтобы подтвердить сбор.</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_Cancel"><s>Cancel scout muster</s><r>Отменить сбор разведчиков</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_CancelDesc"><s>Abort scout preparation. No strength spent until launch.</s><r>Прервать подготовку разведчика. Силы не тратятся до запуска.</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_CancelTraveler"><s>Cancel scout</s><r>Отменить разведку</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_CancelTravelerDesc"><s>Immediately dismiss this scout caravan. Strength already spent is not refunded.</s><r>Немедленно распустите этот караван разведчиков. Уже потраченные силы не возвращаются.</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_Cancelled"><s>Scout muster at {0} cancelled.</s><r>Сбор разведчиков в {0} отменен.</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_Gizmo"><s>Dispatch scout</s><r>Отправка разведчика</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_GizmoTip"><s>Send a traveler to scout the surroundings. Left click a tile, or hold Shift and left click to chain waypoints.
+
+{0}
+{1}
+Max lifetime: {2} days.</s><r>Отправьте путника разведать окрестности. Щелкните левой кнопкой мыши по плитке или удерживайте клавишу Shift и щелкните левой кнопкой мыши, чтобы создать цепочку путевых точек.
+
+{0}
+{1}
+Максимальный срок службы: {2} дней.</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_Launched"><s>Scout launched ({0} waypoint(s)).</s><r>Разведчик запущен ({0} путевая точка(и)).</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_LifetimeExpired"><s>{0} reached max scout lifetime and returned.</s><r>{0} достиг максимального времени жизни разведчика и вернулся.</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_LifetimeLeft"><s>Scout lifetime left: {0} days</s><r>Осталось жизни скаута: {0} дней</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_MusterStarted"><s>Scout muster started ({0} waypoint(s)).</s><r>Начался сбор разведчиков ({0} путевая точка(и)).</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_NeedPawns"><s>Need at least one pawn to prepare a scout.</s><r>Нужна хотя бы одна пешка, чтобы подготовить разведчика.</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_NeedStrength"><s>Need at least {0} strength to dispatch a scout.</s><r>Чтобы отправить разведчика, нужно не менее {0} силы.</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_NeedTiles"><s>Select at least one scout destination tile.</s><r>Выберите хотя бы один тайл назначения разведчика.</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_NoReachable"><s>No reachable scout tiles in the queue.</s><r>В очереди нет доступных тайлов разведчика.</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_OnCooldown"><s>Scout on cooldown.</s><r>Разведчик на перезарядке.</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_PathFailed"><s>Scout path failed to start.</s><r>Путь разведки не начался.</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_PrepareTime"><s>Prepare time: about {0} days (with {1} pawns).</s><r>Время подготовки: около {0} дней (с {1} пешками).</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_PrepareTimeInstant"><s>Prepare time: instant.</s><r>Время подготовки: мгновенное.</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_PrepareTimeNeedPawns"><s>Prepare time: need at least one pawn.</s><r>Время подготовки: нужна хотя бы одна пешка.</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_SelectTiles"><s>Click a tile for one destination, or Shift+click waypoints then click to confirm muster.</s><r>Нажмите плитку для одного пункта назначения или нажмите Shift+щелкните путевые точки, затем щелкните, чтобы подтвердить сбор.</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_SkipUnreachable"><s>Skipped unreachable scout tile {0}.</s><r>Пропущен недоступный тайл разведчика {0}.</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_Status"><s>Scout muster: {0}% toward {1}</s><r>Сбор разведчиков: от {0}% до {1}</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_StrengthCost"><s>Strength cost: {0} to {1}.</s><r>Стоимость силы: от {0} до {1}.</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_StrengthCostNone"><s>Strength cost: none (colony).</s><r>Стоимость силы: нет (колония).</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_TileAdded"><s>Scout waypoint {0} added.</s><r>Добавлена ​​путевая точка разведчика {0}.</r></e>
+  <e k="K" key="TSA_WD_Intel_PlayerScout_TravelerCancelled"><s>{0} cancelled and dismissed.</s><r>{0} отменено и прекращено.</r></e>
+  <e k="K" key="TSA_WD_Intel_PrisonerSpillChance"><s>Prisoner settlement reveal chance</s><r>Поселение для заключенных раскрывает шанс</r></e>
+  <e k="K" key="TSA_WD_Intel_PrisonerSpillChanceTip"><s>Chance to reveal that closest unknown settlement when a prisoner becomes a colonist.</s><r>Шанс обнаружить ближайшее неизвестное поселение, когда заключенный становится колонистом.</r></e>
+  <e k="K" key="TSA_WD_Intel_PrisonerSpillEnabled"><s>Prisoners may reveal a settlement on recruit</s><r>Заключенные могут раскрыть поселение при вербовке</r></e>
+  <e k="K" key="TSA_WD_Intel_PrisonerSpillEnabledTip"><s>When on, converting a prisoner at the colony or a player outpost may permanently discover the closest unknown settlement of their former faction (same short fog disk as the scout quest). Only rolls when such a settlement exists.</s><r>Если включено, преобразование пленника в колонии или на заставе игрока может навсегда обнаружить ближайшее неизвестное поселение его бывшей фракции (тот же короткий туманный диск, что и в квесте разведчика). Бросается только тогда, когда такое поселение существует.</r></e>
+  <e k="K" key="TSA_WD_Intel_RingFracT1"><s>T1 target ring (fraction of MaxLOS)</s><r>Целевое кольцо Т1 (доля MaxLOS)</r></e>
+  <e k="K" key="TSA_WD_Intel_RingFracT1Tip"><s>Smallest sites, weak travelers, AT turrets, and advanced buildings. Spotted only inside this fraction of MaxLOS.</s><r>Самые маленькие локации, слабые путешественники, ПТ-турели и продвинутые постройки. Встречается только внутри этой части MaxLOS.</r></e>
+  <e k="K" key="TSA_WD_Intel_RingFracT2"><s>T2 target ring (fraction of MaxLOS)</s><r>Целевое кольцо Т2 (доля MaxLOS)</r></e>
+  <e k="K" key="TSA_WD_Intel_RingFracT2Tip"><s>Medium sites and travelers of class T2.</s><r>Средние сайты и путешественники класса Т2.</r></e>
+  <e k="K" key="TSA_WD_Intel_RingFracT3"><s>T3 target ring (fraction of MaxLOS)</s><r>Целевое кольцо Т3 (доля MaxLOS)</r></e>
+  <e k="K" key="TSA_WD_Intel_RingFracT3Tip"><s>Large sites and travelers of class T3.</s><r>Крупные сайты и путешественники класса Т3.</r></e>
+  <e k="K" key="TSA_WD_Intel_RingFracT4"><s>T4 target ring (fraction of MaxLOS)</s><r>Целевое кольцо Т4 (доля MaxLOS)</r></e>
+  <e k="K" key="TSA_WD_Intel_RingFracT4Tip"><s>Largest sites and travelers of class T4. Usually equal to MaxLOS.</s><r>Крупнейшие сайты и путешественники класса Т4. Обычно равен MaxLOS.</r></e>
+  <e k="K" key="TSA_WD_Intel_ScoutBearingAvoid"><s>Scout bearing avoid (degrees)</s><r>Избегание пеленга Scout (градусы)</r></e>
+  <e k="K" key="TSA_WD_Intel_ScoutBearingAvoidTip"><s>Scouts avoid launching toward directions that already have a known hostile within this cone.</s><r>Разведчики избегают атаковать направления, в которых уже есть известный противник в этом конусе.</r></e>
+  <e k="K" key="TSA_WD_Intel_ScoutClearWeightMult"><s>Scout clear-area weight mult</s><r>Scout, весовой мульт на открытой площадке</r></e>
+  <e k="K" key="TSA_WD_Intel_ScoutClearWeightMultTip"><s>When the settlement's attack range has no known hostiles, scout weight is multiplied by this.</s><r>Если в радиусе атаки поселения нет известных противников, вес разведчика умножается на это значение.</r></e>
+  <e k="K" key="TSA_WD_Intel_ScoutCooldownDays"><s>Scout cooldown (days)</s><r>Время восстановления разведчика (дни)</r></e>
+  <e k="K" key="TSA_WD_Intel_ScoutCooldownDaysTip"><s>Per-settlement cooldown after launching a scout.</s><r>Время восстановления для каждого поселения после запуска разведчика.</r></e>
+  <e k="K" key="TSA_WD_Intel_ScoutCrackFall"><s>Scout slip-through chance</s><r>Шанс проскока разведчика</r></e>
+  <e k="K" key="TSA_WD_Intel_ScoutCrackFallTip"><s>Chance that an NPC interceptor lets a scout through without fighting. Player intercepts are unchanged.</s><r>Шанс, что перехватчик NPC пропустит разведчика без боя. Перехваты игроков не изменились.</r></e>
+  <e k="K" key="TSA_WD_Intel_ScoutMaxLos"><s>Scout Awareness range (tiles)</s><r>Диапазон осведомленности разведчика (плитки)</r></e>
+  <e k="K" key="TSA_WD_Intel_ScoutMaxLosTip"><s>Scout and player caravan Awareness range for spotting medium+ targets and exploring tiles. Line of sight is the LOS percent of this (small targets only inside that). Scout strength does not change this range.</s><r>Диапазон осведомленности разведчиков и караванов игроков для обнаружения целей среднего+ и исследования плиток. Прямая видимость — это процент прямой видимости (маленькие цели только внутри нее). Сила разведчика не меняет этот диапазон.</r></e>
+  <e k="K" key="TSA_WD_Intel_ScoutSpeedMult"><s>Scout speed vs walking caravans</s><r>Скорость разведчика против пеших караванов</r></e>
+  <e k="K" key="TSA_WD_Intel_ScoutSpeedMultTip"><s>How much faster NPC and player scouts move than regular walking WD caravans. 1.20 = 20% faster. NPC Stable buildings can still speed them further.</s><r>Насколько быстрее движутся NPC и разведчики игроков, чем обычные пешие караваны WD. 1,20 = на 20 % быстрее. Здания конюшен NPC по-прежнему могут ускорить их движение.</r></e>
+  <e k="K" key="TSA_WD_Intel_ScoutStrengthMax"><s>Scout strength max</s><r>Максимальная сила разведчика</r></e>
+  <e k="K" key="TSA_WD_Intel_ScoutStrengthMaxTip"><s>Maximum departure strength for a scout.</s><r>Максимальная сила вылета для разведчика.</r></e>
+  <e k="K" key="TSA_WD_Intel_ScoutStrengthMin"><s>Scout strength min</s><r>Сила разведчика мин.</r></e>
+  <e k="K" key="TSA_WD_Intel_ScoutStrengthMinTip"><s>Minimum departure strength for a scout. Kept at or above the T2 class boundary so scouts stay long-range AT eligible.</s><r>Минимальная сила вылета для разведчика. Хранится на границе класса Т2 или выше, чтобы разведчики оставались пригодными для AT дальнего действия.</r></e>
+  <e k="K" key="TSA_WD_Intel_SettlementLosMaxMult"><s>Sight range multiplier (late + max age)</s><r>Множитель дальности обзора (позднее + максимальный возраст)</r></e>
+  <e k="K" key="TSA_WD_Intel_SettlementLosMaxMultTip"><s>At Late stage and maximum age, Awareness range reaches baseline times this value (Line of sight scales with it). Half of the growth comes from age, half from Mid or Late stage. Expert attack-range bonuses do not apply.</s><r>На поздней стадии и в максимальном возрасте диапазон осведомленности достигает базового значения, умноженного на это значение (прямая видимость масштабируется вместе с ним). Половина роста происходит за счет возраста, половина – за счет средней или поздней стадии. Экспертные бонусы за дальность атаки не применяются.</r></e>
+  <e k="K" key="TSA_WD_Intel_SettlementUndiscoveredTip"><s>Settlement undiscovered</s><r>Поселение не обнаружено</r></e>
+  <e k="K" key="TSA_WD_Intel_ShowFogOfWar"><s>Show fog of war</s><r>Показать туман войны</r></e>
+  <e k="K" key="TSA_WD_Intel_ShowFogOfWarTip"><s>When on: clear tiles = Line of sight; grey = Awareness or remembered explore; black = unexplored. Hides undiscovered sites and landform names. When off, the map draws fully visible (debug). Session only.</s><r>Когда включено: чистые плитки = прямая видимость; серый = Осведомленность или запомнившееся исследование; черный = неизведанный. Скрывает неизведанные места и названия форм рельефа. Если отключено, карта отображается полностью (отладка). Только сеанс.</r></e>
+  <e k="K" key="TSA_WD_Intel_SpottedCaravansRemainVisible"><s>Once spotted travelers remain visible</s><r>Замеченные путешественники остаются видимыми</r></e>
+  <e k="K" key="TSA_WD_Intel_SpottedCaravansRemainVisibleTip"><s>When off, discovered travelers hide again after leaving sight. When on, they stay on the map (dimmed) until destroyed.</s><r>Если отключено, обнаруженные путешественники снова прячутся, покинув поле зрения. Когда они включены, они остаются на карте (затемненными) до тех пор, пока не будут уничтожены.</r></e>
+  <e k="K" key="TSA_WD_Intel_StrategicExpandSamples"><s>Strategic Expand samples</s><r>Примеры стратегического расширения</r></e>
+  <e k="K" key="TSA_WD_Intel_StrategicExpandSamplesTip"><s>How many candidate tiles Strategic Expand samples before picking the safest tuck-away site.</s><r>Сколько образцов плиток-кандидатов Стратегическое расширение разверните, прежде чем выбрать самое безопасное место для хранения.</r></e>
+  <e k="K" key="TSA_WD_Intel_ThreatKnownOnly"><s>Calculate threat based on known only</s><r>Рассчитать угрозу, основываясь только на известных</r></e>
+  <e k="K" key="TSA_WD_Intel_ThreatKnownOnlyTip"><s>When on, the world threat alert and diplomacy threat totals only count hostile settlements you have discovered. When off, threat uses full map knowledge even with Fog of War on.</s><r>Когда эта функция включена, общее количество угроз мировой угрозы и дипломатических угроз учитывает только обнаруженные вами враждебные поселения. Если параметр выключен, угроза использует все знания карты, даже если включен «Туман войны».</r></e>
+  <e k="K" key="TSA_WD_Intel_TradersRequireKnown"><s>Trading Caravans require known target</s><r>Торговым караванам требуется известная цель</r></e>
+  <e k="K" key="TSA_WD_Intel_TradersRequireKnownTip"><s>When on, WD traders only pick neutral or allied destinations the sending faction has discovered. When off, traders keep perfect destination knowledge even with Fog of War on.</s><r>Когда эта функция включена, торговцы WD выбирают только нейтральные или союзные пункты назначения, обнаруженные отправляющей фракцией. Когда этот параметр выключен, торговцы сохраняют точные знания о пункте назначения даже при включенном «Тумане войны».</r></e>
+  <e k="K" key="TSA_WD_Intel_TravelerMaxLosT1"><s>T1 traveler Awareness range (tiles)</s><r>Диапазон осведомленности путешественника T1 (плитки)</r></e>
+  <e k="K" key="TSA_WD_Intel_TravelerMaxLosT1Tip"><s>Awareness range for the weakest traveler class (their Line of sight is the LOS percent of this).</s><r>Диапазон осведомленности для самого слабого класса путешественников (их прямая видимость равна проценту LOS от этого).</r></e>
+  <e k="K" key="TSA_WD_Intel_TravelerMaxLosT2"><s>T2 traveler Awareness range (tiles)</s><r>Диапазон осведомленности путешественника T2 (плитки)</r></e>
+  <e k="K" key="TSA_WD_Intel_TravelerMaxLosT2Tip"><s>Awareness range for class T2 travelers.</s><r>Уровень осведомленности для путешественников класса Т2.</r></e>
+  <e k="K" key="TSA_WD_Intel_TravelerMaxLosT3"><s>T3 traveler Awareness range (tiles)</s><r>Диапазон осведомленности путешественника T3 (плитки)</r></e>
+  <e k="K" key="TSA_WD_Intel_TravelerMaxLosT3Tip"><s>Awareness range for class T3 travelers.</s><r>Уровень осведомленности для путешественников класса Т3.</r></e>
+  <e k="K" key="TSA_WD_Intel_TravelerMaxLosT4"><s>T4 traveler Awareness range (tiles)</s><r>Диапазон осведомленности путешественника T4 (плитки)</r></e>
+  <e k="K" key="TSA_WD_Intel_TravelerMaxLosT4Tip"><s>Awareness range for the strongest traveler class.</s><r>Диапазон осведомленности для сильнейшего класса путешественников.</r></e>
+  <e k="K" key="TSA_WD_Intel_TravelerStrengthT2"><s>Medium traveler from departure strength</s><r>Средний путешественник от силы отправления</r></e>
+  <e k="K" key="TSA_WD_Intel_TravelerStrengthT2Tip"><s>WD caravans at or above this departure strength are medium (spottable at Awareness range). Also the AT long-range fire threshold (outer accuracy band).</s><r>Караваны WD с такой силой отправления или выше являются средними (заметны на расстоянии осведомленности). Также порог дальнего огня ПТ (внешний диапазон точности).</r></e>
+  <e k="K" key="TSA_WD_Intel_TravelerStrengthT3"><s>Class T3 from departure strength</s><r>Класс Т3 от силы вылета</r></e>
+  <e k="K" key="TSA_WD_Intel_TravelerStrengthT3Tip"><s>Travelers at or above this departure strength are class T3.</s><r>Путешественники с такой интенсивностью вылета или выше относятся к классу T3.</r></e>
+  <e k="K" key="TSA_WD_Intel_TravelerStrengthT4"><s>Class T4 from departure strength</s><r>Класс Т4 от силы вылета</r></e>
+  <e k="K" key="TSA_WD_Intel_TravelerStrengthT4Tip"><s>Travelers at or above this departure strength are class T4.</s><r>Путешественники с такой интенсивностью вылета или выше относятся к классу T4.</r></e>
+  <e k="K" key="TSA_WD_Intel_UncoverOnRaid"><s>Uncover settlements when they raid you</s><r>Открывайте поселения, когда на вас совершают набеги</r></e>
+  <e k="K" key="TSA_WD_Intel_UncoverOnRaidTip"><s>When on, a settlement that launches a raid at you is discovered on the world map (with a short fog reveal) before the incoming raid letter, so the letter can name it and offer Jump Attacker. When off, raider origins stay fogged unless you already know them.</s><r>Когда эта опция включена, поселение, которое начинает на вас рейд, обнаруживается на карте мира (с коротким туманом) перед входящим письмом о рейде, поэтому в письме можно указать его имя и предложить Jump Attacker. Если этот параметр отключен, происхождение рейдеров остается туманным, если вы его еще не знаете.</r></e>
+  <e k="K" key="TSA_WD_Intel_UnknownSite"><s>unknown site</s><r>неизвестный сайт</r></e>
+  <e k="K" key="TSA_WD_Intel_ViewAsFactionDefeated"><s>{0} (defeated)</s><r>{0} (побежден)</r></e>
+  <e k="K" key="TSA_WD_Intel_ViewAsFactionSelected"><s>{0} (selected)</s><r>{0} (выбрано)</r></e>
+  <e k="K" key="TSA_WD_Intel_ViewAsGateOff"><s>Intel gate is Never (feature off)</s><r>Intel Gate is Never (функция отключена)</r></e>
+  <e k="K" key="TSA_WD_Intel_ViewAsPlayerSelected"><s>{0} (selected)</s><r>{0} (выбрано)</r></e>
+  <e k="K" key="TSA_WD_Intel_ViewAsPlayerShort"><s>Player</s><r>Игрок</r></e>
+  <e k="K" key="TSA_WD_Intel_ViewAsPlayerTip"><s>Reset to your discovery fog (normal play when Fog of War is on).</s><r>Сбросьте настройки тумана открытия (обычная игра, когда включен «Туман войны»).</r></e>
+  <e k="K" key="TSA_WD_Intel_ViewAsTip"><s>Debug only. View the map as another faction's discovery. Your fog is the default when Fog of War is enabled.</s><r>Только отладка. Просмотрите карту как открытие другой фракции. Ваш туман используется по умолчанию, когда включен Fog of War.</r></e>
+  <e k="K" key="TSA_WD_Intel_ViewWorldAs"><s>View World as: {0}</s><r>Просмотр мира как: {0}</r></e>
+  <e k="K" key="TSA_WD_Intel_WeightScout"><s>Scout action weight</s><r>Вес действия разведчика</r></e>
+  <e k="K" key="TSA_WD_Intel_WeightScoutTip"><s>How often settlements try to launch scouts on the daily action roll. Higher means more scouting relative to other actions.</s><r>Как часто поселения пытаются запустить разведчиков в ежедневный список действий. Выше означает больше разведки по сравнению с другими действиями.</r></e>
+  <e k="K" key="TSA_WD_Intel_WeightStrategicExpand"><s>Strategic Expand weight</s><r>Стратегическое расширение веса</r></e>
+  <e k="K" key="TSA_WD_Intel_WeightStrategicExpandTip"><s>How often Strategic Expand runs on the daily action roll. Founding prefers safe tuck-away tiles outside nearby enemy sight, away from paths to the nearest hostiles, and not toward the player. Uses true knowledge of nearby hostiles.</s><r>Как часто «Стратегическое расширение» выполняется в ежедневном списке действий. Основатель предпочитает безопасно спрятанные плитки вне поля зрения ближайшего врага, вдали от путей к ближайшим врагам, а не по направлению к игроку. Использует истинные знания о ближайших врагах.</r></e>
+  <e k="K" key="TSA_WD_KeyUnbound"><s>None</s><r>Никто</r></e>
+  <e k="K" key="TSA_WD_Letter_IncomingDropRaid_UnknownOrigin_Label"><s>WD Drop Raid incoming ({0})</s><r>Наступает WD Drop Raid ({0})</r></e>
+  <e k="K" key="TSA_WD_Letter_IncomingDropRaid_UnknownOrigin_Text"><s>There are rumors of drop pods from an unknown settlement of faction {0} inbound on your colony {1}.
+
+Expected raid points on arrival: {2}
+Estimated arrival in {3} days.</s><r>Ходят слухи о десантных капсулах из неизвестного поселения фракции {0}, прибывающих в вашу колонию {1}.
+
+Ожидаемые точки рейда по прибытии: {2}
+Ориентировочное прибытие через {3} дня.</r></e>
+  <e k="K" key="TSA_WD_Letter_IncomingRaid_Colony_UnknownOrigin_Label"><s>WD raid on colony launched: {0}</s><r>Начался рейд WD на колонию: {0}</r></e>
+  <e k="K" key="TSA_WD_Letter_IncomingRaid_Colony_UnknownOrigin_Text"><s>There are rumors of a raid force from an unknown settlement of faction {0} being launched at the player colony {1}.
+
+Expected raid points on arrival: {2}
+Estimated arrival in {3} days.
+
+You have time to prepare defenses at {1} or intercept them on the world map before they arrive.</s><r>Ходят слухи о том, что рейдовый отряд из неизвестного поселения фракции {0} отправляется в колонию игроков {1}.
+
+Ожидаемые точки рейда по прибытии: {2}
+Ориентировочное прибытие через {3} дней.
+
+У вас есть время подготовить оборону в {1} или перехватить их на карте мира до того, как они прибудут.</r></e>
+  <e k="K" key="TSA_WD_Letter_IncomingRaid_Outpost_UnknownOrigin_Label"><s>WD raid on {0} launched ({1})</s><r>Рейд WD на {0} запущен ({1})</r></e>
+  <e k="K" key="TSA_WD_Letter_IncomingRaid_Outpost_UnknownOrigin_Text"><s>There are rumors of a raid force from an unknown settlement of faction {1} being launched at your outpost {0}.
+
+Expected raid points on arrival: {2}
+Outpost strength: {3}
+Defense win likelihood (auto-resolve): {4}
+Estimated arrival in {5} days.
+
+You have time to prepare defenses or intercept them on the world map before they arrive.</s><r>Ходят слухи о том, что к вашему аванпосту {0} отправляется рейдовый отряд из неизвестного поселения фракции {1}.
+
+Ожидаемые точки рейда по прибытии: {2}
+Число аванпоста: {3}
+Вероятность победы защиты (автоматическое определение): {4}
+Ориентировочное прибытие через {5} дней.
+
+У вас есть время подготовить оборону или перехватить их на карте мира до их прибытия.</r></e>
+  <e k="K" key="TSA_WD_Letter_PlayerScoutDestroyed_Label"><s>Scout destroyed</s><r>Разведчик уничтожен</r></e>
+  <e k="K" key="TSA_WD_Letter_PlayerScoutDestroyed_Text"><s>{0} was destroyed on the world map.</s><r>{0} был уничтожен на карте мира.</r></e>
+  <e k="K" key="TSA_WD_Letter_PlayerScoutLifetimeExpired_Label"><s>Scout returned</s><r>Скаут вернулся</r></e>
+  <e k="K" key="TSA_WD_Letter_PlayerScoutLifetimeExpired_Text"><s>{0} reached max scout lifetime and returned.</s><r>{0} достиг максимального времени жизни разведчика и вернулся.</r></e>
+  <e k="K" key="TSA_WD_Letter_PrisonerIntelSpill_Label"><s>Intel from recruit</s><r>Интел от рекрута</r></e>
+  <e k="K" key="TSA_WD_Letter_PrisonerIntelSpill_Text"><s>{0} talked after joining. You have discovered {1} ({2}).</s><r>{0} поговорили после присоединения. Вы обнаружили {1} ({2}).</r></e>
+  <e k="K" key="TSA_WD_LogCategory_BuiltAdvancedBuilding"><s>Built advanced building</s><r>Построено современное здание</r></e>
+  <e k="K" key="TSA_WD_LogCategory_BuiltFortification"><s>Built fortification (trap / AT / road block)</s><r>Построенное укрепление (ловушка/АТ/дорожный блок)</r></e>
+  <e k="K" key="TSA_WD_LogCategory_ClearedFortification"><s>Remove fortifications</s><r>Удалить укрепления</r></e>
+  <e k="K" key="TSA_WD_LogCategory_Conquest"><s>Conquest</s><r>Завоевание</r></e>
+  <e k="K" key="TSA_WD_LogCategory_Desperation"><s>Desperation</s><r>Отчаяние</r></e>
+  <e k="K" key="TSA_WD_LogCategory_Diplomacy"><s>Diplomacy</s><r>Дипломатия</r></e>
+  <e k="K" key="TSA_WD_LogCategory_Disinformation"><s>Disinformation</s><r>Дезинформация</r></e>
+  <e k="K" key="TSA_WD_LogCategory_Expand"><s>Expand</s><r>Расширять</r></e>
+  <e k="K" key="TSA_WD_LogCategory_Fortify"><s>Fortify</s><r>Укрепить</r></e>
+  <e k="K" key="TSA_WD_LogCategory_FortifyOwnTownsOpen"><s>Fortify between own towns</s><r>Укрепляйтесь между своими городами</r></e>
+  <e k="K" key="TSA_WD_LogCategory_Grow"><s>Grow</s><r>Расти</r></e>
+  <e k="K" key="TSA_WD_LogCategory_Intel"><s>Intel</s><r>Интел</r></e>
+  <e k="K" key="TSA_WD_LogCategory_Invasion"><s>Invasion</s><r>Вторжение</r></e>
+  <e k="K" key="TSA_WD_LogCategory_Isolation"><s>Isolation</s><r>Изоляция</r></e>
+  <e k="K" key="TSA_WD_LogCategory_MajorIncident"><s>Major incident</s><r>Крупный инцидент</r></e>
+  <e k="K" key="TSA_WD_LogCategory_MinorIncident"><s>Minor incident</s><r>Незначительный инцидент</r></e>
+  <e k="K" key="TSA_WD_LogCategory_Other"><s>Other</s><r>Другой</r></e>
+  <e k="K" key="TSA_WD_LogCategory_OutpostUpgrade"><s>Outpost upgrade</s><r>Улучшение аванпоста</r></e>
+  <e k="K" key="TSA_WD_LogCategory_Pollution"><s>Pollution</s><r>Загрязнение</r></e>
+  <e k="K" key="TSA_WD_LogCategory_Raid"><s>Raid</s><r>Рейд</r></e>
+  <e k="K" key="TSA_WD_LogCategory_Revolt"><s>Revolt</s><r>Бунт</r></e>
+  <e k="K" key="TSA_WD_LogCategory_Road"><s>Road</s><r>Дорога</r></e>
+  <e k="K" key="TSA_WD_LogCategory_Sabotage"><s>Sabotage</s><r>Саботаж</r></e>
+  <e k="K" key="TSA_WD_LogCategory_Scout"><s>Scout</s><r>Скаут</r></e>
+  <e k="K" key="TSA_WD_LogCategory_Trade"><s>Trade</s><r>Торговля</r></e>
+  <e k="K" key="TSA_WD_LogCategory_Trader"><s>Trader</s><r>Трейдер</r></e>
+  <e k="K" key="TSA_WD_LogCategory_Turtle"><s>Turtle</s><r>Черепаха</r></e>
+  <e k="K" key="TSA_WD_LogCategory_Upgrade"><s>Upgrade</s><r>Обновление</r></e>
+  <e k="K" key="TSA_WD_LogCategory_Vanguard"><s>Vanguard</s><r>Авангард</r></e>
+  <e k="K" key="TSA_WD_Log_ExpandSuccess_Isolation"><s>ISOLATION: {0} founded new T1 {1} near you.</s><r>ИЗОЛЯЦИЯ: {0} основал новый Т1 {1} рядом с вами.</r></e>
+  <e k="K" key="TSA_WD_Log_ExpandSuccess_Strategic"><s>EXPAND: {0} founded new T1 {1} (strategic).</s><r>РАСШИРЕНИЕ: {0} основал новый Т1 {1} (стратегический).</r></e>
+  <e k="K" key="TSA_WD_Log_Fortify_OwnTowns"><s>FORTIFY OWN TOWNS: {0} sent a fortify crew toward tile {1}, leaving the road between own towns open.</s><r>УТЕПЛЕНИЕ СОБСТВЕННЫХ ГОРОДОВ: {0} отправил команду укреплений к плитке {1}, оставив дорогу между собственными городами открытой.</r></e>
+  <e k="K" key="TSA_WD_Log_Fortify_OwnTowns_AT_TurretComplete"><s>FORTIFY OWN TOWNS: {0} finished an AT Turret at tile {1}, leaving the road between own towns open.</s><r>УТЕПЛЕНИЕ СОБСТВЕННЫХ ГОРОДОВ: {0} завершил установку ПТ-турели на плитке {1}, оставив дорогу между своими городами открытой.</r></e>
+  <e k="K" key="TSA_WD_Log_Fortify_OwnTowns_DedicatedAtTurret"><s>FORTIFY OWN TOWNS: {0} sent an AT Turret crew toward tile {1}, leaving the road between own towns open.</s><r>УТЕПЛЕНИЕ СОБСТВЕННЫХ ГОРОДОВ: {0} отправил экипаж ПТ-турели к плитке {1}, оставив дорогу между собственными городами открытой.</r></e>
+  <e k="K" key="TSA_WD_Log_Fortify_OwnTowns_RoadBlockComplete"><s>FORTIFY OWN TOWNS: {0} finished a road block at tile {1}, leaving the road between own towns open.</s><r>Укрепляйте свои города: {0} завершил блокировку дороги на плитке {1}, оставив дорогу между своими городами открытой.</r></e>
+  <e k="K" key="TSA_WD_Log_Fortify_OwnTowns_SpikeTrapComplete"><s>FORTIFY OWN TOWNS: {0} finished a spike trap at tile {1}, leaving the road between own towns open.</s><r>Укрепляйте свои города: {0} завершил ловушку с шипами на плитке {1}, оставив дорогу между своими городами открытой.</r></e>
+  <e k="K" key="TSA_WD_Log_Fortify_OwnTowns_Trap"><s>FORTIFY OWN TOWNS: {0} sent a fortify crew toward tile {1}, leaving the road between own towns open.</s><r>УТЕПЛЕНИЕ СОБСТВЕННЫХ ГОРОДОВ: {0} отправил команду укреплений к плитке {1}, оставив дорогу между собственными городами открытой.</r></e>
+  <e k="K" key="TSA_WD_Log_Fortify_RemoveBlock"><s>REMOVE FORTIFICATION: {0} sent a crew to remove a road block toward tile {1}.</s><r>УДАЛЕНИЕ КОРОТКОВ: {0} отправила бригаду убрать блокпост в направлении плитки {1}.</r></e>
+  <e k="K" key="TSA_WD_Log_Fortify_RemoveBlockComplete"><s>REMOVE FORTIFICATION: {0} removed a road block at tile {1}.</s><r>УДАЛЕНИЕ КРЕПЛЕНИЯ: {0} убран дорожный блок на плитке {1}.</r></e>
+  <e k="K" key="TSA_WD_Log_Intel_Discovered"><s>INTEL: {0} discovered {1}.</s><r>РАЗВЕДКА: {0} обнаружил {1}.</r></e>
+  <e k="K" key="TSA_WD_Log_IsolationExpeditionLaunched"><s>ISOLATION: {0} dispatched settlers to found near you.</s><r>ИЗОЛЯЦИЯ: {0} отправил поселенцев рядом с вами.</r></e>
+  <e k="K" key="TSA_WD_Log_OutpostUpgradeBatchApplied"><s>OUTPOST UPGRADE: {0} completed {1} upgrades ({2}).</s><r>ОБНОВЛЕНИЕ АВПОСТА: {0} завершено {1} обновлений ({2}).</r></e>
+  <e k="K" key="TSA_WD_Log_OutpostUpgradeBatchLaunched"><s>OUTPOST UPGRADE: Caravan launched from {0} to {1} carrying {2} upgrades ({3}).</s><r>ОБНОВЛЕНИЕ АВПОСТА: Караван запущен с {0} по {1} с {2} улучшениями ({3}).</r></e>
+  <e k="K" key="TSA_WD_Log_PlayerWatchTowerBuilt"><s>{0} finished a Watch Tower on tile {1}.</s><r>{0} закончил Сторожевую Башню на плитке {1}.</r></e>
+  <e k="K" key="TSA_WD_Log_Raid_DroughtLaunched"><s>RAID: {0} dispatched a forced raid against {1} (quiet stretch).</s><r>Рейд: {0} совершил принудительный рейд на {1} (тихий участок).</r></e>
+  <e k="K" key="TSA_WD_Log_Raid_DroughtLaunchedBeyondRange"><s>RAID: {0} dispatched a forced raid against {1} (quiet stretch, beyond range).</s><r>Рейд: {0} совершил принудительный рейд против {1} (тихий участок, за пределами досягаемости).</r></e>
+  <e k="K" key="TSA_WD_Log_ScoutLaunched"><s>SCOUT: {0} dispatched {1} scout caravan(s).</s><r>РАЗВЕДЧИК: {0} отправлено {1} караван(ы) разведки.</r></e>
+  <e k="K" key="TSA_WD_Log_StrategicExpeditionLaunched"><s>EXPAND: {0} dispatched settlers toward a safer frontier (strategic).</s><r>РАСШИРЕНИЕ: {0} отправил поселенцев к более безопасной границе (стратегической).</r></e>
+  <e k="K" key="TSA_WD_Log_TraderTrade_OutcomeWithInfra"><s>{0} Also placed {1}.</s><r>{0} Также ставится {1}.</r></e>
+  <e k="K" key="TSA_WD_Log_TypeFilterClear"><s>Clear type filter</s><r>Очистить фильтр типа</r></e>
+  <e k="K" key="TSA_WD_Log_TypeFilterExclude"><s>Exclude selected</s><r>Исключить выбранное</r></e>
+  <e k="K" key="TSA_WD_Log_TypeFilterTip"><s>Filter Action Log rows by type</s><r>Фильтрация строк журнала действий по типу</r></e>
+  <e k="K" key="TSA_WD_Log_TypeFilterTitle"><s>Action type</s><r>Тип действия</r></e>
+  <e k="K" key="TSA_WD_Msg_AlliedRaidUnknownTarget"><s>{0} does not know of {1}. Allied raid order cancelled.</s><r>{0} не знает о {1}. Приказ союзников о рейде отменен.</r></e>
+  <e k="K" key="TSA_WD_Notify_NoRemotePowerSpot"><s>Alert: no remote power spot</s><r>Внимание: нет удаленной точки питания</r></e>
+  <e k="K" key="TSA_WD_Notify_NoRemotePowerSpotTooltip"><s>Silent, persistent alert when a power plant outpost has electricity for the colony but no wired remote power spot exists on the colony map. Click jumps to a power plant outpost.</s><r>Бесшумное, постоянное оповещение, когда на заставе электростанции есть электричество для колонии, но на карте колонии нет проводной удаленной точки питания. Щелчок прыгает на аванпост электростанции.</r></e>
+  <e k="K" key="TSA_WD_Notify_PlayerScoutDestroyed"><s>Letter: player scout destroyed</s><r>Письмо: разведчик игрока уничтожен.</r></e>
+  <e k="K" key="TSA_WD_Notify_PlayerScoutDestroyedTooltip"><s>When your scout traveler is destroyed on the world map (traps, AT fire, clashes, and similar).</s><r>Когда ваш разведчик-путешественник уничтожен на карте мира (ловушки, ПТ-огонь, столкновения и тому подобное).</r></e>
+  <e k="K" key="TSA_WD_Notify_PlayerScoutLifetimeExpired"><s>Letter: player scout max lifetime</s><r>Письмо: максимальное время жизни разведчика игрока</r></e>
+  <e k="K" key="TSA_WD_Notify_PlayerScoutLifetimeExpiredTooltip"><s>When your scout traveler dissolves after reaching its max lifetime. When off, you still get a short message.</s><r>Когда ваш разведчик-путешественник растворяется после достижения максимального срока службы. В выключенном состоянии вы все равно получите короткое сообщение.</r></e>
+  <e k="K" key="TSA_WD_Notify_PrisonerIntelSpill"><s>Letter: prisoner reveals a settlement</s><r>Письмо: заключенный раскрывает соглашение</r></e>
+  <e k="K" key="TSA_WD_Notify_PrisonerIntelSpillTooltip"><s>When a recruited prisoner reveals an unknown settlement (Fog of War). The letter jumps to that settlement.</s><r>Когда завербованный пленник обнаруживает неизвестное поселение (Туман войны). Письмо переходит в это поселение.</r></e>
+  <e k="K" key="TSA_WD_OpenField_WinClose"><s>Close Win</s><r>Близкая победа</r></e>
+  <e k="K" key="TSA_WD_OpenField_WinDecisive"><s>Decisive Win</s><r>Решающая победа</r></e>
+  <e k="K" key="TSA_WD_OpenField_WinNormal"><s>Normal Win</s><r>Обычная победа</r></e>
+  <e k="K" key="TSA_WD_OutpostStats_Row_RoadTimeGlitter"><s>Time per glitter segment</s><r>Время на сегмент блеска</r></e>
+  <e k="K" key="TSA_WD_OutpostStats_Row_RoadTimeGlitterTip"><s>Estimated days to prepare one glitter road segment at current cumulative Construction skill (progress bar fill only; excludes caravan travel).</s><r>Примерное количество дней для подготовки одного сегмента блестящей дороги при текущем совокупном навыке строительства (только заполнение индикатора выполнения; не включает путешествие в караване).</r></e>
+  <e k="K" key="TSA_WD_OutpostStats_Row_WatchTower"><s>Watchtower</s><r>Сторожевая башня</r></e>
+  <e k="K" key="TSA_WD_OutpostStats_Row_WatchTowerTip"><s>Watch Towers attributed to this site (placed and still queued). Each outpost and the player colony may own up to 3.</s><r>Watch Towers, приписываемые этому сайту (размещены и все еще находятся в очереди). Каждый аванпост и колония игроков могут иметь до 3-х.</r></e>
+  <e k="K" key="TSA_WD_OutpostStats_Row_WatchTowerValue"><s>{0} ({1} max)</s><r>{0} ({1} максимум)</r></e>
+  <e k="K" key="TSA_WD_OutpostUpgradeImpact_PlayerScoutLifetime"><s>Scout Lifetime</s><r>Скаутская жизнь</r></e>
+  <e k="K" key="TSA_WD_OutpostUpgrades_BatchConfirm"><s>Confirm</s><r>Подтверждать</r></e>
+  <e k="K" key="TSA_WD_OutpostUpgrades_BatchCostHeader"><s>Cost</s><r>Расходы</r></e>
+  <e k="K" key="TSA_WD_OutpostUpgrades_BatchListHeader"><s>Breakdown</s><r>Авария</r></e>
+  <e k="K" key="TSA_WD_OutpostUpgrades_BatchNeedSelection"><s>Select one or more buildable upgrades.</s><r>Выберите одно или несколько сборных улучшений.</r></e>
+  <e k="K" key="TSA_WD_OutpostUpgrades_BatchPodCost"><s>Components x{0}</s><r>Компоненты x{0}</r></e>
+  <e k="K" key="TSA_WD_OutpostUpgrades_BatchPodHeader"><s>Transport pods</s><r>Транспортные капсулы</r></e>
+  <e k="K" key="TSA_WD_OutpostUpgrades_BatchPodLaunches"><s>Drop-pod launches: {0}</s><r>Запуск десантной капсулы: {0}</r></e>
+  <e k="K" key="TSA_WD_OutpostUpgrades_BatchPodTitle"><s>Drop-pod Transport</s><r>Десантный транспорт</r></e>
+  <e k="K" key="TSA_WD_OutpostUpgrades_BatchSameLineDropped"><s>Same-line picks dropped (kept highest tier): {0}</s><r>Выборы той же линии удалены (сохранен самый высокий уровень): {0}</r></e>
+  <e k="K" key="TSA_WD_OutpostUpgrades_BatchTitle"><s>{0}: Build selected upgrades</s><r>{0}: построить выбранные улучшения.</r></e>
+  <e k="K" key="TSA_WD_OutpostUpgrades_BatchTotalHeader"><s>Total cost</s><r>Общая стоимость</r></e>
+  <e k="K" key="TSA_WD_OutpostUpgrades_BenefitLosBonus"><s>+{0} Fog of War sight</s><r>+{0} Прицел «Туман войны»</r></e>
+  <e k="K" key="TSA_WD_OutpostUpgrades_BenefitPlayerScoutLifetime"><s>+{0} scout lifetime days</s><r>+{0} дней жизни скаута</r></e>
+  <e k="K" key="TSA_WD_OutpostUpgrades_BuildSelected"><s>Build selected ({0})</s><r>Сборка выбрана ({0})</r></e>
+  <e k="K" key="TSA_WD_OutpostUpgrades_BuildSelectedTip"><s>Confirm and launch one traveler carrying {0} selected upgrade(s).</s><r>Подтвердите и запустите одного путешественника с {0} выбранными улучшениями.</r></e>
+  <e k="K" key="TSA_WD_OutpostUpgrades_ComponentsLabel"><s>Components</s><r>Компоненты</r></e>
+  <e k="K" key="TSA_WD_OutpostUpgrades_DeselectTip"><s>Remove this upgrade from the build selection.</s><r>Удалите это обновление из выбора сборки.</r></e>
+  <e k="K" key="TSA_WD_OutpostUpgrades_FilterAllBonuses"><s>All bonuses</s><r>Все бонусы</r></e>
+  <e k="K" key="TSA_WD_OutpostUpgrades_PendingCount"><s>{0} upgrades in transit</s><r>{0} обновления в пути</r></e>
+  <e k="K" key="TSA_WD_OutpostUpgrades_SelectDisabled"><s>Cannot select this upgrade right now.</s><r>Невозможно выбрать это обновление прямо сейчас.</r></e>
+  <e k="K" key="TSA_WD_OutpostUpgrades_SelectDisabledPending"><s>Cannot change selection while upgrades are in transit.</s><r>Невозможно изменить выбор, пока обновления находятся в пути.</r></e>
+  <e k="K" key="TSA_WD_OutpostUpgrades_SelectDisabledSameLine"><s>Cannot select several upgrades from the same upgrade line.</s><r>Невозможно выбрать несколько обновлений из одной линии обновлений.</r></e>
+  <e k="K" key="TSA_WD_OutpostUpgrades_SelectTip"><s>Include this upgrade in the next build order.</s><r>Включите это обновление в следующий заказ сборки.</r></e>
+  <e k="K" key="TSA_WD_PawnCol_RelevantSkillXpPerDayTip"><s>{0} XP/day in {1} for each colonist while production runs (passions and learning factor apply; stops at skill level {2}). Idle, paused, or blocked days grant nothing.</s><r>{0} опыта в день за {1} за каждого колониста во время производства (применяются увлечения и фактор обучения; останавливается на уровне навыка {2}). Дни простоя, паузы или блокировки ничего не дают.</r></e>
+  <e k="K" key="TSA_WD_PawnCol_RelevantSkillXpPerDayTip_Research"><s>{0} XP/day in {1} for each colonist while this outpost is researching (passions and learning factor apply; stops at skill level {2}). Days without an active project or researchers grant nothing.</s><r>{0} опыта в день за {1} за каждого колониста, пока этот аванпост исследует (применяются страсти и фактор обучения; останавливается на уровне навыка {2}). Дни без активного проекта или исследователей ничего не дают.</r></e>
+  <e k="K" key="TSA_WD_PawnDropPod_UnescortedFreed"><s>{0} prisoner(s)/slave(s) freed: destination was gone before arrival.</s><r>{0} заключенный(и)/раб(ы) освобождены: пункт назначения исчез до прибытия.</r></e>
+  <e k="K" key="TSA_WD_PawnDropPod_UnescortedLostFreedBoth"><s>{0} prisoner(s)/slave(s) freed and {1} mechanoid(s) lost: destination was gone before arrival.</s><r>{0} пленник(и)/раб(ы) освобождены и {1} механоид(ы) потеряны: пункт назначения исчез до прибытия.</r></e>
+  <e k="K" key="TSA_WD_PawnDropPod_UnescortedLostLabel"><s>Unescorted drop pods lost</s><r>Потеряны десантные капсулы без сопровождения.</r></e>
+  <e k="K" key="TSA_WD_PawnDropPod_UnescortedLostMechs"><s>{0} mechanoid(s) lost: destination was gone before arrival.</s><r>{0} механоид(ы) потерян: пункт назначения исчез до прибытия.</r></e>
+  <e k="K" key="TSA_WD_PawnDropPod_UnescortedSelectTip"><s>Drop pod to a player outpost or colony: no free colonist escort required for prisoners, slaves, or mechanoids.</s><r>Высадите капсулу на аванпост или колонию игрока: для пленников, рабов или механоидов бесплатное сопровождение колонистов не требуется.</r></e>
+  <e k="K" key="TSA_WD_PlayerWatchTowerCancelled"><s>Watch Tower project at {0} cancelled.</s><r>Проект Сторожевой Башни в {0} отменен.</r></e>
+  <e k="K" key="TSA_WD_PlayerWatchTowerTooltip"><s>Scouts the surrounding area in a {0} tiles radius. Cost {1} strength. About {2} days per tower (Construction skill).</s><r>Осматривает окрестности в радиусе {0} клеток. Стоимость {1} силы. Около {2} дней на башню (строительный навык).</r></e>
+  <e k="K" key="TSA_WD_PlayerWatchTowerTooltip_NoStrength"><s>Scouts the surrounding area in a {0} tiles radius. About {1} days per tower (Construction skill). Colony builds cost no strength.</s><r>Осматривает окрестности в радиусе {0} клеток. Около {1} дня на башню (Строительный навык). Постройки колоний не требуют затрат силы.</r></e>
+  <e k="K" key="TSA_WD_PlayerWatchTower_AtCap"><s>Watch Tower limit reached ({0} max)</s><r>Достигнут предел Сторожевой Башни (максимум {0})</r></e>
+  <e k="K" key="TSA_WD_PlayerWatchTower_Inspect_BuiltBy"><s>Built from {0}</s><r>Построен с {0}</r></e>
+  <e k="K" key="TSA_WD_PlayerWatchTower_Inspect_Los"><s>Sight: {0} / {1} tiles (LOS / Awareness)</s><r>Прицел: плитки {0} / {1} (LOS/Осведомленность)</r></e>
+  <e k="K" key="TSA_WD_PlayerWatchTower_InvalidTile"><s>Cannot build a Watch Tower on that tile.</s><r>На этой плитке нельзя построить Сторожевую башню.</r></e>
+  <e k="K" key="TSA_WD_PlayerWatchTower_Log_Destroyed"><s>{0} destroyed.</s><r>{0} уничтожено.</r></e>
+  <e k="K" key="TSA_WD_PlayerWatchTower_Log_DestroyedBy"><s>{0} destroyed by {1}.</s><r>{0} уничтожен {1}.</r></e>
+  <e k="K" key="TSA_WD_PlayerWatchTower_TargetPrompt"><s>Click a tile within range to place a Watch Tower. Shift-click to queue several.</s><r>Нажмите на плитку в пределах досягаемости, чтобы разместить Сторожевую башню. Нажмите, удерживая клавишу Shift, чтобы поставить в очередь несколько.</r></e>
+  <e k="K" key="TSA_WD_PlayerWatchTower_TargetSet"><s>Watch Tower project set ({0} tiles).</s><r>Набор проектов Сторожевой Башни ({0} плиток).</r></e>
+  <e k="K" key="TSA_WD_PowerPlant_InspectGenerated"><s>{0} generated</s><r>{0} создано</r></e>
+  <e k="K" key="TSA_WD_PowerPlant_InspectNeedsSpot"><s>Without a remote power spot, the colony won't receive any energy from power plant outposts ({0} available).</s><r>Без удаленной точки питания колония не будет получать энергию от аванпостов электростанций (доступно {0}).</r></e>
+  <e k="K" key="TSA_WD_Quest_EnableFortifySettlement"><s>Fortify settlement quest</s><r>Задание «Укрепить поселение»</r></e>
+  <e k="K" key="TSA_WD_Quest_EnableFortifySettlementTip"><s>About 6-12 days after the spy-ops intro ends (or around days 16-24 if that quest is off), an ally or neutral may ask you to Fortify one of their towns with a player caravan from an adjacent tile (Crafting; adds defensive strength). Offered once only. Off stops the offer; an active quest can still finish.</s><r>Примерно через 6–12 дней после завершения вступительной части шпионской операции (или примерно через 16–24 дни, если этот квест отключен) союзник или нейтральный игрок может попросить вас укрепить один из их городов караваном игроков с соседней клетки (Ремесло; добавляет защитную силу). Предлагается только один раз. Off останавливает предложение; активный квест все еще может завершиться.</r></e>
+  <e k="K" key="TSA_WD_Quest_EnableScoutWorldMap"><s>Scout the world map quest</s><r>Квест «Разведать карту мира»</r></e>
+  <e k="K" key="TSA_WD_Quest_EnableScoutWorldMapTip"><s>Once Fog of War tracking is on, after 1-5 days the closest ally or neutral town may ask you to launch a player scout from a colony or outpost. Completing it grants +5 mood for 5 days. Offered once only (skipped if you already launched a scout). Off stops the offer; an active quest can still finish.</s><r>После включения отслеживания «Туман войны» через 1–5 дней ближайший союзник или нейтральный город может попросить вас запустить разведчика игрока из колонии или аванпоста. Завершение дает +5 настроения на 5 дней. Предлагается только один раз (пропускается, если вы уже запустили разведчик). Off останавливает предложение; активный квест все еще может завершиться.</r></e>
+  <e k="K" key="TSA_WD_Quest_EnableSpyOpsSettlement"><s>Spy-ops settlement quest</s><r>Квест «Поселение шпионских операций»</r></e>
+  <e k="K" key="TSA_WD_Quest_EnableSpyOpsSettlementTip"><s>Once after days 10-16, an ally (or neutral) may ask you to weaken a shared-hostile town via player-caravan Spread Disinformation (Social) or Sabotage (Crafting) from an adjacent tile. Destroying the town is not required. Offered once only. Off stops the offer; an active quest can still finish.</s><r>Один раз по истечении дней 10–16 союзник (или нейтральный игрок) может попросить вас ослабить враждебный город с помощью каравана игроков, распространяющего дезинформацию (социальную) или саботажа (крафта) с соседней клетки. Разрушать город не обязательно. Предлагается только один раз. Off останавливает предложение; активный квест все еще может завершиться.</r></e>
+  <e k="K" key="TSA_WD_Raid_OpenField_Header"><s>Open-field clashes</s><r>Столкновения на открытом поле</r></e>
+  <e k="K" key="TSA_WD_Raid_OpenField_PreviewHeader"><s>Preview (attacker strength ratio → win chance, expected winner remnant)</s><r>Предварительный просмотр (соотношение сил атакующих → шанс на победу, ожидаемый остаток победителя)</r></e>
+  <e k="K" key="TSA_WD_Raid_OpenField_PreviewRow"><s>{0}x → {1}% win, ~{2}% remnant</s><r>{0}x → {1}% выигрыша, ~{2}% остатка</r></e>
+  <e k="K" key="TSA_WD_Raid_OpenField_Tip"><s>Traveler, caravan, and AT melee fights use this curve instead of the siege win table. Loser is wiped. Winner keeps a remnant based on how close the fight was. Hard-fought wins can wipe both sides.</s><r>В рукопашных боях путешественников, караванов и AT используется эта кривая вместо таблицы побед при осаде. Проигравший удаляется. Победитель сохраняет остаток в зависимости от того, насколько близким был бой. Тяжелая победа может уничтожить обе стороны.</r></e>
+  <e k="K" key="TSA_WD_Raid_OpenField_WinPower"><s>Win curve power</s><r>Кривая победы</r></e>
+  <e k="K" key="TSA_WD_Raid_OpenField_WinPowerTip"><s>Higher makes unequal fights more certain. Equal strength stays a coin flip. Lower allows more underdog upsets.</s><r>Чем выше, тем увереннее будут неравные бои. Равная сила остается подбросом монеты. Более низкий уровень допускает больше неудач аутсайдеров.</r></e>
+  <e k="K" key="TSA_WD_Raid_OpenField_WinnerLossClose"><s>Winner loss (close)</s><r>Проигрыш победителя (близко)</r></e>
+  <e k="K" key="TSA_WD_Raid_OpenField_WinnerLossCloseTip"><s>Strength the winner loses on a hard-fought victory. Can leave almost nothing and destroy the winner.</s><r>Силу победитель теряет в случае упорной победы. Может оставить почти ничего и уничтожить победителя.</r></e>
+  <e k="K" key="TSA_WD_Raid_OpenField_WinnerLossDecisive"><s>Winner loss (decisive)</s><r>Проигрыш победителя (решающее)</r></e>
+  <e k="K" key="TSA_WD_Raid_OpenField_WinnerLossDecisiveTip"><s>Strength the winner loses on a one-sided stomp.</s><r>Силу победитель теряет при одностороннем ударе.</r></e>
+  <e k="K" key="TSA_WD_Raid_OpenField_WinnerLossNormal"><s>Winner loss (normal)</s><r>Проигрыш победителя (нормальный)</r></e>
+  <e k="K" key="TSA_WD_Raid_OpenField_WinnerLossNormalTip"><s>Strength the winner loses on a typical victory.</s><r>Силу, которую победитель теряет при типичной победе.</r></e>
+  <e k="K" key="TSA_WD_RemotePowerSpot_GizmoShare"><s>Remote power share</s><r>Удаленное распределение мощности</r></e>
+  <e k="K" key="TSA_WD_RemotePowerSpot_GizmoShareDesc"><s>Set this spot's relative share of power from power plant outposts. Shares normalize among connected spots.</s><r>Установите относительную долю энергии, поступающую на эту точку от аванпостов электростанций. Доли нормализуются среди подключенных точек.</r></e>
+  <e k="K" key="TSA_WD_RemotePowerSpot_InspectIneligible"><s>Remote share weight {0} (not connected)</s><r>Вес удаленного общего ресурса {0} (не подключен)</r></e>
+  <e k="K" key="TSA_WD_RemotePowerSpot_InspectShare"><s>Remote share weight {0} (effective {1}%)</s><r>Вес удаленной доли {0} (эффективный {1}%)</r></e>
+  <e k="K" key="TSA_WD_RemotePowerSpot_NeedColonyHome"><s>Place this on your colony home map only.</s><r>Разместите это только на домашней карте вашей колонии.</r></e>
+  <e k="K" key="TSA_WD_RemotePowerSpot_NeedOutpostPower"><s>Remote power spots require outpost electricity (unavailable in Medieval mode or when outpost power is disabled).</s><r>Удаленным источникам питания требуется электричество на аванпосте (недоступно в режиме «Средневековье» или когда электричество на аванпосте отключено).</r></e>
+  <e k="K" key="TSA_WD_RemotePowerSpot_ShareBody"><s>Define the weight for how much of all the power produced by WD powerplant outposts this spot should get.</s><r>Определите вес, который должен получать эта точка от всей мощности, производимой силовыми установками WD.</r></e>
+  <e k="K" key="TSA_WD_RemotePowerSpot_ShareEffective"><s>Effective Share: {0} %</s><r>Эффективная доля: {0} %</r></e>
+  <e k="K" key="TSA_WD_RemotePowerSpot_ShareEffectiveWatts"><s>Effective Power: {0}</s><r>Эффективная мощность: {0}</r></e>
+  <e k="K" key="TSA_WD_RemotePowerSpot_ShareSlider"><s>Weight: {0}</s><r>Вес: {0}</r></e>
+  <e k="K" key="TSA_WD_RemotePowerSpot_ShareTitle"><s>Remote power share</s><r>Удаленное распределение мощности</r></e>
+  <e k="K" key="TSA_WD_Req_Tooltip_FishingNeedLakeOrRiver"><s>Fishing needs a coast, lake, or river on the tile.</s><r>Для рыбалки необходимо наличие на плитке побережья, озера или реки.</r></e>
+  <e k="K" key="TSA_WD_RoadBuilding_GlitterRoad"><s>Glitter road</s><r>Блестящая дорога</r></e>
+  <e k="K" key="TSA_WD_RoadGlitter"><s>Glitter Road</s><r>Блестящая дорога</r></e>
+  <e k="K" key="TSA_WD_RoadGlitter_Disabled"><s>Glitter Road (Need {1} Construction Skill, currently: {0})</s><r>Блестящая дорога (нужен {1} Строительный навык, в настоящее время: {0})</r></e>
+  <e k="K" key="TSA_WD_ScoutCaravan"><s>Scout Caravan</s><r>Караван разведчиков</r></e>
+  <e k="K" key="TSA_WD_ScoutWorldMap_LetterLabelAskerGone"><s>Quest failed: {0}</s><r>Квест провален: {0}</r></e>
+  <e k="K" key="TSA_WD_ScoutWorldMap_LetterLabelExpired"><s>Quest expired: [resolvedQuestName]</s><r>Срок действия квеста истек: [resolvedQuestName]</r></e>
+  <e k="K" key="TSA_WD_ScoutWorldMap_LetterLabelFailed"><s>Quest failed: [resolvedQuestName]</s><r>Квест провален: [resolvedQuestName]</r></e>
+  <e k="K" key="TSA_WD_ScoutWorldMap_LetterTextAskerGone"><s>{0} wanted you to start scouting from near {1}, but that town is gone. The request has failed.</s><r>{0} хотел, чтобы вы начали разведку где-то рядом с {1}, но этого города больше нет. Запрос не удался.</r></e>
+  <e k="K" key="TSA_WD_ScoutWorldMap_LetterTextExpired"><s>Time ran out on the request from [faction_name] at [askerSettlement_label] to start scouting the world map.</s><r>Время истекло по просьбе [faction_name] в [askerSettlement_label] начать исследование карты мира.</r></e>
+  <e k="K" key="TSA_WD_ScoutWorldMap_LetterTextHostile"><s>[faction_name] became hostile. The scouting request has failed.</s><r>[faction_name] стал враждебным. Запрос на разведку не удался.</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_CaravanInSightTip"><s>Player caravan {0} ({1}). {2} tiles away (within sight range {3} tiles). This row is sight context only.</s><r>Караван игроков {0} ({1}). на расстоянии {2} плитки (в пределах видимости {3} плитки). Эта строка предназначена только для контекста просмотра.</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_GotBurnedNoneTip"><s>No faction currently has a Got Burned caution against this site. That appears after a raid undercounted defenders.</s><r>Ни одна из фракций в настоящее время не имеет предостережения против этого сайта. Это появляется после того, как в рейде недосчитались защитники.</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_GotBurnedRowTip"><s>{0} got burned attacking this site. For {1} more day(s), their next plan against this target inflates known defender strength (caution only; no free neighbor discovery).</s><r>{0} обгорел, атакуя этот сайт. Еще на {1} дней их следующий план против этой цели увеличит известную силу защитника (только осторожность; открытие свободного соседа невозможно).</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Headline"><s>Intel ({0})</s><r>Интел ({0})</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_KindOutpost"><s>Outpost</s><r>Застава</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_KindSettlement"><s>Settlement</s><r>Урегулирование</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_KnownFactionAlwaysTip"><s>{0} knows this site because the player colony is always known.</s><r>{0} знает этот сайт, потому что колония игроков всегда известна.</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_KnownFactionNoTip"><s>{0} does not know this site yet. Discovery comes from line of sight, scouts, or combat.</s><r>{0} пока не знает этого сайта. Открытие происходит благодаря прямой видимости, разведке или бою.</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_KnownFactionOwnerTip"><s>{0} owns this site, so it always knows it.</s><r>{0} владеет этим сайтом, поэтому он всегда знает об этом.</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_KnownFactionYesTip"><s>{0} knows this site and can consider it for raids while raid intel fog is active.</s><r>{0} знает это место и может рассматривать его для рейдов, пока активен туман рейдовой информации.</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_No"><s>No</s><r>Нет</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Refresh"><s>Refresh</s><r>Обновить</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_RefreshTooltip"><s>Rebuild this tab's intel display now.</s><r>Восстановите отображение данных на этой вкладке прямо сейчас.</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_Active"><s>Intel used for Raid Logic?</s><r>Intel используется для Raid Logic?</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_ActiveTip"><s>Whether imperfect knowledge is used for raid planning. Requires the Activates stage to be reached. Current setting: &quot;{0}&quot;.</s><r>Используются ли несовершенные знания для планирования рейдов. Требуется достижение стадии «Активация». Текущая настройка: «{0}».</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_AlwaysKnown"><s>Always known (player colony)</s><r>Всегда известен (колония игроков)</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_AlwaysKnownTip"><s>The Player colony always known option is on, so every faction knows this colony.</s><r>Опция «Колония игрока всегда известна» включена, поэтому каждая фракция знает эту колонию.</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_Awareness"><s>Awareness range (tiles)</s><r>Диапазон осведомленности (плитки)</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_AwarenessTip"><s>Beyond Line of sight, Tier 3+ settlements and outposts and WD caravans with {0}+ strength are still spotted out to this range (Tier 2 sites need Line of sight). Greys explored tiles and shows dim icons. AT turrets and advanced buildings need Line of sight.</s><r>За пределами прямой видимости поселения и аванпосты уровня 3+, а также караваны WD силой {0}+ по-прежнему обнаруживаются в этом диапазоне (для объектов уровня 2 требуется прямая видимость). Грейс исследовал плитки и показал тусклые значки. ПТ-башням и продвинутым зданиям нужна прямая видимость.</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_BandT1"><s>T1 sight ring</s><r>Кольцо прицела Т1</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_BandT1Tip"><s>Max discover distance to a T1-class target from here: MaxLOS × {0}. Also covers AT turrets and advanced buildings.</s><r>Макс определяет расстояние до цели класса Т1 отсюда: MaxLOS × {0}. Также распространяется на противотанковые турели и усовершенствованные здания.</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_BandT2"><s>T2 sight ring</s><r>Кольцо прицела Т2</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_BandT2Tip"><s>Max discover distance to a T2-class target from here: MaxLOS × {0}.</s><r>Макс определяет расстояние до цели класса Т2 отсюда: MaxLOS × {0}.</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_BandT3"><s>T3 sight ring</s><r>Кольцо прицела Т3</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_BandT3Tip"><s>Max discover distance to a T3-class target from here: MaxLOS × {0}.</s><r>Макс определяет расстояние до цели класса Т3 отсюда: MaxLOS × {0}.</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_BandT4"><s>T4 sight ring</s><r>Кольцо прицела Т4</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_BandT4Tip"><s>Max discover distance to a T4-class target from here: MaxLOS × {0}. Largest targets are visible farthest.</s><r>Макс определяет расстояние до цели класса Т4 отсюда: MaxLOS × {0}. Самые большие цели видны дальше всего.</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_BaselineR"><s>Tier baseline</s><r>Базовый уровень уровня</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_BaselineRTip"><s>This settlement's tier attack-range baseline. Sight grows from this with age and game stage. Expert attack-range bonuses do not apply.</s><r>Базовый уровень дальности атаки этого поселения. Зрение растет от этого с возрастом и игровым этапом. Экспертные бонусы за дальность атаки не применяются.</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_DaysLeft"><s>{0} days left</s><r>{0} дней осталось</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_Los"><s>Line of sight (tiles)</s><r>Линия обзора (плитки)</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_LosTip"><s>You see everything within this distance: clear tiles, bright icons, any settlement, WD caravan, AT turret, or advanced building.</s><r>Вы видите все на этом расстоянии: прозрачные плитки, яркие значки, любое поселение, караван WD, турель AT или продвинутое здание.</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_MaxLos"><s>MaxLOS</s><r>МаксЛОС</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_MaxLosTip"><s>Current maximum line of sight. Big targets can be seen out to this edge; small targets only inside the inner rings.</s><r>Текущая максимальная линия видимости. С этого края видны большие цели; мелкие цели только внутри внутренних колец.</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_None"><s>None</s><r>Никто</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_NoneTip"><s>Nothing to list here.</s><r>Здесь нечего перечислять.</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_PerPawnAwareness"><s>Per pawn Awareness range</s><r>Диапазон осведомленности за пешку</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_PerPawnLos"><s>Per pawn Line of sight</s><r>За пешку Прямая видимость</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_SightPawns"><s>Pawns (sight)</s><r>Пешки (взгляд)</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_SightPawnsTip"><s>Each pawn adds {0} Line of sight and {1} Awareness range (before age and Late-stage growth).</s><r>Каждая пешка добавляет {0} линию обзора и {1} дальность осведомленности (до возраста и поздней стадии роста).</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_StickyOutpost"><s>Sticky outpost</s><r>Липкий аванпост</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_StickyOutpostTip"><s>After a faction discovers this outpost, it stays known even if local defense later drops into a weaker sight band.</s><r>После того, как фракция обнаруживает этот аванпост, он остается известным, даже если местная защита позже упадет в более слабую зону видимости.</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_Tracking"><s>Discovery and scouts active?</s><r>Дискавери и разведчики активны?</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Row_TrackingTip"><s>Whether discovery, scouts, and the sight gizmo run. Starts when Fog of War is on and Activates is not Never. Current setting: &quot;{0}&quot;.</s><r>Будь то открытие, разведчики и прицельная штуковина. Запускается, когда включен «Туман войны», а активируется не «Никогда». Текущая настройка: «{0}».</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Section_GotBurned"><s>Got Burned</s><r>Обгорел</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Section_KnownTo"><s>Known to</s><r>Известный</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Section_Los"><s>Line of sight</s><r>Прямая видимость</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Section_SitesInSight"><s>Settlements/Outposts in sight</s><r>Поселения/форпосты в поле зрения</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Section_TravelersInSight"><s>Travelers in sight</s><r>Путешественники на виду</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_SiteInSightTip"><s>{0}: {1} ({2}). {3} tiles away; can spot this size out to {4} tiles. Known to this site's faction: {5}.</s><r>{0}: {1} ({2}). {3} клетки на расстоянии; может определить этот размер до {4} плиток. Известен фракции этого сайта: {5}.</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_SiteValue"><s>{0}, {1} tiles</s><r>{0}, {1} плитки</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_SitesInSightNoneTip"><s>No foreign settlements or outposts currently fall inside this settlement's sight rings.</s><r>Никакие иностранные поселения или аванпосты в настоящее время не попадают в зону видимости этого поселения.</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_StickyNote"><s>Once discovered, stays known</s><r>Однажды обнаруженный, остается известным</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_TabLabel"><s>Intel</s><r>Интел</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_TravelerInSightTip"><s>WD traveler {0} ({1}). {2} tiles away (spot range {3} tiles). Already known to this settlement's faction: {4}.</s><r>WD путешественник {0} ({1}). {2} плитки (диапазон точек {3} плитки). Уже известен фракции этого поселения: {4}.</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_TravelersInSightNoneTip"><s>No foreign WD travelers or player caravans are currently within this settlement's sight rings.</s><r>Никакие иностранные путешественники WD или караваны игроков в настоящее время не находятся в пределах видимости этого поселения.</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_UnknownFaction"><s>Unknown</s><r>Неизвестный</r></e>
+  <e k="K" key="TSA_WD_SettlementIntel_Yes"><s>Yes</s><r>Да</r></e>
+  <e k="K" key="TSA_WD_SpyOps_LetterLabelExpired"><s>Quest expired: [resolvedQuestName]</s><r>Срок действия квеста истек: [resolvedQuestName]</r></e>
+  <e k="K" key="TSA_WD_SpyOps_LetterLabelFailed"><s>Quest failed: [resolvedQuestName]</s><r>Квест провален: [resolvedQuestName]</r></e>
+  <e k="K" key="TSA_WD_SpyOps_LetterLabelTargetGone"><s>Quest failed: {0}</s><r>Квест провален: {0}</r></e>
+  <e k="K" key="TSA_WD_SpyOps_LetterTextExpired"><s>Time ran out on the request from [faction_name] to weaken [enemySettlement_label].</s><r>Время истекло на запрос от [faction_name] до ослабления [enemySettlement_label].</r></e>
+  <e k="K" key="TSA_WD_SpyOps_LetterTextHostile"><s>[faction_name] became hostile. The spy-ops request has failed.</s><r>[faction_name] стал враждебным. Запрос шпионской службы не удался.</r></e>
+  <e k="K" key="TSA_WD_SpyOps_LetterTextTargetGone"><s>{0} wanted you to weaken {1}, but that town is gone. The request has failed.</s><r>{0} хотел, чтобы вы ослабили {1}, но этого города больше нет. Запрос не удался.</r></e>
+  <e k="K" key="TSA_WD_StatsPane_Intel"><s>Intel</s><r>Интел</r></e>
+  <e k="K" key="TSA_WD_StatsPane_Main"><s>Main Stats</s><r>Основная статистика</r></e>
+  <e k="K" key="TSA_WD_StatsPane_MainEmptyAt"><s>Combat details for this AT turret are on the world inspect string. Use the Intel pane for discovery.</s><r>Подробности боя для этой противотанковой башни указаны в строке проверки мира. Используйте панель Intel для обнаружения.</r></e>
+  <e k="K" key="TSA_WD_TileProductivity_FishNeedLakeOrRiver"><s>No coast, lake, or river on this tile.</s><r>На этом тайле нет побережья, озера или реки.</r></e>
+  <e k="K" key="TSA_WD_TravelerInventory_UpgradeBatchHeader"><s>Upgrades in this shipment ({0}):</s><r>Обновления в этой поставке ({0}):</r></e>
+  <e k="K" key="TSA_WD_Traveler_WatchTower"><s>Watch Tower Crew</s><r>Команда Сторожевой Башни</r></e>
+  <e k="K" key="TSA_WD_Update_2_3_70_Body"><s>
+&lt;size=16&gt;&lt;b&gt;2.3.70 - Batch Outpost Upgrades &amp; more&lt;/b&gt;&lt;/size&gt;
+
+&lt;color=#00FFFFFF&gt;Release date: November 9th 2026&lt;/color&gt;
+
+------------------------------
+
+!!!Changes apply to the 1.7 version only!!!
+
+• New Feature: You may now send several outpost upgrades with a single caravan. Multi select desired upgrades in the existing dialog. That dialog has been made prettier and more structured, separating item groups with horizontal spacers.
+
+• New Feature: Fishing outposts can now also be placed on river and lake tiles. Previously, those were limited only to coast tiles.
+
+• Bugfix: The smart electricity allocation algorithm of the PowerPlant outpost didn't work reliably. Should be fixed now.
+
+• Bugfix: Equipment sent via the All Player Gear was not sent via drop-pod despite having that option selected. Should be fixed now.
+
+</s><r>
+&lt;size=16&gt;&lt;b&gt;2.3.70 — Пакетные обновления аванпостов и многое другое&lt;/b&gt;&lt;/size&gt;
+
+&lt;color=#00FFFFFF&gt;Дата выпуска: 9 ноября 2026&lt;/color&gt;
+
+------------------------------
+
+!!!Изменения касаются только версии 1.7!!!
+
+• Новая функция: теперь вы можете отправить несколько улучшений аванпоста с одним караваном. Выберите несколько желаемых обновлений в существующем диалоговом окне. Это диалоговое окно стало более красивым и структурированным, группы элементов разделены горизонтальными разделителями.
+
+• Новая функция: рыболовные заставы теперь также можно размещать на клетках рек и озер. Раньше они были ограничены только плитками побережья.
+
+• Исправление: алгоритм интеллектуального распределения электроэнергии на аванпосте PowerPlant работал ненадёжно. Должно быть исправлено сейчас.
+
+• Исправление: снаряжение, отправленное через снаряжение для всех игроков, не отправлялось через десантную капсулу, несмотря на то, что этот параметр был выбран. Должно быть исправлено сейчас.
+
+</r></e>
+  <e k="K" key="TSA_WD_Update_2_3_70_Title"><s>Batch Outpost Upgrades &amp; more</s><r>Пакетные обновления аванпоста и многое другое</r></e>
+  <e k="K" key="TSA_WD_Update_2_3_71_Body"><s>
+&lt;size=16&gt;&lt;b&gt;2.3.71 - Color picker for factions&lt;/b&gt;&lt;/size&gt;
+
+&lt;color=#00FFFFFF&gt;Release date: November 10th 2026&lt;/color&gt;
+
+------------------------------
+
+!!!Changes apply to the 1.7 version only!!!
+
+• New Feature: Go to the WD Main Tab &gt; Configure Scope. There you can change the color of each faction via color picker. Stored per save game.
+
+</s><r>
+&lt;size=16&gt;&lt;b&gt;2.3.71 — Выбор цвета для фракций&lt;/b&gt;&lt;/size&gt;
+
+&lt;color=#00FFFFFF&gt;Дата выпуска: 10 ноября 2026&lt;/color&gt;
+
+------------------------------
+
+!!!Изменения применимы только к версии 1.7!!!
+
+• Новая функция: перейдите на главную вкладку WD &gt; «Настроить область». Там вы можете изменить цвет каждой фракции с помощью палитры цветов. Сохраняется для каждой сохраненной игры.
+
+</r></e>
+  <e k="K" key="TSA_WD_Update_2_3_71_Title"><s>Color picker for factions</s><r>Выбор цвета для фракций</r></e>
+  <e k="K" key="TSA_WD_Update_2_3_72_Body"><s>
+&lt;size=16&gt;&lt;b&gt;2.3.72 - NPC fog of war, Glitter Roads, Armory QOL&lt;/b&gt;&lt;/size&gt;
+
+&lt;color=#00FFFFFF&gt;Release date: November 15th 2026&lt;/color&gt;
+
+------------------------------
+
+!!!Changes apply to the 1.7 version only!!!
+
+• New feature: NPC line of sight and knowledge graph. Requires manual activation via mod settings in the new menu &quot;Intel&quot;. When activated, NPC factions will no longer know everything going on on the world map but need to discover enemies first. Settlements and caravans have different line of sight that can be toggled via gizmo. Only discovered targets can be raided. Known limitations: When a settlement is destroyed or changes its owner, factions will automatically know this (so e.g. mortars don't shoot at an ally by mistake).
+
+• New feature: Strategic Expansion. NPC factions may now more cleverly choose a tile to expand to, avoiding the line of sight of enemies.
+
+• New feature: Scout caravans. Those will now be sent out to find enemy settlements and caravans.
+
+• Note: The player faction still knows and sees everything for the time being. Please provide feedback via Discord. The main goal here is to allow small T1 settlements in the middle of nowhere to survive as those were simply &quot;not seen/found&quot; yet due to small size.
+
+• New feature: In the armory you may now select specific pawns and items. New bulk actions to remove all weapons and inventory from selected pawns and likewise to auto assign weapons and drugs etc. (for you guys having tons of pawns at outposts).
+
+• New feature: Prisoners, slaves and mechanoids can now be sent via drop pods without having to be escorted by regular pawns (as requested via Discord).
+
+• New feature: Added a late game road type &quot;Glitter Road&quot;. Even better than asphalt roads, especially at mitigating the movement penalty from winter. But costs plasteel.
+
+• The quest where you are supposed to destroy an enemy settlement is now also won if you destroy the settlement via sabotage or disinformation action or when you e.g. shoot it via artillery or missile from a 3rd party mod (as reported via Discord).
+
+• Already shipped earlier this week via hotfix: Pawns gain XP at outposts on a daily basis now and not just at the end of a production cycle.
+
+• Already shipped earlier this week via hotfix: Goodwill drain time interval mod settings slider didn't work. Fixed now.
+
+</s><r>
+&lt;size=16&gt;&lt;b&gt;2.3.72 - NPC Туман войны, Блестящие дороги, Оружейная QOL&lt;/b&gt;&lt;/size&gt;
+
+&lt;color=#00FFFFFF&gt;Дата выпуска: 15 ноября 2026&lt;/color&gt;
+
+------------------------------
+
+!!!Изменения касаются только версии 1.7!!!
+
+• Новая функция: линия обзора NPC и график знаний. Требуется ручная активация через настройки мода в новом меню &quot;Intel&quot;. При активации фракции NPC больше не будут знать всего, что происходит на карте мира, но сначала им нужно будет обнаружить врагов. Поселения и караваны имеют разную линию обзора, которую можно переключать с помощью гизмо. Нападать можно только на обнаруженные цели. Известные ограничения: когда поселение разрушается или меняет своего владельца, фракции автоматически узнают об этом (например, минометы не стреляют по союзнику по ошибке).
+
+• Новая функция: стратегическое расширение. Фракции NPC теперь могут более разумно выбирать плитку для расширения, избегая прямой видимости врагов.
+
+• Новая функция: караваны разведчиков. Теперь они будут отправлены на поиски вражеских поселений и караванов.
+
+• Примечание: фракция игроков пока все еще знает и видит все. Пожалуйста, оставьте отзыв через Discord. Основная цель здесь — позволить небольшим поселениям Т1 в глуши выжить, поскольку их просто «не видели/нашли» еще из-за небольшого размера.
+
+• Новая функция: теперь в арсенале вы можете выбирать определенные пешки и предметы. Новые массовые действия по удалению всего оружия и инвентаря из выбранных пешек, а также для автоматического назначения оружия, наркотиков и т. д. (для вас, ребята, у которых на аванпостах куча пешек).
+
+• Новая функция: пленников, рабов и механоидов теперь можно отправлять через десантные капсулы без необходимости сопровождения обычных пешек (как было запрошено через Discord).
+
+• Новая функция: добавлен Тип дороги поздней игры «Блестящая дорога». Даже лучше, чем асфальтированные дороги, особенно в плане смягчения штрафов за передвижение зимой. Но стоит пластали.
+
+• Квест, в котором вы должны уничтожить вражеское поселение, теперь также выиграется, если вы уничтожите поселение с помощью диверсии или дезинформации или, например, когда вы уничтожите поселение с помощью диверсии или дезинформации. стреляйте из артиллерии или ракет из стороннего мода (как сообщается в Discord).
+
+• Уже отправлено ранее на этой неделе с исправлением: пешки получают XP на аванпостах теперь ежедневно, а не только в конце производственного цикла.
+
+• Уже отправлено ранее на этой неделе с исправлением: слайдер настроек мода «Утечка доброй воли» не работал. Исправлено.
+
+</r></e>
+  <e k="K" key="TSA_WD_Update_2_3_72_Title"><s>NPC fog of war, Glitter Roads, Armory QOL</s><r>NPC «Туман войны», «Блестящие дороги», «Оружейная QOL»</r></e>
+  <e k="K" key="TSA_WD_Update_2_3_73_Body"><s>
+&lt;size=16&gt;&lt;b&gt;2.3.73 - View world map as Faction &amp; Bugfixes&lt;/b&gt;&lt;/size&gt;
+
+&lt;color=#00FFFFFF&gt;Release date: November 16th 2026&lt;/color&gt;
+
+------------------------------
+
+!!!Changes apply to the 1.7 version only!!!
+
+• New feature: View world map as faction. With the new simple fog of war system you can now view the world as a specific faction. This will hide any settlements, AT turrets, advanced buildings and WD travelers they have not discovered yet.
+
+• Bugfix: The new Glitter Roads could appear in the initial world generation. Fixed that.
+
+• Bugfix: Fixed a rare issue where on a WD ambush/clash map enemies spawned on a tile from where they could not reach the player.
+
+</s><r>
+&lt;size=16&gt;&lt;b&gt;2.3.73 — Просмотр карты мира как фракции и исправления ошибок&lt;/b&gt;&lt;/size&gt;
+
+&lt;color=#00FFFFFF&gt;Дата выпуска: 16 ноября 2026&lt;/color&gt;
+
+------------------------------
+
+!!!Изменения применяются только к версии 1.7!!!
+
+• Новая функция: просмотр карты мира как фракции. Благодаря новой простой системе тумана войны вы теперь можете рассматривать мир как определенную фракцию. Это скроет все поселения, AT-турели, продвинутые здания и путешественников WD, которых они еще не обнаружили.
+
+• Исправление: новые блестящие дороги могли появиться в первом поколении мира. Исправлено.
+
+• Исправление: исправлена ​​редкая проблема, из-за которой на карте засады/столкновения WD враги появлялись на плитке, откуда они не могли добраться до игрока.
+
+</r></e>
+  <e k="K" key="TSA_WD_Update_2_3_73_Title"><s>View world map as Faction &amp; Bugfixes</s><r>Просмотр карты мира в виде фракций и исправлений ошибок</r></e>
+  <e k="K" key="TSA_WD_Update_2_3_74_Body"><s>
+&lt;size=16&gt;&lt;b&gt;2.3.74 - Bugfixes and QOL&lt;/b&gt;&lt;/size&gt;
+
+&lt;color=#00FFFFFF&gt;Release date: November 18th 2026&lt;/color&gt;
+
+------------------------------
+
+!!!Changes apply to the 1.7 version only!!!
+
+• New feature: Any outpost may now hold any item. This allows you to also strip items from or add to pawns in the Armory tab. The Armory tab now also lists animals, mechs, and Vehicles Expanded vehicles, because those might carry items you want to unload (or load).
+
+• Bugfix: The code was already there to move prisoners from outpost to outpost via drop pod without a regular pawn escort. The UI had no way to do this yet. Fixed now.
+
+• Bugfix: The hotkey toggle (default Left Alt) for WD actions can now be fully unassigned. Other keys like Right Shift also work properly.
+
+• Bugfix: Animal portraits should now be colorized properly in all WD windows.
+
+• Most of those were flagged or requested via Discord. Make sure to join the server.
+
+</s><r>
+&lt;size=16&gt;&lt;b&gt;2.3.74 — Исправления ошибок и качество жизни&lt;/b&gt;&lt;/size&gt;
+
+&lt;color=#00FFFFFF&gt;Дата выпуска: 18 ноября 2026&lt;/color&gt;
+
+------------------------------
+
+!!!Изменения касаются только версии 1.7!!!
+
+• Новая функция: теперь любой аванпост может содержать любой предмет. Это позволяет вам также снимать предметы с пешек или добавлять их на вкладке «Арсенал». На вкладке «Оружейная» теперь также перечислены животные, механизмы и транспортные средства. Расширенные транспортные средства, поскольку они могут нести предметы, которые вы хотите выгрузить (или загрузить).
+
+• Исправление: уже существовал код для перемещения заключенных с аванпоста на аванпост через десантную капсулу без обычного сопровождения пешки. В пользовательском интерфейсе еще не было возможности сделать это. Исправлено.
+
+• Исправление: переключатель горячей клавиши (по умолчанию левый Alt) для действий WD теперь можно полностью отменить. Другие клавиши, такие как правый сдвиг, также работают правильно.
+
+• Исправление: портреты животных теперь должны правильно раскрашиваться во всех окнах WD.
+
+• Большинство из них были помечены или запрошены через Discord. Обязательно зарегистрируйтесь на сервере.
+
+</r></e>
+  <e k="K" key="TSA_WD_Update_2_3_74_Title"><s>Bugfixes and QOL</s><r>Исправления ошибок и качество жизни</r></e>
+  <e k="K" key="TSA_WD_Update_2_3_75_Body"><s>
+&lt;size=16&gt;&lt;b&gt;2.3.75 - Strategic expansion, road&lt;&gt;trench crossing, new quests&lt;/b&gt;&lt;/size&gt;
+
+&lt;color=#00FFFFFF&gt;Release date: November 19th 2026&lt;/color&gt;
+
+------------------------------
+
+!!!Changes apply to the 1.7 version only!!!
+
+• Improved Strategic Expansion so factions should do a better job finding a tugged-away spot for a new settlement outside of enemy range.
+
+• New feature: few players knew you can send a high-Social pawn next to an enemy settlement on the world map to Spread Disinformation (reduces settlement strength and may even destroy it). The same idea works with a high-Crafting pawn for Sabotage on enemies, and Fortify on neutral or allied settlements. Added one-off intro quests in the first 10–20 days that award goodwill when you perform those actions.
+
+• Bugfix: the Build Road quest could fail to count bridges, or be offered for a settlement already connected by road. Fixed.
+
+• On a successful trade, trading parties may now also receive an advanced building (stable, silo, etc.) or an AT turret.
+
+• Roads may now cross trenches at a near-right angle on a shared world tile.
+
+• Bugfix: removing all pawns from an outpost via drop pod now properly destroys the empty outpost, same as the land-travel path.
+
+</s><r>
+&lt;size=16&gt;&lt;b&gt;2.3.75 - Стратегическое расширение, дорога&lt;&gt;переход траншей, новые квесты&lt;/b&gt;&lt;/size&gt;
+
+&lt;color=#00FFFFFF&gt;Дата выхода: 19 ноября 2026&lt;/color&gt;
+
+------------------------------
+
+!!!Изменения применимы только к версии 1.7!!!
+
+• Улучшено стратегическое расширение, поэтому фракции должны лучше справляться с поиском укромного места для нового поселения за пределами противника. диапазон.
+
+• Новая функция: немногие игроки знали, что вы можете отправить пешку с высоким социальным статусом рядом с вражеским поселением на карте мира для распространения дезинформации (уменьшает силу поселения и может даже уничтожить его). Та же идея работает с пешкой высокого уровня для саботажа врагов и укрепления нейтральных или союзных поселений. Добавлены одноразовые вступительные квесты в первые 10–20 дней, которые награждают доброй волей за выполнение этих действий.
+
+• Исправление: квест «Построить дорогу» мог не учитывать мосты или предлагаться для поселения, уже соединенного дорогой. Исправлено.
+
+• При успешной торговле торговые группы теперь также могут получить усовершенствованное здание (конюшня, бункер и т. д.) или противотанковую турель.
+
+• Дороги теперь могут пересекать траншеи под почти прямым углом на общей плитке мира.
+
+• Исправление: удаление всех пешек с аванпоста с помощью десантной капсулы. теперь корректно уничтожает пустой аванпост, как и путь по суше.
+
+</r></e>
+  <e k="K" key="TSA_WD_Update_2_3_75_Title"><s>Strategic expansion, road&lt;&gt;trench crossing, new quests</s><r>Стратегическое расширение, пересечение дорог&lt;&gt;траншей, новые квесты.</r></e>
+  <e k="K" key="TSA_WD_Update_2_3_76_Body"><s>
+&lt;size=16&gt;&lt;b&gt;2.3.76 - Fog of War &amp; more&lt;/b&gt;&lt;/size&gt;
+
+&lt;color=#00FFFFFF&gt;Release date: November 22nd 2026&lt;/color&gt;
+
+------------------------------
+
+!!!Changes apply to the 1.7 version only!!!
+
+• New Feature: Full fog of war. The world map starts completely black. Both you and NPC factions need to scout it. You can only interact with and attack what you see. Settlements and outposts have different lines of sight. The &quot;Build&quot; menu is now &quot;Build &amp; Scout&quot; so you can dispatch plain scout caravans (slightly faster, slightly higher LOS, try to avoid traps known at dispatch). Select multiple waypoints. Max lifetime: 2 days.
+
+• Kill switch for the whole feature on the main WD mod settings page if you do not want it. Fine-tune in the &quot;Intel&quot; tab.
+
+• Fog of War significantly changes the balance. Highly recommended to reset all mod settings. With fewer fights until enemies find each other, settlement tier upgrades and similar pacing were slowed.
+
+• Any settlement and caravan has a real Line of sight plus an extended Awareness range. Large caravans and T3+ settlements are already visible in the Awareness range. Visualize ranges via the Line of Sight gizmo on those world objects.
+
+• Knowledge is global: if a faction sees your outpost or caravan, anyone in that faction knows forever. Open the Stats tab of your outpost or colony, then Intel, to see who knows you.
+
+• New quests introduce these mechanics (e.g. scouting). The closest neutral faction reveals itself after 3 in-game days and asks you to start scouting, awarding a mood buff.
+
+• Rebalance of virtual caravan clashes on the open world map. Uses its own curve, not the settlement/outpost attack math.
+
+• New Feature: WD Power Spot. Place several and connect them to power. Select each and choose how much of your WD PowerPlant outpost energy that spot should get (fine-tune grids). Without spots, each grid still gets an equal share (same as before).
+
+• Bugfix: Prisoners sent from Outpost A to Outpost B should no longer be instantly recruited as colonists; they keep their previous resistance.
+
+• Many smaller tweaks and bugfixes.
+
+</s><r>
+&lt;size=16&gt;&lt;b&gt;2.3.76 — Туман войны и не только&lt;/b&gt;&lt;/size&gt;
+
+&lt;color=#00FFFFFF&gt;Дата выпуска: 22 ноября 2026&lt;/color&gt;
+
+------------------------------
+
+!!!Изменения касаются только версии 1.7!!!
+
+• Новая функция: Полный туман войны. Карта мира начинается полностью черной. И вам, и фракциям NPC необходимо его разведать. Вы можете взаимодействовать и атаковать только то, что видите. Поселения и аванпосты имеют разные линии обзора. Меню «Строительство» теперь называется «Строительство и разведка», поэтому вы можете отправлять простые караваны разведчиков (немного быстрее, немного выше уровень видимости, старайтесь избегать ловушек, известных при отправке). Выберите несколько путевых точек. Максимальный срок службы: 2 дня.
+
+• Кнопка отключения всей функции на главной странице настроек мода WD, если она вам не нужна. Точная настройка во вкладке «Интел».
+
+• Туман войны существенно меняет баланс. Настоятельно рекомендуется сбросить все настройки мода. Из-за меньшего количества боев до тех пор, пока враги не найдут друг друга, повышение уровня поселения и аналогичные темпы были замедлены.
+
+• Любое поселение и караван имеют реальную линию видимости плюс расширенный диапазон осведомленности. Большие караваны и поселения Т3+ уже видны в диапазоне осведомленности. Визуализируйте дальность действия с помощью устройства «Линия обзора» на этих мировых объектах.
+
+• Знания глобальны: если фракция увидит ваш аванпост или караван, любой член этой фракции узнает об этом навсегда. Откройте вкладку «Статистика» вашего аванпоста или колонии, затем Intel, чтобы узнать, кто вас знает.
+
+• Новые квесты вводят эту механику (например, разведку). Ближайшая нейтральная фракция появляется через 3 игровых дня и просит вас начать разведку, получая положительный эффект настроения.
+
+• Ребалансировка виртуальных столкновений караванов на карте открытого мира. Использует свою собственную кривую, а не математику атаки поселений/аванпостов.
+
+• Новая функция: WD Power Spot. Разместите несколько и подключите их к питанию. Выберите каждый из них и укажите, сколько энергии вашего аванпоста WD PowerPlant должно получать это место (тонкая настройка сеток). Без пятен каждая сетка по-прежнему получает равную долю (так же, как и раньше).
+
+• Исправление: заключенные, отправленные с заставы A на заставу B, больше не должны мгновенно набираться в качестве колонистов; они сохраняют свое прежнее сопротивление.
+
+• Множество мелких настроек и исправлений.
+
+</r></e>
+  <e k="K" key="TSA_WD_Update_2_3_76_Title"><s>Fog of War &amp; more</s><r>Туман войны и многое другое</r></e>
+  <e k="K" key="TSA_WD_Update_2_3_77_Body"><s>
+&lt;size=16&gt;&lt;b&gt;2.3.77 - FoW performance, Watchtower, Bugfix&lt;/b&gt;&lt;/size&gt;
+
+&lt;color=#00FFFFFF&gt;Release date: November 23rd 2026&lt;/color&gt;
+
+------------------------------
+
+!!!Changes apply to the 1.7 version only!!!
+
+• Further work on the fog of war logic should cut lag a lot when the feature is active.
+
+• New Feature: players can now build a Watch Tower that provides line of sight. Hunting outpost Watch Tower upgrades also grant line of sight bonuses (likely to be reworked later so some outpost upgrades become physical objects on the world map).
+
+• Bugfix: after all outposts could store any item, they incorrectly became valid starting points for outpost upgrade, bribe, and settlement buy caravans. Those caravan types again spawn from the closest warehouse or the colony as intended.
+
+• Bugfix: vehicles from Vehicle Framework incorrectly didn't benefit from WD Glitter Roads. Now they do.
+
+• New Feature: WD caravans try to avoid traps and walking over hostile settlements/outposts in a small radius. This works by raising the perceived movement difficulty of tiles with traps and settlements so pathfinding generally steers around them. Use road blocks (even multiple layers) to make surrounding tiles harder to traverse so enemies may still cross traps or walk over your Rapid Response outpost and trigger a defense.
+
+• Wording: &quot;Hunch&quot; is now called Awareness range. Line of sight is the inner clear range: clear tiles, bright icons, and you spot everything. Awareness range is the outer band: grey explored tiles and dim icons; only Tier 3+ settlements and stronger WD caravans are spotted there (Tier 2 sites still need Line of sight).
+
+</s><r>
+&lt;size=16&gt;&lt;b&gt;2.3.77 — производительность FoW, Сторожевая башня, исправление ошибок&lt;/b&gt;&lt;/size&gt;
+
+&lt;color=#00FFFFFF&gt;Дата выпуска: 23 ноября 2026&lt;/color&gt;
+
+------------------------------
+
+!!!Изменения применимы только к версии 1.7!!!
+
+• Дальнейшая работа над логикой тумана войны должна значительно сократить задержку при включении этой функции. active.
+
+• Новая функция: игроки теперь могут построить сторожевую башню, обеспечивающую прямую видимость. Улучшения охотничьего аванпоста Сторожевой башни также дают бонусы к прямой видимости (вероятно, они будут переработаны позже, поэтому некоторые улучшения аванпоста станут физическими объектами на карте мира).
+
+• Исправление: после того, как все аванпосты могли хранить любой предмет, они неправильно становились действительными отправными точками для улучшения аванпоста, взяток и караванов покупки поселений. Эти типы караванов снова появляются на ближайшем складе или в колонии, как и предполагалось.
+
+• Исправление: транспортные средства из Vehicle Framework ошибочно не получали преимущества от WD Glitter Roads. Теперь они это делают.
+
+• Новая функция: караваны WD стараются избегать ловушек и проходить через враждебные поселения/аванпосты в небольшом радиусе. Это работает за счет повышения воспринимаемой сложности перемещения плиток с ловушками и поселениями, поэтому поиск пути обычно осуществляется вокруг них. Используйте дорожные заграждения (даже многослойные), чтобы затруднить прохождение окружающих плиток, чтобы враги могли по-прежнему пересекать ловушки или проходить через ваш аванпост быстрого реагирования и активировать защиту.
+
+• Формулировка: «Предчувствие» теперь называется диапазоном осведомленности. Линия обзора — это внутренний ясный диапазон: четкие плитки, яркие значки, и вы все видите. Диапазон осведомленности — внешняя полоса: серые исследованные плитки и тусклые значки; там замечены только поселения уровня 3+ и более сильные караваны WD (для объектов уровня 2 все еще требуется прямая видимость).
+
+</r></e>
+  <e k="K" key="TSA_WD_Update_2_3_77_Title"><s>FoW performance, Watchtower, Bugfix</s><r>Производительность FoW, Сторожевая башня, Исправление ошибок</r></e>
+  <e k="K" key="TSA_WD_Update_2_3_78_Body"><s>
+&lt;size=16&gt;&lt;b&gt;2.3.78 - Exclude Player from FOW&lt;/b&gt;&lt;/size&gt;
+
+&lt;color=#00FFFFFF&gt;Release date: November 24th 2026&lt;/color&gt;
+
+------------------------------
+
+!!!Changes apply to the 1.7 version only!!!
+
+• In the Intel mod settings you can now turn off Fog of War for the player faction. NPC FoW still applies when the feature is enabled overall.
+
+• Colony and outposts are capped at 3 Watch Towers. Destroying an outpost now also destroys its Watch Towers. A line is drawn between each Watch Tower and its outpost to show ownership.
+
+• As requested by a player: when an Empire WD trader caravan arrives at your colony, there is a 20% chance Tribute Collectors spawn instead of a normal trader. Requires the Royalty DLC and the Empire faction. Tune the chance under Caravans &amp; Trade.
+
+• Another attempt so shuttles tied to a quest are ignored by AA turrets.
+
+</s><r>
+&lt;size=16&gt;&lt;b&gt;2.3.78 - Исключить игрока из FOW&lt;/b&gt;&lt;/size&gt;
+
+&lt;color=#00FFFFFF&gt;Дата выпуска: 24 ноября 2026&lt;/color&gt;
+
+------------------------------
+
+!!!Изменения касаются только версии 1.7!!!
+
+• В настройках мода Intel теперь можно отключить Fog of War для фракции игрока. NPC FoW по-прежнему применяется, когда эта функция включена в целом.
+
+• Колония и аванпосты ограничены тремя сторожевыми башнями. Уничтожение аванпоста теперь также уничтожает его сторожевые башни. Между каждой сторожевой башней и ее аванпостом проводится линия, показывающая принадлежность.
+
+• По просьбе игрока: когда караван торговцев Empire WD прибывает в вашу колонию, с вероятностью 20% вместо обычного торговца появляются сборщики дани. Требуется DLC «Роялти» и фракция Империи. Настройте шанс в разделе «Караваны и торговля».
+
+• Еще ​​одна попытка, чтобы шаттлы, привязанные к заданию, игнорировались турелями ПВО.
+
+</r></e>
+  <e k="K" key="TSA_WD_Update_2_3_78_Title"><s>Exclude Player from FOW</s><r>Исключить игрока из FOW</r></e>
+  <e k="K" key="TSA_WD_Update_2_3_79_Body"><s>
+&lt;size=16&gt;&lt;b&gt;2.3.79 - NPC fortification tweaks &amp; more&lt;/b&gt;&lt;/size&gt;
+
+&lt;color=#00FFFFFF&gt;Release date: November 27th 2026&lt;/color&gt;
+
+------------------------------
+
+!!!Changes apply to the 1.7 version only!!!
+
+• NPCs will now remove existing road blocks if they block the path to nearby allies and there is no enemy around. Likewise, they should now try to place roadblocks along a coherent frontier if several allied settlements are around and there are no enemies.
+
+• Settlement ruins are now also hidden by Fog of War.
+
+• Bugfix: factions excluded from WD actions via the Configure Scope menu should now really be fully excluded. They were already excluded from being regular raid targets, but special raid types could still pick them.
+
+</s><r>
+&lt;size=16&gt;&lt;b&gt;2.3.79 — настройки укреплений NPC и многое другое&lt;/b&gt;&lt;/size&gt;
+
+&lt;color=#00FFFFFF&gt;Дата выпуска: 27 ноября 2026&lt;/color&gt;
+
+------------------------------
+
+!!!Изменения касаются только версии 1.7!!!
+
+• NPC теперь будут удалять существующие дорожные препятствия, если они блокируют путь к ближайшим союзникам и поблизости нет врагов. Аналогичным образом, теперь им следует попытаться разместить блокпосты вдоль единой границы, если вокруг есть несколько союзных поселений и нет врагов.
+
+• Руины поселений теперь также скрыты туманом войны.
+
+• Исправление: фракции, исключенные из действий WD через меню «Настроить область действия», теперь действительно должны быть полностью исключены. Они уже были исключены из числа обычных целей рейдов, но специальные типы рейдов все равно могли их выбирать.
+
+</r></e>
+  <e k="K" key="TSA_WD_Update_2_3_79_Title"><s>NPC fortification tweaks &amp; more</s><r>Улучшения укрепления NPC и многое другое</r></e>
+  <e k="K" key="TSA_WD_WorldSetup_RoadGlitter"><s>Glitter road</s><r>Блестящая дорога</r></e>
+</AutoTranslateCache>
