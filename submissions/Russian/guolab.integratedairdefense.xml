@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="guolab.integratedairdefense" name="联合防空 | Integrated Air Defense" language="Russian" version="1">
+  <e k="D" t="ThingDef" key="GLIAD_LegionRaidTrack.label"><s>incoming bomber formation</s><r>приближающийся строй бомбардировщиков</r></e>
+  <e k="D" t="ThingDef" key="GLIAD_TerminalTrack.label"><s>incoming missile</s><r>приближающаяся ракета</r></e>
+  <e k="D" t="WorldObjectDef" key="GLIAD_StrategicTrack.label"><s>interception track</s><r>трек перехвата</r></e>
+  <e k="K" key="GLIAD_AXF12AircraftIntercepted"><s>Your AXF-12 shot down the hostile aircraft and is returning home.</s><r>Ваш AXF-12 сбил самолет противника и возвращается домой.</r></e>
+  <e k="K" key="GLIAD_AXF12AircraftMissed"><s>Your AXF-12 missed the hostile aircraft and is returning home.</s><r>Ваш AXF-12 пропустил самолет противника и возвращается домой.</r></e>
+  <e k="K" key="GLIAD_AXF12Intercepted"><s>Your AXF-12 intercepted the incoming missile and is returning home.</s><r>Ваш AXF-12 перехватил приближающуюся ракету и возвращается домой.</r></e>
+  <e k="K" key="GLIAD_AXF12Missed"><s>Your AXF-12 missed the incoming missile and is returning home.</s><r>Ваш AXF-12 пропустил приближающуюся ракету и возвращается домой.</r></e>
+  <e k="K" key="GLIAD_AXF12NotReady"><s>The AXF-12 cannot launch right now.</s><r>AXF-12 не может запуститься прямо сейчас.</r></e>
+  <e k="K" key="GLIAD_AXF12Patrol"><s>Interception patrol</s><r>Патруль перехвата</r></e>
+  <e k="K" key="GLIAD_AXF12PatrolChasing"><s>Pursuing: {0}.</s><r>Преследование: {0}.</r></e>
+  <e k="K" key="GLIAD_AXF12PatrolChoosePoint"><s>Select an interception patrol point within native range and round-trip fuel limits.</s><r>Выберите точку патрулирования перехвата в пределах естественной дальности и ограничений на расход топлива в оба конца.</r></e>
+  <e k="K" key="GLIAD_AXF12PatrolDesc"><s>Manually dispatch a crewed AXF-12 to a world-map patrol point. While airborne, it automatically searches 30 world tiles for eligible hostile missiles or Doomsday aircraft and pursues them at one neighboring world tile every 20 ticks. It launches interceptors within its actual firing range of {0} world tiles and cruises near the patrol point when no target is available. Each launch consumes one existing aerial bomb; native capacity: {1}, firing interval: 60 ticks. The mission lasts the normal outbound travel time plus 2500 ticks. Empty reserves, the time limit, return-fuel reserves or a manual order trigger a native return flight from the current position. Retains native crew, cooldown, return-landing selection and round-trip fuel rules. The original air-raid interception command remains available.</s><r>Вручную отправьте пилотируемый AXF-12 в точку патрулирования на карте мира. Находясь в воздухе, он автоматически ищет на 30 клетках мира подходящие вражеские ракеты или самолеты Судного дня и преследует их на одной соседней клетке мира каждые 20 тиков. Он запускает перехватчики в пределах фактической дальности стрельбы {0} клеток мира и курсирует вблизи точки патрулирования, когда цель отсутствует. При каждом запуске расходуется одна существующая авиационная бомба; собственная емкость: {1}, интервал срабатывания: 60 тактов. Миссия длится обычное время исходящего путешествия плюс 2500 тиков. Пустые резервы, ограничение по времени, резервы возврата топлива или ручной приказ запускают обратный полет из текущей позиции. Сохраняется родной экипаж, время восстановления, выбор обратной посадки и правила подачи топлива туда и обратно. Исходная команда перехвата воздушного налета остается доступной.</r></e>
+  <e k="K" key="GLIAD_AXF12PatrolFuelReturn"><s>Return-fuel reserve reached; returning home.</s><r>Достигнут запас возвратного топлива; возвращаясь домой.</r></e>
+  <e k="K" key="GLIAD_AXF12PatrolGroundInspect"><s>Patrol search range: 30 world tiles; interception range: {0} world tiles.
+Patrol interception chance: strategic {1}, airspace {2} per interceptor encounter. Each launch consumes one aerial bomb; native capacity: {3}.</s><r>Диапазон поиска патруля: 30 плиток мира; дальность перехвата: {0} плиток мира. 
+Шанс перехвата патруля: стратегический {1}, воздушное пространство {2} за каждое столкновение с перехватчиком. На каждый запуск расходуется одна авиабомба; Собственная емкость: {3}.</r></e>
+  <e k="K" key="GLIAD_AXF12PatrolInspect"><s>Search range: 30 world tiles; interception range: {0} world tiles, both from the aircraft's current position.
+Bombs for interception: {1} / {2} (one per launch).
+Interception chance: strategic {3}, airspace {4} per interceptor encounter.
+{5}</s><r>Диапазон поиска: 30 плиток мира; дальность перехвата: {0} тайлов мира, как от текущего положения самолета.
+Бомбы для перехвата: {1} / {2} (по одной за запуск).
+Шанс перехвата: стратегический {3}, воздушное пространство {4} за каждое столкновение с перехватчиком.
+{5}</r></e>
+  <e k="K" key="GLIAD_AXF12PatrolLegacyInspect"><s>Legacy patrol mission: retains its original route and return procedure.
+Close interception range: {0} world tiles from the aircraft's current position.
+Bombs for interception: {1} / {2} (one per launch).
+Interception chance: strategic {3}, airspace {4} per interceptor encounter.
+{5}</s><r>Устаревшая миссия патрулирования: сохраняет исходный маршрут и процедуру возвращения.
+Дальность ближнего перехвата: {0} плиток мира от текущего положения самолета.
+Бомбы для перехвата: {1} / {2} (по одной на запуск).
+Шанс перехвата: стратегический {3}, воздушное пространство {4} за каждый Встреча с перехватчиком.
+{5}</r></e>
+  <e k="K" key="GLIAD_AXF12PatrolNoAmmo"><s>No aerial bombs. Load the AXF-12 using its native bomb-loading system; each interceptor launch consumes one bomb.</s><r>Никаких авиабомб. Загрузите AXF-12, используя родную систему бомбозарядки; на каждый пуск перехватчика расходуется одна бомба.</r></e>
+  <e k="K" key="GLIAD_AXF12PatrolOutOfRange"><s>The patrol point exceeds the current native range limit ({0} world tiles).</s><r>Точка патрулирования превышает текущий предел исходного диапазона ({0} плиток мира).</r></e>
+  <e k="K" key="GLIAD_AXF12PatrolOutbound"><s>Outbound to patrol point; automatic interception enabled.</s><r>Выезд к пункту патрулирования; автоматический перехват включен.</r></e>
+  <e k="K" key="GLIAD_AXF12PatrolReturn"><s>End patrol and return</s><r>Завершить патрулирование и вернуться</r></e>
+  <e k="K" key="GLIAD_AXF12PatrolReturnDesc"><s>Stop searching, pursuing and automatic launches, then begin the native return flight from the aircraft's current position.</s><r>Прекратите поиск, преследование и автоматические пуски, а затем начните обратный полет с текущего положения самолета.</r></e>
+  <e k="K" key="GLIAD_AXF12PatrolReturnQueued"><s>Search and automatic launches stopped; returning from the current position.</s><r>Поиск и автоматические пуски прекращены; возвращаясь с текущей позиции.</r></e>
+  <e k="K" key="GLIAD_AXF12PatrolReturning"><s>Patrol ended; returning home.</s><r>Патруль закончился; возвращаясь домой.</r></e>
+  <e k="K" key="GLIAD_AXF12PatrolSearching"><s>Cruising near the patrol point; searching for hostile aircraft and missiles.</s><r>Рейсирование вблизи пункта патрулирования; поиск вражеских самолетов и ракет.</r></e>
+  <e k="K" key="GLIAD_AXF12PatrolStationed"><s>On patrol; automatic interception enabled.</s><r>В патруле; автоматический перехват включен.</r></e>
+  <e k="K" key="GLIAD_FeedbackFuelReserve"><s>native consumables</s><r>родные расходники</r></e>
+  <e k="K" key="GLIAD_FeedbackFuelSpent"><s>Native consumables spent: {0} {1}</s><r>Израсходовано родных расходников: {0} {1}</r></e>
+  <e k="K" key="GLIAD_FeedbackHit"><s>hit</s><r>ударять</r></e>
+  <e k="K" key="GLIAD_FeedbackIntercepted"><s>intercepted</s><r>перехвачен</r></e>
+  <e k="K" key="GLIAD_FeedbackMiss"><s>missed</s><r>пропущенный</r></e>
+  <e k="K" key="GLIAD_FeedbackNativeResources"><s>Consumption follows the weapon's native ammunition and power rules.</s><r>Потребление соответствует собственным правилам боеприпасов и мощности оружия.</r></e>
+  <e k="K" key="GLIAD_FeedbackNoFuelReserve"><s>Consumable reserve: none</s><r>Расходный резерв: нет</r></e>
+  <e k="K" key="GLIAD_FeedbackPower"><s>Firing power: {0} W ({1} W additional)</s><r>Огневая мощность: {0} Вт ({1} Вт дополнительно)</r></e>
+  <e k="K" key="GLIAD_FeedbackPulseEnergy"><s>Battery energy spent: {0} Wd</s><r>Расход энергии аккумулятора: {0} Вт.</r></e>
+  <e k="K" key="GLIAD_FeedbackRecent"><s>Last interception: {0} ({1}) — {2}</s><r>Последний перехват: {0} ({1}) — {2}</r></e>
+  <e k="K" key="GLIAD_FeedbackUnknownSource"><s>unknown source</s><r>неизвестный источник</r></e>
+  <e k="K" key="GLIAD_InspectAirRaidFireTail"><s>After intercepting an air raid, the turret can continue firing for up to {0} ticks at its usual resource cost. A fresh target takes over immediately.</s><r>После перехвата воздушного налета турель может продолжать стрельбу до {0} тиков при обычных затратах ресурсов. Новая цель немедленно вступает во владение.</r></e>
+  <e k="K" key="GLIAD_InspectCiwsEfficiency"><s>Native interception chance per tick: {0} for missiles, {1} for other local targets.</s><r>Собственный шанс перехвата за тик: {0} для ракет, {1} для других локальных целей.</r></e>
+  <e k="K" key="GLIAD_InspectCiwsRange"><s>Interception range: {0} world tiles (world map). Added terminal interception covers the entire current map. Native shells and drop pods use threat checks.</s><r>Диапазон перехвата: {0} плитки мира (карта мира). Добавлен перехват терминала, охватывающий всю текущую карту. Собственные оболочки и десантные капсулы используют проверки угроз.</r></e>
+  <e k="K" key="GLIAD_InspectCompatibilityCiws"><s>Added compatibility chance per interception check: strategic {0}, airspace {1}, terminal {2}. Hits deal damage to aircraft with hit points.</s><r>Добавлен шанс совместимости при проверке перехвата: стратегический {0}, воздушное пространство {1}, терминал {2}. Удары наносят урон самолетам с очками жизни.</r></e>
+  <e k="K" key="GLIAD_InspectCompatibilityMissile"><s>Added compatibility chance per interceptor encounter: strategic {0}, airspace {1}.</s><r>Добавлен шанс совместимости при каждом столкновении с перехватчиком: стратегический {0}, воздушное пространство {1}.</r></e>
+  <e k="K" key="GLIAD_InspectCompatibilityPulse"><s>Added compatibility chance per shot: strategic {0}, airspace {1}.</s><r>Добавлен шанс совместимости за выстрел: стратегический {0}, воздушное пространство {1}.</r></e>
+  <e k="K" key="GLIAD_InspectEfficiencyCeleTechCiws"><s>Interception chance: {0} per proximity burst (Scorer on this map)</s><r>Шанс перехвата: {0} за взрыв с близкого расстояния (Бомбардир на этой карте)</r></e>
+  <e k="K" key="GLIAD_InspectEfficiencyFighter"><s>Interception chance (existing compatibility sortie): airspace {0} per sortie.</s><r>Шанс перехвата (существующий вылет совместимости): воздушное пространство {0} за вылет.</r></e>
+  <e k="K" key="GLIAD_InspectEfficiencyGd5"><s>Interception chance: {0} per terminal roll after the native flight timer and hit checks (hostile Scorer)</s><r>Шанс перехвата: {0} за каждый бросок терминала после встроенного таймера полета и проверок попадания (враждебный бомбардир)</r></e>
+  <e k="K" key="GLIAD_InspectEfficiencyHel"><s>Interception chance: {0} per burst (compat. targets)</s><r>Шанс перехвата: {0} за взрыв (совместимые цели)</r></e>
+  <e k="K" key="GLIAD_InspectEfficiencySam"><s>Interception chance: {0} at proximity (compat. aircraft)</s><r>Вероятность перехвата: {0} при близком расстоянии (совместимый самолет)</r></e>
+  <e k="K" key="GLIAD_InspectFighterStrategic"><s>Existing compatibility sortie: strategic {0} per sortie.</s><r>Существующий вылет по совместимости: стратегический {0} за вылет.</r></e>
+  <e k="K" key="GLIAD_InspectFlyingPawns"><s>Hostile units in normal flight use the map-wide range and terminal hit chance shown above. Other interception targets take priority. Hits deal weapon damage.</s><r>Враждебные юниты в обычном полете используют диапазон по всей карте и шанс попадания в терминал, показанный выше. Другие цели перехвата имеют приоритет. Удары наносят урон оружием.</r></e>
+  <e k="K" key="GLIAD_InspectGd5NativeRange"><s>Native target range: {0}–{1} cells</s><r>Собственный целевой диапазон: {0}–{1} ячеек.</r></e>
+  <e k="K" key="GLIAD_InspectHelModeAll"><s>Current interception mode: all shells</s><r>Текущий режим перехвата: все снаряды</r></e>
+  <e k="K" key="GLIAD_InspectHelModeEnemy"><s>Current interception mode: enemy shells</s><r>Текущий режим перехвата: снаряды противника</r></e>
+  <e k="K" key="GLIAD_InspectManualRange"><s>Interception range: manual world targeting. Seeker range depends on the interceptor warhead.</s><r>Дальность перехвата: ручное наведение на мир. Дальность ГСН зависит от боевой части перехватчика.</r></e>
+  <e k="K" key="GLIAD_InspectMapCoverage"><s>Added terminal interception range: the entire current map.</s><r>Добавлена ​​дальность перехвата терминала: вся текущая карта.</r></e>
+  <e k="K" key="GLIAD_InspectMethodCannon"><s>Compatibility weapon category: cannon (includes lasers)</s><r>Категория совместимого оружия: пушка (включая лазеры)</r></e>
+  <e k="K" key="GLIAD_InspectMethodMissile"><s>Compatibility weapon category: missile</s><r>Категория совместимого оружия: ракета</r></e>
+  <e k="K" key="GLIAD_InspectMissileEfficiency"><s>Native interception chance: rolled near native targets using warhead efficiency, both speeds, and the target's interception resistance.</s><r>Собственный шанс перехвата: прокатывается рядом с собственными целями, используя эффективность боеголовки, скорость и сопротивление цели перехвату.</r></e>
+  <e k="K" key="GLIAD_InspectMissileEfficiencyMixed"><s>Native interception chance: conventional interceptors roll near native targets using warhead efficiency, both speeds, and target resistance. Nuclear interceptors detonate once within proximity of native targets.</s><r>Собственный шанс перехвата: обычные перехватчики катятся рядом с собственными целями, используя эффективность боеголовки, скорость и сопротивление цели. Ядерные перехватчики взрываются однажды в непосредственной близости от местных целей.</r></e>
+  <e k="K" key="GLIAD_InspectMissileEfficiencyNuclear"><s>Native interception chance: nuclear interceptors detonate once within proximity of native targets.</s><r>Собственный шанс перехвата: ядерные перехватчики взрываются один раз в непосредственной близости от собственных целей.</r></e>
+  <e k="K" key="GLIAD_InspectMissileNoWarhead"><s>Interception chance: no anti-air missiles loaded.</s><r>Вероятность перехвата: зенитные ракеты не загружены.</r></e>
+  <e k="K" key="GLIAD_InspectMissileSeeker"><s>{0} {1} world tiles</s><r>{0} {1} плитки мира</r></e>
+  <e k="K" key="GLIAD_InspectMissileSeekers"><s>Warhead seeker range: {0}</s><r>Дальность ГСН боеголовки: {0}</r></e>
+  <e k="K" key="GLIAD_InspectPulseEfficiency"><s>Native interception chance: {0} per shot, with a {1}-tick cooldown. Shots are guaranteed to hit a locked native satellite.</s><r>Собственный шанс перехвата: {0} за выстрел, с временем восстановления {1}. Выстрелы гарантированно поражают захваченный родной спутник.</r></e>
+  <e k="K" key="GLIAD_InspectPulseRange"><s>Interception range: {0} world tiles. Native shells and drop pods use threat checks.</s><r>Диапазон перехвата: {0} плиток мира. Собственные оболочки и десантные капсулы используют проверки угроз.</r></e>
+  <e k="K" key="GLIAD_InspectRangeBetween"><s>Native interception range: {0}–{1} cells</s><r>Собственный диапазон перехвата: {0}–{1} ячеек.</r></e>
+  <e k="K" key="GLIAD_InspectRangeFighter"><s>Interception range (existing sortie): loaded friendly maps under attack.</s><r>Дальность перехвата (существующая вылазка): загружены дружественные карты, находящиеся под атакой.</r></e>
+  <e k="K" key="GLIAD_InspectRangeFighterDoomsday"><s>Interception range (existing sortie): loaded friendly maps under attack, and hostile Doomsday aircraft within {0} world tiles of those maps.</s><r>Дальность перехвата (существующий вылет): загруженные дружественные карты, находящиеся под атакой, и вражеские самолеты Судного дня в пределах {0} клеток мира от этих карт.</r></e>
+  <e k="K" key="GLIAD_InspectRangeMaximum"><s>Native interception range: {0} cells</s><r>Собственный диапазон перехвата: {0} ячеек.</r></e>
+  <e k="K" key="GLIAD_InspectSustainedHarrier"><s>Wings of Democracy Harriers: an entire strike can be intercepted before its first aircraft launches. Airborne Harriers can be intercepted individually. Checks start after {0} ticks of continuous fire at the same target.</s><r>Крылья демократии «Харриеры»: весь удар можно перехватить до запуска первых самолетов. Воздушно-десантные «Харриеры» могут быть перехвачены индивидуально. Проверки начинаются после {0} тиков непрерывного огня по одной и той же цели.</r></e>
+  <e k="K" key="GLIAD_InspectSustainedLegion"><s>Legion bomber formations: terminal interception checks begin after {0} ticks of continuous fire at the same formation.</s><r>Бомбардировочные формирования Легиона: оконечные проверки перехвата начинаются после {0} тиков непрерывного огня по тому же формированию.</r></e>
+</AutoTranslateCache>
