@@ -1,0 +1,594 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="regnas.colonyrobots" name="Regnas's Colony Robots" language="Russian" version="1">
+  <e k="D" t="BodyDef" key="CR_CleaningRobotBody.corePart.customLabel"><s>chassis</s><r>шасси</r></e>
+  <e k="D" t="BodyDef" key="CR_CleaningRobotBody.corePart.parts.0.customLabel"><s>control board</s><r>плата управления</r></e>
+  <e k="D" t="BodyDef" key="CR_CleaningRobotBody.corePart.parts.1.customLabel"><s>battery</s><r>батарея</r></e>
+  <e k="D" t="BodyDef" key="CR_CleaningRobotBody.corePart.parts.2.customLabel"><s>optical sensor</s><r>оптический датчик</r></e>
+  <e k="D" t="BodyDef" key="CR_CleaningRobotBody.corePart.parts.3.customLabel"><s>left wheel</s><r>левое колесо</r></e>
+  <e k="D" t="BodyDef" key="CR_CleaningRobotBody.corePart.parts.4.customLabel"><s>right wheel</s><r>правое колесо</r></e>
+  <e k="D" t="BodyDef" key="CR_CleaningRobotBody.label"><s>cleaning robot</s><r>робот-уборщик</r></e>
+  <e k="D" t="BodyDef" key="CR_WorkerRobotBody.corePart.customLabel"><s>chassis</s><r>шасси</r></e>
+  <e k="D" t="BodyDef" key="CR_WorkerRobotBody.corePart.parts.0.customLabel"><s>control board</s><r>плата управления</r></e>
+  <e k="D" t="BodyDef" key="CR_WorkerRobotBody.corePart.parts.1.customLabel"><s>battery</s><r>батарея</r></e>
+  <e k="D" t="BodyDef" key="CR_WorkerRobotBody.corePart.parts.2.customLabel"><s>optical sensor</s><r>оптический датчик</r></e>
+  <e k="D" t="BodyDef" key="CR_WorkerRobotBody.corePart.parts.3.customLabel"><s>left wheel</s><r>левое колесо</r></e>
+  <e k="D" t="BodyDef" key="CR_WorkerRobotBody.corePart.parts.4.customLabel"><s>right wheel</s><r>правое колесо</r></e>
+  <e k="D" t="BodyDef" key="CR_WorkerRobotBody.label"><s>work robot</s><r>рабочий робот</r></e>
+  <e k="D" t="ConceptDef" key="CR_Concept_CargoDrone.helpText"><s>Load the cargo drone with its LOAD button; haulers and hauling robots carry the items in. Then SEND it to one of your bases, a caravan or a friendly settlement.
+
+At a settlement the drone can sell its cargo and buy from the stock, all without a colonist. The drone flies home after caravan, gift and trade trips. Its battery charges from the power grid and limits how far it can fly.</s><r>Загрузите грузовой дрон с помощью кнопки ЗАГРУЗИТЬ; haulers and hauling robots carry the items in. Then SEND it to one of your bases, a caravan or a friendly settlement.
+
+At a settlement the drone can sell its cargo and buy from the stock, all without a colonist. Дрон летит домой после караванных, подарочных и торговых поездок. Его аккумулятор заряжается от электросети и ограничивает дальность полета.</r></e>
+  <e k="D" t="ConceptDef" key="CR_Concept_CargoDrone.label"><s>Cargo drone</s><r>Грузовой дрон</r></e>
+  <e k="D" t="ConceptDef" key="CR_Concept_Guard.helpText"><s>A guard robot stands watch at its GUARD POST (its charging station unless you set one) and fights enemies it can see within the guard radius. The robot alarm does not send it home.
+
+Turn on ATTACK MODE to make it leave the post and hunt every enemy on the map. Select it to see its weapon range (red ring) and guard radius (white ring).</s><r>Робот-охранник стоит на страже на своем посту охраны (его зарядной станции, если вы ее не установили) и сражается с врагами, которых он видит в радиусе действия охраны. Сигнализация робота не отправляет его домой.
+
+Включите РЕЖИМ АТАКИ, чтобы он покинул пост и охотился за каждым врагом на карте. Выберите его, чтобы увидеть дальность действия оружия (красное кольцо) и радиус защиты (белое кольцо).</r></e>
+  <e k="D" t="ConceptDef" key="CR_Concept_Guard.label"><s>Guard robots</s><r>Роботы-охранники</r></e>
+  <e k="D" t="ConceptDef" key="CR_Concept_Mining.helpText"><s>Mining robots mine rock you designate, and run deep drills and ground-penetrating scanners.
+
+Use the PROSPECT order (Orders menu) to mark spots. A mining robot surveys them, and may find a deep ore deposit right there. It then plans a robotic deep drill, which needs no power, on the deposit.</s><r>Mining robots mine rock you designate, and run deep drills and ground-penetrating scanners.
+
+Use the PROSPECT order (Orders menu) to mark spots. Робот-шахтер обследует их и может обнаружить прямо там глубокое месторождение руды. Затем компания планирует провести на месторождении глубокое роботизированное бурение, не требующее электроэнергии.</r></e>
+  <e k="D" t="ConceptDef" key="CR_Concept_Mining.label"><s>Mining robots and prospecting</s><r>Горные роботы и геологоразведка</r></e>
+  <e k="D" t="ConceptDef" key="CR_Concept_PackUpgrade.helpText"><s>Any robot can be put back into its box with its PACK UP button. It keeps its name, and the box can be carried anywhere and unpacked again.
+
+With advanced robotics, a packed basic robot can be UPGRADED to the advanced model at a fabrication bench, for plasteel and advanced components.</s><r>Любого робота можно положить обратно в коробку с помощью кнопки PACK UP. It keeps its name, and the box can be carried anywhere and unpacked again.
+
+With advanced robotics, a packed basic robot can be UPGRADED to the advanced model at a fabrication bench, for plasteel and advanced components.</r></e>
+  <e k="D" t="ConceptDef" key="CR_Concept_PackUpgrade.label"><s>Packing and upgrading robots</s><r>Упаковка и модернизация роботов</r></e>
+  <e k="D" t="ConceptDef" key="CR_Concept_RobotAlarm.helpText"><s>While the ROBOT ALARM is on, robots stop working and wait at their charging stations, out of harm's way. Guard robots keep guarding, and AI robots still fight enemies that come close.
+
+The alarm turns on by itself in danger and off again afterwards (see the mod settings). Click the alarm button in the bottom bar to switch it by hand.</s><r>Пока включена СИГНАЛИЗАЦИЯ РОБОТОВ, роботы перестают работать и ждут на своих зарядных станциях, вдали от опасности. Роботы-охранники продолжают охранять, а роботы с искусственным интеллектом по-прежнему сражаются с приближающимися врагами.
+
+В случае опасности сигнализация включается сама по себе, а затем снова выключается (см. настройки мода). Нажмите кнопку будильника в нижней панели, чтобы переключить его вручную.</r></e>
+  <e k="D" t="ConceptDef" key="CR_Concept_RobotAlarm.label"><s>Robot alarm</s><r>Робот-сигнализация</r></e>
+  <e k="D" t="ConceptDef" key="CR_Concept_Robots.helpText"><s>Robots work on their own; you do not give them orders like colonists.
+
+Each robot runs on a battery and needs a CHARGING STATION (one robot per station). It drives back to charge when the battery runs low, and is repaired while docked.
+
+Select a robot to pause it, limit it to a WORK AREA, send it to charge or find its station. Most robot settings (speeds, battery, skill levels) are in the mod settings.</s><r>Роботы работают самостоятельно; вы не отдаете им приказы, как колонисты.
+
+Каждый робот работает от аккумулятора и нуждается в ЗАРЯДНОЙ СТАНЦИИ (один робот на станцию). It drives back to charge when the battery runs low, and is repaired while docked.
+
+Select a robot to pause it, limit it to a WORK AREA, send it to charge or find its station. Большинство настроек робота (скорость, батарея, уровень навыков) находятся в настройках мода.</r></e>
+  <e k="D" t="ConceptDef" key="CR_Concept_Robots.label"><s>Colony robots</s><r>Колониальные роботы</r></e>
+  <e k="D" t="ConceptDef" key="CR_Concept_RobotsTab.helpText"><s>The ROBOTS tab in the bottom bar lists every robot on the map: battery, health, what it is doing and its work area.
+
+Sort by clicking a column title, show one robot type with the filter, and pause, charge or set the work area of all shown robots at once.</s><r>На вкладке РОБОТЫ в нижней панели перечислены все роботы на карте: аккумулятор, состояние здоровья, что он делает и его рабочая зона.
+
+Сортируйте, щелкнув заголовок столбца, отобразите один тип робота с помощью фильтра, а также приостановите, зарядите или установите рабочую зону всех показанных роботов одновременно.</r></e>
+  <e k="D" t="ConceptDef" key="CR_Concept_RobotsTab.label"><s>Robots tab</s><r>Вкладка «Роботы»</r></e>
+  <e k="D" t="JobDef" key="CR_DockAtStation.reportString"><s>docked at TargetA.</s><r>пристыкован в точке TargetA.</r></e>
+  <e k="D" t="JobDef" key="CR_Prospect_Job.reportString"><s>prospecting for ore.</s><r>поиски руды.</r></e>
+  <e k="D" t="JobDef" key="CR_RobotHaulMulti.reportString"><s>hauling several things.</s><r>таскать несколько вещей.</r></e>
+  <e k="D" t="JobDef" key="CR_RobotMilk.reportString"><s>milking TargetA.</s><r>доение TargetA.</r></e>
+  <e k="D" t="JobDef" key="CR_RobotOperateScanner.reportString"><s>operating TargetA.</s><r>рабочий TargetA.</r></e>
+  <e k="D" t="JobDef" key="CR_RobotResearch.reportString"><s>researching.</s><r>исследование.</r></e>
+  <e k="D" t="JobDef" key="CR_RobotShear.reportString"><s>shearing TargetA.</s><r>сдвиг TargetA.</r></e>
+  <e k="D" t="MainButtonDef" key="CR_RobotAlarm.description"><s>Click to turn the robot alarm on or off by hand. While the alarm is on, all robots on this map stop working and wait at their charging stations (AI robots still fight enemies that come close, and guard robots keep guarding).
+
+The alarm also turns on by itself during danger and off again when it passes, depending on the mod settings.</s><r>Нажмите, чтобы вручную включить или выключить сигнализацию робота. While the alarm is on, all robots on this map stop working and wait at their charging stations (AI robots still fight enemies that come close, and guard robots keep guarding).
+
+The alarm also turns on by itself during danger and off again when it passes, depending on the mod settings.</r></e>
+  <e k="D" t="MainButtonDef" key="CR_RobotAlarm.label"><s>robot alarm</s><r>робот-сигнализация</r></e>
+  <e k="D" t="MainButtonDef" key="CR_Robots.description"><s>All robots on this map at a glance: battery, what each one is doing, work area and pause. Click a name to jump to the robot.</s><r>Все роботы на этой карте как на ладони: батарея, что делает каждый, рабочая зона и пауза. Нажмите на имя, чтобы перейти к роботу.</r></e>
+  <e k="D" t="MainButtonDef" key="CR_Robots.label"><s>robots</s><r>роботы</r></e>
+  <e k="D" t="PawnKindDef" key="CR_AIRobotAdvancedKind.label"><s>advanced AI robot</s><r>усовершенствованный робот с искусственным интеллектом</r></e>
+  <e k="D" t="PawnKindDef" key="CR_AIRobotKind.label"><s>AI robot</s><r>У меня есть робот</r></e>
+  <e k="D" t="PawnKindDef" key="CR_CareRobotAdvancedKind.label"><s>advanced caretaker robot</s><r>продвинутый робот-смотритель</r></e>
+  <e k="D" t="PawnKindDef" key="CR_CareRobotKind.label"><s>caretaker robot</s><r>робот-смотритель</r></e>
+  <e k="D" t="PawnKindDef" key="CR_CleaningRobotAdvancedKind.label"><s>advanced cleaning robot</s><r>продвинутый робот-уборщик</r></e>
+  <e k="D" t="PawnKindDef" key="CR_CleaningRobotKind.label"><s>cleaning robot</s><r>робот-уборщик</r></e>
+  <e k="D" t="PawnKindDef" key="CR_ConstructionRobotAdvancedKind.label"><s>advanced construction robot</s><r>продвинутый строительный робот</r></e>
+  <e k="D" t="PawnKindDef" key="CR_ConstructionRobotKind.label"><s>construction robot</s><r>строительный робот</r></e>
+  <e k="D" t="PawnKindDef" key="CR_CookingRobotAdvancedKind.label"><s>advanced cooking robot</s><r>усовершенствованный кулинарный робот</r></e>
+  <e k="D" t="PawnKindDef" key="CR_CookingRobotKind.label"><s>cooking robot</s><r>кулинарный робот</r></e>
+  <e k="D" t="PawnKindDef" key="CR_FarmingRobotAdvancedKind.label"><s>advanced farming robot</s><r>усовершенствованный сельскохозяйственный робот</r></e>
+  <e k="D" t="PawnKindDef" key="CR_FarmingRobotKind.label"><s>farming robot</s><r>сельскохозяйственный робот</r></e>
+  <e k="D" t="PawnKindDef" key="CR_GuardRobotAdvancedKind.label"><s>advanced guard robot</s><r>передовой робот-охранник</r></e>
+  <e k="D" t="PawnKindDef" key="CR_GuardRobotKind.label"><s>guard robot</s><r>робот-охранник</r></e>
+  <e k="D" t="PawnKindDef" key="CR_HaulingRobotAdvancedKind.label"><s>advanced hauling robot</s><r>усовершенствованный робот-тягач</r></e>
+  <e k="D" t="PawnKindDef" key="CR_HaulingRobotKind.label"><s>hauling robot</s><r>буксирующий робот</r></e>
+  <e k="D" t="PawnKindDef" key="CR_MaintenanceRobotAdvancedKind.label"><s>advanced maintenance robot</s><r>усовершенствованный робот технического обслуживания</r></e>
+  <e k="D" t="PawnKindDef" key="CR_MaintenanceRobotKind.label"><s>maintenance robot</s><r>робот обслуживания</r></e>
+  <e k="D" t="PawnKindDef" key="CR_MiningRobotAdvancedKind.label"><s>advanced mining robot</s><r>продвинутый горный робот</r></e>
+  <e k="D" t="PawnKindDef" key="CR_MiningRobotKind.label"><s>mining robot</s><r>горный робот</r></e>
+  <e k="D" t="PawnKindDef" key="CR_RanchingRobotAdvancedKind.label"><s>advanced ranching robot</s><r>усовершенствованный робот для скотоводства</r></e>
+  <e k="D" t="PawnKindDef" key="CR_RanchingRobotKind.label"><s>ranching robot</s><r>скотоводческий робот</r></e>
+  <e k="D" t="ResearchProjectDef" key="CR_AdvancedRobotics.description"><s>Build robots from plasteel and advanced components: faster, with longer-lasting batteries, and as skilled as a master. Unlocks the advanced model of every robot you have researched.</s><r>Создавайте роботов из пластали и современных компонентов: быстрее, с более долговечными батареями и с мастерством мастера. Разблокирует усовершенствованную модель каждого робота, которого вы исследовали.</r></e>
+  <e k="D" t="ResearchProjectDef" key="CR_AdvancedRobotics.label"><s>advanced robotics</s><r>продвинутая робототехника</r></e>
+  <e k="D" t="ResearchProjectDef" key="CR_ArtificialIntelligence.description"><s>Give robots a general-purpose mind that can build, craft, mine, research and defend itself. Unlocks the AI robot.</s><r>Дайте роботам универсальный разум, который сможет строить, создавать, добывать, исследовать и защищаться. Разблокирует робота с искусственным интеллектом.</r></e>
+  <e k="D" t="ResearchProjectDef" key="CR_ArtificialIntelligence.label"><s>artificial intelligence</s><r>искусственный интеллект</r></e>
+  <e k="D" t="ResearchProjectDef" key="CR_BasicRobotics.description"><s>Build simple battery-powered robots and the charging stations they run on. Unlocks the robot charging station, the cleaning robot and the hauling robot.</s><r>Создавайте простых роботов с батарейным питанием и зарядные станции, от которых они работают. Открывает зарядную станцию ​​робота, робота-уборщика и робота-перевозчика.</r></e>
+  <e k="D" t="ResearchProjectDef" key="CR_BasicRobotics.label"><s>basic robotics</s><r>базовая робототехника</r></e>
+  <e k="D" t="ResearchProjectDef" key="CR_CargoDrones.description"><s>Build electric cargo drones that fly loads across the world: to your other bases and caravans, as gifts to settlements, or on trade runs that buy and sell goods without a colonist. Unlocks the cargo drone.</s><r>Создавайте электрические грузовые дроны, которые доставляют грузы по всему миру: на другие ваши базы и караваны, в качестве подарков поселениям или в торговых рейсах, покупающих и продающих товары без колониста. Разблокирует грузовой дрон.</r></e>
+  <e k="D" t="ResearchProjectDef" key="CR_CargoDrones.label"><s>cargo drones</s><r>грузовые дроны</r></e>
+  <e k="D" t="ResearchProjectDef" key="CR_RoboticCare.description"><s>Teach robots to carry the downed to bed and bring food to patients and prisoners. Unlocks the caretaker robot.</s><r>Научите роботов переносить сбитых в постель и приносить еду пациентам и заключенным. Разблокирует робота-смотрителя.</r></e>
+  <e k="D" t="ResearchProjectDef" key="CR_RoboticCare.label"><s>robotic care</s><r>роботизированный уход</r></e>
+  <e k="D" t="ResearchProjectDef" key="CR_RoboticConstruction.description"><s>Teach robots to build: delivering materials to blueprints, finishing frames, repairs, roofs and deconstruction. Unlocks the construction robot.</s><r>Научите роботов строить: доставлять материалы по чертежам, отделывать каркасы, делать ремонт, крышу и демонтаж. Разблокирует строительного робота.</r></e>
+  <e k="D" t="ResearchProjectDef" key="CR_RoboticConstruction.label"><s>robotic construction</s><r>роботизированное строительство</r></e>
+  <e k="D" t="ResearchProjectDef" key="CR_RoboticCooking.description"><s>Teach robots to handle food: cooking, butchering and brewing. Unlocks the cooking robot.</s><r>Научите роботов обращаться с едой: готовить, разделывать и заваривать. Разблокирует кулинарного робота.</r></e>
+  <e k="D" t="ResearchProjectDef" key="CR_RoboticCooking.label"><s>robotic cooking</s><r>роботизированная готовка</r></e>
+  <e k="D" t="ResearchProjectDef" key="CR_RoboticFarming.description"><s>Teach robots to work fields: sowing, harvesting and cutting plants. Unlocks the farming robot and protein beans.</s><r>Научите роботов работать на полях: сеять, собирать урожай и срезать растения. Открывает доступ к фермерскому роботу и протеиновым бобам.</r></e>
+  <e k="D" t="ResearchProjectDef" key="CR_RoboticFarming.label"><s>robotic farming</s><r>роботизированное сельское хозяйство</r></e>
+  <e k="D" t="ResearchProjectDef" key="CR_RoboticMaintenance.description"><s>Teach robots to look after the base: put out fires, fix broken-down machines, rearm turrets, refuel buildings and repair damage. Unlocks the maintenance robot.</s><r>Научите роботов присматривать за базой: тушить пожары, чинить сломанные машины, перевооружать турели, заправлять здания и устранять повреждения. Разблокирует робота обслуживания.</r></e>
+  <e k="D" t="ResearchProjectDef" key="CR_RoboticMaintenance.label"><s>robotic maintenance</s><r>роботизированное обслуживание</r></e>
+  <e k="D" t="ResearchProjectDef" key="CR_RoboticMining.description"><s>Teach robots to mine rock, run deep drills and scanners, and prospect for deep ore deposits. Unlocks the mining robot, the power-free robotic deep drill and the &quot;Prospect&quot; order.</s><r>Научите роботов добывать горные породы, использовать глубокие буры и сканеры, а также искать глубокие залежи руды. Открывает доступ к горному роботу, беспилотному роботу глубокого бурения и заказу «Перспектива».</r></e>
+  <e k="D" t="ResearchProjectDef" key="CR_RoboticMining.label"><s>robotic mining</s><r>роботизированная добыча полезных ископаемых</r></e>
+  <e k="D" t="ResearchProjectDef" key="CR_RoboticRanching.description"><s>Teach robots to handle farm animals: milking, shearing, slaughtering and taking animals to their pens. Unlocks the ranching robot.</s><r>Научите роботов обращаться с сельскохозяйственными животными: доить, стричь, забивать и доставлять животных в загоны. Разблокирует фермерского робота.</r></e>
+  <e k="D" t="ResearchProjectDef" key="CR_RoboticRanching.label"><s>robotic ranching</s><r>роботизированное скотоводство</r></e>
+  <e k="D" t="ResearchProjectDef" key="CR_RoboticSecurity.description"><s>Arm robots to defend the colony: armoured guard robots with built-in rifles that hold a post and fight off enemies. Unlocks the guard robot.</s><r>Вооружайте роботов для защиты колонии: бронированные роботы-охранники со встроенными винтовками, которые удерживают пост и отбиваются от врагов. Разблокирует робота-охранника.</r></e>
+  <e k="D" t="ResearchProjectDef" key="CR_RoboticSecurity.label"><s>robotic security</s><r>роботизированная безопасность</r></e>
+  <e k="D" t="ResearchTabDef" key="CR_Robotics.generalDescription"><s>Research colony robots: battery-powered machines that clean, haul, cook, farm and more.</s><r>Роботы исследовательской колонии: машины с батарейным питанием, которые убирают, перевозят, готовят, занимаются сельским хозяйством и многое другое.</r></e>
+  <e k="D" t="ResearchTabDef" key="CR_Robotics.generalTitle"><s>Robotics research projects</s><r>Исследовательские проекты в области робототехники</r></e>
+  <e k="D" t="ResearchTabDef" key="CR_Robotics.label"><s>Robotics</s><r>Робототехника</r></e>
+  <e k="D" t="ResearchTabDef" key="Regnas_ResearchTab.generalDescription"><s>Research projects of the Regnas mods: robots, fortifications, radio and more.</s><r>Исследовательские проекты модов Regnas: роботы, укрепления, радио и прочее.</r></e>
+  <e k="D" t="ResearchTabDef" key="Regnas_ResearchTab.generalTitle"><s>Regnas research projects</s><r>Исследовательские проекты Регнас</r></e>
+  <e k="D" t="ResearchTabDef" key="Regnas_ResearchTab.label"><s>Regnas</s><r>Вы правите</r></e>
+  <e k="D" t="ThingCategoryDef" key="CR_ProteinRaw.label"><s>plant protein</s><r>растительный белок</r></e>
+  <e k="D" t="ThingCategoryDef" key="CR_RobotPacks.label"><s>robot packs</s><r>пакеты роботов</r></e>
+  <e k="D" t="ThingDef" key="CR_AIRobot.description"><s>A general-purpose robot with a learning mind. It builds, crafts, mines and researches, and fights enemies that come close. It leaves items and buildings with quality to colonists, since it has no artistic touch. It runs on a battery and returns to its charging station when the battery runs low.</s><r>Универсальный робот с обучающимся умом. Он строит, создает, добывает и исследует, а также сражается с врагами, которые подходят близко. Он оставляет колонистам качественные предметы и здания, поскольку не имеет художественного оттенка. Он работает от аккумулятора и возвращается на зарядную станцию, когда аккумулятор разряжается.</r></e>
+  <e k="D" t="ThingDef" key="CR_AIRobot.label"><s>AI robot</s><r>У меня есть робот</r></e>
+  <e k="D" t="ThingDef" key="CR_AIRobot.tools.0.label"><s>fist</s><r>кулак</r></e>
+  <e k="D" t="ThingDef" key="CR_AIRobotAdvanced.description"><s>A general-purpose robot with a learning mind. It builds, crafts, mines and researches, and fights enemies that come close. It leaves items and buildings with quality to colonists, since it has no artistic touch. It runs on a battery and returns to its charging station when the battery runs low.</s><r>Универсальный робот с обучающимся умом. Он строит, создает, добывает и исследует, а также сражается с врагами, которые подходят близко. Он оставляет колонистам качественные предметы и здания, поскольку не имеет художественного оттенка. Он работает от аккумулятора и возвращается на зарядную станцию, когда аккумулятор разряжается.</r></e>
+  <e k="D" t="ThingDef" key="CR_AIRobotAdvanced.label"><s>advanced AI robot</s><r>усовершенствованный робот с искусственным интеллектом</r></e>
+  <e k="D" t="ThingDef" key="CR_AIRobotAdvanced.tools.0.label"><s>fist</s><r>кулак</r></e>
+  <e k="D" t="ThingDef" key="CR_AIRobotAdvancedPack.comps.1.useLabel"><s>Activate {0_label}</s><r>Активировать {0_label}</r></e>
+  <e k="D" t="ThingDef" key="CR_AIRobotAdvancedPack.description"><s>An advanced AI robot in its crate. Unpack it to activate the robot; it will find a free charging station on its own.</s><r>Усовершенствованный робот с искусственным интеллектом в ящике. Распакуйте его, чтобы активировать робота; он сам найдет бесплатную зарядную станцию.</r></e>
+  <e k="D" t="ThingDef" key="CR_AIRobotAdvancedPack.label"><s>packaged advanced AI robot</s><r>упакованный усовершенствованный робот с искусственным интеллектом</r></e>
+  <e k="D" t="ThingDef" key="CR_AIRobotPack.comps.1.useLabel"><s>Activate {0_label}</s><r>Активировать {0_label}</r></e>
+  <e k="D" t="ThingDef" key="CR_AIRobotPack.description"><s>An AI robot in its crate. Unpack it to activate the robot; it will find a free charging station on its own.</s><r>Робот ИИ в ящике. Распакуйте его, чтобы активировать робота; он сам найдет бесплатную зарядную станцию.</r></e>
+  <e k="D" t="ThingDef" key="CR_AIRobotPack.label"><s>packaged AI robot</s><r>упакованный робот с искусственным интеллектом</r></e>
+  <e k="D" t="ThingDef" key="CR_Bullet_GuardHeavy.label"><s>heavy robot bullet</s><r>тяжелая пуля робота</r></e>
+  <e k="D" t="ThingDef" key="CR_CareRobot.description"><s>A careful wheeled robot with padded arms. It carries the downed to bed, takes downed prisoners to their beds, and brings food to patients and prisoners. It cannot treat wounds or talk to prisoners. It runs on a battery and returns to its charging station when the battery runs low.</s><r>Осторожный колесный робот с мягкими руками. Он переносит сбитых в постель, доставляет сбитых заключенных к койкам, подносит еду больным и заключенным. Он не может лечить раны или разговаривать с заключенными. Он работает от аккумулятора и возвращается на зарядную станцию, когда аккумулятор разряжается.</r></e>
+  <e k="D" t="ThingDef" key="CR_CareRobot.label"><s>caretaker robot</s><r>робот-смотритель</r></e>
+  <e k="D" t="ThingDef" key="CR_CareRobot.tools.0.label"><s>bumper</s><r>бампер</r></e>
+  <e k="D" t="ThingDef" key="CR_CareRobotAdvanced.description"><s>A careful wheeled robot with padded arms. It carries the downed to bed, takes downed prisoners to their beds, and brings food to patients and prisoners. It cannot treat wounds or talk to prisoners. It runs on a battery and returns to its charging station when the battery runs low.</s><r>Осторожный колесный робот с мягкими руками. Он переносит сбитых в постель, доставляет сбитых заключенных к койкам, подносит еду больным и заключенным. Он не может лечить раны или разговаривать с заключенными. Он работает от аккумулятора и возвращается на зарядную станцию, когда аккумулятор разряжается.</r></e>
+  <e k="D" t="ThingDef" key="CR_CareRobotAdvanced.label"><s>advanced caretaker robot</s><r>продвинутый робот-смотритель</r></e>
+  <e k="D" t="ThingDef" key="CR_CareRobotAdvanced.tools.0.label"><s>bumper</s><r>бампер</r></e>
+  <e k="D" t="ThingDef" key="CR_CareRobotAdvancedPack.comps.1.useLabel"><s>Activate {0_label}</s><r>Активировать {0_label}</r></e>
+  <e k="D" t="ThingDef" key="CR_CareRobotAdvancedPack.description"><s>An advanced caretaker robot in its box. Unpack it to activate the robot; it will find a free charging station on its own.</s><r>Усовершенствованный робот-смотритель в своей коробке. Распакуйте его, чтобы активировать робота; он сам найдет бесплатную зарядную станцию.</r></e>
+  <e k="D" t="ThingDef" key="CR_CareRobotAdvancedPack.label"><s>packaged advanced caretaker robot</s><r>усовершенствованный робот-охранник в упаковке</r></e>
+  <e k="D" t="ThingDef" key="CR_CareRobotPack.comps.1.useLabel"><s>Activate {0_label}</s><r>Активировать {0_label}</r></e>
+  <e k="D" t="ThingDef" key="CR_CareRobotPack.description"><s>A caretaker robot in its box. Unpack it to activate the robot; it will find a free charging station on its own.</s><r>Робот-смотритель в своей коробке. Распакуйте его, чтобы активировать робота; он сам найдет бесплатную зарядную станцию.</r></e>
+  <e k="D" t="ThingDef" key="CR_CareRobotPack.label"><s>packaged caretaker robot</s><r>упакованный робот-смотритель</r></e>
+  <e k="D" t="ThingDef" key="CR_CargoDrone.description"><s>An electric cargo drone. It charges its battery from the power grid, carries a load like a transport pod and flies it across the world: land at another of your bases, hand it to one of your caravans, leave it as a gift at a settlement, or trade at a settlement without a colonist. After caravan, gift and trade missions it flies back home on its own; from your other bases you can load it and send it home. Needs open sky to take off.</s><r>Электрический грузовой дрон. Он заряжает свою батарею от электросети, несет груз, как транспортную капсулу, и летает по всему миру: приземляется на другой вашей базе, передает его одному из ваших караванов, оставляет его в качестве подарка в поселении или торгует в поселении без колониста. После каравана, подарков и торговых миссий он самостоятельно улетает домой; с других ваших баз вы можете загрузить его и отправить домой. Для взлета нужно открытое небо.</r></e>
+  <e k="D" t="ThingDef" key="CR_CargoDrone.label"><s>cargo drone</s><r>грузовой дрон</r></e>
+  <e k="D" t="ThingDef" key="CR_ChargingStation.description"><s>A charging pad for a colony robot. The robot parks here when idle and recharges its battery; cleaning robots also empty their dirt hopper here as steel slag. Draws very little power while idle and more while charging. Each station serves one robot.</s><r>Зарядная площадка для робота-колонии. Робот паркуется здесь, когда простаивает, и заряжает аккумулятор; роботы-уборщики также опорожняют здесь свой бункер для мусора в виде стального шлака. В режиме ожидания потребляет очень мало энергии и больше во время зарядки. Каждая станция обслуживает одного робота.</r></e>
+  <e k="D" t="ThingDef" key="CR_ChargingStation.label"><s>robot charging station</s><r>зарядная станция для роботов</r></e>
+  <e k="D" t="ThingDef" key="CR_CleaningRobot.description"><s>A small wheeled robot that cleans filth inside the home area. It runs on a battery, returns to its charging station when the battery runs low, and empties the dirt it collects there as steel slag.</s><r>Небольшой колесный робот, который убирает грязь внутри придомовой территории. Он работает от аккумулятора, возвращается на зарядную станцию, когда аккумулятор разряжается, и выбрасывает накопившуюся там грязь в виде стального шлака.</r></e>
+  <e k="D" t="ThingDef" key="CR_CleaningRobot.label"><s>cleaning robot</s><r>робот-уборщик</r></e>
+  <e k="D" t="ThingDef" key="CR_CleaningRobot.tools.0.label"><s>bumper</s><r>бампер</r></e>
+  <e k="D" t="ThingDef" key="CR_CleaningRobotAdvanced.description"><s>A small wheeled robot that cleans filth inside the home area. It runs on a battery, returns to its charging station when the battery runs low, and empties the dirt it collects there as steel slag.</s><r>Небольшой колесный робот, который убирает грязь внутри придомовой территории. Он работает от аккумулятора, возвращается на зарядную станцию, когда аккумулятор разряжается, и выбрасывает накопившуюся там грязь в виде стального шлака.</r></e>
+  <e k="D" t="ThingDef" key="CR_CleaningRobotAdvanced.label"><s>advanced cleaning robot</s><r>продвинутый робот-уборщик</r></e>
+  <e k="D" t="ThingDef" key="CR_CleaningRobotAdvanced.tools.0.label"><s>bumper</s><r>бампер</r></e>
+  <e k="D" t="ThingDef" key="CR_CleaningRobotAdvancedPack.comps.1.useLabel"><s>Activate {0_label}</s><r>Активировать {0_label}</r></e>
+  <e k="D" t="ThingDef" key="CR_CleaningRobotAdvancedPack.description"><s>A advanced cleaning robot in its box. Unpack it to activate the robot; it will find a free charging station on its own.</s><r>Усовершенствованный робот-уборщик в своей упаковке. Распакуйте его, чтобы активировать робота; он сам найдет бесплатную зарядную станцию.</r></e>
+  <e k="D" t="ThingDef" key="CR_CleaningRobotAdvancedPack.label"><s>packaged advanced cleaning robot</s><r>усовершенствованный робот-уборщик в упаковке</r></e>
+  <e k="D" t="ThingDef" key="CR_CleaningRobotPack.comps.1.useLabel"><s>Activate {0_label}</s><r>Активировать {0_label}</r></e>
+  <e k="D" t="ThingDef" key="CR_CleaningRobotPack.description"><s>A cleaning robot in its box. Unpack it to activate the robot; it will find a free charging station on its own.</s><r>Робот-уборщик в своей коробке. Распакуйте его, чтобы активировать робота; он сам найдет бесплатную зарядную станцию.</r></e>
+  <e k="D" t="ThingDef" key="CR_CleaningRobotPack.label"><s>packaged cleaning robot</s><r>упакованный робот-уборщик</r></e>
+  <e k="D" t="ThingDef" key="CR_ConstructionRobot.description"><s>A sturdy wheeled robot with a hammer arm. It builds what you plan like a constructor would: it delivers materials to blueprints and frames, finishes frames, repairs damaged buildings, fixes broken-down machines, builds and removes roofs, and deconstructs and uninstalls what you mark. It builds more slowly than a skilled colonist, and leaves buildings with quality (like furniture) and buildings that need more skill than it has to colonists. It runs on a battery and returns to its charging station when the battery runs low.</s><r>Крепкий колесный робот с рукой-молотом. Он строит то, что вы планируете, как конструктор: он доставляет материалы по чертежам и каркасам, завершает каркасы, ремонтирует поврежденные здания, чинит сломанные машины, строит и сносит крыши, а также разбирает и удаляет то, что вы отмечаете. Он строится медленнее, чем опытный колонист, и оставляет качественные здания (например, мебель) и здания, которые требуют большего мастерства, чем колонисты. Он работает от аккумулятора и возвращается на зарядную станцию, когда аккумулятор разряжается.</r></e>
+  <e k="D" t="ThingDef" key="CR_ConstructionRobot.label"><s>construction robot</s><r>строительный робот</r></e>
+  <e k="D" t="ThingDef" key="CR_ConstructionRobot.tools.0.label"><s>bumper</s><r>бампер</r></e>
+  <e k="D" t="ThingDef" key="CR_ConstructionRobotAdvanced.description"><s>A sturdy wheeled robot with a hammer arm. It builds what you plan like a constructor would: it delivers materials to blueprints and frames, finishes frames, repairs damaged buildings, fixes broken-down machines, builds and removes roofs, and deconstructs and uninstalls what you mark. It builds more slowly than a skilled colonist, and leaves buildings with quality (like furniture) and buildings that need more skill than it has to colonists. It runs on a battery and returns to its charging station when the battery runs low.</s><r>Крепкий колесный робот с рукой-молотом. Он строит то, что вы планируете, как конструктор: он доставляет материалы по чертежам и каркасам, завершает каркасы, ремонтирует поврежденные здания, чинит сломанные машины, строит и сносит крыши, а также разбирает и удаляет то, что вы отмечаете. Он строится медленнее, чем опытный колонист, и оставляет качественные здания (например, мебель) и здания, которые требуют большего мастерства, чем колонисты. Он работает от аккумулятора и возвращается на зарядную станцию, когда аккумулятор разряжается.</r></e>
+  <e k="D" t="ThingDef" key="CR_ConstructionRobotAdvanced.label"><s>advanced construction robot</s><r>продвинутый строительный робот</r></e>
+  <e k="D" t="ThingDef" key="CR_ConstructionRobotAdvanced.tools.0.label"><s>bumper</s><r>бампер</r></e>
+  <e k="D" t="ThingDef" key="CR_ConstructionRobotAdvancedPack.comps.1.useLabel"><s>Activate {0_label}</s><r>Активировать {0_label}</r></e>
+  <e k="D" t="ThingDef" key="CR_ConstructionRobotAdvancedPack.description"><s>An advanced construction robot in its box. Unpack it to activate the robot; it will find a free charging station on its own.</s><r>Передовой строительный робот в своей коробке. Распакуйте его, чтобы активировать робота; он сам найдет бесплатную зарядную станцию.</r></e>
+  <e k="D" t="ThingDef" key="CR_ConstructionRobotAdvancedPack.label"><s>packaged advanced construction robot</s><r>усовершенствованный строительный робот в упаковке</r></e>
+  <e k="D" t="ThingDef" key="CR_ConstructionRobotPack.comps.1.useLabel"><s>Activate {0_label}</s><r>Активировать {0_label}</r></e>
+  <e k="D" t="ThingDef" key="CR_ConstructionRobotPack.description"><s>A construction robot in its box. Unpack it to activate the robot; it will find a free charging station on its own.</s><r>Строительный робот в своей коробке. Распакуйте его, чтобы активировать робота; он сам найдет бесплатную зарядную станцию.</r></e>
+  <e k="D" t="ThingDef" key="CR_ConstructionRobotPack.label"><s>packaged construction robot</s><r>упакованный строительный робот</r></e>
+  <e k="D" t="ThingDef" key="CR_CookingRobot.description"><s>A small wheeled robot that does your Cooking bills at stoves, butcher tables and breweries, just like a cook would: it follows the bills' order and settings and fetches its own ingredients. Queue &quot;do 100 times&quot; on a stove for a big batch. It can't refuel fueled stoves. It runs on a battery and returns to its charging station when the battery runs low.</s><r>Небольшой колесный робот, который готовит счета за приготовление пищи на печах, мясных столах и в пивоварнях, как это делает повар: он следит за порядком и настройками счетов и достает свои собственные ингредиенты. Очередь «сделай 100 раз» на плите за большую партию. Он не может заправлять топливом печи. Он работает от аккумулятора и возвращается на зарядную станцию, когда аккумулятор разряжается.</r></e>
+  <e k="D" t="ThingDef" key="CR_CookingRobot.label"><s>cooking robot</s><r>кулинарный робот</r></e>
+  <e k="D" t="ThingDef" key="CR_CookingRobot.tools.0.label"><s>bumper</s><r>бампер</r></e>
+  <e k="D" t="ThingDef" key="CR_CookingRobotAdvanced.description"><s>A small wheeled robot that does your Cooking bills at stoves, butcher tables and breweries, just like a cook would: it follows the bills' order and settings and fetches its own ingredients. Queue &quot;do 100 times&quot; on a stove for a big batch. It can't refuel fueled stoves. It runs on a battery and returns to its charging station when the battery runs low.</s><r>Небольшой колесный робот, который готовит счета за приготовление пищи на печах, мясных столах и в пивоварнях, как это делает повар: он следит за порядком и настройками счетов и достает свои собственные ингредиенты. Очередь «сделай 100 раз» на плите за большую партию. Он не может заправлять топливом печи. Он работает от аккумулятора и возвращается на зарядную станцию, когда аккумулятор разряжается.</r></e>
+  <e k="D" t="ThingDef" key="CR_CookingRobotAdvanced.label"><s>advanced cooking robot</s><r>усовершенствованный кулинарный робот</r></e>
+  <e k="D" t="ThingDef" key="CR_CookingRobotAdvanced.tools.0.label"><s>bumper</s><r>бампер</r></e>
+  <e k="D" t="ThingDef" key="CR_CookingRobotAdvancedPack.comps.1.useLabel"><s>Activate {0_label}</s><r>Активировать {0_label}</r></e>
+  <e k="D" t="ThingDef" key="CR_CookingRobotAdvancedPack.description"><s>A advanced cooking robot in its box. Unpack it to activate the robot; it will find a free charging station on its own.</s><r>Усовершенствованный кулинарный робот в своей упаковке. Распакуйте его, чтобы активировать робота; он сам найдет бесплатную зарядную станцию.</r></e>
+  <e k="D" t="ThingDef" key="CR_CookingRobotAdvancedPack.label"><s>packaged advanced cooking robot</s><r>усовершенствованный робот для приготовления пищи в упаковке</r></e>
+  <e k="D" t="ThingDef" key="CR_CookingRobotPack.comps.1.useLabel"><s>Activate {0_label}</s><r>Активировать {0_label}</r></e>
+  <e k="D" t="ThingDef" key="CR_CookingRobotPack.description"><s>A cooking robot in its box. Unpack it to activate the robot; it will find a free charging station on its own.</s><r>Готовящий робот в своей коробке. Распакуйте его, чтобы активировать робота; он сам найдет бесплатную зарядную станцию.</r></e>
+  <e k="D" t="ThingDef" key="CR_CookingRobotPack.label"><s>packaged cooking robot</s><r>упакованный кулинарный робот</r></e>
+  <e k="D" t="ThingDef" key="CR_DroneIncoming.label"><s>cargo drone (incoming)</s><r>грузовой дрон (входящий)</r></e>
+  <e k="D" t="ThingDef" key="CR_DroneLeaving.label"><s>cargo drone (leaving)</s><r>грузовой дрон (уходящий)</r></e>
+  <e k="D" t="ThingDef" key="CR_FarmingRobot.description"><s>A small wheeled robot that works your fields like a grower would: it harvests ripe plants, sows growing zones and hydroponics, and cuts plants you designate for cutting. It skips plants that need more skill than it has. It runs on a battery and returns to its charging station when the battery runs low.</s><r>Небольшой колесный робот, который обрабатывает ваши поля, как фермер: он собирает спелые растения, засеивает зоны выращивания и гидропоники, а также срезает растения, которые вы указываете на срезку. Он пропускает растения, которым требуется больше навыков, чем у него есть. Он работает от аккумулятора и возвращается на зарядную станцию, когда аккумулятор разряжается.</r></e>
+  <e k="D" t="ThingDef" key="CR_FarmingRobot.label"><s>farming robot</s><r>сельскохозяйственный робот</r></e>
+  <e k="D" t="ThingDef" key="CR_FarmingRobot.tools.0.label"><s>bumper</s><r>бампер</r></e>
+  <e k="D" t="ThingDef" key="CR_FarmingRobotAdvanced.description"><s>A small wheeled robot that works your fields like a grower would: it harvests ripe plants, sows growing zones and hydroponics, and cuts plants you designate for cutting. It skips plants that need more skill than it has. It runs on a battery and returns to its charging station when the battery runs low.</s><r>Небольшой колесный робот, который обрабатывает ваши поля, как фермер: он собирает спелые растения, засеивает зоны выращивания и гидропоники, а также срезает растения, которые вы указываете на срезку. Он пропускает растения, которым требуется больше навыков, чем у него есть. Он работает от аккумулятора и возвращается на зарядную станцию, когда аккумулятор разряжается.</r></e>
+  <e k="D" t="ThingDef" key="CR_FarmingRobotAdvanced.label"><s>advanced farming robot</s><r>усовершенствованный сельскохозяйственный робот</r></e>
+  <e k="D" t="ThingDef" key="CR_FarmingRobotAdvanced.tools.0.label"><s>bumper</s><r>бампер</r></e>
+  <e k="D" t="ThingDef" key="CR_FarmingRobotAdvancedPack.comps.1.useLabel"><s>Activate {0_label}</s><r>Активировать {0_label}</r></e>
+  <e k="D" t="ThingDef" key="CR_FarmingRobotAdvancedPack.description"><s>A advanced farming robot in its box. Unpack it to activate the robot; it will find a free charging station on its own.</s><r>Усовершенствованный сельскохозяйственный робот в своей коробке. Распакуйте его, чтобы активировать робота; он сам найдет бесплатную зарядную станцию.</r></e>
+  <e k="D" t="ThingDef" key="CR_FarmingRobotAdvancedPack.label"><s>packaged advanced farming robot</s><r>усовершенствованный сельскохозяйственный робот в упаковке</r></e>
+  <e k="D" t="ThingDef" key="CR_FarmingRobotPack.comps.1.useLabel"><s>Activate {0_label}</s><r>Активировать {0_label}</r></e>
+  <e k="D" t="ThingDef" key="CR_FarmingRobotPack.description"><s>A farming robot in its box. Unpack it to activate the robot; it will find a free charging station on its own.</s><r>Сельскохозяйственный робот в своей коробке. Распакуйте его, чтобы активировать робота; он сам найдет бесплатную зарядную станцию.</r></e>
+  <e k="D" t="ThingDef" key="CR_FarmingRobotPack.label"><s>packaged farming robot</s><r>упакованный сельскохозяйственный робот</r></e>
+  <e k="D" t="ThingDef" key="CR_GuardRifle.description"><s>A rifle built into a guard robot. It is wired into the robot and falls apart if removed.</s><r>Винтовка, встроенная в робота-охранника. Он подключен к роботу и разваливается, если его снять.</r></e>
+  <e k="D" t="ThingDef" key="CR_GuardRifle.label"><s>robot rifle</s><r>робот-винтовка</r></e>
+  <e k="D" t="ThingDef" key="CR_GuardRifle.tools.0.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="CR_GuardRifle.verbs.0.label"><s>robot rifle</s><r>робот-винтовка</r></e>
+  <e k="D" t="ThingDef" key="CR_GuardRifleAdvanced.description"><s>A fast-firing rifle built into an advanced guard robot. It fires heavier bullets that hit harder and pierce armour better. It is wired into the robot and falls apart if removed.</s><r>Скорострельная винтовка, встроенная в робота-охранника. Он стреляет более тяжелыми пулями, которые поражают сильнее и лучше пробивают броню. Он подключен к роботу и разваливается, если его снять.</r></e>
+  <e k="D" t="ThingDef" key="CR_GuardRifleAdvanced.label"><s>advanced robot rifle</s><r>усовершенствованная роботизированная винтовка</r></e>
+  <e k="D" t="ThingDef" key="CR_GuardRifleAdvanced.tools.0.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="CR_GuardRifleAdvanced.verbs.0.label"><s>advanced robot rifle</s><r>усовершенствованная роботизированная винтовка</r></e>
+  <e k="D" t="ThingDef" key="CR_GuardRobot.description"><s>An armoured security robot with a built-in rifle. It stands watch at a guard post you choose (its charging station by default) and fights any enemy that comes within its guard radius, even while the robot alarm sends the other robots home. It runs on a battery and returns to its charging station when the battery runs low.</s><r>Бронированный робот-охранник со встроенной винтовкой. Он стоит на страже на выбранном вами посте охраны (его зарядная станция по умолчанию) и сражается с любым врагом, который попадает в радиус его охраны, даже когда сигнал тревоги робота отправляет других роботов домой. Он работает от аккумулятора и возвращается на зарядную станцию, когда аккумулятор разряжается.</r></e>
+  <e k="D" t="ThingDef" key="CR_GuardRobot.label"><s>guard robot</s><r>робот-охранник</r></e>
+  <e k="D" t="ThingDef" key="CR_GuardRobot.tools.0.label"><s>fist</s><r>кулак</r></e>
+  <e k="D" t="ThingDef" key="CR_GuardRobotAdvanced.description"><s>An armoured security robot with a built-in rifle. It stands watch at a guard post you choose (its charging station by default) and fights any enemy that comes within its guard radius, even while the robot alarm sends the other robots home. It runs on a battery and returns to its charging station when the battery runs low.</s><r>Бронированный робот-охранник со встроенной винтовкой. Он стоит на страже на выбранном вами посте охраны (его зарядная станция по умолчанию) и сражается с любым врагом, который попадает в радиус его охраны, даже когда сигнал тревоги робота отправляет других роботов домой. Он работает от аккумулятора и возвращается на зарядную станцию, когда аккумулятор разряжается.</r></e>
+  <e k="D" t="ThingDef" key="CR_GuardRobotAdvanced.label"><s>advanced guard robot</s><r>передовой робот-охранник</r></e>
+  <e k="D" t="ThingDef" key="CR_GuardRobotAdvanced.tools.0.label"><s>fist</s><r>кулак</r></e>
+  <e k="D" t="ThingDef" key="CR_GuardRobotAdvancedPack.comps.1.useLabel"><s>Activate {0_label}</s><r>Активировать {0_label}</r></e>
+  <e k="D" t="ThingDef" key="CR_GuardRobotAdvancedPack.description"><s>An advanced guard robot in its box. Unpack it to activate the robot; it will find a free charging station on its own.</s><r>Передовой робот-охранник в своей коробке. Распакуйте его, чтобы активировать робота; он сам найдет бесплатную зарядную станцию.</r></e>
+  <e k="D" t="ThingDef" key="CR_GuardRobotAdvancedPack.label"><s>packaged advanced guard robot</s><r>упакованный робот-охранник</r></e>
+  <e k="D" t="ThingDef" key="CR_GuardRobotPack.comps.1.useLabel"><s>Activate {0_label}</s><r>Активировать {0_label}</r></e>
+  <e k="D" t="ThingDef" key="CR_GuardRobotPack.description"><s>A guard robot in its box. Unpack it to activate the robot; it will find a free charging station on its own.</s><r>Робот-охранник в своей коробке. Распакуйте его, чтобы активировать робота; он сам найдет бесплатную зарядную станцию.</r></e>
+  <e k="D" t="ThingDef" key="CR_GuardRobotPack.label"><s>packaged guard robot</s><r>упакованный робот-охранник</r></e>
+  <e k="D" t="ThingDef" key="CR_HaulingRobot.description"><s>A small wheeled robot with a cargo tray. It hauls items to storage just like a colonist would, following your storage settings and priorities. It runs on a battery and returns to its charging station when the battery runs low.</s><r>Небольшой колесный робот с грузовым лотком. Он доставляет предметы в хранилище так же, как это сделал бы колонист, в соответствии с вашими настройками и приоритетами хранения. Он работает от аккумулятора и возвращается на зарядную станцию, когда аккумулятор разряжается.</r></e>
+  <e k="D" t="ThingDef" key="CR_HaulingRobot.label"><s>hauling robot</s><r>буксирующий робот</r></e>
+  <e k="D" t="ThingDef" key="CR_HaulingRobot.tools.0.label"><s>bumper</s><r>бампер</r></e>
+  <e k="D" t="ThingDef" key="CR_HaulingRobotAdvanced.description"><s>A small wheeled robot with a cargo tray. It hauls items to storage just like a colonist would, following your storage settings and priorities. It runs on a battery and returns to its charging station when the battery runs low.</s><r>Небольшой колесный робот с грузовым лотком. Он доставляет предметы в хранилище так же, как это сделал бы колонист, в соответствии с вашими настройками и приоритетами хранения. Он работает от аккумулятора и возвращается на зарядную станцию, когда аккумулятор разряжается.</r></e>
+  <e k="D" t="ThingDef" key="CR_HaulingRobotAdvanced.label"><s>advanced hauling robot</s><r>усовершенствованный робот-тягач</r></e>
+  <e k="D" t="ThingDef" key="CR_HaulingRobotAdvanced.tools.0.label"><s>bumper</s><r>бампер</r></e>
+  <e k="D" t="ThingDef" key="CR_HaulingRobotAdvancedPack.comps.1.useLabel"><s>Activate {0_label}</s><r>Активировать {0_label}</r></e>
+  <e k="D" t="ThingDef" key="CR_HaulingRobotAdvancedPack.description"><s>A advanced hauling robot in its box. Unpack it to activate the robot; it will find a free charging station on its own.</s><r>Усовершенствованный робот-тягач в своей упаковке. Распакуйте его, чтобы активировать робота; он сам найдет бесплатную зарядную станцию.</r></e>
+  <e k="D" t="ThingDef" key="CR_HaulingRobotAdvancedPack.label"><s>packaged advanced hauling robot</s><r>усовершенствованный робот-тягач в упаковке</r></e>
+  <e k="D" t="ThingDef" key="CR_HaulingRobotPack.comps.1.useLabel"><s>Activate {0_label}</s><r>Активировать {0_label}</r></e>
+  <e k="D" t="ThingDef" key="CR_HaulingRobotPack.description"><s>A hauling robot in its box. Unpack it to activate the robot; it will find a free charging station on its own.</s><r>Робот-тягач в коробке. Распакуйте его, чтобы активировать робота; он сам найдет бесплатную зарядную станцию.</r></e>
+  <e k="D" t="ThingDef" key="CR_HaulingRobotPack.label"><s>packaged hauling robot</s><r>упакованный робот-тягач</r></e>
+  <e k="D" t="ThingDef" key="CR_MaintenanceRobot.description"><s>A sturdy wheeled robot with a tool arm and an extinguisher. It puts out fires in the home area, fixes broken-down machines with components, rearms turrets, refuels generators, torches and other fuelled buildings, and repairs damaged buildings. It runs on a battery and returns to its charging station when the battery runs low.</s><r>Прочный колесный робот с манипулятором и огнетушителем. Он тушит пожары на придомовой территории, чинит вышедшие из строя машины комплектующими, перевооружает турели, заправляет генераторы, факелы и другие заправленные топливом постройки, ремонтирует поврежденные постройки. Он работает от аккумулятора и возвращается на зарядную станцию, когда аккумулятор разряжается.</r></e>
+  <e k="D" t="ThingDef" key="CR_MaintenanceRobot.label"><s>maintenance robot</s><r>робот обслуживания</r></e>
+  <e k="D" t="ThingDef" key="CR_MaintenanceRobot.tools.0.label"><s>bumper</s><r>бампер</r></e>
+  <e k="D" t="ThingDef" key="CR_MaintenanceRobotAdvanced.description"><s>A sturdy wheeled robot with a tool arm and an extinguisher. It puts out fires in the home area, fixes broken-down machines with components, rearms turrets, refuels generators, torches and other fuelled buildings, and repairs damaged buildings. It runs on a battery and returns to its charging station when the battery runs low.</s><r>Прочный колесный робот с манипулятором и огнетушителем. Он тушит пожары на придомовой территории, чинит вышедшие из строя машины комплектующими, перевооружает турели, заправляет генераторы, факелы и другие заправленные топливом постройки, ремонтирует поврежденные постройки. Он работает от аккумулятора и возвращается на зарядную станцию, когда аккумулятор разряжается.</r></e>
+  <e k="D" t="ThingDef" key="CR_MaintenanceRobotAdvanced.label"><s>advanced maintenance robot</s><r>усовершенствованный робот технического обслуживания</r></e>
+  <e k="D" t="ThingDef" key="CR_MaintenanceRobotAdvanced.tools.0.label"><s>bumper</s><r>бампер</r></e>
+  <e k="D" t="ThingDef" key="CR_MaintenanceRobotAdvancedPack.comps.1.useLabel"><s>Activate {0_label}</s><r>Активировать {0_label}</r></e>
+  <e k="D" t="ThingDef" key="CR_MaintenanceRobotAdvancedPack.description"><s>An advanced maintenance robot in its box. Unpack it to activate the robot; it will find a free charging station on its own.</s><r>Усовершенствованный робот для обслуживания в своей упаковке. Распакуйте его, чтобы активировать робота; он сам найдет бесплатную зарядную станцию.</r></e>
+  <e k="D" t="ThingDef" key="CR_MaintenanceRobotAdvancedPack.label"><s>packaged advanced maintenance robot</s><r>упакованный робот расширенного обслуживания</r></e>
+  <e k="D" t="ThingDef" key="CR_MaintenanceRobotPack.comps.1.useLabel"><s>Activate {0_label}</s><r>Активировать {0_label}</r></e>
+  <e k="D" t="ThingDef" key="CR_MaintenanceRobotPack.description"><s>A maintenance robot in its box. Unpack it to activate the robot; it will find a free charging station on its own.</s><r>Робот-ремонтник в своей коробке. Распакуйте его, чтобы активировать робота; он сам найдет бесплатную зарядную станцию.</r></e>
+  <e k="D" t="ThingDef" key="CR_MaintenanceRobotPack.label"><s>packaged maintenance robot</s><r>комплектный робот для технического обслуживания</r></e>
+  <e k="D" t="ThingDef" key="CR_MiningRobot.description"><s>A sturdy wheeled robot with a drill arm. It mines rock you designate, runs deep drills and ground-penetrating scanners, and prospects spots you mark with the &quot;Prospect&quot; order, sometimes finding a deep ore deposit right there. It runs on a battery and returns to its charging station when the battery runs low.</s><r>Прочный колесный робот с дрелью. Он добывает указанную вами породу, проводит глубокое бурение и использует геопроникающие сканеры, а также ищет места, которые вы отмечаете приказом «Поиск», иногда обнаруживая прямо там глубокие залежи руды. Он работает от аккумулятора и возвращается на зарядную станцию, когда аккумулятор разряжается.</r></e>
+  <e k="D" t="ThingDef" key="CR_MiningRobot.label"><s>mining robot</s><r>горный робот</r></e>
+  <e k="D" t="ThingDef" key="CR_MiningRobot.tools.0.label"><s>bumper</s><r>бампер</r></e>
+  <e k="D" t="ThingDef" key="CR_MiningRobotAdvanced.description"><s>A sturdy wheeled robot with a drill arm. It mines rock you designate, runs deep drills and ground-penetrating scanners, and prospects spots you mark with the &quot;Prospect&quot; order, sometimes finding a deep ore deposit right there. It runs on a battery and returns to its charging station when the battery runs low.</s><r>Прочный колесный робот с дрелью. Он добывает указанную вами породу, проводит глубокое бурение и использует геопроникающие сканеры, а также ищет места, которые вы отмечаете приказом «Поиск», иногда обнаруживая прямо там глубокие залежи руды. Он работает от аккумулятора и возвращается на зарядную станцию, когда аккумулятор разряжается.</r></e>
+  <e k="D" t="ThingDef" key="CR_MiningRobotAdvanced.label"><s>advanced mining robot</s><r>продвинутый горный робот</r></e>
+  <e k="D" t="ThingDef" key="CR_MiningRobotAdvanced.tools.0.label"><s>bumper</s><r>бампер</r></e>
+  <e k="D" t="ThingDef" key="CR_MiningRobotAdvancedPack.comps.1.useLabel"><s>Activate {0_label}</s><r>Активировать {0_label}</r></e>
+  <e k="D" t="ThingDef" key="CR_MiningRobotAdvancedPack.description"><s>A advanced mining robot in its box. Unpack it to activate the robot; it will find a free charging station on its own.</s><r>Усовершенствованный горный робот в своей упаковке. Распакуйте его, чтобы активировать робота; он сам найдет бесплатную зарядную станцию.</r></e>
+  <e k="D" t="ThingDef" key="CR_MiningRobotAdvancedPack.label"><s>packaged advanced mining robot</s><r>усовершенствованный горнодобывающий робот в упаковке</r></e>
+  <e k="D" t="ThingDef" key="CR_MiningRobotPack.comps.1.useLabel"><s>Activate {0_label}</s><r>Активировать {0_label}</r></e>
+  <e k="D" t="ThingDef" key="CR_MiningRobotPack.description"><s>A mining robot in its box. Unpack it to activate the robot; it will find a free charging station on its own.</s><r>Майнинговый робот в своей коробке. Распакуйте его, чтобы активировать робота; он сам найдет бесплатную зарядную станцию.</r></e>
+  <e k="D" t="ThingDef" key="CR_MiningRobotPack.label"><s>packaged mining robot</s><r>упакованный горный робот</r></e>
+  <e k="D" t="ThingDef" key="CR_PlantProtein.description"><s>Protein-rich beans. In cooking they can stand in for meat: recipes that need meat, like fine and lavish meals, pemmican and kibble, accept them too. Dishes made with them still count as vegetarian.</s><r>Богатые белком бобы. В кулинарии они могут заменять мясо: рецепты, требующие мяса, такие как изысканные и обильные блюда, пеммикан и сухой корм, тоже их допускают. Блюда, приготовленные из них, до сих пор считаются вегетарианскими.</r></e>
+  <e k="D" t="ThingDef" key="CR_PlantProtein.label"><s>plant protein</s><r>растительный белок</r></e>
+  <e k="D" t="ThingDef" key="CR_Plant_ProteinBean.description"><s>A leafy bean plant bred for protein. Its beans can replace meat in cooking, so a colony can make fine meals, pemmican and kibble without hunting or ranching.</s><r>Листовая фасоль, выращиваемая ради белка. Его бобы могут заменить мясо в кулинарии, поэтому колония может готовить вкусные блюда, пеммикан и сухой корм, не занимаясь охотой или скотоводством.</r></e>
+  <e k="D" t="ThingDef" key="CR_Plant_ProteinBean.label"><s>protein bean plant</s><r>протеиновая фасоль</r></e>
+  <e k="D" t="ThingDef" key="CR_RanchingRobot.description"><s>A gentle wheeled robot with soft grippers. It milks and shears animals, slaughters animals marked for slaughter, and takes animals to their pens. It cannot tame or train animals. It runs on a battery and returns to its charging station when the battery runs low.</s><r>Нежный колесный робот с мягкими захватами. Он доит и стрижет животных, забивает животных, отмеченных на убой, и доставляет животных в загоны. Он не может приручать или дрессировать животных. Он работает от аккумулятора и возвращается на зарядную станцию, когда аккумулятор разряжается.</r></e>
+  <e k="D" t="ThingDef" key="CR_RanchingRobot.label"><s>ranching robot</s><r>скотоводческий робот</r></e>
+  <e k="D" t="ThingDef" key="CR_RanchingRobot.tools.0.label"><s>bumper</s><r>бампер</r></e>
+  <e k="D" t="ThingDef" key="CR_RanchingRobotAdvanced.description"><s>A gentle wheeled robot with soft grippers. It milks and shears animals, slaughters animals marked for slaughter, and takes animals to their pens. It cannot tame or train animals. It runs on a battery and returns to its charging station when the battery runs low.</s><r>Нежный колесный робот с мягкими захватами. Он доит и стрижет животных, забивает животных, отмеченных на убой, и доставляет животных в загоны. Он не может приручать или дрессировать животных. Он работает от аккумулятора и возвращается на зарядную станцию, когда аккумулятор разряжается.</r></e>
+  <e k="D" t="ThingDef" key="CR_RanchingRobotAdvanced.label"><s>advanced ranching robot</s><r>усовершенствованный робот для скотоводства</r></e>
+  <e k="D" t="ThingDef" key="CR_RanchingRobotAdvanced.tools.0.label"><s>bumper</s><r>бампер</r></e>
+  <e k="D" t="ThingDef" key="CR_RanchingRobotAdvancedPack.comps.1.useLabel"><s>Activate {0_label}</s><r>Активировать {0_label}</r></e>
+  <e k="D" t="ThingDef" key="CR_RanchingRobotAdvancedPack.description"><s>An advanced ranching robot in its box. Unpack it to activate the robot; it will find a free charging station on its own.</s><r>Усовершенствованный скотоводческий робот в своей коробке. Распакуйте его, чтобы активировать робота; он сам найдет бесплатную зарядную станцию.</r></e>
+  <e k="D" t="ThingDef" key="CR_RanchingRobotAdvancedPack.label"><s>packaged advanced ranching robot</s><r>усовершенствованный робот для скотоводства в упаковке</r></e>
+  <e k="D" t="ThingDef" key="CR_RanchingRobotPack.comps.1.useLabel"><s>Activate {0_label}</s><r>Активировать {0_label}</r></e>
+  <e k="D" t="ThingDef" key="CR_RanchingRobotPack.description"><s>A ranching robot in its box. Unpack it to activate the robot; it will find a free charging station on its own.</s><r>Робот-скотоводец в своей коробке. Распакуйте его, чтобы активировать робота; он сам найдет бесплатную зарядную станцию.</r></e>
+  <e k="D" t="ThingDef" key="CR_RanchingRobotPack.label"><s>packaged ranching robot</s><r>упакованный робот для скотоводства</r></e>
+  <e k="D" t="ThingDef" key="CR_RoboticDeepDrill.description"><s>A self-contained deep-crust drilling rig with its own engine, so it needs no power connection. Extracts minerals from deep under the surface; yields stone chunks if no resources are present. Mining robots and colonists can run it. Can be repositioned freely.</s><r>Автономная буровая установка для глубокого бурения с собственным двигателем, поэтому не требует подключения к электросети. Извлекает минералы из глубины; дает куски камня, если нет ресурсов. Им могут управлять майнеры-роботы и колонисты. Можно свободно перемещать.</r></e>
+  <e k="D" t="ThingDef" key="CR_RoboticDeepDrill.label"><s>robotic deep drill</s><r>роботизированное глубокое бурение</r></e>
+  <e k="D" t="ThingDef" key="CR_Silage.description"><s>Animal feed made by packing and fermenting plant matter. It doesn't need meat like kibble and stretches plant food a long way. It doesn't spoil. Humans can eat it, but they really don't like it.</s><r>Корм для животных, изготовленный путем упаковки и ферментации растительных веществ. Ему не нужно мясо, как сухой корм, и он потребляет растительную пищу на долгое время. Это не портит. Люди могут его есть, но им это не нравится.</r></e>
+  <e k="D" t="ThingDef" key="CR_Silage.label"><s>silage</s><r>силос</r></e>
+  <e k="D" t="WorkGiverDef" key="CR_DrillRobotic.gerund"><s>drilling</s><r>бурение</r></e>
+  <e k="D" t="WorkGiverDef" key="CR_DrillRobotic.label"><s>drill at robotic deep drill</s><r>дрель на роботизированной глубокой дрели</r></e>
+  <e k="D" t="WorkGiverDef" key="CR_DrillRobotic.verb"><s>drill</s><r>сверлить</r></e>
+  <e k="K" key="CR_AIRobotName"><s>AI-{0}</s><r>AI-{0}</r></e>
+  <e k="K" key="CR_AdvancedRobotName"><s>{0} Mk2</s><r>{0} Мк2</r></e>
+  <e k="K" key="CR_Alarm_AutoOff"><s>Robot alarm over. Robots are going back to work.</s><r>Сигнал тревоги робота закончился. Роботы возвращаются к работе.</r></e>
+  <e k="K" key="CR_Alarm_AutoOn"><s>Robot alarm: danger! Robots are going to their stations.</s><r>Робот-сигнализация: опасность! Роботы едут на свои станции.</r></e>
+  <e k="K" key="CR_Alarm_ForcedOff"><s>Robot alarm turned off.</s><r>Сигнализация робота выключена.</r></e>
+  <e k="K" key="CR_Alarm_ForcedOn"><s>Robot alarm turned on. Robots are going to their stations.</s><r>Включена сигнализация робота. Роботы едут на свои станции.</r></e>
+  <e k="K" key="CR_Alarm_StateAuto"><s>ON (danger)</s><r>ВКЛ (опасность)</r></e>
+  <e k="K" key="CR_Alarm_StateForced"><s>ON</s><r>НА</r></e>
+  <e k="K" key="CR_Alarm_StateOff"><s>auto</s><r>авто</r></e>
+  <e k="K" key="CR_Alert_BatteryEmpty"><s>Robot battery empty</s><r>Батарея робота разряжена</r></e>
+  <e k="K" key="CR_Alert_BatteryEmpty_Desc"><s>These robots have run out of battery and cannot work. Make sure they have a powered charging station they can reach.</s><r>У этих роботов разряжена батарея, и они не могут работать. Убедитесь, что у них есть зарядная станция с питанием, до которой они могут добраться.</r></e>
+  <e k="K" key="CR_Alert_NoStation"><s>Robot without station</s><r>Робот без станции</r></e>
+  <e k="K" key="CR_Alert_NoStation_Desc"><s>These robots have no charging station they can reach. Build a robot charging station for each robot. Without one they cannot recharge.</s><r>У этих роботов нет зарядной станции, до которой они могли бы добраться. Постройте зарядную станцию ​​для каждого робота. Без него они не смогут перезарядиться.</r></e>
+  <e k="K" key="CR_AutoAlarm_AnyDanger"><s>During any danger, even small ones</s><r>Во время любой опасности, даже небольшой</r></e>
+  <e k="K" key="CR_AutoAlarm_HighDanger"><s>During big threats (raids, high danger)</s><r>Во время больших угроз (рейды, высокая опасность)</r></e>
+  <e k="K" key="CR_AutoAlarm_Off"><s>Off: only when I turn it on</s><r>Выключено: только когда я включаю его</r></e>
+  <e k="K" key="CR_CareRobotName"><s>CareBot-{0}</s><r>CareBot-{0}</r></e>
+  <e k="K" key="CR_CleaningRobotName"><s>CleanBot-{0}</s><r>CleanBot-{0}</r></e>
+  <e k="K" key="CR_Command_AttackMode"><s>Attack mode</s><r>Режим атаки</r></e>
+  <e k="K" key="CR_Command_AttackMode_Desc"><s>On: the robot leaves its post and hunts down every enemy on the map. Off: it guards its post again and only fights enemies within the guard radius.</s><r>Включено: робот покидает свой пост и выслеживает всех врагов на карте. Выключено: он снова охраняет свой пост и сражается только с врагами в радиусе охраны.</r></e>
+  <e k="K" key="CR_Command_AttackTarget"><s>Attack target</s><r>Цель атаки</r></e>
+  <e k="K" key="CR_Command_AttackTarget_Desc"><s>Choose an enemy, an animal or a building for this guard robot to attack. It keeps attacking until the target is dead or destroyed, so it can also hunt animals (hauling robots or colonists then bring the corpse in).</s><r>Выберите врага, животное или здание, которого будет атаковать этот робот-охранник. Он продолжает атаковать до тех пор, пока цель не будет мертва или уничтожена, поэтому он также может охотиться на животных (перетаскивая роботов или колонистов, а затем принося труп).</r></e>
+  <e k="K" key="CR_Command_CancelAttack"><s>Cancel attack</s><r>Отменить атаку</r></e>
+  <e k="K" key="CR_Command_CancelAttack_Desc"><s>Stop attacking the chosen target and go back to guarding.</s><r>Прекратите атаковать выбранную цель и вернитесь к охране.</r></e>
+  <e k="K" key="CR_Command_ClearGuardPost"><s>Clear guard post</s><r>Очистить пост охраны</r></e>
+  <e k="K" key="CR_Command_ClearGuardPost_Desc"><s>Guard the charging station again.</s><r>Снова охраняйте зарядную станцию.</r></e>
+  <e k="K" key="CR_Command_FindRobot"><s>Find robot</s><r>Найти робота</r></e>
+  <e k="K" key="CR_Command_FindRobot_Desc"><s>Jump to the robot assigned to this station and select it.</s><r>Прыгните к роботу, закрепленному за этой станцией, и выберите его.</r></e>
+  <e k="K" key="CR_Command_FindStation"><s>Find station</s><r>Найти станцию</r></e>
+  <e k="K" key="CR_Command_FindStation_Desc"><s>Jump to this robot's charging station and select it.</s><r>Перейдите к зарядной станции этого робота и выберите ее.</r></e>
+  <e k="K" key="CR_Command_GuardPost"><s>Set guard post</s><r>Установить пост охраны</r></e>
+  <e k="K" key="CR_Command_GuardPost_Desc"><s>Choose the spot this robot guards. It stands watch there and fights enemies within the guard radius (mod settings). Without a post it guards its charging station.</s><r>Выберите место, которое охраняет этот робот. Он стоит там и сражается с врагами в радиусе охраны (настройки мода). Без поста он охраняет свою зарядную станцию.</r></e>
+  <e k="K" key="CR_Command_PackUp"><s>Pack up</s><r>Собирайся</r></e>
+  <e k="K" key="CR_Command_PackUp_Desc"><s>Turn this robot back into its box, keeping its name. Carry the box anywhere and unpack it again, or upgrade a basic robot at a fabrication bench.</s><r>Верните этого робота обратно в коробку, сохранив его имя. Перенесите коробку куда угодно и снова распакуйте ее или модернизируйте базового робота на производственном стенде.</r></e>
+  <e k="K" key="CR_Command_Pause"><s>Pause</s><r>Пауза</r></e>
+  <e k="K" key="CR_Command_Pause_Desc"><s>Stop this robot from working. It goes back to its charging station and waits there until you turn this off.</s><r>Остановите этого робота. Он возвращается на свою зарядную станцию ​​и ждет там, пока вы ее не выключите.</r></e>
+  <e k="K" key="CR_Command_Recharge"><s>Recharge now</s><r>Пополните баланс сейчас</r></e>
+  <e k="K" key="CR_Command_Recharge_Desc"><s>Send the robot back to its station to charge until the battery is full.</s><r>Отправьте робота обратно на станцию ​​для зарядки, пока аккумулятор не заполнится.</r></e>
+  <e k="K" key="CR_Command_WorkArea"><s>Work area: {0}</s><r>Рабочая область: {0}</r></e>
+  <e k="K" key="CR_Command_WorkArea_Desc"><s>Limit where this robot looks for work. It only takes jobs whose target is inside this area. Unrestricted means the whole map.</s><r>Ограничьте места, где этот робот ищет работу. Требуется только работа, цель которой находится внутри этой области. Неограниченный означает всю карту.</r></e>
+  <e k="K" key="CR_ConstructionRobotName"><s>BuildBot-{0}</s><r>BuildBot-{0}</r></e>
+  <e k="K" key="CR_CookingRobotName"><s>ChefBot-{0}</s><r>ChefBot-{0}</r></e>
+  <e k="K" key="CR_Designator_Prospect"><s>Prospect</s><r>Перспектива</r></e>
+  <e k="K" key="CR_Designator_Prospect_Bad"><s>Needs drillable ground without a known deposit.</s><r>Нужен буровой грунт без известных месторождений.</r></e>
+  <e k="K" key="CR_Designator_Prospect_Desc"><s>Mark spots for mining robots to survey. After a while of surveying there is a chance to find a deep ore deposit right at the spot, which a deep drill can then extract.</s><r>Отметьте места для исследования горнодобывающими роботами. Через некоторое время изысканий есть шанс обнаружить прямо на месте глубокую залежь руды, которую затем можно извлечь глубоким буром.</r></e>
+  <e k="K" key="CR_Drone_AtHome"><s>At home</s><r>Дома</r></e>
+  <e k="K" key="CR_Drone_Battery"><s>Battery: {0} / {1} tiles</s><r>Батарея: плитки {0} / {1}</r></e>
+  <e k="K" key="CR_Drone_Bought"><s>bought {0} for {1} silver</s><r>купил {0} за {1} серебра</r></e>
+  <e k="K" key="CR_Drone_BuyHeader"><s>Buy from the settlement</s><r>Купить в поселении</r></e>
+  <e k="K" key="CR_Drone_GaveToCaravan"><s>The cargo drone delivered its cargo to {0} and is flying home.</s><r>Грузовой дрон доставил груз в {0} и летит домой.</r></e>
+  <e k="K" key="CR_Drone_Gift"><s>Give the cargo to {0} as a gift</s><r>Подарите груз {0}</r></e>
+  <e k="K" key="CR_Drone_Home"><s>Home: {0}</s><r>Дом: {0}</r></e>
+  <e k="K" key="CR_Drone_Hostile"><s>{0} is hostile.</s><r>{0} враждебно.</r></e>
+  <e k="K" key="CR_Drone_InvalidTarget"><s>The drone can only fly to your bases, your caravans or friendly settlements.</s><r>Дрон может летать только к вашим базам, вашим караванам или дружественным поселениям.</r></e>
+  <e k="K" key="CR_Drone_Landed"><s>The cargo drone has landed at {0}.</s><r>Грузовой дрон приземлился в точке {0}.</r></e>
+  <e k="K" key="CR_Drone_NoCargo"><s>Nothing is loaded.</s><r>Ничего не загружается.</r></e>
+  <e k="K" key="CR_Drone_NoCharge"><s>The battery is empty.</s><r>Батарея разряжена.</r></e>
+  <e k="K" key="CR_Drone_NotBought"><s>could not buy {1} x {0} (not in stock or not enough silver)</s><r>не удалось купить {1} x {0} (нет в наличии или недостаточно серебра)</r></e>
+  <e k="K" key="CR_Drone_NotSold"><s>could not sell {1} x {0} (the trader ran out of silver)</s><r>не удалось продать {1} x {0} (у трейдера закончилось серебро)</r></e>
+  <e k="K" key="CR_Drone_NothingToSell"><s>The drone carries nothing this settlement buys.</s><r>Дрон не несет в себе ничего, что покупает это поселение.</r></e>
+  <e k="K" key="CR_Drone_OutOfRange"><s>Not enough charge: needs {0} tiles, has {1}.</s><r>Недостаточно заряда: нужно {0} плиток, есть {1}.</r></e>
+  <e k="K" key="CR_Drone_ReportTitle"><s>Cargo drone report</s><r>Отчет о грузовом дроне</r></e>
+  <e k="K" key="CR_Drone_ReturnHome"><s>Return home</s><r>Вернуться домой</r></e>
+  <e k="K" key="CR_Drone_ReturnHome_Desc"><s>Fly back to the drone's home at {0}, with whatever is loaded.</s><r>Летите обратно к дому дрона в {0} со всем, что загружено.</r></e>
+  <e k="K" key="CR_Drone_SellHeader"><s>Sell from the drone's cargo</s><r>Продать из груза дрона</r></e>
+  <e k="K" key="CR_Drone_Send"><s>Send drone</s><r>Отправить дрон</r></e>
+  <e k="K" key="CR_Drone_Send_Desc"><s>Choose a destination on the world map: one of your bases (land there), one of your caravans (deliver the cargo), or a friendly settlement (gift or trade). Load the drone first with the Load button.
+
+Battery range: {0} tiles.</s><r>Выберите пункт назначения на карте мира: одну из ваших баз (приземлитесь там), один из ваших караванов (доставьте груз) или дружественное поселение (подарок или торговля). Сначала загрузите дрон с помощью кнопки «Загрузить».
+
+Диапазон батареи: {0} плиток.</r></e>
+  <e k="K" key="CR_Drone_SetHome"><s>Set as home</s><r>Установить как домашний</r></e>
+  <e k="K" key="CR_Drone_SetHome_Desc"><s>Make this spot the drone's home. It returns here after its missions.</s><r>Сделайте это место домом для дрона. Он возвращается сюда после своих миссий.</r></e>
+  <e k="K" key="CR_Drone_Sold"><s>sold {0} for {1} silver</s><r>продан {0} за {1} серебра</r></e>
+  <e k="K" key="CR_Drone_TargetRange"><s>Needs {0} / {1} tiles</s><r>Требуются плитки {0} / {1}.</r></e>
+  <e k="K" key="CR_Drone_Trade"><s>Trade at {0}...</s><r>Торгуйте на {0}...</r></e>
+  <e k="K" key="CR_Drone_TradeAt"><s>The cargo drone traded at {0} and is flying home:</s><r>Грузовой дрон торговался по цене {0} и летит домой:</r></e>
+  <e k="K" key="CR_Drone_TradeConfirm"><s>Send the drone</s><r>Отправить дрон</r></e>
+  <e k="K" key="CR_Drone_TradeFunds"><s>Silver on board: {0}   Sales: +{1}   Purchases: -{2}   Silver left: {3}</s><r>Серебро на борту: {0} Продажи: +{1} Покупки: -{2} Осталось серебра: {3}</r></e>
+  <e k="K" key="CR_Drone_TradeMass"><s>Shopping weight: {0} / {1} kg</s><r>Вес покупки: {0} / {1} кг</r></e>
+  <e k="K" key="CR_Drone_TradeNothing"><s>Choose something to sell or buy.</s><r>Выберите что-нибудь для продажи или покупки.</r></e>
+  <e k="K" key="CR_Drone_TradeTitle"><s>Drone trade: {0}</s><r>Торговля дронами: {0}</r></e>
+  <e k="K" key="CR_Drone_TradeTooExpensive"><s>Not enough silver. Load more silver into the drone or sell cargo.</s><r>Недостаточно серебра. Загрузите в дрон больше серебра или продайте груз.</r></e>
+  <e k="K" key="CR_Drone_TradeTooHeavy"><s>Too heavy for the drone.</s><r>Слишком тяжел для дрона.</r></e>
+  <e k="K" key="CR_Drone_UnloadNow"><s>Unload cargo</s><r>Выгрузить груз</r></e>
+  <e k="K" key="CR_Drone_UnloadNow_Desc"><s>Drop everything inside the drone next to it.</s><r>Бросьте все внутри дрона рядом с ним.</r></e>
+  <e k="K" key="CR_Drone_UnloadOnLanding"><s>Unload on landing</s><r>Разгрузка при посадке</r></e>
+  <e k="K" key="CR_Drone_UnloadOnLanding_Desc"><s>On: when the drone lands, its cargo is dropped around it. Off: the cargo stays inside the drone until you use &quot;Unload cargo&quot;.</s><r>Вкл.: когда дрон приземляется, его груз сбрасывается вокруг него. Выкл.: груз остается внутри дрона, пока вы не используете «Выгрузить груз».</r></e>
+  <e k="K" key="CR_FarmingRobotName"><s>FarmBot-{0}</s><r>FarmBot-{0}</r></e>
+  <e k="K" key="CR_GuardRobotName"><s>GuardBot-{0}</s><r>GuardBot-{0}</r></e>
+  <e k="K" key="CR_HaulingRobotName"><s>HaulBot-{0}</s><r>HaulBot-{0}</r></e>
+  <e k="K" key="CR_Inspect_AssignedRobot"><s>Robot: {0} (battery {1})</s><r>Робот: {0} (батарея {1})</r></e>
+  <e k="K" key="CR_Inspect_AttackMode"><s>Attack mode: hunting enemies</s><r>Режим атаки: охота на врагов</r></e>
+  <e k="K" key="CR_Inspect_AttackingTarget"><s>Attacking: {0}</s><r>Атака: {0}</r></e>
+  <e k="K" key="CR_Inspect_Battery"><s>Battery: {0}</s><r>Батарея: {0}</r></e>
+  <e k="K" key="CR_Inspect_Charging"><s>charging</s><r>зарядка</r></e>
+  <e k="K" key="CR_Inspect_Emptying"><s>returning to empty</s><r>возвращаясь к пустому</r></e>
+  <e k="K" key="CR_Inspect_GuardAtStation"><s>Guarding its charging station</s><r>Охрана своей зарядной станции</r></e>
+  <e k="K" key="CR_Inspect_Hopper"><s>Dirt hopper: {0} / {1}</s><r>Бункер для мусора: {0} / {1}</r></e>
+  <e k="K" key="CR_Inspect_NoRobot"><s>No robot assigned.</s><r>Робот не назначен.</r></e>
+  <e k="K" key="CR_Inspect_NoStation"><s>No charging station available.</s><r>Нет зарядной станции.</r></e>
+  <e k="K" key="CR_Inspect_PackedRobot"><s>Packed robot: {0}</s><r>Упакованный робот: {0}</r></e>
+  <e k="K" key="CR_Inspect_Paused"><s>Paused</s><r>Приостановлено</r></e>
+  <e k="K" key="CR_Inspect_Returning"><s>returning to charge</s><r>возвращаюсь к зарядке</r></e>
+  <e k="K" key="CR_Inspect_TakingCover"><s>Robot alarm: waiting at the station</s><r>Робот-сигнализация: ждём на станции</r></e>
+  <e k="K" key="CR_Inspect_WeaponRange"><s>Weapon range: {0} cells</s><r>Дальность оружия: {0} клеток.</r></e>
+  <e k="K" key="CR_Inspect_WorkArea"><s>Work area: {0}</s><r>Рабочая область: {0}</r></e>
+  <e k="K" key="CR_MaintenanceRobotName"><s>FixBot-{0}</s><r>FixBot-{0}</r></e>
+  <e k="K" key="CR_MiningRobotName"><s>DigBot-{0}</s><r>ДигБот-{0}</r></e>
+  <e k="K" key="CR_ModName"><s>Regnas's Colony Robots</s><r>Роботы колонии Регнаса</r></e>
+  <e k="K" key="CR_PackUp_Confirm"><s>Pack {0} into its box? Anything it carries is dropped.</s><r>Упаковать {0} в коробку? Все, что он несет, отбрасывается.</r></e>
+  <e k="K" key="CR_PackedUp"><s>{0} has been packed into its box.</s><r>{0} упакован в коробку.</r></e>
+  <e k="K" key="CR_Panel_ActionsTip"><s>The buttons on this line act on the robots in the list.</s><r>Кнопки в этой строке действуют на роботов в списке.</r></e>
+  <e k="K" key="CR_Panel_AlarmOff"><s>Robot alarm: off</s><r>Сигнализация робота: выключена</r></e>
+  <e k="K" key="CR_Panel_AlarmOn"><s>Robot alarm: ON</s><r>Сигнализация робота: ВКЛ.</r></e>
+  <e k="K" key="CR_Panel_Alarm_Desc"><s>Click to turn the robot alarm on or off by hand (the same as the alarm button in the bottom bar).</s><r>Нажмите, чтобы вручную включить или выключить сигнал тревоги робота (так же, как кнопка сигнала на нижней панели).</r></e>
+  <e k="K" key="CR_Panel_AreaAll"><s>Work area for all...</s><r>Рабочее место для всех...</r></e>
+  <e k="K" key="CR_Panel_AreaAll_Desc"><s>Give every robot in the list (after the filter) the same work area.</s><r>Дайте каждому роботу в списке (после фильтра) одну и ту же рабочую зону.</r></e>
+  <e k="K" key="CR_Panel_Attack"><s>Attack</s><r>Атака</r></e>
+  <e k="K" key="CR_Panel_Battery"><s>Battery</s><r>Батарея</r></e>
+  <e k="K" key="CR_Panel_Count"><s>Robots on this map: {0}</s><r>Роботы на этой карте: {0}</r></e>
+  <e k="K" key="CR_Panel_Filter"><s>Show: {0}</s><r>Показать: {0}</r></e>
+  <e k="K" key="CR_Panel_FilterAll"><s>all robots</s><r>все роботы</r></e>
+  <e k="K" key="CR_Panel_Health"><s>Health</s><r>Здоровье</r></e>
+  <e k="K" key="CR_Panel_Hopper"><s>Hopper {0}/{1}</s><r>Бункер {0}/{1}</r></e>
+  <e k="K" key="CR_Panel_Idle"><s>Idle</s><r>Праздный</r></e>
+  <e k="K" key="CR_Panel_Info"><s>Extra</s><r>Дополнительный</r></e>
+  <e k="K" key="CR_Panel_JumpTip"><s>Click to select the robot and jump to it.</s><r>Нажмите, чтобы выбрать робота и прыгнуть к нему.</r></e>
+  <e k="K" key="CR_Panel_Name"><s>Name</s><r>Имя</r></e>
+  <e k="K" key="CR_Panel_None"><s>There are no robots on this map.</s><r>На этой карте нет роботов.</r></e>
+  <e k="K" key="CR_Panel_PauseAll"><s>Pause all</s><r>Приостановить все</r></e>
+  <e k="K" key="CR_Panel_Paused"><s>Paused</s><r>Приостановлено</r></e>
+  <e k="K" key="CR_Panel_RechargeAll"><s>Send all to charge</s><r>Отправить всех на зарядку</r></e>
+  <e k="K" key="CR_Panel_RechargeTip"><s>Send to its station to charge to full.</s><r>Отправьте на свою станцию ​​для полной зарядки.</r></e>
+  <e k="K" key="CR_Panel_ResumeAll"><s>Resume all</s><r>Возобновить все</r></e>
+  <e k="K" key="CR_Panel_SortTip"><s>Click to sort by this column; click again to reverse.</s><r>Нажмите, чтобы отсортировать по этому столбцу; щелкните еще раз, чтобы повернуть вспять.</r></e>
+  <e k="K" key="CR_Panel_StationTip"><s>Select its charging station and jump to it.</s><r>Выберите его зарядную станцию ​​и прыгайте к ней.</r></e>
+  <e k="K" key="CR_Panel_Status"><s>Doing</s><r>Делает</r></e>
+  <e k="K" key="CR_Panel_Type"><s>Type</s><r>Тип</r></e>
+  <e k="K" key="CR_Panel_WorkArea"><s>Work area</s><r>Рабочая зона</r></e>
+  <e k="K" key="CR_Prospect_DrillPlanned"><s>A robotic deep drill (no power needed) has been planned on the deposit. Once it is built, mining robots will run it.</s><r>На месторождении запланировано роботизированное глубокое бурение (не требует электропитания). Как только он будет построен, его будут запускать майнинговые роботы.</r></e>
+  <e k="K" key="CR_Prospect_Found"><s>{0} has found a deep deposit of {1} while prospecting. It can be extracted with a deep drill.</s><r>{0} во время разведки обнаружил глубокое месторождение {1}. Его можно извлечь с помощью глубокого сверла.</r></e>
+  <e k="K" key="CR_Prospect_FoundTitle"><s>Deposit found: {0}</s><r>Депозит найден: {0}</r></e>
+  <e k="K" key="CR_Prospect_Nothing"><s>{0} found nothing while prospecting.</s><r>{0} во время поисков ничего не нашел.</r></e>
+  <e k="K" key="CR_RanchingRobotName"><s>RanchBot-{0}</s><r>РанчоБот-{0}</r></e>
+  <e k="K" key="CR_RobotActivated"><s>{0} has been activated.</s><r>{0} активирован.</r></e>
+  <e k="K" key="CR_RobotName"><s>Robot-{0}</s><r>Робот-{0}</r></e>
+  <e k="K" key="CR_Setting_AIConstruction"><s>Construction</s><r>Строительство</r></e>
+  <e k="K" key="CR_Setting_AIConstruction_Desc"><s>Build, deliver materials, repair, roof and deconstruct. Buildings with quality (like furniture) are left to colonists.</s><r>Стройте, доставляйте материалы, ремонтируйте, выполняйте крышу и демонтаж. Качественные постройки (например, мебель) оставляют колонистам.</r></e>
+  <e k="K" key="CR_Setting_AICrafting"><s>Crafting</s><r>Крафт</r></e>
+  <e k="K" key="CR_Setting_AICrafting_Desc"><s>Do crafting and smithing bills. Bills whose products have quality (weapons, apparel, art) are left to colonists.</s><r>Занимайтесь крафтом и кузнечными купюрами. Счета, продукция которых имеет качество (оружие, одежда, предметы искусства), оставляют колонистам.</r></e>
+  <e k="K" key="CR_Setting_AIDefend"><s>Defend itself</s><r>Защити себя</r></e>
+  <e k="K" key="CR_Setting_AIDefend_Desc"><s>AI robots fight hostiles that come close instead of only fleeing to their station.</s><r>Роботы с искусственным интеллектом сражаются с приближающимися врагами, а не просто бегут на свою станцию.</r></e>
+  <e k="K" key="CR_Setting_AIMining"><s>Mining</s><r>Горное дело</r></e>
+  <e k="K" key="CR_Setting_AIResearch"><s>Research</s><r>Исследовать</r></e>
+  <e k="K" key="CR_Setting_AISkill"><s>Counts as skill level: {0}</s><r>Засчитывается как уровень навыка: {0}</r></e>
+  <e k="K" key="CR_Setting_AISkill_Desc"><s>AI robots only do recipes and constructions whose skill requirement is at or below this level.</s><r>Роботы с искусственным интеллектом выполняют только рецепты и конструкции, требования к навыкам которых соответствуют этому уровню или ниже.</r></e>
+  <e k="K" key="CR_Setting_AISpeed"><s>Work speed: {0}</s><r>Скорость работы: {0}</r></e>
+  <e k="K" key="CR_Setting_AISpeed_Desc"><s>Multiplies how fast AI robots research, build, mine and craft.</s><r>Увеличивает скорость, с которой роботы ИИ исследуют, строят, добывают и создают ресурсы.</r></e>
+  <e k="K" key="CR_Setting_AdvancedBattery"><s>Advanced battery life: {0}</s><r>Увеличенное время автономной работы: {0}</r></e>
+  <e k="K" key="CR_Setting_AdvancedBattery_Desc"><s>How much longer the battery of advanced robots lasts.</s><r>Насколько дольше держится батарея продвинутых роботов.</r></e>
+  <e k="K" key="CR_Setting_AdvancedHaulStacks"><s>Advanced hauling robots: stacks per trip: {0}</s><r>Усовершенствованные роботы-тягачи: стаков за поездку: {0}</r></e>
+  <e k="K" key="CR_Setting_AdvancedHaulStacks_Desc"><s>Advanced hauling robots collect up to this many different stacks lying close together, then store each one. 1 = haul like basic robots, one stack per trip.</s><r>Усовершенствованные роботы-тягачи собирают такое количество разных штабелей, лежащих близко друг к другу, а затем хранят каждый из них. 1 = перевозите, как обычные роботы, один штабель за поездку.</r></e>
+  <e k="K" key="CR_Setting_AdvancedSkill"><s>Advanced skill level: {0}</s><r>Продвинутый уровень навыков: {0}</r></e>
+  <e k="K" key="CR_Setting_AdvancedSkill_Desc"><s>The skill level advanced cooking and farming robots count as for recipe and sowing requirements. 20 means they can do everything.</s><r>Продвинутый уровень навыков роботов-поваров и сельскохозяйственных роботов учитывается при составлении рецептов и требований к посеву. 20 означает, что они могут все.</r></e>
+  <e k="K" key="CR_Setting_AdvancedSpeed"><s>Advanced work speed: {0}</s><r>Повышенная скорость работы: {0}</r></e>
+  <e k="K" key="CR_Setting_AdvancedSpeed_Desc"><s>Extra work speed of advanced robots on top of the robot's own speed setting.</s><r>Дополнительная скорость работы продвинутых роботов в дополнение к собственным настройкам скорости робота.</r></e>
+  <e k="K" key="CR_Setting_AutoAlarm"><s>Automatic robot alarm:</s><r>Автоматическая сигнализация робота:</r></e>
+  <e k="K" key="CR_Setting_AutoAlarm_Desc"><s>While the robot alarm is on, robots stop working and wait at their stations. You can always turn it on or off by hand with the &quot;Robot alarm&quot; button in the bottom bar.</s><r>Пока включена сигнализация роботов, роботы перестают работать и ждут на своих станциях. Вы всегда можете включить или выключить ее вручную с помощью кнопки «Робот-сигнализация» в нижней панели.</r></e>
+  <e k="K" key="CR_Setting_BatteryHours"><s>Battery life: {0} hours</s><r>Срок службы батареи: {0} часов</r></e>
+  <e k="K" key="CR_Setting_BatteryHours_Desc"><s>How many in-game hours a robot can work away from its station on a full battery.</s><r>Сколько внутриигровых часов робот может проработать вне своей станции на полностью заряженной батарее.</r></e>
+  <e k="K" key="CR_Setting_CareFeedPatients"><s>Feed patients (people and animals)</s><r>Кормить пациентов (людей и животных)</r></e>
+  <e k="K" key="CR_Setting_CareFeedPrisoners"><s>Feed prisoners</s><r>Кормить заключенных</r></e>
+  <e k="K" key="CR_Setting_CareRescue"><s>Rescue the downed</s><r>Спасти сбитого</r></e>
+  <e k="K" key="CR_Setting_CareRescue_Desc"><s>Carry downed colonists to a bed and downed prisoners to their prison beds.</s><r>Перенесите сбитых колонистов в кровать, а сбитых заключенных — на их тюремные кровати.</r></e>
+  <e k="K" key="CR_Setting_CarryCapacity"><s>Carrying capacity: {0}</s><r>Грузоподъемность: {0}</r></e>
+  <e k="K" key="CR_Setting_CarryCapacity_Desc"><s>Multiplies how much a hauling robot can carry at once.</s><r>Умножает, сколько робот-тягач может перевезти за раз.</r></e>
+  <e k="K" key="CR_Setting_ChargeHours"><s>Charging time: {0} hours</s><r>Время зарядки: {0} часов</r></e>
+  <e k="K" key="CR_Setting_ChargeHours_Desc"><s>How many in-game hours it takes to charge an empty battery to full.</s><r>Сколько игровых часов требуется для полной зарядки разряженной батареи.</r></e>
+  <e k="K" key="CR_Setting_ChargingPower"><s>Station charging power: {0} W</s><r>Мощность зарядки станции: {0} Вт</r></e>
+  <e k="K" key="CR_Setting_ChargingPower_Desc"><s>Power a charging station uses while charging a robot.</s><r>Энергия, которую зарядная станция использует во время зарядки робота.</r></e>
+  <e k="K" key="CR_Setting_CleaningSpeed"><s>Cleaning speed: {0}</s><r>Скорость очистки: {0}</r></e>
+  <e k="K" key="CR_Setting_CleaningSpeed_Desc"><s>Multiplies how fast cleaning robots clean.</s><r>Увеличивает скорость уборки роботов-уборщиков.</r></e>
+  <e k="K" key="CR_Setting_ConstructionSkill"><s>Counts as construction skill: {0}</s><r>Засчитывается как строительный навык: {0}</r></e>
+  <e k="K" key="CR_Setting_ConstructionSkill_Desc"><s>Construction robots only build buildings whose construction skill requirement is at or below this level; the rest is left to colonists. Advanced models use the advanced skill level instead.</s><r>Строительные роботы строят только здания, требования к строительным навыкам которых соответствуют этому уровню или ниже; остальное оставлено колонистам. Вместо этого в продвинутых моделях используется продвинутый уровень навыков.</r></e>
+  <e k="K" key="CR_Setting_ConstructionSpeed"><s>Construction speed: {0}</s><r>Скорость строительства: {0}</r></e>
+  <e k="K" key="CR_Setting_ConstructionSpeed_Desc"><s>Multiplies how fast construction robots build, repair and deconstruct. Their own construction speed is 70%, slower than a skilled colonist.</s><r>Увеличивает скорость, с которой строительные роботы строят, ремонтируют и разбирают. Их собственная скорость строительства составляет 70%, что медленнее, чем у опытного колониста.</r></e>
+  <e k="K" key="CR_Setting_CookFilth"><s>Mess chance per meal: {0}</s><r>Вероятность беспорядка за прием пищи: {0}</r></e>
+  <e k="K" key="CR_Setting_CookFilth_Desc"><s>Chance that a cooking robot drops some trash for each meal it cooks.</s><r>Вероятность того, что кулинарный робот выбрасывает мусор после каждого приготовления еды.</r></e>
+  <e k="K" key="CR_Setting_CookingSkill"><s>Counts as cooking skill: {0}</s><r>Засчитывается как навык кулинарии: {0}</r></e>
+  <e k="K" key="CR_Setting_CookingSkill_Desc"><s>Cooking robots can do bills whose skill requirement is at or below this level. For example, fine meals need 6 and lavish meals need 8. The allowed skill range you set on a bill does not apply to robots.</s><r>Кухонные роботы могут готовить счета, требования к навыкам которых находятся на этом уровне или ниже. Например, для изысканного обеда требуется 6, а для роскошного — 8. Допустимый диапазон навыков, указанный в счете, не распространяется на роботов.</r></e>
+  <e k="K" key="CR_Setting_CookingSpeed"><s>Work speed: {0}</s><r>Скорость работы: {0}</r></e>
+  <e k="K" key="CR_Setting_CookingSpeed_Desc"><s>Multiplies how fast cooking robots work on bills (cooking, butchering, brewing, kibble).</s><r>Умножает скорость работы роботов-готовителей над счетами (приготовление, разделка мяса, заваривание, корм).</r></e>
+  <e k="K" key="CR_Setting_DroneBuy"><s>Buy price: {0} of market value</s><r>Цена покупки: {0} рыночной стоимости.</r></e>
+  <e k="K" key="CR_Setting_DroneBuy_Desc"><s>What settlements charge a drone for their goods. There is no negotiator, so the price is fixed.</s><r>Какие населенные пункты берут плату с дрона за свои товары. Переговорщика нет, поэтому цена фиксированная.</r></e>
+  <e k="K" key="CR_Setting_DroneCharge"><s>Charging time: {0} hours</s><r>Время зарядки: {0} часов</r></e>
+  <e k="K" key="CR_Setting_DroneCharge_Desc"><s>In-game hours to charge an empty drone battery to full.</s><r>Игровые часы, чтобы полностью зарядить разряженную батарею дрона.</r></e>
+  <e k="K" key="CR_Setting_DroneChargingPower"><s>Charging power: {0} W</s><r>Мощность зарядки: {0} Вт</r></e>
+  <e k="K" key="CR_Setting_DroneChargingPower_Desc"><s>Power a drone uses while its battery is not full.</s><r>Энергия, которую дрон использует, пока его батарея не заряжена.</r></e>
+  <e k="K" key="CR_Setting_DroneIdlePower"><s>Idle power: {0} W</s><r>Мощность в режиме ожидания: {0} Вт</r></e>
+  <e k="K" key="CR_Setting_DroneIdlePower_Desc"><s>Power a fully charged drone uses.</s><r>Мощность, которую использует полностью заряженный дрон.</r></e>
+  <e k="K" key="CR_Setting_DroneMass"><s>Cargo capacity: {0} kg</s><r>Грузоподъемность: {0} кг</r></e>
+  <e k="K" key="CR_Setting_DroneMass_Desc"><s>How much a drone can carry, both when loading and when buying.</s><r>Сколько может нести дрон, как при загрузке, так и при покупке.</r></e>
+  <e k="K" key="CR_Setting_DroneRange"><s>Battery range: {0} tiles</s><r>Диапазон батареи: {0} плиток</r></e>
+  <e k="K" key="CR_Setting_DroneRange_Desc"><s>How many world map tiles a fully charged drone can fly. Missions that come back on their own need range for both ways.</s><r>Сколько участков карты мира может пролететь полностью заряженный дрон. Миссии, которые возвращаются сами по себе, нуждаются в обоих направлениях.</r></e>
+  <e k="K" key="CR_Setting_DroneSell"><s>Sell price: {0} of market value</s><r>Цена продажи: {0} рыночной стоимости.</r></e>
+  <e k="K" key="CR_Setting_DroneSell_Desc"><s>What settlements pay a drone for its cargo. Limited by the silver the settlement has.</s><r>Какие населенные пункты платят дрону за его груз. Ограничено серебром, которое есть в поселении.</r></e>
+  <e k="K" key="CR_Setting_FarmSkill"><s>Counts as plants skill: {0}</s><r>Засчитывается как навык растений: {0}</r></e>
+  <e k="K" key="CR_Setting_FarmSkill_Desc"><s>Farming robots only sow plants whose minimum sowing skill is at or below this level.</s><r>Сельскохозяйственные роботы сеют только растения, минимальные навыки посева которых находятся на этом уровне или ниже.</r></e>
+  <e k="K" key="CR_Setting_FarmSpeed"><s>Plant work speed: {0}</s><r>Скорость работы завода: {0}</r></e>
+  <e k="K" key="CR_Setting_FarmSpeed_Desc"><s>Multiplies how fast farming robots sow, harvest and cut plants.</s><r>Увеличивает скорость, с которой сельскохозяйственные роботы сеют, собирают и срезают растения.</r></e>
+  <e k="K" key="CR_Setting_FilthPerSlag"><s>Filth per slag chunk: {0}</s><r>Грязи на кусок шлака: {0}</r></e>
+  <e k="K" key="CR_Setting_FilthPerSlag_Desc"><s>How many pieces of filth a cleaning robot must clean before it leaves one steel slag chunk at its station.</s><r>Сколько кусков грязи должен убрать робот-уборщик, прежде чем он оставит на своей станции один кусок стального шлака.</r></e>
+  <e k="K" key="CR_Setting_FoodPoison"><s>Food poisoning chance: {0}</s><r>Шанс пищевого отравления: {0}</r></e>
+  <e k="K" key="CR_Setting_FoodPoison_Desc"><s>Chance that a meal cooked by a robot causes food poisoning. A dirty kitchen can still poison food, as in vanilla.</s><r>Вероятность того, что еда, приготовленная роботом, вызовет пищевое отравление. Грязная кухня все равно может отравить пищу, как в ванили.</r></e>
+  <e k="K" key="CR_Setting_GuardAdvancedHeader"><s>Advanced guard robot</s><r>Усовершенствованный робот-охранник</r></e>
+  <e k="K" key="CR_Setting_GuardArmor"><s>Armour: {0}</s><r>Броня: {0}</r></e>
+  <e k="K" key="CR_Setting_GuardArmor_Desc"><s>Multiplies the robot's sharp, blunt and heat armour.</s><r>Усиливает острую, тупую и тепловую броню робота.</r></e>
+  <e k="K" key="CR_Setting_GuardAttackSpeed"><s>Attack speed: {0}</s><r>Скорость атаки: {0}</r></e>
+  <e k="K" key="CR_Setting_GuardAttackSpeed_Desc"><s>Higher means shorter aiming, gun cooldown and melee cooldown.</s><r>Выше означает более короткое прицеливание, время восстановления оружия и время восстановления в ближнем бою.</r></e>
+  <e k="K" key="CR_Setting_GuardBasicHeader"><s>Guard robot</s><r>Робот-охранник</r></e>
+  <e k="K" key="CR_Setting_GuardDamage"><s>Damage: {0}</s><r>Урон: {0}</r></e>
+  <e k="K" key="CR_Setting_GuardDamage_Desc"><s>Multiplies the damage of the robot's gun and fists.</s><r>Умножает урон пистолета и кулаков робота.</r></e>
+  <e k="K" key="CR_Setting_GuardHealth"><s>Health: {0}</s><r>Здоровье: {0}</r></e>
+  <e k="K" key="CR_Setting_GuardHealth_Desc"><s>Multiplies how much damage the robot's body parts can take. Applies when the settings window is closed.</s><r>Умножает урон, который могут получить части тела робота. Применяется, когда окно настроек закрыто.</r></e>
+  <e k="K" key="CR_Setting_GuardMoveSpeed"><s>Move speed: {0}</s><r>Скорость передвижения: {0}</r></e>
+  <e k="K" key="CR_Setting_GuardMoveSpeed_Desc"><s>Multiplies how fast the robot moves.</s><r>Умножает скорость движения робота.</r></e>
+  <e k="K" key="CR_Setting_GuardRadius"><s>Guard radius: {0} cells</s><r>Радиус защиты: {0} клеток</r></e>
+  <e k="K" key="CR_Setting_GuardRadius_Desc"><s>Guard robots fight enemies within this distance of their post, and leave the rest alone.</s><r>Роботы-охранники сражаются с врагами на этом расстоянии от своего поста и оставляют остальных в покое.</r></e>
+  <e k="K" key="CR_Setting_HopperCapacity"><s>Dirt hopper capacity: {0}</s><r>Емкость бункера для мусора: {0}</r></e>
+  <e k="K" key="CR_Setting_HopperCapacity_Desc"><s>When a cleaning robot has collected this much filth it goes back to its station to empty the hopper. Never lower than the filth per slag chunk.</s><r>Когда робот-уборщик соберет такое количество мусора, он возвращается на свою станцию, чтобы опорожнить бункер. Никогда не ниже уровня загрязнения на кусок шлака.</r></e>
+  <e k="K" key="CR_Setting_IdlePower"><s>Station idle power: {0} W</s><r>Мощность станции в режиме ожидания: {0} Вт</r></e>
+  <e k="K" key="CR_Setting_IdlePower_Desc"><s>Power a charging station uses when it is not charging.</s><r>Энергия, которую использует зарядная станция, когда она не заряжается.</r></e>
+  <e k="K" key="CR_Setting_MaintFirefight"><s>Fight fires</s><r>Тушить пожары</r></e>
+  <e k="K" key="CR_Setting_MaintFixBroken"><s>Fix broken-down machines</s><r>Починить сломанные машины</r></e>
+  <e k="K" key="CR_Setting_MaintFixBroken_Desc"><s>Uses a component from storage, like a colonist would.</s><r>Использует компонент из хранилища, как это сделал бы колонист.</r></e>
+  <e k="K" key="CR_Setting_MaintRearm"><s>Rearm turrets</s><r>Перевооружение турелей</r></e>
+  <e k="K" key="CR_Setting_MaintRefuel"><s>Refuel buildings</s><r>Заправка зданий</r></e>
+  <e k="K" key="CR_Setting_MaintRepair"><s>Repair damaged buildings</s><r>Ремонт поврежденных зданий</r></e>
+  <e k="K" key="CR_Setting_MaintenanceSpeed"><s>Repair speed: {0}</s><r>Скорость ремонта: {0}</r></e>
+  <e k="K" key="CR_Setting_MaintenanceSpeed_Desc"><s>Multiplies how fast maintenance robots repair buildings.</s><r>Увеличивает скорость ремонта зданий роботами-обслуживателями.</r></e>
+  <e k="K" key="CR_Setting_MiningSpeed"><s>Mining speed: {0}</s><r>Скорость добычи: {0}</r></e>
+  <e k="K" key="CR_Setting_MiningSpeed_Desc"><s>Multiplies how fast mining robots mine, drill and prospect.</s><r>Увеличивает скорость добычи, бурения и разведки горных роботов.</r></e>
+  <e k="K" key="CR_Setting_ProspectChance"><s>Chance to find ore: {0}</s><r>Шанс найти руду: {0}</r></e>
+  <e k="K" key="CR_Setting_ProspectChance_Desc"><s>Chance that a finished survey finds a deep ore deposit at the marked spot.</s><r>Вероятность того, что завершенное исследование обнаружит глубокое месторождение руды в отмеченном месте.</r></e>
+  <e k="K" key="CR_Setting_ProspectHours"><s>Prospecting time: {0} hours</s><r>Время поиска: {0} часов</r></e>
+  <e k="K" key="CR_Setting_ProspectHours_Desc"><s>How long a robot surveys a marked spot, at 100% mining speed.</s><r>Как долго робот обследует отмеченное место при 100% скорости добычи.</r></e>
+  <e k="K" key="CR_Setting_RanchGather"><s>Milk and shear</s><r>Молоко и ножницы</r></e>
+  <e k="K" key="CR_Setting_RanchPens"><s>Take animals to pens</s><r>Отведите животных в загоны</r></e>
+  <e k="K" key="CR_Setting_RanchSlaughter"><s>Slaughter</s><r>Убой</r></e>
+  <e k="K" key="CR_Setting_RanchSlaughter_Desc"><s>Only animals you mark for slaughter, or that auto-slaughter picks.</s><r>Только животные, которых вы помечаете для убоя или которые выбираются автоматическим убоем.</r></e>
+  <e k="K" key="CR_Setting_RanchSpeed"><s>Milking and shearing speed: {0}</s><r>Скорость доения и стрижки: {0}</r></e>
+  <e k="K" key="CR_Setting_RanchSpeed_Desc"><s>Multiplies how fast ranching robots milk and shear.</s><r>Увеличивает скорость доения и стрижки скота роботами.</r></e>
+  <e k="K" key="CR_Setting_Repair"><s>Repair while docked</s><r>Ремонт во время пристыковки</r></e>
+  <e k="K" key="CR_Setting_Repair_Desc"><s>Robots slowly repair damage while sitting on a powered station. Lost parts are not restored.</s><r>Роботы медленно устраняют повреждения, сидя на электростанции. Утерянные детали не восстанавливаются.</r></e>
+  <e k="K" key="CR_Setting_ResetTab"><s>Reset this tab</s><r>Сбросить эту вкладку</r></e>
+  <e k="K" key="CR_Setting_ReturnThreshold"><s>Return to station at: {0}</s><r>Возвращение на станцию ​​в: {0}.</r></e>
+  <e k="K" key="CR_Setting_ReturnThreshold_Desc"><s>When the battery drops to this level the robot stops working and goes back to charge until full.</s><r>Когда уровень заряда батареи падает до этого уровня, робот перестает работать и снова заряжается до полной зарядки.</r></e>
+  <e k="K" key="CR_Setting_ScannerSpeed"><s>Scanner speed: {0}</s><r>Скорость сканера: {0}</r></e>
+  <e k="K" key="CR_Setting_ScannerSpeed_Desc"><s>How fast mining robots run ground-penetrating scanners. The vanilla scanner is slow by design (a find takes about 3 days of work on average); 300% makes it about 1 day.</s><r>Как быстро горнодобывающие роботы используют геопроникающие сканеры. Ванильный сканер медленный по своей конструкции (находка занимает в среднем около 3 дней работы); 300% это примерно 1 день.</r></e>
+  <e k="K" key="CR_Setting_SlagPerCharge"><s>Slag per battery cycle: {0}</s><r>Шлак за цикл работы батареи: {0}</r></e>
+  <e k="K" key="CR_Setting_SlagPerCharge_Desc"><s>Every robot leaves this many chunks of steel slag at its station after recharging a battery that ran low, as wear. Sending a robot to charge by hand does not count. 0 = off.</s><r>Каждый робот оставляет на своей станции такое количество кусков стального шлака после подзарядки разряженной батареи по мере ее износа. Отправка робота на зарядку вручную не в счет. 0 = выкл.</r></e>
+  <e k="K" key="CR_StatPart_AISpeed"><s>AI work speed setting</s><r>Настройка скорости работы ИИ</r></e>
+  <e k="K" key="CR_StatPart_Advanced"><s>Advanced model</s><r>Расширенная модель</r></e>
+  <e k="K" key="CR_StatPart_CarryCapacity"><s>Carrying capacity setting</s><r>Настройка пропускной способности</r></e>
+  <e k="K" key="CR_StatPart_CleaningSpeed"><s>Cleaning speed setting</s><r>Настройка скорости очистки</r></e>
+  <e k="K" key="CR_StatPart_ConstructionSpeed"><s>Construction speed setting</s><r>Настройка скорости строительства</r></e>
+  <e k="K" key="CR_StatPart_CookingSpeed"><s>Work speed setting</s><r>Настройка скорости работы</r></e>
+  <e k="K" key="CR_StatPart_FarmSpeed"><s>Plant work speed setting</s><r>Настройка скорости работы установки</r></e>
+  <e k="K" key="CR_StatPart_FoodPoison"><s>Robot food poisoning setting</s><r>Установка робота при пищевом отравлении</r></e>
+  <e k="K" key="CR_StatPart_Guard"><s>Guard robot setting</s><r>Настройка робота-охранника</r></e>
+  <e k="K" key="CR_StatPart_MaintenanceSpeed"><s>Maintenance speed setting</s><r>Настройка скорости обслуживания</r></e>
+  <e k="K" key="CR_StatPart_MiningSpeed"><s>Mining speed setting</s><r>Настройка скорости майнинга</r></e>
+  <e k="K" key="CR_StatPart_RanchSpeed"><s>Ranching speed setting</s><r>Настройка скорости ранжирования</r></e>
+  <e k="K" key="CR_StatPart_ScannerSpeed"><s>Scanner speed setting</s><r>Настройка скорости сканера</r></e>
+  <e k="K" key="CR_TabDesc_AI"><s>AI robots do construction, crafting, mining and research, and can defend themselves. They leave items and buildings with quality to colonists.</s><r>Роботы с искусственным интеллектом занимаются строительством, ремеслом, добычей полезных ископаемых и исследованиями, а также могут защитить себя. Они оставляют колонистам качественные предметы и здания.</r></e>
+  <e k="K" key="CR_TabDesc_Advanced"><s>Bonuses of the advanced models of every robot, built at a fabrication bench.</s><r>Бонусы от продвинутых моделей каждого робота, построенных на производственном стенде.</r></e>
+  <e k="K" key="CR_TabDesc_Care"><s>Caretaker robots carry the downed to bed and bring food to patients and prisoners. They cannot treat wounds or talk to prisoners.</s><r>Роботы-смотрители переносят сбитых в постель и приносят еду пациентам и заключенным. Они не могут лечить раны или разговаривать с заключенными.</r></e>
+  <e k="K" key="CR_TabDesc_Cleaning"><s>Cleaning robots clean filth in the home area and leave steel slag at their station.</s><r>Роботы-уборщики убирают грязь на придомовой территории и оставляют стальной шлак на своей станции.</r></e>
+  <e k="K" key="CR_TabDesc_Construction"><s>Construction robots do the AI robot's construction work and nothing else: build, deliver materials, repair, fix breakdowns, build and remove roofs, deconstruct and uninstall. Buildings with quality (like furniture) are left to colonists.</s><r>Строительные роботы выполняют строительную работу робота ИИ и ничего больше: строят, доставляют материалы, ремонтируют, устраняют поломки, строят и сносят крыши, разбирают и демонтируют. Качественные постройки (например, мебель) оставляют колонистам.</r></e>
+  <e k="K" key="CR_TabDesc_Cooking"><s>Cooking robots do the Cooking bills at stoves, campfires, butcher tables and breweries.</s><r>Кухонные роботы выполняют счета за приготовление пищи на печах, кострах, мясных столах и пивоварнях.</r></e>
+  <e k="K" key="CR_TabDesc_Drone"><s>Cargo drones fly loads across the world map and can trade at settlements without a colonist.</s><r>Грузовые дроны перевозят грузы по карте мира и могут торговать в поселениях без колониста.</r></e>
+  <e k="K" key="CR_TabDesc_Farming"><s>Farming robots harvest, sow and cut designated plants.</s><r>Сельскохозяйственные роботы собирают, сеют и срезают определенные растения.</r></e>
+  <e k="K" key="CR_TabDesc_General"><s>Battery, charging stations and behavior shared by all robots.</s><r>Аккумулятор, зарядные станции и поведение одинаковы для всех роботов.</r></e>
+  <e k="K" key="CR_TabDesc_Guard"><s>Guard robots stand watch at their guard post and fight enemies that come close, even while the robot alarm sends the other robots home.</s><r>Роботы-охранники стоят на страже на своем посту и сражаются с приближающимися врагами, даже когда сигнал тревоги отправляет других роботов домой.</r></e>
+  <e k="K" key="CR_TabDesc_Hauling"><s>Hauling robots haul items and corpses to storage like a colonist.</s><r>Роботы-перевозчики доставляют предметы и трупы в хранилища, как колонисты.</r></e>
+  <e k="K" key="CR_TabDesc_Maintenance"><s>Maintenance robots put out fires in the home area, fix broken-down machines, rearm turrets, refuel buildings and repair damaged buildings, in that order.</s><r>Роботы-обслуживатели тушат пожары на территории дома, чинят вышедшие из строя машины, перевооружают турели, заправляют здания и ремонтируют поврежденные здания — именно в таком порядке.</r></e>
+  <e k="K" key="CR_TabDesc_Mining"><s>Mining robots mine designated rock, run deep drills and ground-penetrating scanners, and prospect spots marked with the &quot;Prospect&quot; order.</s><r>Горные роботы добывают определенные породы, проводят глубокие буры и используют геопроникающие сканеры, а также разведочные места, отмеченные приказом «Перспективы».</r></e>
+  <e k="K" key="CR_TabDesc_Ranching"><s>Ranching robots slaughter animals marked for slaughter, milk and shear animals, and take animals to their pens. They cannot tame or train.</s><r>Роботы-скотоводы убивают животных, отмеченных для убоя, доят и стригут животных, а также доставляют животных в свои загоны. Их нельзя приручить или дрессировать.</r></e>
+  <e k="K" key="CR_Tab_AI"><s>AI robot</s><r>У меня есть робот</r></e>
+  <e k="K" key="CR_Tab_Advanced"><s>Advanced</s><r>Передовой</r></e>
+  <e k="K" key="CR_Tab_Care"><s>Care</s><r>Уход</r></e>
+  <e k="K" key="CR_Tab_Cleaning"><s>Cleaning</s><r>Очистка</r></e>
+  <e k="K" key="CR_Tab_Construction"><s>Construction</s><r>Строительство</r></e>
+  <e k="K" key="CR_Tab_Cooking"><s>Cooking</s><r>Кулинария</r></e>
+  <e k="K" key="CR_Tab_Drone"><s>Drone</s><r>Дрон</r></e>
+  <e k="K" key="CR_Tab_Farming"><s>Farming</s><r>Сельское хозяйство</r></e>
+  <e k="K" key="CR_Tab_General"><s>General</s><r>Общий</r></e>
+  <e k="K" key="CR_Tab_Guard"><s>Guard</s><r>Сторожить</r></e>
+  <e k="K" key="CR_Tab_Hauling"><s>Hauling</s><r>Перевозка</r></e>
+  <e k="K" key="CR_Tab_Maintenance"><s>Maintenance</s><r>Обслуживание</r></e>
+  <e k="K" key="CR_Tab_Mining"><s>Mining</s><r>Горное дело</r></e>
+  <e k="K" key="CR_Tab_Ranching"><s>Ranching</s><r>Скотоводство</r></e>
+  <e k="K" key="CR_WorkArea_Unrestricted"><s>Unrestricted</s><r>Неограниченный</r></e>
+</AutoTranslateCache>
