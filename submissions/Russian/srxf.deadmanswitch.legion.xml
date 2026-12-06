@@ -1,0 +1,1116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="srxf.deadmanswitch.legion" name="The Dead Man's Switch - Legion" language="Russian" version="1">
+  <e k="D" t="AbilityDef" key="DMSL_Ability_AerialSupport.description"><s>这是一个用于测试的技能。你可以用它召唤所有类型的空中支援。</s><r>Это навык для тестирования. Вы можете использовать его для вызова всех видов воздушной поддержки.</r></e>
+  <e k="D" t="AbilityDef" key="DMSL_Ability_AerialSupport.label"><s>空中支援</s><r>поддержка с воздуха</r></e>
+  <e k="D" t="AbilityDef" key="DMSL_Ability_EmergencyRepair.description"><s>机械体获得500%的修理速度加成，持续三小时，冷却两天。</s><r>Механическое тело получает бонус к скорости ремонта 500%, который длится три часа и имеет двухдневное время восстановления.</r></e>
+  <e k="D" t="AbilityDef" key="DMSL_Ability_EmergencyRepair.label"><s>应急维修</s><r>аварийный ремонт</r></e>
+  <e k="D" t="AbilityDef" key="DMSL_Ability_HighVoltageShock.description"><s>消耗机械体最大电量的25%，对目标释放高压电击，使其陷入12小时的电击昏迷。</s><r>Потребляет 25% максимальной мощности механического тела и выпускает в цель высоковольтный электрошок, заставляя ее впадать в электрошоковую кому на 12 часов.</r></e>
+  <e k="D" t="AbilityDef" key="DMSL_Ability_HighVoltageShock.label"><s>高压电击</s><r>поражение электрическим током высокого напряжения</r></e>
+  <e k="D" t="AbilityDef" key="DMSL_Ability_MechReconstruction.comps.0.failedMessage"><s>只能对友方机械体尸体使用</s><r>Можно использовать только на дружественных механических трупах.</r></e>
+  <e k="D" t="AbilityDef" key="DMSL_Ability_MechReconstruction.description"><s>工程师将尝试修复已关机机械体的损伤并将其重启。仅可对友方机械体尸体使用。</s><r>Инженеры попытаются устранить повреждение остановленной машины и перезапустить ее. Можно использовать только на дружественных механических трупах.</r></e>
+  <e k="D" t="AbilityDef" key="DMSL_Ability_MechReconstruction.label"><s>机体重构</s><r>ремоделирование тела</r></e>
+  <e k="D" t="AbilityDef" key="DMSL_Ability_MedicalGlue.comps.0.noBleedingWoundMessage"><s>DMSL_MedicalGlueNoBleedingWound</s><r>DMSL_MedicalGlueNoBleedingWound</r></e>
+  <e k="D" t="AbilityDef" key="DMSL_Ability_MedicalGlue.description"><s>在病患身上大范围喷涂的医用胶水，可以迅速处理流血伤口。常用于在战场紧急止血。</s><r>Медицинский клей, широко распыленный на пациентов, может быстро обработать кровоточащие раны. Часто используется при экстренном кровотечении на поле боя.</r></e>
+  <e k="D" t="AbilityDef" key="DMSL_Ability_MedicalGlue.label"><s>医用胶水</s><r>медицинский клей</r></e>
+  <e k="D" t="AbilityDef" key="DMSL_Ability_OmnimindSilence.description"><s>使机械体单位自身和半径3格内的友方机械体施加1小时的心灵隐身状态。</s><r>Сделать так, чтобы сам механический юнит и дружественные механические юниты в радиусе 3 блоков наложили состояние психической невидимости на 1 час.</r></e>
+  <e k="D" t="AbilityDef" key="DMSL_Ability_OmnimindSilence.label"><s>万心失聪</s><r>Глухой</r></e>
+  <e k="D" t="AbilityDef" key="DMSL_Ability_RapidReload.description"><s>机械体进入爆发装填状态，射击冷却大幅缩短。</s><r>Механический корпус переходит в режим серийной перезарядки, и время восстановления стрельбы значительно сокращается.</r></e>
+  <e k="D" t="AbilityDef" key="DMSL_Ability_RapidReload.label"><s>爆发装填</s><r>серийная перезарядка</r></e>
+  <e k="D" t="AbilityDef" key="DMSL_Ability_RepairDesignate.comps.0.failedMessage"><s>DMSL_RepairDesignateFailedMessage</s><r>DMSL_RepairDesignateFailedMessage</r></e>
+  <e k="D" t="AbilityDef" key="DMSL_Ability_RepairDesignate.description"><s>指定一个机械体进行维修。</s><r>Назначьте механический корпус для ремонта.</r></e>
+  <e k="D" t="AbilityDef" key="DMSL_Ability_RepairDesignate.label"><s>维修指定</s><r>Обозначение обслуживания</r></e>
+  <e k="D" t="AbilityDef" key="DMSL_Ability_StaticDefenseDirective.description"><s>切换固守指令状态。</s><r>Переключает состояние команды удержания.</r></e>
+  <e k="D" t="AbilityDef" key="DMSL_Ability_StaticDefenseDirective.label"><s>固守指令</s><r>придерживаться инструкций</r></e>
+  <e k="D" t="AbilityDef" key="DMSL_Ability_WarStomp.description"><s>利用人工肌肉向指定地点跳跃，并在落地时造成范围碾压伤害。</s><r>Используйте искусственные мышцы, чтобы прыгнуть в указанное место и нанести сокрушительный урон при приземлении.</r></e>
+  <e k="D" t="AbilityDef" key="DMSL_Ability_WarStomp.label"><s>战争践踏</s><r>война топчет</r></e>
+  <e k="D" t="AbilityDef" key="DMSL_Ability_WarStomp.verbProperties.label"><s>践踏</s><r>топтать</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_AMS2.description"><s>使用ASM-2「白鲨」导弹群打击目标地点。你需要传入五个目标地点坐标，随后导弹群会依次打击你传入的所有坐标。</s><r>Поразите целевую точку ракетным рой ПКР-2 «Белая акула». Вам необходимо передать координаты пяти целевых точек, и тогда ракетная группа последовательно поразит все введенные вами координаты.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_AMS2.label"><s>ASM-2「白鲨」导弹群打击</s><r>Рой ракетный удар ПКР-2 «Белая акула»</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_AXF12Bombing_FiveTimes.description"><s>AXF12投放五颗航弹。</s><r>AXF12 сбрасывает пять авиабомб.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_AXF12Bombing_FiveTimes.label"><s>AXF12轰炸五次</s><r>AXF12 бомбили пять раз</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_AXF12Bombing_FourTimes.description"><s>AXF12投放四颗航弹。</s><r>AXF12 сбрасывает четыре авиабомбы.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_AXF12Bombing_FourTimes.label"><s>AXF12轰炸四次</s><r>AXF12 бомбили четыре раза</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_AXF12Bombing_Once.description"><s>AXF12投放一颗航弹。</s><r>AXF12 сбрасывает авиационную бомбу.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_AXF12Bombing_Once.label"><s>AXF12轰炸一次</s><r>AXF12 бомбит один раз</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_AXF12Bombing_Thrice.description"><s>AXF12投放三颗航弹。</s><r>AXF12 сбросил три авиабомбы.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_AXF12Bombing_Thrice.label"><s>AXF12轰炸三次</s><r>AXF12 бомбили трижды</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_AXF12Bombing_Twice.description"><s>AXF12投放两颗航弹。</s><r>AXF12 сбрасывает две авиабомбы.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_AXF12Bombing_Twice.label"><s>AXF12轰炸两次</s><r>AXF12 дважды бомбили</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_AXF12Recon.description"><s>来自AXF12的侦察</s><r>Разведка с AXF12</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_AXF12Recon.label"><s>AXF12侦察</s><r>Разведка AXF12</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_AncientCorps.description"><s>来自古代主战师的轰炸支援</s><r>Бомбардировочная поддержка древних боевых дивизий</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_AncientCorps.label"><s>主战师轰炸支援</s><r>Бомбардировочная поддержка основной боевой дивизии</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_AncientCorpsRaid.description"><s>来自古代主战师的轰炸</s><r>Бомбардировка из древней основной боевой дивизии</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_AncientCorpsRaid.label"><s>主战师轰炸</s><r>Бомбардировка основной боевой дивизии</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_AreaSuppressionBombing.description"><s>命令长弓手执行一次区域压制轰炸任务。你需要传入两个坐标，随后长弓手将在这两个坐标间投放共计二十四枚高爆弹。</s><r>Прикажите Лучникам провести бомбардировку по площади. Вам нужно передать две координаты, и тогда лучник сбросит в общей сложности двадцать четыре фугасных снаряда между этими двумя координатами.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_AreaSuppressionBombing.label"><s>区域压制轰炸</s><r>бомбометание на подавление территории</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_ArmyEnemyRaid.description"><s>来自武装殖民舰队的轰炸</s><r>бомбардировка вооруженного колониального флота</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_ArmyEnemyRaid.label"><s>武装殖民舰队空袭</s><r>Воздушный налет вооруженного колониального флота</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_ArmyRecon.description"><s>来自武装殖民舰队的侦察</s><r>Разведка вооруженного колониального флота</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_ArmyRecon.label"><s>武装殖民舰队侦察</s><r>Разведка вооруженного колониального флота</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_AttackAircraftBombing.description"><s>命令麻雀执行一次轰炸任务。你需要传入两个坐标，随后麻雀将在这两个坐标间投放共计六枚小型炸弹。</s><r>Прикажите Воробью выполнить бомбардировку. Вам нужно пройти по двум координатам, и тогда Воробей сбросит между этими двумя координатами всего шесть маленьких бомб.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_AttackAircraftBombing.label"><s>攻击机轰炸</s><r>бомбардировка штурмовика</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_CM4.description"><s>呼叫一次CM-4巡航导弹打击目标地点。CM-4杀伤范围较大，请确保打击目标周围50格内无友方单位。</s><r>Вызовите один раз, чтобы крылатая ракета СМ-4 поразила цель. СМ-4 имеет большую дальность поражения. Пожалуйста, убедитесь, что в пределах 50 блоков вокруг цели нет дружественных подразделений.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_CM4.label"><s>CM-4巡航导弹打击</s><r>Удар крылатой ракеты СМ-4</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_CarpetBombing.description"><s>命令长弓手执行一次地毯式轰炸任务。你需要传入两个坐标，随后长弓手将在这两个坐标间投放共计三十六枚重型高爆弹。</s><r>Прикажите Лучникам провести ковровую бомбардировку. Вам нужно пройти по двум координатам, и тогда лучник сбросит между этими двумя координатами в общей сложности тридцать шесть тяжелых фугасных снарядов.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_CarpetBombing.label"><s>地毯式轰炸</s><r>ковровая бомбардировка</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_Emp.description"><s>向目标地点投放一颗电子脉冲弹，强大的电磁脉冲将瘫痪所有接触的用电器、炮台和机械体，并灼烧所有机械体的核心处理器。
+注意此脉冲没有敌我识别功能，谨防误伤友方。</s><r>Сбросьте электронную импульсную бомбу в указанное место. Мощный электромагнитный импульс парализует все соприкасающиеся электроприборы, турели и механические тела, а также сожжет основные процессоры всех механических тел. 
+Обратите внимание, что этот импульс не предназначен для определения друга или врага, поэтому будьте осторожны, чтобы случайно не повредить дружественные группы.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_Emp.label"><s>EMP脉冲</s><r>ЭМИ-импульс</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_FighterBomberBombing.description"><s>命令狂风执行一次轰炸任务。你需要传入两个坐标，随后狂风将在这两个坐标间投放共计十二枚大型炸弹。</s><r>Прикажите Торнадо выполнить бомбардировку. Вам нужно пройти по двум координатам, и тогда сильный ветер сбросит между этими двумя координатами в общей сложности двенадцать больших бомб.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_FighterBomberBombing.label"><s>战斗轰炸机轰炸</s><r>бомбардировка истребителей-бомбардировщиков</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_FirefoamRipple.description"><s>向目标地点喷洒消防泡沫，扑灭30格范围内的火焰。</s><r>Распылите огнетушащую пену в выбранном месте, чтобы потушить пламя в радиусе 30 блоков.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_FirefoamRipple.label"><s>投放消防泡沫</s><r>Нанесите противопожарную пену</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_NuclearStrike.description"><s>进行一次战略核打击</s><r>нанести стратегический ядерный удар</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_NuclearStrike.label"><s>核打击</s><r>ядерный удар</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_Smoke.description"><s>向目标地点投放一颗大型烟雾弹以掩护行动。</s><r>Бросьте большую дымовую гранату в указанное место, чтобы прикрыть операцию.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_Smoke.label"><s>投放烟雾弹</s><r>Бросать дымовые шашки</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_StrafingRun.description"><s>命令麻雀执行一次机炮扫射任务。你需要传入两个坐标，随后麻雀将沿此路径在区间内使用机炮扫射。
+
+（如果你加载了CE，此支援会被替换为攻击机轰炸）</s><r>Прикажите Воробью выполнить миссию по артиллерийскому обстрелу. Вам нужно передать две координаты, и тогда Воробей из своей пушки обстреляет территорию по этому пути. 
+
+ (Если у вас загружен CE, эта поддержка будет заменена бомбардировками штурмовиков)</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_StrafingRun.label"><s>机炮扫射</s><r>пулеметный огонь</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_TacticalBombing.description"><s>命令狂风执行一次战术轰炸任务。你需要传入两个坐标，随后狂风将在这两个坐标间投放共计十八枚重型炸弹。</s><r>Прикажите Торнадо провести тактическую бомбардировку. Вам нужно пройти по двум координатам, и тогда сильный ветер сбросит между этими двумя координатами в общей сложности восемнадцать тяжелых бомб.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_TacticalBombing.label"><s>战术轰炸</s><r>тактическая бомбардировка</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_ToxGas.description"><s>向目标地点投放一颗大型毒气弹，在30格内生成毒气云。</s><r>Бросьте большую бомбу с ядовитым газом в указанное место, чтобы создать облако ядовитого газа в радиусе 30 блоков.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_AerialSupport_ToxGas.label"><s>投放毒气弹</s><r>Сбросить газовые бомбы</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_BlackCurtain_AngelCombat.description"><s>LRST-20“黑幕”近地掠过，从机体两侧投放电子天使战斗部队。</s><r>LRST-20 «Тень» пролетел близко к земле и сбросил боевые десантники Electronic Angel с обеих сторон самолета.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_BlackCurtain_AngelCombat.label"><s>黑幕：电子天使战斗部队</s><r>Шейди: Боевой отряд электронных ангелов</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_BlackCurtain_AngelGuardian.description"><s>LRST-20“黑幕”近地掠过，从机体两侧投放电子天使近卫组，机兵硬着陆后展开行动。</s><r>LRST-20 «Тень» пролетел близко к земле и сбросил электронных ангелов-охранников с обеих сторон самолета. Самолет начал полеты после жесткой посадки.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_BlackCurtain_AngelGuardian.label"><s>黑幕：电子天使近卫组</s><r>За кулисами: Electronic Angel Guards Group</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_BlackCurtain_AngelHeavy.description"><s>LRST-20“黑幕”近地掠过，从机体两侧投放电子天使重装组，机兵硬着陆后展开行动。</s><r>LRST-20 «Тень» пролетел близко к земле и сбросил с обоих бортов самолета блоки перезарядки «Электронный ангел». Солдаты совершили жесткую посадку, а затем начали боевые действия.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_BlackCurtain_AngelHeavy.label"><s>黑幕：电子天使重装组</s><r>Shady: Перегруппировка электронных ангелов</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_BlackCurtain_AngelIron.description"><s>LRST-20“黑幕”近地掠过，从机体两侧投放电子天使铁面组，机兵硬着陆后展开行动。</s><r>LRST-20 «Тень» пролетел близко к земле и сбросил Железную Маску Электронного Ангела с обеих сторон самолета. Самолет и солдаты совершили жесткую посадку и начали действовать.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_BlackCurtain_AngelIron.label"><s>黑幕：电子天使铁面组</s><r>Shady: Группа Electronic Angel Iron Mask</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_BlackCurtain_AngelMixed.description"><s>LRST-20“黑幕”近地掠过，从机体两侧投放电子天使混合组，机兵硬着陆后展开行动。</s><r>LRST-20 «Тень» пролетел близко к земле и сбросил гибридную группу «Электронных ангелов» с обеих сторон самолета. Самолет начал полеты после жесткой посадки.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_BlackCurtain_AngelMixed.label"><s>黑幕：电子天使混合组</s><r>Shady: Смешанная группа Electronic Angel</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_BlackCurtain_AngelRifle.description"><s>LRST-20“黑幕”近地掠过，从机体两侧投放电子天使射击组，机兵硬着陆后展开行动。</s><r>LRST-20 «Тень» прошла близко к земле и сбросила стрелковые группы Electronic Angel с обеих сторон самолета. Солдаты совершили жесткую посадку и начали действовать.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_BlackCurtain_AngelRifle.label"><s>黑幕：电子天使射击组</s><r>Shady: Группа стрельбы по электронным ангелам</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_BlackCurtain_AngelSquad.description"><s>LRST-20“黑幕”近地掠过，从机体两侧投放电子天使支援队。</s><r>LRST-20 «Тень» пролетел близко к земле и сбросил группу поддержки Electronic Angel с обеих сторон самолета.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_BlackCurtain_AngelSquad.label"><s>黑幕：电子天使支援队</s><r>Шейди: Команда поддержки электронных ангелов</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_BlackCurtain_CommandoSquad.description"><s>LRST-20“黑幕”近地掠过，从机体两侧投放机动射手班，机兵硬着陆后展开行动。</s><r>LRST-20 «Тень» прошла близко к земле и сбросила мобильные стрелковые отделения с обеих сторон самолета. Самолет и солдаты совершили жесткую посадку и приступили к боевым действиям.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_BlackCurtain_CommandoSquad.label"><s>黑幕：机动射手班</s><r>Шейди: мобильный отряд стрелков</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_BlackCurtain_Doctor.description"><s>LRST-20“黑幕”近地掠过，从机体两侧投放电子天使医护框架，机兵硬着陆后展开行动。</s><r>LRST-20 «Тень» пролетел близко к земле и сбросил с обеих сторон самолета медицинские рамки Electronic Angel. Солдаты совершили жесткую посадку, а затем начали действовать.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_BlackCurtain_Doctor.label"><s>黑幕：电子天使医护框架</s><r>Теневая история: система электронного здравоохранения «Ангел»</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_BlackCurtain_GuardianSquad.description"><s>LRST-20“黑幕”近地掠过，从机体两侧投放近卫班，机兵硬着陆后展开行动。</s><r>LRST-20 «Тень» прошел близко к земле и высадил отделения охраны с обеих сторон самолета. Самолет и солдаты совершили жесткую посадку и приступили к боевым действиям.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_BlackCurtain_GuardianSquad.label"><s>黑幕：近卫班</s><r>За кулисами: Класс «Гвардия»</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_BlackCurtain_UnknownCombat.description"><s>LRST-20“黑幕”近地掠过，从机体两侧投放未知机兵支援部队。</s><r>LRST-20 «Тень» пролетел близко к земле и сбросил неизвестные войска поддержки с обеих сторон самолета.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_BlackCurtain_UnknownCombat.label"><s>黑幕：未知机兵支援</s><r>Теневая история: Неизвестная поддержка роботов</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_BlackCurtain_UnknownHeavy.description"><s>LRST-20“黑幕”近地掠过，从机体两侧投放未知机兵重装组，机兵硬着陆后展开行动。</s><r>LRST-20 «Тень» прошла близко к земле и сбросила с обеих сторон самолета неизвестные группы тяжелой техники. Самолет приступил к боевым действиям после жесткой посадки.</r></e>
+  <e k="D" t="AerialSupportTypeDef" key="DMSL_BlackCurtain_UnknownHeavy.label"><s>黑幕：未知机兵重装组</s><r>Тенистая история: Неизвестная группа по перезарядке мехов</r></e>
+  <e k="D" t="AmmoCategoryDef" key="DMSL_Decoy.description"><s>发射后在落点生成电子诱饵信号，可改变空袭轰炸机的攻击目标。</s><r>После запуска в точке приземления генерируется электронный сигнал-ловушка, который может изменить цель атаки ударного бомбардировщика.</r></e>
+  <e k="D" t="AmmoCategoryDef" key="DMSL_Decoy.label"><s>电子诱饵弹</s><r>электронная бомба-приманка</r></e>
+  <e k="D" t="BodyDef" key="DMSL_Body_Terra.corePart.customLabel"><s>躯干</s><r>ствол</r></e>
+  <e k="D" t="BodyDef" key="DMSL_Body_Terra.corePart.parts.0.customLabel"><s>脊柱</s><r>позвоночник</r></e>
+  <e k="D" t="BodyDef" key="DMSL_Body_Terra.corePart.parts.1.customLabel"><s>反应堆</s><r>реактор</r></e>
+  <e k="D" t="BodyDef" key="DMSL_Body_Terra.corePart.parts.2.customLabel"><s>颈部</s><r>шея</r></e>
+  <e k="D" t="BodyDef" key="DMSL_Body_Terra.corePart.parts.2.parts.0.customLabel"><s>头部</s><r>голова</r></e>
+  <e k="D" t="BodyDef" key="DMSL_Body_Terra.corePart.parts.2.parts.0.parts.0.customLabel"><s>颅骨</s><r>череп</r></e>
+  <e k="D" t="BodyDef" key="DMSL_Body_Terra.corePart.parts.2.parts.0.parts.0.parts.0.customLabel"><s>大脑</s><r>мозг</r></e>
+  <e k="D" t="BodyDef" key="DMSL_Body_Terra.corePart.parts.2.parts.0.parts.1.customLabel"><s>左视觉传感器</s><r>левый датчик обзора</r></e>
+  <e k="D" t="BodyDef" key="DMSL_Body_Terra.corePart.parts.2.parts.0.parts.2.customLabel"><s>右视觉传感器</s><r>правый датчик зрения</r></e>
+  <e k="D" t="BodyDef" key="DMSL_Body_Terra.corePart.parts.3.customLabel"><s>左肩</s><r>левое плечо</r></e>
+  <e k="D" t="BodyDef" key="DMSL_Body_Terra.corePart.parts.3.parts.0.customLabel"><s>左臂</s><r>левая рука</r></e>
+  <e k="D" t="BodyDef" key="DMSL_Body_Terra.corePart.parts.3.parts.0.parts.0.customLabel"><s>左手</s><r>левая рука</r></e>
+  <e k="D" t="BodyDef" key="DMSL_Body_Terra.corePart.parts.4.customLabel"><s>右肩</s><r>правое плечо</r></e>
+  <e k="D" t="BodyDef" key="DMSL_Body_Terra.corePart.parts.4.parts.0.customLabel"><s>右臂</s><r>правая рука</r></e>
+  <e k="D" t="BodyDef" key="DMSL_Body_Terra.corePart.parts.4.parts.0.parts.0.customLabel"><s>右手</s><r>правая рука</r></e>
+  <e k="D" t="BodyDef" key="DMSL_Body_Terra.corePart.parts.6.customLabel"><s>左腿</s><r>левая нога</r></e>
+  <e k="D" t="BodyDef" key="DMSL_Body_Terra.corePart.parts.6.parts.0.customLabel"><s>左脚</s><r>левая нога</r></e>
+  <e k="D" t="BodyDef" key="DMSL_Body_Terra.corePart.parts.7.customLabel"><s>右腿</s><r>правая нога</r></e>
+  <e k="D" t="BodyDef" key="DMSL_Body_Terra.corePart.parts.7.parts.0.customLabel"><s>右脚</s><r>правая нога</r></e>
+  <e k="D" t="BodyDef" key="DMSL_Body_Terra.label"><s>尘世</s><r>земной</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.0.parts.0.parts.1.customLabel"><s>中央视觉传感器</s><r>центральный датчик обзора</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.0.parts.0.parts.2.customLabel"><s>左红外传感器</s><r>Левый инфракрасный датчик</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.0.parts.0.parts.3.customLabel"><s>右红外传感器</s><r>Правый инфракрасный датчик</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.0.parts.0.parts.4.customLabel"><s>左视觉传感器</s><r>левый датчик обзора</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.0.parts.0.parts.5.customLabel"><s>右视觉传感器</s><r>правый датчик зрения</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.0.parts.0.parts.6.customLabel"><s>左听觉传感器</s><r>левый слуховой датчик</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.0.parts.0.parts.7.customLabel"><s>右听觉传感器</s><r>правый слуховой датчик</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.1.customLabel"><s>左肩</s><r>левое плечо</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.1.parts.0.customLabel"><s>左臂</s><r>левая рука</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.1.parts.0.parts.0.customLabel"><s>左手</s><r>левая рука</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.1.parts.0.parts.0.parts.0.customLabel"><s>左小指</s><r>левый мизинец</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.1.parts.0.parts.0.parts.1.customLabel"><s>左中指</s><r>Средний палец левой руки</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.1.parts.0.parts.0.parts.2.customLabel"><s>左食指</s><r>указательный палец левой руки</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.1.parts.0.parts.0.parts.3.customLabel"><s>左拇指</s><r>большой палец левой руки</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.10.customLabel"><s>第一辅助电池</s><r>Первая вспомогательная батарея</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.11.customLabel"><s>第二辅助电池</s><r>Вторая вспомогательная батарея</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.2.customLabel"><s>右肩</s><r>правое плечо</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.2.parts.0.customLabel"><s>右臂</s><r>правая рука</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.2.parts.0.parts.0.customLabel"><s>右手</s><r>правая рука</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.2.parts.0.parts.0.parts.0.customLabel"><s>右小指</s><r>правый мизинец</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.2.parts.0.parts.0.parts.1.customLabel"><s>右中指</s><r>средний палец правой руки</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.2.parts.0.parts.0.parts.2.customLabel"><s>右食指</s><r>указательный палец правой руки</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.2.parts.0.parts.0.parts.3.customLabel"><s>右拇指</s><r>большой палец правой руки</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.3.customLabel"><s>前左机械马腿</s><r>Передняя левая механическая нога лошади</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.3.parts.0.customLabel"><s>前左机械马蹄</s><r>Механическая подкова передняя левая</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.4.customLabel"><s>前右机械马腿</s><r>Передняя правая механическая нога лошади</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.4.parts.0.customLabel"><s>前右机械马蹄</s><r>Механическая подкова передняя правая</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.5.customLabel"><s>后左机械马腿</s><r>Задняя левая механическая нога лошади</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.5.parts.0.customLabel"><s>后左机械马蹄</s><r>Задняя левая механическая подкова</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.6.customLabel"><s>后右机械马腿</s><r>Задняя правая механическая нога лошади</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.6.parts.0.customLabel"><s>后右机械马蹄</s><r>Задняя правая механическая подкова</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.7.customLabel"><s>腰部装甲板</s><r>поясная броня</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.8.customLabel"><s>胸部装甲板</s><r>нагрудная броня</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.corePart.parts.9.customLabel"><s>主电池</s><r>основная батарея</r></e>
+  <e k="D" t="BodyDef" key="DMSL_MechanicsCavalryman_TypeA.label"><s>斥候体型</s><r>Размер разведчика</r></e>
+  <e k="D" t="DamageDef" key="DMSL_Damage_AerialBomb.deathMessage"><s>{0} has died in an explosion.</s><r>{0} погиб в результате взрыва.</r></e>
+  <e k="D" t="DamageDef" key="DMSL_Damage_AerialBomb.label"><s>航弹爆炸</s><r>взрыв бомбы</r></e>
+  <e k="D" t="DamageDef" key="DMSL_Damage_BlastWave.deathMessage"><s>{0} 因冲击波而死亡。</s><r>{0} Умер от ударной волны.</r></e>
+  <e k="D" t="DamageDef" key="DMSL_Damage_BlastWave.label"><s>冲击波</s><r>ударная волна</r></e>
+  <e k="D" t="DamageDef" key="DMSL_Damage_NuclearEMP.deathMessage"><s>{0} 因核电磁脉冲而死亡。</s><r>{0} Смерть от ядерного электромагнитного импульса.</r></e>
+  <e k="D" t="DamageDef" key="DMSL_Damage_NuclearEMP.label"><s>核电磁脉冲</s><r>ядерный электромагнитный импульс</r></e>
+  <e k="D" t="DamageDef" key="DMSL_Damage_ThermalRadiation.deathMessage"><s>{0} 死于热辐射。</s><r>{0} Умер от теплового излучения.</r></e>
+  <e k="D" t="DamageDef" key="DMSL_Damage_ThermalRadiation.label"><s>热辐射</s><r>тепловое излучение</r></e>
+  <e k="D" t="FactionDef" key="DMSL_Faction_DigitalAngel.description"><s>一个神秘的、不属于武装殖民舰队管辖的机兵集团，似乎与某个存在有着千丝万缕的关系。</s><r>Загадочная механизированная группа, не находящаяся под юрисдикцией вооруженного колониального флота, кажется, неразрывно связана с неким существованием.</r></e>
+  <e k="D" t="FactionDef" key="DMSL_Faction_DigitalAngel.fixedName"><s>电子天使</s><r>электронный ангел</r></e>
+  <e k="D" t="FactionDef" key="DMSL_Faction_DigitalAngel.label"><s>电子天使</s><r>электронный ангел</r></e>
+  <e k="D" t="FactionDef" key="DMSL_Faction_DigitalAngel.leaderTitle"><s>leader</s><r>лидер</r></e>
+  <e k="D" t="FactionDef" key="DMSL_Faction_DigitalAngel.messageDefendersAttacking"><s>{0} from {1} are attacking your {2}.</s><r>{0} из {1} атакуют ваш {2}.</r></e>
+  <e k="D" t="FactionDef" key="DMSL_Faction_DigitalAngel.pawnSingular"><s>机兵</s><r>Меха</r></e>
+  <e k="D" t="FactionDef" key="DMSL_Faction_DigitalAngel.pawnsPlural"><s>机兵</s><r>Меха</r></e>
+  <e k="D" t="HediffDef" key="DMSL_Hediff_BandwidthAmplification.description"><s>频段增幅装置正在为该单位提供带宽。</s><r>Полосовые усилители обеспечивают полосу пропускания устройства.</r></e>
+  <e k="D" t="HediffDef" key="DMSL_Hediff_BandwidthAmplification.label"><s>频段增幅</s><r>увеличение полосы частот</r></e>
+  <e k="D" t="HediffDef" key="DMSL_Hediff_DigitalAngel.description"><s>此机兵似乎经过特殊改装，拥有更强的作战能力。</s><r>Этот механизм, похоже, был специально модифицирован, чтобы иметь более сильные боевые возможности.</r></e>
+  <e k="D" t="HediffDef" key="DMSL_Hediff_DigitalAngel.label"><s>&lt;i&gt;&quot;电子天使&quot;&lt;/i&gt;</s><r>&lt;i&gt;&quot;Электронный ангел&quot;&lt;/i&gt;</r></e>
+  <e k="D" t="HediffDef" key="DMSL_Hediff_ElectroshockStun.description"><s>因被高压电击中而陷入的昏迷。</s><r>Кома, вызванная поражением электрическим током высокого напряжения.</r></e>
+  <e k="D" t="HediffDef" key="DMSL_Hediff_ElectroshockStun.label"><s>电击昏迷</s><r>Электрошоковая кома</r></e>
+  <e k="D" t="HediffDef" key="DMSL_Hediff_EmergencyRepairBuff.description"><s>机械体进入应急维修模式，修理速度提升500%，持续三小时。</s><r>Механический корпус переходит в режим аварийного ремонта, при этом скорость ремонта увеличивается на 500% на три часа.</r></e>
+  <e k="D" t="HediffDef" key="DMSL_Hediff_EmergencyRepairBuff.label"><s>应急维修模式</s><r>Режим аварийного обслуживания</r></e>
+  <e k="D" t="HediffDef" key="DMSL_Hediff_PsychicCamouflage.description"><s>万心失聪添加的隐身状态，可以遮蔽心灵信号，进而使敌方不可见。</s><r>Состояние невидимости, добавленное Wanxin Deaf, может блокировать психические сигналы, тем самым делая врага невидимым.</r></e>
+  <e k="D" t="HediffDef" key="DMSL_Hediff_PsychicCamouflage.label"><s>心灵迷彩</s><r>Психический камуфляж</r></e>
+  <e k="D" t="HediffDef" key="DMSL_Hediff_RadiationCorrosion.description"><s>巨量辐射穿透血肉与装甲，破坏细胞结构与电子元件。无论是有机体还是机械族，都难以在如此巨量的辐射中生还。</s><r>Огромное количество радиации проникает в плоть, плоть и броню, разрушая клеточные структуры и электронные компоненты. Ни организмы, ни машины не могут пережить такое огромное количество радиации.</r></e>
+  <e k="D" t="HediffDef" key="DMSL_Hediff_RadiationCorrosion.label"><s>辐射侵蚀</s><r>радиационная эрозия</r></e>
+  <e k="D" t="HediffDef" key="DMSL_Hediff_RadiationCorrosion.stages.0.label"><s>辐射侵蚀</s><r>радиационная эрозия</r></e>
+  <e k="D" t="HediffDef" key="DMSL_Hediff_RapidReload.description"><s>机械体进入爆发装填状态，射击冷却大幅缩短。</s><r>Механический корпус переходит в режим серийной перезарядки, и время восстановления стрельбы значительно сокращается.</r></e>
+  <e k="D" t="HediffDef" key="DMSL_Hediff_RapidReload.label"><s>爆发装填</s><r>серийная перезарядка</r></e>
+  <e k="D" t="HediffDef" key="DMSL_Hediff_StaticDefenseDirective.description"><s>该单位正在执行固守指令。</s><r>Подразделение выполняет приказы об удержании.</r></e>
+  <e k="D" t="HediffDef" key="DMSL_Hediff_StaticDefenseDirective.label"><s>固守指令</s><r>придерживаться инструкций</r></e>
+  <e k="D" t="HediffDef" key="DMSL_Hediff_WanderingEngineer.description"><s>该机兵接收到了机控中枢的信号并游荡到殖民地附近，处于未受控状态。一段时间后会尝试离开地图。</s><r>Робот получил сигнал из центра управления машиной и в неуправляемом состоянии бродил вблизи колонии. Через некоторое время попробую покинуть карту.</r></e>
+  <e k="D" t="HediffDef" key="DMSL_Hediff_WanderingEngineer.label"><s>游荡中</s><r>Блуждание</r></e>
+  <e k="D" t="HediffDef" key="DMSL_PagerCarrierMarker.description"><s>用于标记持有空中支援传呼器者</s><r>Используется для обозначения лиц, имеющих пейджеры воздушной поддержки.</r></e>
+  <e k="D" t="HediffDef" key="DMSL_PagerCarrierMarker.label"><s>传呼器标记</s><r>тег пейджера</r></e>
+  <e k="D" t="HediffDef" key="DMSL_PagerCarrierMarker.stages.0.label"><s>标记</s><r>отметка</r></e>
+  <e k="D" t="HistoryEventDef" key="DMSL_ElisaApproval.label"><s>艾莉莎的认可</s><r>одобрение Алисы</r></e>
+  <e k="D" t="HistoryEventDef" key="DMSL_ReconAirspaceViolation.label"><s>airspace violation</s><r>нарушение воздушного пространства</r></e>
+  <e k="D" t="IncidentDef" key="DMSL_AerialRaid_Army.label"><s>袭击：空袭</s><r>Атака: Воздушный налет</r></e>
+  <e k="D" t="IncidentDef" key="DMSL_AerialRaid_Army.letterLabel"><s>敌方轰炸机接近</s><r>Бомбардировщики противника приближаются</r></e>
+  <e k="D" t="IncidentDef" key="DMSL_AerialRaid_Army.letterText"><s>防空雷达系统在远程扫描中捕获到异常信号。
+
+一支隶属于武装殖民舰队的轰炸机编队正在向本区域接近，飞行轨迹表明其任务为对地打击。
+
+敌方航空单位预计在短时间内进入有效攻击范围。若不加以干扰，其轰炸将直接落入殖民地控制区。
+
+你可以命令我方战斗机对来袭目标进行拦截，或部署电子诱饵迫使敌方改变轰炸目标区域。
+
+时间有限，务必尽快采取反制措施。</s><r>Радиолокационная система ПВО во время сканирования на большом расстоянии уловила необычный сигнал. 
+
+К этому району приближается группа бомбардировщиков, принадлежащих вооруженному колониальному флоту, и траектория ее полета указывает на то, что ее задача — нанести удар по земле. 
+
+Ожидается, что авиационное подразделение противника в ближайшее время войдет в зону эффективной атаки. Если его не беспокоить, его бомбардировки обрушатся прямо на районы, контролируемые колониями. 
+
+Вы можете приказать нашим истребителям перехватывать приближающиеся цели или развернуть электронные ловушки, чтобы заставить противника сменить район цели бомбардировки. 
+
+Время ограничено, поэтому контрмеры необходимо принять как можно скорее.</r></e>
+  <e k="D" t="IncidentDef" key="DMSL_AerialRaid_Pager.label"><s>袭击：空袭先导</s><r>Рейд: ведущий воздушный удар</r></e>
+  <e k="D" t="IncidentDef" key="DMSL_AerialRaid_Pager.letterLabel"><s>袭击：空袭先导</s><r>Рейд: ведущий воздушный удар</r></e>
+  <e k="D" t="IncidentDef" key="DMSL_AerialRaid_Pager.letterText"><s>一支海盗劫掠者小队已进入殖民地周边区域，已确认小队人员中存在携带空中支援传呼装置的个体。
+情报分析表明，该装置可呼叫来自古代主战师的对地轰炸支援。海盗极可能在正式进攻前，先行发起空对地打击以削弱防御力量。
+若呼叫信号成功建立，航空单位将在短时间内进入打击航线。建议在传呼完成前消灭或干扰信号源；若敌机已起飞，可出动战斗机实施拦截，或部署电子诱饵引导轰炸偏离殖民地坐标。
+时间窗口有限，请立即采取反制行动。</s><r>Группа пиратов-рейдеров проникла в район вокруг колонии, среди личного состава группы был идентифицирован человек с пейджинговым устройством воздушной поддержки. 
+Разведывательный анализ показывает, что устройство может вызвать поддержку наземных бомбардировок со стороны древней основной боевой дивизии. Прежде чем официально атаковать, пираты, скорее всего, нанесут удары воздух-земля, чтобы ослабить оборону. 
+Если сигнал вызова будет успешно установлен, авиационное подразделение в течение короткого времени выйдет на маршрут удара. Рекомендуется устранить источник сигнала или вмешаться в него до завершения пейджинговой связи; если вражеский самолет взлетел, на перехват можно отправить истребители или использовать электронные ловушки, чтобы отвести бомбардировку от координат колонии. 
+Время ограничено, пожалуйста, немедленно примите контрмеры.</r></e>
+  <e k="D" t="IncidentDef" key="DMSL_ElectronicAngelSupport.description"><s>一队来自电子天使的机兵抵达战场。它们将协助你守卫家园。</s><r>На поле боя прибывает группа роботов из Electronic Angels. Они помогут вам защитить свой дом.</r></e>
+  <e k="D" t="IncidentDef" key="DMSL_ElectronicAngelSupport.label"><s>&quot;电子天使&quot;</s><r>«Электронный ангел»</r></e>
+  <e k="D" t="IncidentDef" key="DMSL_ElectronicAngelSupport.letterLabel"><s>&quot;电子天使&quot;</s><r>«Электронный ангел»</r></e>
+  <e k="D" t="IncidentDef" key="DMSL_ElectronicAngelSupport.letterText"><s>一队来自电子天使的机兵抵达战场。它们将协助你守卫家园。</s><r>На поле боя прибывает группа роботов из Electronic Angels. Они помогут вам защитить свой дом.</r></e>
+  <e k="D" t="IncidentDef" key="DMSL_EngineerArrival.label"><s>游荡机兵到达</s><r>Прибытие странствующих солдат</r></e>
+  <e k="D" t="IncidentDef" key="DMSL_EngineerArrival.letterLabel"><s>游荡机兵到达</s><r>Прибытие странствующих солдат</r></e>
+  <e k="D" t="IncidentDef" key="DMSL_EngineerArrival.letterText"><s>一个游荡的机兵接收到了机控中枢的信号，并游荡到殖民地附近。你可以去获取它的控制权。
+
+注意：它一直处于未受控状态，它可能会离开殖民地。</s><r>Странствующий робот получил сигнал из центра управления роботами и бродил возле колонии. Вы можете пойти и получить контроль над ним. 
+
+ПРИМЕЧАНИЕ: его оставили без контроля и он может покинуть колонию.</r></e>
+  <e k="D" t="IncidentDef" key="DMSL_GiftFromArmy.description"><s>一艘武装殖民舰队的运输船刚刚抵达。为了维系双方的友谊，他们送来一份礼物。</s><r>Только что прибыл вооруженный транспортный корабль колониального флота. Чтобы сохранить дружбу между двумя сторонами, они отправили подарок.</r></e>
+  <e k="D" t="IncidentDef" key="DMSL_GiftFromArmy.label"><s>来自武装殖民舰队的馈赠</s><r>Подарки от вооруженного колониального флота</r></e>
+  <e k="D" t="IncidentDef" key="DMSL_GiftFromArmy.letterLabel"><s>来自武装殖民舰队的馈赠</s><r>Подарки от вооруженного колониального флота</r></e>
+  <e k="D" t="IncidentDef" key="DMSL_GiftFromArmy.letterText"><s>一艘武装殖民舰队的运输船刚刚抵达。为了维系双方的友谊，他们送来一份礼物。</s><r>Только что прибыл вооруженный транспортный корабль колониального флота. Чтобы сохранить дружбу между двумя сторонами, они отправили подарок.</r></e>
+  <e k="D" t="IncidentDef" key="DMSL_UnknownMechSupport.description"><s>一支来源不明的机兵部队进入战区。其敌我识别信号未匹配任何已知势力，但似乎未对殖民地抱有敌意。该部队行动轨迹显示其将协助你清除来犯目标。</s><r>В зону боевых действий вошёл механизированный отряд неизвестного происхождения. Его подпись IFF не соответствует ни одной известной фракции, но, похоже, не враждебна колониям. Траектория движения этого отряда показывает, что он поможет вам в уничтожении приближающихся целей.</r></e>
+  <e k="D" t="IncidentDef" key="DMSL_UnknownMechSupport.label"><s>未知机兵支援</s><r>Неизвестная техническая поддержка</r></e>
+  <e k="D" t="IncidentDef" key="DMSL_UnknownMechSupport.letterLabel"><s>未知机兵支援</s><r>Неизвестная техническая поддержка</r></e>
+  <e k="D" t="IncidentDef" key="DMSL_UnknownMechSupport.letterText"><s>一支来源不明的机兵部队进入战区。其敌我识别信号未匹配任何已知势力，但似乎未对殖民地抱有敌意。该部队行动轨迹显示其将协助你清除来犯目标。</s><r>В зону боевых действий вошёл механизированный отряд неизвестного происхождения. Его подпись IFF не соответствует ни одной известной фракции, но, похоже, не враждебна колониям. Траектория движения этого отряда показывает, что он поможет вам в уничтожении приближающихся целей.</r></e>
+  <e k="D" t="IndustrialHubClusterStorage" key="Storable_Artifuscle.label"><s>人工肌肉</s><r>искусственные мышцы</r></e>
+  <e k="D" t="IndustrialHubClusterStorage" key="Storable_ComponentControlChip.label"><s>集群控制芯片</s><r>Чип управления кластером</r></e>
+  <e k="D" t="IndustrialHubClusterStorage" key="Storable_ComponentFireControl.label"><s>火控核心</s><r>ядро управления огнем</r></e>
+  <e k="D" t="IndustrialHubClusterStorage" key="Storable_ComponentStamped.label"><s>冲压零件</s><r>Штамповка деталей</r></e>
+  <e k="D" t="IndustrialHubClusterStorage" key="Storable_Neurocomputer.label"><s>湿件计算机</s><r>компьютер с программным обеспечением</r></e>
+  <e k="D" t="IndustrialHubClusterStorage" key="Storable_Polyester.label"><s>聚酯纤维</s><r>полиэфирное волокно</r></e>
+  <e k="D" t="IndustrialHubClusterStorage" key="Storable_Steel.label"><s>钢铁</s><r>сталь</r></e>
+  <e k="D" t="IndustrialHubClusterStorage" key="Storable_Tungsteel.label"><s>钨钢</s><r>Вольфрамовая сталь</r></e>
+  <e k="D" t="JobDef" key="DMSL_AerialSupport_SelectCustomLine.reportString"><s>选择空中支援自定义直线</s><r>Выберите пользовательские линии воздушной поддержки</r></e>
+  <e k="D" t="JobDef" key="DMSL_AerialSupport_SelectTarget.reportString"><s>选择空中支援目标位置</s><r>Выберите местоположение цели воздушной поддержки</r></e>
+  <e k="D" t="JobDef" key="DMSL_ElectronicAngelCarry.reportString"><s>正在救护 TargetA。</s><r>Спасение TargetA.</r></e>
+  <e k="D" t="JobDef" key="DMSL_ElectronicAngelTend.reportString"><s>正在照料 TargetA。</s><r>Забота о TargetA.</r></e>
+  <e k="D" t="JobDef" key="DMSL_ElectronicAngelTransfusion.reportString"><s>正在为 TargetA 输血。</s><r>TargetA делается переливание крови.</r></e>
+  <e k="D" t="JobDef" key="DMSL_Job_DrillingBargeDeepDrill.label"><s>开采深层矿脉</s><r>Добыча глубоких жил</r></e>
+  <e k="D" t="JobDef" key="DMSL_Job_DrillingBargeDeepDrill.reportString"><s>在目标格开采深层矿脉。</s><r>Добывайте глубокие жилы руды в выбранном гексагоне.</r></e>
+  <e k="D" t="JobDef" key="DMSL_Job_FillAXF12Ammo.label"><s>装填航弹</s><r>Загрузка бомб</r></e>
+  <e k="D" t="JobDef" key="DMSL_Job_FillAXF12Ammo.reportString"><s>正在向{0}装填航弹。</s><r>Загрузка авиабомб в {0}.</r></e>
+  <e k="D" t="JobDef" key="DMSL_Job_HighVoltageShockStrike.label"><s>释放高压电击</s><r>Нанести удар током высокого напряжения</r></e>
+  <e k="D" t="JobDef" key="DMSL_Job_HighVoltageShockStrike.reportString"><s>正在对{0}释放高压电击。</s><r>Производится удар током высокого напряжения до {0}.</r></e>
+  <e k="D" t="JobDef" key="DMSL_Job_MechReconstruction.reportString"><s>Doing something.</s><r>Что-то делаю.</r></e>
+  <e k="D" t="JobDef" key="DMSL_Job_MechRepairMech.label"><s>修理机械体</s><r>Ремонт механического кузова</r></e>
+  <e k="D" t="JobDef" key="DMSL_Job_MechRepairMech.reportString"><s>正在修理{0}。</s><r>Ремонт {0}.</r></e>
+  <e k="D" t="JobDef" key="DMSL_Job_MechSelfRepair.label"><s>自我修理</s><r>самостоятельный ремонт</r></e>
+  <e k="D" t="JobDef" key="DMSL_Job_MechSelfRepair.reportString"><s>正在自我修理。</s><r>Ремонтирую себя.</r></e>
+  <e k="D" t="JobDef" key="DMSL_RaidCallAirSupport.reportString"><s>正在呼叫空袭支援...</s><r>Вызов авиаударной поддержки...</r></e>
+  <e k="D" t="JobDef" key="DMSL_StaticDefenseDirectiveChant.reportString"><s>正在执行固守指令。</s><r>Инструкция удержания выполняется.</r></e>
+  <e k="D" t="PawnKindDef" key="DMSL_Drone_CommandingBird.label"><s>指挥鸟</s><r>командная птица</r></e>
+  <e k="D" t="PawnKindDef" key="DMSL_Drone_CommandingBird.labelPlural"><s>Commanding birds</s><r>Командующие птицы</r></e>
+  <e k="D" t="PawnKindDef" key="DMSL_Mech_AgriculturalFrame.label"><s>农业框架</s><r>сельскохозяйственная структура</r></e>
+  <e k="D" t="PawnKindDef" key="DMSL_Mech_ArmoredGrenadiers.label"><s>装甲掷弹兵</s><r>Панцергренадер</r></e>
+  <e k="D" t="PawnKindDef" key="DMSL_Mech_Arsonist.label"><s>纵火者</s><r>поджигатель</r></e>
+  <e k="D" t="PawnKindDef" key="DMSL_Mech_Commander.label"><s>指挥官</s><r>командир</r></e>
+  <e k="D" t="PawnKindDef" key="DMSL_Mech_Commandos.label"><s>机动射手</s><r>мобильный шутер</r></e>
+  <e k="D" t="PawnKindDef" key="DMSL_Mech_DesignatedMarksman.label"><s>精确射手</s><r>точный стрелок</r></e>
+  <e k="D" t="PawnKindDef" key="DMSL_Mech_DoctorFrame.label"><s>医护框架</s><r>система здравоохранения</r></e>
+  <e k="D" t="PawnKindDef" key="DMSL_Mech_DrillingBarge.label"><s>钻井驳机</s><r>Буровая баржа</r></e>
+  <e k="D" t="PawnKindDef" key="DMSL_Mech_Engineer.label"><s>工程师</s><r>инженер</r></e>
+  <e k="D" t="PawnKindDef" key="DMSL_Mech_Guardian.label"><s>近卫</s><r>Коноэ</r></e>
+  <e k="D" t="PawnKindDef" key="DMSL_Mech_IronFace.label"><s>铁面</s><r>железное лицо</r></e>
+  <e k="D" t="PawnKindDef" key="DMSL_Mech_STGeorge.label"><s>圣乔治</s><r>Сент-Джордж</r></e>
+  <e k="D" t="PawnKindDef" key="DMSL_Mech_Scout.label"><s>斥候</s><r>разведчик</r></e>
+  <e k="D" t="PawnKindDef" key="DMSL_Mech_Shaman.label"><s>萨满</s><r>шаман</r></e>
+  <e k="D" t="PawnKindDef" key="DMSL_Mech_SpecialPolice.label"><s>特种警察</s><r>специальная полиция</r></e>
+  <e k="D" t="PawnKindDef" key="DMSL_Mech_SupportFrame.label"><s>支援框架</s><r>Структура поддержки</r></e>
+  <e k="D" t="PawnKindDef" key="DMSL_Mech_Terra.label"><s>尘世</s><r>земной</r></e>
+  <e k="D" t="PawnKindDef" key="DMSL_Mech_ZBZ59D.label"><s>堑壕</s><r>траншея</r></e>
+  <e k="D" t="PawnKindDef" key="DMSL_Mech_leopard.label"><s>豹</s><r>Леопард</r></e>
+  <e k="D" t="PawnKindDef" key="DMSL_Mech_panzer.label"><s>陆龟</s><r>черепаха</r></e>
+  <e k="D" t="PawnRenderTreeDef" key="DMSL_Terra.root.children.0.children.2.debugLabel"><s>Apparel root</s><r>Корень одежды</r></e>
+  <e k="D" t="PawnRenderTreeDef" key="DMSL_Terra.root.children.1.debugLabel"><s>Carried thing</s><r>Несущая вещь</r></e>
+  <e k="D" t="PawnRenderTreeDef" key="DMSL_Terra.root.children.2.children.0.debugLabel"><s>Apparel root</s><r>Корень одежды</r></e>
+  <e k="D" t="PawnRenderTreeDef" key="DMSL_Terra.root.children.2.children.1.debugLabel"><s>Head mask</s><r>Маска на голову</r></e>
+  <e k="D" t="RoyalTitlePermitDef" key="DMSL_Join_AXF12OffsetConfig.description"><s>向殖民舰队申请调配一架AXF-12「偏构」垂直起降战斗机。这架战斗机将归你的殖民地所有。</s><r>Подать заявку на размещение в колониальном флоте «смещенного» истребителя вертикального взлета и посадки AXF-12. Этот боец ​​будет принадлежать вашей колонии.</r></e>
+  <e k="D" t="RoyalTitlePermitDef" key="DMSL_Join_AXF12OffsetConfig.label"><s>扩编AXF-12</s><r>Расширенный AXF-12</r></e>
+  <e k="D" t="RoyalTitlePermitDef" key="DMSL_RoyalAid_AMS2.description"><s>向殖民舰队呼叫一次ASM-2「白鲨」导弹群打击。你需要传入五个目标地点坐标，随后导弹群会依次打击你传入的所有坐标。</s><r>Нанесите ракетный удар ASM-2 «Белая акула» по колониальному флоту. Вам необходимо передать координаты пяти целевых точек, и тогда ракетная группа последовательно поразит все введенные вами координаты.</r></e>
+  <e k="D" t="RoyalTitlePermitDef" key="DMSL_RoyalAid_AMS2.label"><s>呼叫ASM-2「白鲨」导弹群打击</s><r>Призыв к нанесению ракетного удара ПКР-2 «Белая акула»</r></e>
+  <e k="D" t="RoyalTitlePermitDef" key="DMSL_RoyalAid_AreaSuppressionBombing.description"><s>向殖民舰队呼叫一次区域压制轰炸。将命令长弓手执行一次区域压制轰炸任务。你需要传入两个坐标，随后长弓手将在这两个坐标间投放共计二十四枚高爆弹。</s><r>Вызовите подавляющую бомбардировку района колониальному флоту. Лучникам будет приказано провести бомбардировку по площади. Вам нужно передать две координаты, и тогда лучник сбросит в общей сложности двадцать четыре фугасных снаряда между этими двумя координатами.</r></e>
+  <e k="D" t="RoyalTitlePermitDef" key="DMSL_RoyalAid_AreaSuppressionBombing.label"><s>呼叫区域压制轰炸</s><r>Бомбардировка на подавление зоны вызова</r></e>
+  <e k="D" t="RoyalTitlePermitDef" key="DMSL_RoyalAid_AttackAircraftBombing.description"><s>向殖民舰队呼叫一次攻击机轰炸。将命令麻雀执行一次轰炸任务。你需要传入两个坐标，随后麻雀将在这两个坐标间投放共计五枚小型炸弹。
+
+（如果你加载了CE，此支援会被替换为攻击机轰炸）</s><r>Вызовите ударную бомбардировку колониального флота. Воробью будет приказано совершить бомбардировку. Вам нужно пройти по двум координатам, и тогда Воробей сбросит между этими двумя координатами всего пять маленьких бомб. 
+
+ (Если у вас загружен CE, эта поддержка будет заменена бомбардировками штурмовиков)</r></e>
+  <e k="D" t="RoyalTitlePermitDef" key="DMSL_RoyalAid_AttackAircraftBombing.label"><s>呼叫攻击机轰炸</s><r>Вызов штурмовика для бомбежки</r></e>
+  <e k="D" t="RoyalTitlePermitDef" key="DMSL_RoyalAid_CM4.description"><s>向殖民舰队呼叫一次CM-4巡航导弹打击。CM-4杀伤范围较大，请确保打击目标周围50格内无友方单位。</s><r>Нанесите удар крылатой ракетой CM-4 по Колониальному флоту. СМ-4 имеет большую дальность поражения. Пожалуйста, убедитесь, что в пределах 50 блоков вокруг цели нет дружественных подразделений.</r></e>
+  <e k="D" t="RoyalTitlePermitDef" key="DMSL_RoyalAid_CM4.label"><s>呼叫CM-4巡航导弹打击</s><r>Призыв к удару крылатыми ракетами CM-4</r></e>
+  <e k="D" t="RoyalTitlePermitDef" key="DMSL_RoyalAid_CarpetBombing.description"><s>向殖民舰队呼叫一次地毯式轰炸。将命令长弓手执行一次地毯式轰炸任务。你需要传入两个坐标，随后长弓手将在这两个坐标间投放共计三十枚高爆弹。</s><r>Вызовите ковровую бомбардировку колониального флота. Лучникам будет приказано провести ковровую бомбардировку. Вам нужно пройти по двум координатам, и тогда лучник сбросит в общей сложности тридцать фугасных снарядов между этими двумя координатами.</r></e>
+  <e k="D" t="RoyalTitlePermitDef" key="DMSL_RoyalAid_CarpetBombing.label"><s>呼叫地毯式轰炸</s><r>вызвать ковровую бомбардировку</r></e>
+  <e k="D" t="RoyalTitlePermitDef" key="DMSL_RoyalAid_Emp.description"><s>向殖民舰队呼叫一次EMP脉冲弹投放。将向目标地点投放一颗电子脉冲弹，强大的电磁脉冲将瘫痪所有接触的用电器、炮台和机械体，并灼烧所有机械体的核心处理器。
+注意此脉冲没有敌我识别功能，谨防误伤友方。</s><r>Вызовите колониальный флот для сброса импульсной ЭМИ-бомбы. Электронная импульсная бомба будет сброшена в указанное место. Мощный электромагнитный импульс парализует все соприкасающиеся электроприборы, турели и механические тела, а также сожжет основные процессоры всех механических тел. 
+Обратите внимание, что этот импульс не предназначен для определения друга или врага, поэтому будьте осторожны, чтобы случайно не повредить дружественные группы.</r></e>
+  <e k="D" t="RoyalTitlePermitDef" key="DMSL_RoyalAid_Emp.label"><s>呼叫EMP脉冲弹</s><r>Вызов ЭМИ-импульсной бомбы</r></e>
+  <e k="D" t="RoyalTitlePermitDef" key="DMSL_RoyalAid_FighterBomberBombing.description"><s>向殖民舰队呼叫一次战斗轰炸机轰炸。将命令狂风执行一次轰炸任务。你需要传入两个坐标，随后狂风将在这两个坐标间投放共计十枚大型炸弹。</s><r>Нанесите истребительно-бомбардировочный удар по колониальному флоту. «Торнадо» будет приказано совершить бомбардировку. Вам нужно пройти по двум координатам, и тогда сильный ветер сбросит между этими двумя координатами в общей сложности десять больших бомб.</r></e>
+  <e k="D" t="RoyalTitlePermitDef" key="DMSL_RoyalAid_FighterBomberBombing.label"><s>呼叫战斗轰炸机轰炸</s><r>Призываем истребители-бомбардировщики бомбить</r></e>
+  <e k="D" t="RoyalTitlePermitDef" key="DMSL_RoyalAid_FirefoamRipple.description"><s>向殖民舰队呼叫投放一颗消防泡沫弹，熄灭目标30格内的火焰。</s><r>Вызовите колониальный флот, чтобы он сбросил огнетушащую пенную бомбу и потушил пламя в пределах 30 блоков от цели.</r></e>
+  <e k="D" t="RoyalTitlePermitDef" key="DMSL_RoyalAid_FirefoamRipple.label"><s>呼叫消防泡沫弹</s><r>Вызов огненных пенных бомб</r></e>
+  <e k="D" t="RoyalTitlePermitDef" key="DMSL_RoyalAid_Smoke.description"><s>向殖民舰队呼叫一次烟雾弹投放。</s><r>Вызовите сброс дымовой шашки на Колониальный флот.</r></e>
+  <e k="D" t="RoyalTitlePermitDef" key="DMSL_RoyalAid_Smoke.label"><s>呼叫烟雾弹</s><r>вызвать дымовую шашку</r></e>
+  <e k="D" t="RoyalTitlePermitDef" key="DMSL_RoyalAid_StrafingRun.description"><s>向殖民舰队呼叫一次机炮扫射。</s><r>Вызовите артиллерийский обстрел колониального флота.</r></e>
+  <e k="D" t="RoyalTitlePermitDef" key="DMSL_RoyalAid_StrafingRun.label"><s>呼叫机炮扫射</s><r>Призыв к стрельбе</r></e>
+  <e k="D" t="RoyalTitlePermitDef" key="DMSL_RoyalAid_TacticalBombing.description"><s>向殖民舰队呼叫一次战术轰炸。将命令狂风执行一次战术轰炸任务。你需要传入两个坐标，随后狂风将在这两个坐标间投放共计十八枚重型炸弹。</s><r>Вызовите тактическую бомбардировку колониального флота. «Торнадо» будет приказано провести тактическую бомбардировку. Вам нужно пройти по двум координатам, и тогда сильный ветер сбросит между этими двумя координатами в общей сложности восемнадцать тяжелых бомб.</r></e>
+  <e k="D" t="RoyalTitlePermitDef" key="DMSL_RoyalAid_TacticalBombing.label"><s>呼叫战术轰炸</s><r>Призыв к тактической бомбардировке</r></e>
+  <e k="D" t="RoyalTitlePermitDef" key="DMSL_RoyalAid_ToxGas.description"><s>向殖民舰队呼叫一次毒气弹投放。将向目标地点投放一颗毒气弹，在30格内生成毒气云。</s><r>Вызовите сброс газовой бомбы на колониальный флот. Бомба с ядовитым газом будет сброшена в указанное место, и в пределах 30 ячеек будет создано облако ядовитого газа.</r></e>
+  <e k="D" t="RoyalTitlePermitDef" key="DMSL_RoyalAid_ToxGas.label"><s>呼叫毒气弹</s><r>Призыв к газовым бомбам</r></e>
+  <e k="D" t="SpawnEffectDef" key="DMSL_SpawnEffect_Mute.label"><s>寂静</s><r>тишина</r></e>
+  <e k="D" t="StorytellerDef" key="DMSL_Storyteller_Elisa.description"><s>艾丽萨是一名来自武装殖民舰队的军官。她的故事充满随机性，但是更倾向于与武装殖民舰队的互动以及大型威胁事件。倘若你能有序管理机兵，她也会对你青睐有加。</s><r>Алиса — офицер вооруженного колониального флота. Ее история полна случайностей, но больше склоняется к взаимодействиям с вооруженными колониальными флотами и крупномасштабным угрожающим событиям. Если вы сможете организованно управлять своими механизмами, она тоже будет вам благосклонна.</r></e>
+  <e k="D" t="StorytellerDef" key="DMSL_Storyteller_Elisa.label"><s>「军官」艾丽萨</s><r>«Офицер» Алиса</r></e>
+  <e k="D" t="StorytellerDef" key="DMSL_Storyteller_Raphael.label"><s>「电子天使」拉斐尔</s><r>«Электронный ангел» Рафаэль</r></e>
+  <e k="D" t="ThingDef" key="DMSL_AXF12_OffsetConfig.comps.2.cooldownEndedMessage"><s>{0}再起飞已就绪。</s><r>{0}Снова готов к взлету.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_AXF12_OffsetConfig.comps.4.fuelGizmoLabel"><s>Chemfuel</s><r>Химтопливо</r></e>
+  <e k="D" t="ThingDef" key="DMSL_AXF12_OffsetConfig.comps.4.fuelLabel"><s>Chemfuel</s><r>Химтопливо</r></e>
+  <e k="D" t="ThingDef" key="DMSL_AXF12_OffsetConfig.description"><s>AXF-12「偏构」是一型具备快速垂直起降能力的战斗机。其结构设计经过专门优化，可适应殖民地受限的起降环境。
+「偏构」可承担标准空域拦截职责，能够压制并驱离来袭轰炸机编队；同时，该机型亦可执行前沿侦察任务，或挂载少量航弹对指定目标实施战术打击。</s><r>AXF-12 «Частичная структура» — это истребитель с возможностью быстрого вертикального взлета и посадки. Его структурная конструкция была специально оптимизирована для адаптации к ограниченным условиям взлета и посадки в колонии. 
+ «Частичная структура» может выполнять стандартные задачи по перехвату воздушного пространства, а также подавлять и отгонять приближающиеся группы бомбардировщиков; в то же время этот тип самолета может также выполнять передовые разведывательные задачи или устанавливать небольшое количество авиабомб для нанесения тактических ударов по назначенным целям.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_AXF12_OffsetConfig.label"><s>AXF-12「偏构」垂直起降战斗机</s><r>AXF-12 &quot;перемещенный&quot; истребитель вертикального взлета и посадки</r></e>
+  <e k="D" t="ThingDef" key="DMSL_AXF12_OffsetConfigIncoming.label"><s>AXF-12「偏构」垂直起降战斗机（入场）</s><r>AXF-12 &quot;Частичная структура&quot; Истребитель вертикального взлета и посадки (допуск)</r></e>
+  <e k="D" t="ThingDef" key="DMSL_AXF12_OffsetConfigLeaving.label"><s>AXF-12「偏构」垂直起降战斗机（离场）</s><r>&quot;Смещенный&quot; истребитель вертикального взлета и посадки AXF-12 (вылет)</r></e>
+  <e k="D" t="ThingDef" key="DMSL_AerialBomb.description"><s>一种平平无奇的航弹，供AXF-12使用。注意别让你发疯的小人看到它。</s><r>Посредственная авиабомба для использования AXF-12. Будьте осторожны, не позвольте своему сумасшедшему злодею увидеть это.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_AerialBomb.label"><s>航弹</s><r>авиационная бомба</r></e>
+  <e k="D" t="ThingDef" key="DMSL_AirSupportPager.comps.2.chargeNoun"><s>charge</s><r>заряжать</r></e>
+  <e k="D" t="ThingDef" key="DMSL_AirSupportPager.comps.2.cooldownGerund"><s>on cooldown</s><r>на перезарядке</r></e>
+  <e k="D" t="ThingDef" key="DMSL_AirSupportPager.description"><s>一种用于调用空中支援的便携式传呼装置。
+
+该设备通过伪造旧式军用识别信号，向仍在运作的古代航空设施发送对地轰炸请求，而无需建立任何实际通讯链路。
+
+一旦信号被接受，相关机场将按照既定流程出动轰炸机，对目标区域实施空袭。
+
+由于内部协议无法重置，且关键部件在每次信号广播后都会进一步劣化，这种传呼器只能在有限的几次调用中保持可靠工作状态，随后将彻底失效。</s><r>Портативное пейджинговое устройство, используемое для вызова поддержки с воздуха. 
+
+Устройство отправляет запросы на наземную бомбардировку древним авиационным объектам, которые все еще работают, путем подделки старых военных идентификационных сигналов без установления какой-либо реальной линии связи. 
+
+После принятия сигнала соответствующий аэропорт отправит бомбардировщики в соответствии с установленными процедурами для нанесения авиаударов по заданному району. 
+
+Поскольку внутренний протокол не может быть сброшен, а ключевые компоненты ухудшаются после каждой трансляции сигнала, этот пейджер может поддерживать надежное рабочее состояние только для ограниченного количества вызовов, а затем он полностью выйдет из строя.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_AirSupportPager.label"><s>空中支援传呼器</s><r>пейджер воздушной поддержки</r></e>
+  <e k="D" t="ThingDef" key="DMSL_AirSupportPager.verbs.0.label"><s>空中支援传呼器</s><r>пейджер воздушной поддержки</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Apparel_CBRNAssaultCombatSuit.description"><s>一种被用于防化部队的、包裹全身的突击战斗服，用于保护穿戴着不受毒素伤害。</s><r>Боевая униформа, закрывающая все тело, используемая войсками химической защиты для защиты владельца от токсинов.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Apparel_CBRNAssaultCombatSuit.label"><s>CBRB突击战斗服</s><r>Штурмовой боевой костюм CBRB</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Apparel_CommandDroneBelt.comps.6.chargeNoun"><s>drone</s><r>дрон</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Apparel_CommandDroneBelt.comps.6.cooldownGerund"><s>on cooldown</s><r>на перезарядке</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Apparel_CommandDroneBelt.description"><s>一种可以释放无人机辅助指挥的腰带。你可以通过指挥无人机来作为中继远程指挥机械族作战。</s><r>Пояс, который выпускает дронов для помощи командованию. Вы можете использовать дрон, чтобы удаленно командовать роботами в бою в качестве ретранслятора.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Apparel_CommandDroneBelt.label"><s>指挥无人机腰带</s><r>Командный пояс дрона</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Apparel_CommandDroneBelt.verbs.0.label"><s>部署指挥鸟</s><r>Развернуть командную птицу</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Apparel_FleetCommunicator.description"><s>武装殖民舰队为作战人员配备的联络终端，可以直接与舰队通讯。</s><r>Вооруженный колониальный флот оснащен терминалами связи для боевого состава, которые могут напрямую связываться с флотом.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Apparel_FleetCommunicator.label"><s>武装殖民舰队联络器</s><r>Связь с вооруженным колониальным флотом</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Apparel_MilitaryDressUniform.description"><s>一种被高度简化的军礼服，用于维持在边缘世界军官们的体面。</s><r>Сильно упрощенная военная форма, используемая для поддержания достоинства офицеров в маргинальном мире.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Apparel_MilitaryDressUniform.label"><s>军礼服</s><r>военная форма</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Apparel_MilitaryPeakCap.description"><s>与军礼服搭配，彰显军官的气质与威严。</s><r>В сочетании с военной формой он демонстрирует темперамент и величие офицера.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Apparel_MilitaryPeakCap.label"><s>大檐帽</s><r>шляпа с большими полями</r></e>
+  <e k="D" t="ThingDef" key="DMSL_AutocannonRounds.description"><s>高速度爆炸性子弹，用于机炮支援。在命中时爆炸。</s><r>Высокоскоростные разрывные пули для артиллерийской поддержки. Взрывается при ударе.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_AutocannonRounds.label"><s>机炮子弹</s><r>пулеметные пули</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Building_BandwidthAmplifier.description"><s>用于辅助御械师控制机兵的装置，内置蓄能装置，可以在断电状态下继续提供稳定的带宽。
+
+初始提供2带宽，研究科技「集群收发器」后将获得增强，提供3带宽并提升蓄能速度与上限、降低电力需求。</s><r>Устройство, помогающее оружейнику управлять роботами. Он имеет встроенное устройство хранения энергии, которое может продолжать обеспечивать стабильную пропускную способность даже в состоянии отключения электроэнергии. 
+
+ изначально обеспечивает 2 полосы пропускания. После исследования технологии «кластерный приемопередатчик» она будет улучшена, чтобы обеспечить 3 полосы пропускания, увеличить скорость накопления энергии и верхний предел, а также снизить энергопотребление.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Building_BandwidthAmplifier.label"><s>频段增幅装置</s><r>Устройство усилителя диапазона частот</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Building_IntegratedDetectionArray.description"><s>一套集电子对抗与资源侦察于一体的综合战术设施。可以自动进行本地矿脉扫描或远程矿脉探查，也可以生产诱饵坐标干扰敌方空袭目标选择。</s><r>Комплексный тактический комплекс, объединяющий средства электронного противодействия и разведку ресурсов. Он может автоматически проводить локальное сканирование рудных жил или удаленное исследование рудных жил, а также может выдавать координаты-ловушки, чтобы помешать выбору цели воздушного удара противника.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Building_IntegratedDetectionArray.label"><s>综合探测阵列</s><r>интегрированная матрица обнаружения</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Bullet_2AutomatroidAssaultRifle.label"><s>Automatroid Heavy MachineGun</s><r>Автоматоид Тяжелый Пулемет</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Bullet_2AutomatroidHeavyShotgun.label"><s>机兵重型霰弹枪子弹2</s><r>Механический тяжелый дробовик Пули 2</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Bullet_2HuntingRifle.label"><s>Automatroid Heavy MachineGun</s><r>Автоматоид Тяжелый Пулемет</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Bullet_40mm.label"><s>81mm high-explosive shell</s><r>81-мм осколочно-фугасный снаряд</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Bullet_57mm.label"><s>脱壳穿甲弹</s><r>Бронебойный подкалиберный саботаж</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Bullet_81mm.label"><s>81mm high-explosive shell</s><r>81-мм осколочно-фугасный снаряд</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Bullet_81mmMortarShell_BaitTarget.label"><s>81mm电子诱饵弹</s><r>81-мм электронная бомба-ловушка</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Bullet_AerialBomb.label"><s>航弹</s><r>авиационная бомба</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Bullet_AutomatroidHeavyMachineGun.label"><s>Automatroid Heavy MachineGun</s><r>Автоматоид Тяжелый Пулемет</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Bullet_AutomatroidHeavyShotgun.label"><s>机兵重型霰弹枪子弹</s><r>Пули для тяжелого дробовика</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Bullet_NorthRedFlag.label"><s>脱壳穿甲弹</s><r>Бронебойный подкалиберный саботаж</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Bullet_PZH2000Shell.label"><s>155mm high-explosive shell</s><r>155-мм осколочно-фугасный снаряд</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Bullet_RH120L55A.label"><s>脱壳穿甲弹</s><r>Бронебойный подкалиберный саботаж</r></e>
+  <e k="D" t="ThingDef" key="DMSL_CE_IronFace_KordTurret.description"><s>A CE-specific Kord support turret for IronFace.</s><r>Специальная для CE башня поддержки Kord для IronFace.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_CE_IronFace_KordTurret.label"><s>IronFace Kord turret</s><r>Башня IronFace Корд</r></e>
+  <e k="D" t="ThingDef" key="DMSL_CE_IronFace_KordTurret.verbs.0.label"><s>IronFace Kord turret</s><r>Башня IronFace Корд</r></e>
+  <e k="D" t="ThingDef" key="DMSL_CE_IronFace_ShotgunGun.description"><s>A CE-specific close-in defense shotgun turret for IronFace.</s><r>Специальная для CE турель для дробовика ближнего боя для IronFace.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_CE_IronFace_ShotgunGun.label"><s>IronFace close-in defense system</s><r>Система ближней защиты IronFace</r></e>
+  <e k="D" t="ThingDef" key="DMSL_CE_IronFace_ShotgunGun.verbs.0.label"><s>IronFace close-in defense system</s><r>Система ближней защиты IronFace</r></e>
+  <e k="D" t="ThingDef" key="DMSL_CE_Leopard_KordMG.description"><s>A CE-specific mounted Kord support gun for Leopard secondary fire.</s><r>Специально установленное вспомогательное орудие Корд для вспомогательного огня Леопарда.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_CE_Leopard_KordMG.label"><s>Leopard Kord support turret</s><r>Башня поддержки Леопард Корд</r></e>
+  <e k="D" t="ThingDef" key="DMSL_CE_Leopard_KordMG.verbs.0.label"><s>Leopard Kord support turret</s><r>Башня поддержки Леопард Корд</r></e>
+  <e k="D" t="ThingDef" key="DMSL_CE_Leopard_ShotgunGun.description"><s>A CE-specific close-in defense shotgun turret for Leopard.</s><r>Специальная для CE турель для дробовика ближнего боя для Leopard.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_CE_Leopard_ShotgunGun.label"><s>Leopard close-in defense system</s><r>Система ближней обороны «Леопард»</r></e>
+  <e k="D" t="ThingDef" key="DMSL_CE_Leopard_ShotgunGun.verbs.0.label"><s>Leopard close-in defense system</s><r>Система ближней обороны «Леопард»</r></e>
+  <e k="D" t="ThingDef" key="DMSL_CE_STGeorge_KordTurret.description"><s>A CE-specific Kord support turret for STGeorge secondary fire.</s><r>Специальная турель поддержки Корд для CE для вторичного огня STGeorge.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_CE_STGeorge_KordTurret.label"><s>STGeorge Kord turret</s><r>Башня STДжордж Корд</r></e>
+  <e k="D" t="ThingDef" key="DMSL_CE_STGeorge_KordTurret.verbs.0.label"><s>STGeorge Kord turret</s><r>Башня STДжордж Корд</r></e>
+  <e k="D" t="ThingDef" key="DMSL_CE_ZBZ59D_KordTurret.description"><s>A CE-specific Kord support turret for ZBZ59D secondary fire.</s><r>Специальная башня поддержки Kord для CE для вторичного огня ZBZ59D.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_CE_ZBZ59D_KordTurret.label"><s>ZBZ59D Kord turret</s><r>Башня ZBZ59D Корд</r></e>
+  <e k="D" t="ThingDef" key="DMSL_CE_ZBZ59D_KordTurret.verbs.0.label"><s>ZBZ59D Kord turret</s><r>Башня ZBZ59D Корд</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Drone_CommandingBird.description"><s>一种由腰带释放出的微型指挥无人机，以帮助机械师在远离前线的地方指挥战斗。</s><r>Крошечный командный дрон, снимаемый с пояса, чтобы помочь механикам вести бой вдали от линии фронта.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Drone_CommandingBird.label"><s>指挥鸟</s><r>командная птица</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Drone_CommandingBird.tools.0.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Drone_CommandingBird.tools.1.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_57MM.description"><s>由超重型机械体携带的半自动反坦克炮，结构简单可靠，广泛用于各类装甲平台，用于打击坦克与重型机甲等重装甲目标。</s><r>Полуавтоматическая противотанковая пушка, перевозимая в сверхтяжелом механическом корпусе, имеет простую и надежную конструкцию и широко используется на различных бронетанковых платформах для поражения тяжелых бронированных целей, таких как танки и тяжелые меха.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_57MM.label"><s>57MM</s><r>57 мм</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_57MM.tools.0.label"><s>stock</s><r>запас</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_57MM.tools.1.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_57MM.tools.2.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_57MM.tools.3.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_57MM.tools.4.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_57MM.verbs.0.label"><s>57MM</s><r>57 мм</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_M777A.description"><s>一种被研发用于被直升机吊运部署的超轻型155mm火炮。</s><r>Сверхлегкая 155-мм пушка, разработанная для развертывания с вертолета.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_M777A.label"><s>M777“第二修正案”</s><r>M777 «Вторая поправка»</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_M777A.tools.0.label"><s>stock</s><r>запас</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_M777A.tools.1.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_M777A.tools.2.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_M777A.tools.3.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_M777A.tools.4.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_M777A.verbs.0.label"><s>M777“第二修正案”</s><r>M777 «Вторая поправка»</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_NorthRedFlag.description"><s>一款100毫米坦克线膛炮。</s><r>100-мм танковая нарезная пушка.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_NorthRedFlag.label"><s>“新十月”</s><r>«Новый Октябрь»</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_NorthRedFlag.tools.0.label"><s>stock</s><r>запас</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_NorthRedFlag.tools.1.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_NorthRedFlag.tools.2.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_NorthRedFlag.tools.3.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_NorthRedFlag.tools.4.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_NorthRedFlag.verbs.0.label"><s>“新十月”</s><r>«Новый Октябрь»</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_RH120L55A.description"><s>西方诸国的标准坦克滑膛炮。</s><r>Стандартное танковое гладкоствольное орудие западных стран.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_RH120L55A.label"><s>“自由右手”</s><r>«Свободная правая рука»</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_RH120L55A.tools.0.label"><s>stock</s><r>запас</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_RH120L55A.tools.1.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_RH120L55A.tools.2.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_RH120L55A.tools.3.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_RH120L55A.tools.4.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Gun_RH120L55A.verbs.0.label"><s>“自由右手”</s><r>«Свободная правая рука»</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_AgriculturalFrame.description"><s>战斗框架的改进型号之一，用于执行耕作任务。常在某些文学作品里作为和平与爱的象征之一。当它完成收获时会额外掉落2-3个干草</s><r>Одна из усовершенствованных моделей боевой рамы, используемая для сельскохозяйственных задач. В некоторых литературных произведениях он часто используется как один из символов мира и любви. Когда он закончит сбор урожая, он сбросит еще 2-3 сена.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_AgriculturalFrame.label"><s>农业框架</s><r>сельскохозяйственная структура</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_AgriculturalFrame.tools.0.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_AgriculturalFrame.tools.1.label"><s>left fist</s><r>левый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_AgriculturalFrame.tools.2.label"><s>right fist</s><r>правый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_ArmoredGrenadiers.description"><s>掷弹兵的泛生改进型号之一。该型号在原有基础上对组装工艺进行了进一步升级，以更高的造价换取了防护、火力持续性与战场生存能力的全面提升。同时，其武器适配范围较掷弹兵也有所扩大，除各类榴弹发射器与投掷物外，还能够根据战场需求使用更多常规武器，以应对更加复杂的高烈度作战环境。</s><r>Одна из генетически улучшенных моделей Гренадера. В этой модели был дополнительно усовершенствован процесс сборки на исходной основе и достигнуто комплексное улучшение защиты, непрерывности огневой мощи и живучести на поле боя за более высокую цену. При этом диапазон адаптации его вооружения также расширен по сравнению с гренадером. В дополнение к различным типам гранатометов и снарядов он также может использовать более обычное оружие в соответствии с потребностями поля боя, чтобы справиться с более сложными и интенсивными боевыми условиями.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_ArmoredGrenadiers.label"><s>装甲掷弹兵</s><r>Панцергренадер</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_ArmoredGrenadiers.tools.0.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_ArmoredGrenadiers.tools.1.label"><s>left fist</s><r>левый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_ArmoredGrenadiers.tools.2.label"><s>right fist</s><r>правый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Arsonist.description"><s>一款专为高温环境设计的特种机兵。机体配备有特制的耐高温结构与火焰喷射装置，能够在狭窄空间、地下设施等环境中持续进行火力清剿。其手部额外搭载近距离喷火模块，使其在格斗过程中有概率直接点燃目标。
+
+为了避免误伤与结构性火灾，纵火者的部署通常需要经过额外审批。不过在大多数需要它的场合，审批流程往往会比火势蔓延得更慢。</s><r>Специальный механизм, предназначенный для работы в условиях высоких температур. Корпус машины оснащен специальной жаростойкой конструкцией и устройством впрыска пламени, позволяющим непрерывно осуществлять пожаротушение в узких пространствах, подземных сооружениях и других средах. Его руки дополнительно оснащены огнедышащим модулем ближнего действия, что дает ему возможность непосредственно поджечь цель во время боя. 
+
+Во избежание дружественного огня и возгораний конструкций размещение поджигателей часто требует дополнительного разрешения. Но в большинстве ситуаций, когда это необходимо, процесс утверждения имеет тенденцию распространяться медленнее, чем пожар.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Arsonist.label"><s>纵火者</s><r>поджигатель</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Arsonist.tools.0.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Arsonist.tools.1.label"><s>left fist</s><r>левый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Arsonist.tools.2.label"><s>right fist</s><r>правый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Commander.description"><s>一款专为无人化战场设计的重型指挥机兵，搭载大功率通讯阵列与精密战术协同系统，能够对大规模机械体单位进行实时带宽分流与指令调度，并精确传达御械师的控制信号。
+
+其特殊之处在于，指挥官并非单纯的中继节点。内建的独立战术演算系统使其拥有独立带宽并能自行控制机械体，且其控制单位不会受到常规指挥距离限制。因此许多舰队会将其部署于边境据点与远距离开拓任务中，作为能够独立率领机兵部队行动的前线指挥核心。</s><r>Мощная командная машина, разработанная специально для беспилотных полей боя, оснащена мощным комплексом связи и сложной системой тактической координации. Он может осуществлять распределение полосы пропускания и отправку команд для крупномасштабных механических агрегатов в режиме реального времени, а также точно передавать управляющие сигналы оружейника. 
+
+Особенность в том, что командир — это не просто ретрансляционный узел. Встроенная независимая система тактического расчета позволяет ему иметь независимую пропускную способность и самостоятельно управлять механическим корпусом, а на его блоки управления не распространяются обычные ограничения на расстояние управления. Поэтому многие флоты будут размещать их на приграничных опорных пунктах и ​​в задачах дальнего освоения, как передовое командное ядро, способное самостоятельно руководить действиями механизированных войск.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Commander.label"><s>指挥官</s><r>командир</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Commander.tools.0.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Commander.tools.1.label"><s>left fist</s><r>левый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Commander.tools.2.label"><s>right fist</s><r>правый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Commandos.description"><s>一款为机动部队设计的泛用型机兵。该型号搭载的综合作战系统使其能够使用几乎所有人类武器，同时具备较高机动性，以满足野战环境下的作战需求。</s><r>Универсальный механизм, предназначенный для мобильных войск. Интегрированная боевая система, оснащенная этой моделью, позволяет ей использовать практически все виды человеческого оружия и обладает высокой мобильностью для удовлетворения боевых потребностей в полевых условиях.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Commandos.label"><s>机动射手</s><r>мобильный шутер</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Commandos.tools.0.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Commandos.tools.1.label"><s>left fist</s><r>левый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Commandos.tools.2.label"><s>right fist</s><r>правый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_DesignatedMarksman.description"><s>狙击手的泛生改进型号之一。该型号在尽可能保留远程射击精度的同时，进一步压缩了组装与带宽成本，并对机体的整体性能进行了改良。作为代价，精确射手的技能等级较原型有所下降。</s><r>Одна из улучшенных моделей снайпера. Эта модель еще больше снижает затраты на сборку и пропускную способность, максимально сохраняя точность стрельбы на дальние дистанции, а также улучшает общие характеристики корпуса. В качестве компромисса уровень навыков точного стрелка снижен по сравнению с прототипом.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_DesignatedMarksman.label"><s>精确射手</s><r>точный стрелок</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_DesignatedMarksman.tools.0.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_DesignatedMarksman.tools.1.label"><s>left fist</s><r>левый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_DesignatedMarksman.tools.2.label"><s>right fist</s><r>правый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_DoctorFrame.description"><s>战斗框架的改进型号之一，可以承担救护和烹饪工作。您不会拿他做救死扶伤以外的事情，对吧？</s><r>Одна из усовершенствованных моделей боевого корпуса, способная выполнять спасательные и кулинарные функции. Вы бы не использовали его ни для чего, кроме спасения жизней, верно?</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_DoctorFrame.label"><s>医护框架</s><r>система здравоохранения</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_DoctorFrame.tools.0.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_DoctorFrame.tools.1.label"><s>left fist</s><r>левый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_DoctorFrame.tools.2.label"><s>right fist</s><r>правый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_DrillingBarge.description"><s>战斗框架的改进型号之一，主要用于矿业领域，也能自主开采地下的矿层。</s><r>Одна из усовершенствованных моделей боевой рамы, в основном используется в горнодобывающей сфере, а также может самостоятельно разрабатывать подземные минеральные пласты.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_DrillingBarge.label"><s>钻井驳机</s><r>Буровая баржа</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_DrillingBarge.tools.0.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_DrillingBarge.tools.1.label"><s>left fist</s><r>левый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_DrillingBarge.tools.2.label"><s>right fist</s><r>правый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Engineer.description"><s>一款量产型工程机兵。其配备的多功能作业臂不仅能够完成机兵维修工作，也使其在执行手工制造、设施建设等任务时同样具备出色效率。搭载的先进维修系统使其能够修复大部分常规损伤，甚至在条件允许时重新启动已经停机的机械体。</s><r>Инженерный механизм массового производства. Многофункциональная рабочая рука, которой он оснащен, может не только выполнять работы по техническому обслуживанию самолета, но и позволяет ему с превосходной эффективностью выполнять такие задачи, как ручное производство и строительство объектов. Усовершенствованная система ремонта позволяет устранить большинство обычных повреждений и даже перезапустить остановленную машину, если позволяют условия.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Engineer.label"><s>工程师</s><r>инженер</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Engineer.tools.0.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Engineer.tools.1.label"><s>left fist</s><r>левый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Engineer.tools.2.label"><s>right fist</s><r>правый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Guardian.description"><s>一款以高烈度作战标准设计的重装机兵。其机体采用多层复合装甲与强化骨架结构，能够在正面火力压制下维持稳定推进，并长期承担突破、防御与阵地压制等高强度作战任务。搭载的综合作战系统能兼容不同规格武器，甚至包括部分重型武装，以适应复杂且多变的战场环境。</s><r>Сверхмощный мех, разработанный с учетом стандартов высокоинтенсивного боя. Его корпус имеет многослойную композитную броню и усиленный каркас, который может поддерживать стабильное продвижение при подавлении лобового огня и может выполнять боевые задачи высокой интенсивности, такие как прорыв, защита и подавление позиций, в течение длительного времени. Интегрированная боевая система совместима с оружием различных характеристик, в том числе с некоторыми тяжелыми вооружениями, что позволяет адаптироваться к сложным и меняющимся условиям боя.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Guardian.label"><s>近卫</s><r>Коноэ</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Guardian.tools.0.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Guardian.tools.1.label"><s>left fist</s><r>левый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Guardian.tools.2.label"><s>right fist</s><r>правый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_IronFace.description"><s>北约代号“假肢”
+
+RBR-1是为BR-6提供的升级改进方案之一，目的是让这些老东西有和次时代兵器一决高下的能力
+而RBR-2“铁面”是一款重新研制用于外贸的主战机械体，相较于前辈内置了护盾发射器与更强的爆炸反应装甲。</s><r>Кодовое название НАТО «Протезная конечность» 
+
+RBR-1 — это один из планов модернизации и усовершенствований, предусмотренных для BR-6. Цель состоит в том, чтобы дать этим старым вещам возможность конкурировать с оружием следующего поколения
+РБР-2 «Железное лицо» — это недавно разработанная основная боевая машина для внешней торговли. По сравнению со своими предшественниками, он имеет встроенную пусковую установку для щитов и более прочную динамическую броню.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_IronFace.label"><s>RBR-2“铁面”</s><r>РБР-2 «Железное лицо»</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_IronFace.tools.0.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_IronFace.tools.1.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_STGeorge.description"><s>一款由步行机地盘为主的自行火炮，打击范围可以覆盖全图。
+
+M977A17圣乔治是一款服役了超过75年的自行火炮系统，有着超过15种的改进型号，它是源于苏联解体后，美国陆军由两级对抗逐渐转变成反恐战争所研制的装备，其设计的核心目的就是在72小时之内由战略运输机部署至全球任意热点地区。其所搭载的数据链系统与自动装弹机配合强劲的动力包系统能做到在被反炮兵雷达侦测之前，执行炮击任务并撤离的需求。在第三次世界大战的俄乌前线，圣乔治也被作为援助派往乌克兰与苏联军队对抗……</s><r>Самоходная артиллерийская установка, в основном основанная на шагоходах, дальность ее удара может покрывать всю карту. 
+
+M977A17 «Святой Георгий» — самоходная артиллерийская система, находящаяся на вооружении более 75 лет и имеющая более 15 усовершенствованных моделей. Она была разработана после распада Советского Союза и армии США постепенно превратилась из двухуровневого противостояния в войну с терроризмом. Основная цель его конструкции — переброска стратегическими транспортными самолетами в любую горячую точку мира в течение 72 часов. Установленная на нем система передачи данных и автомат заряжания в сочетании с мощной силовой установкой могут удовлетворить потребность в выполнении артиллерийских задач и эвакуации до того, как их обнаружат противоартиллерийские радары. На российско-украинском фронте в Третьей мировой войне святого Георгия также отправили на Украину в качестве помощи для борьбы с советской армией...</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_STGeorge.label"><s>圣乔治</s><r>Сент-Джордж</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_STGeorge.tools.0.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_STGeorge.tools.1.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Scout.description"><s>一款搭载了先进仿生技术与移动演算系统的高机动机兵。其搭载的动态机动模组会在移动时持续收集当前地形与动作数据，并即时修正行进方案，以将人工肌肉束的输出潜能压榨到极致。保持移动时斥候将逐步提高移动速度，甚至能够在持续移动一段距离后无视复杂地形对行动的影响。
+
+&lt;i&gt;&quot;通常人们提到骑兵冲锋，往往会想起中世纪那些披挂重甲的骑士；而如今这个场景却再度在战场上演——荒诞，但依旧威力十足。&quot;——某位御械师的战斗记录。&lt;/i&gt;</s><r>Высокомобильный мобильный солдат, оснащенный передовыми бионическими технологиями и мобильной системой расчета. Модуль динамического маневрирования, которым он оснащен, будет постоянно собирать текущие данные о местности и движениях во время движения и немедленно корректировать план путешествия, чтобы максимизировать выходной потенциал искусственных мышечных пучков. Разведчик будет постепенно увеличивать свою скорость передвижения по мере продолжения движения и может даже игнорировать влияние сложной местности на свои действия после продолжения движения на определенное расстояние. 
+
+&lt;i&gt;&quot;Обычно, когда люди упоминают кавалерийские атаки, они склонны думать о средневековых рыцарях в тяжелых доспехах; но теперь эта сцена снова разыгрывается на поле битвы - абсурдно, но все равно очень мощно.&quot; - Боевой послужной список определенного оружейника. &lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Scout.label"><s>斥候</s><r>разведчик</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Scout.tools.0.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Scout.tools.1.label"><s>left fist</s><r>левый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Scout.tools.2.label"><s>right fist</s><r>правый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Shaman.description"><s>一款搭载了灵能装置的实验性机兵。其机体内部安装的灵能系统能够以特定方式激发灵能场，使自身与周边盟友在感知层面上“消失”，从而达到心灵隐身与干扰侦测的目的。
+
+由于其高昂的制造成本，只有极少数萨满会出现在正面战场。大多数情况下，它们只会被投入于高风险渗透、斩首与清除行动，而这些任务往往意味着局势已经失去常规控制……亦或者说，只是这次行动本身值得被如此重视？</s><r>Экспериментальный механизм, оснащенный психическим устройством. Установленная внутри его тела психическая система может специфическим образом стимулировать психическое поле, заставляя себя и окружающих союзников «исчезать» на уровне восприятия, тем самым достигая цели психической невидимости и обнаружения помех. 
+
+Из-за высокой стоимости производства на фронтальном поле боя появится лишь горстка шаманов. В большинстве случаев они будут использоваться только в операциях по проникновению, обезглавливанию и ликвидации высокого риска, а эти задачи зачастую означают, что ситуация утратила обычный контроль... Или только сама операция заслуживает такого внимания?</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Shaman.label"><s>萨满</s><r>шаман</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Shaman.tools.0.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Shaman.tools.1.label"><s>left fist</s><r>левый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Shaman.tools.2.label"><s>right fist</s><r>правый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_SpecialPolice.description"><s>一款用于镇压暴动的警用机兵。配备高压电击器，可在极短时间内击晕目标；内置的弹跳装置则保证其能够快速机动，以及时投入镇压行动。</s><r>Полицейский робот, используемый для подавления беспорядков. Оснащенный высоковольтным электрошоковым устройством, он способен за очень короткое время оглушить цель; Встроенное устройство отскока обеспечивает возможность быстрого маневрирования и своевременного начала операций по подавлению.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_SpecialPolice.label"><s>特种警察</s><r>специальная полиция</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_SpecialPolice.tools.0.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_SpecialPolice.tools.1.label"><s>left fist</s><r>левый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_SpecialPolice.tools.2.label"><s>right fist</s><r>правый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_SupportFrame.description"><s>战斗框架的泛生改进型号之一，用于测试重武器在步行机平台上的实战适应性。其机体针对承载能力与武器后坐控制进行了专门强化，能够稳定操作一般步行机难以负担的重型武装，因此常被用作步兵推进时的伴随火力支援单位。</s><r>Одна из общих улучшенных моделей боевой рамы, использовавшаяся для проверки реальной боевой технологичности тяжелого вооружения на платформе шагающей машины. Его корпус был специально усилен для обеспечения грузоподъемности и контроля отдачи оружия, и он может стабильно управлять тяжелым оружием, которое не могут себе позволить обычные шагающие машины. Поэтому его часто используют в качестве сопровождающего подразделения огневой поддержки при наступлении пехоты.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_SupportFrame.label"><s>支援框架</s><r>Структура поддержки</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_SupportFrame.tools.0.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_SupportFrame.tools.1.label"><s>left fist</s><r>левый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_SupportFrame.tools.2.label"><s>right fist</s><r>правый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Terra.description"><s>一款曾被用于执行突袭与空降任务的特种机兵。其机体采用了特殊的仿生结构，能够自由穿戴大部分人类装备，在任务执行与装备利用方面都具备较高灵活性。即使在合成机兵技术已经成熟的当下，尘世也依旧凭借相对低廉的造价与尚可的作战能力在军团序列中保有一席之地。</s><r>Специальный механизм, который использовался для выполнения рейдов и воздушно-десантных миссий. Его тело имеет специальную бионическую структуру и может свободно носить большую часть человеческого оборудования, а также обладает высокой гибкостью при выполнении миссий и использовании оборудования. Даже сейчас, когда технология синтетических мехов достигла зрелости, Смертный по-прежнему сохраняет свое место в ряду легионов благодаря своей относительно низкой стоимости и приемлемым боевым возможностям.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Terra.label"><s>尘世</s><r>земной</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Terra.tools.0.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Terra.tools.1.label"><s>left fist</s><r>левый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_Terra.tools.2.label"><s>right fist</s><r>правый кулак</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_ZBZ59D.description"><s>北约代号 “铁锤”，于第二次世界大战结束后的第十年完成设计，并在一次胜利日阅兵式上首次对外展示。
+
+该车在研发过程中采用了高度紧凑的总体布局，旨在压缩正面投影、降低被命中概率；其标配武器为一门 105 毫米火炮，以适应当时对未来装甲战争环境的判断。
+
+当前所展示的型号为后期改进版本，在原有基础上加装了爆炸式反应装甲，并针对若干局部结构进行了细化改良。</s><r>Проект под кодовым названием НАТО «Молот» был завершен на десятом году после окончания Второй мировой войны и впервые был показан на военном параде в честь Дня Победы. 
+
+В процессе разработки машина приняла очень компактную общую компоновку с целью сжать лобовую проекцию и снизить вероятность попадания; его стандартным вооружением является 105-мм пушка, адаптированная к будущим условиям бронетанковой войны того времени. 
+
+Выставленная сейчас модель представляет собой более позднюю улучшенную версию, с установленной на исходной основе динамической защитой, а также несколько локальных конструкций доработаны и улучшены.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_ZBZ59D.label"><s>堑壕</s><r>траншея</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_ZBZ59D.tools.0.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_ZBZ59D.tools.1.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_leopard.description"><s>一款超重型步行机
+
+P1A2“豹”诞生于美德联合坦克研制计划失败时的产物，刚刚被展出时其与二战坦克同名的外号被质疑是否寓意着纳粹主义的死灰复燃，但它很快成为了欧洲诸国乃至东南亚部分国家所装备的主战步行机之一，被誉为“欧洲主战步行机”，为欧洲防务一体化贡献了卓越的力量，但是安装在主体右侧的观察窗作为可能的弱点之一饱受诟病。
+时至今日，他仍旧作为欧洲诸国的主战步行机之一列装于欧洲各国军队。</s><r>Сверхтяжелая шагающая машина
+
+P1A2 «Леопард» родилась как продукт провала совместного германо-германского плана разработки танков. Когда он был впервые показан, его прозвище с тем же названием, что и танк времен Второй мировой войны, было подвергнуто сомнению, означает ли оно возрождение нацизма, но вскоре он стал одним из основных боевых шагоходов, оснащенных европейскими странами и даже некоторыми странами Юго-Восточной Азии. Он известен как «главный боевой шагоход Европы» и внес выдающийся вклад в европейскую оборонную интеграцию. Однако смотровое окно, установленное на правой стороне основного корпуса, подверглось критике как одно из его возможных недостатков. 
+По сей день он до сих пор установлен в армиях различных европейских стран как один из основных боевых шагоходов европейских стран.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_leopard.label"><s>豹</s><r>Леопард</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_leopard.tools.0.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_leopard.tools.1.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_panzer.description"><s>一台超重型战斗机械体，配备了多种武器系统。</s><r>Сверхтяжелая боевая машина, оснащенная разнообразными системами вооружения.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_panzer.label"><s>陆龟</s><r>черепаха</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Mech_panzer.tools.0.label"><s>head</s><r>голова</r></e>
+  <e k="D" t="ThingDef" key="DMSL_PawnAerialDrop.label"><s>空降机兵</s><r>Воздушно-десантный</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Projectile_IED.label"><s>IED</s><r>СВУ</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Shell_BaitTarget.description"><s>一种特殊的迫击炮弹药，在落地时会生成电子诱饵信号，改变空袭轰炸机的目标，可以用于将空袭引导到指定位置，常常作为应对空袭的手段。使用81mm迫击炮发射。
+
+&lt;i&gt;&quot;最好的使用方式是把它丢到来袭击的家伙堆里，这样他们就会被自己呼叫的'支援'炸上天！&quot;
+      ————来自某位不愿意透露姓名的士兵&lt;/i&gt;
+
+电子诱饵弹:
+发射后在落点生成电子诱饵信号，可改变空袭轰炸机的攻击目标。
+
+Используются в:</s><r>Особый тип минометного боеприпаса, генерирующий при приземлении электронный сигнал-ловушку, меняющий цель бомбардировщиков воздушного нападения. Его можно использовать для направления воздушных атак в определенные места, часто в качестве средства реагирования на воздушные атаки. Стрельба произведена из 81-мм миномета. 
+
+&lt;i&gt;&quot;Лучший способ его использовать — бросить его в толпу нападающих парней, чтобы они были взорваны той «поддержкой», которую вы вызываете!»
+————Приходит от солдата, пожелавшего остаться анонимным&lt;/i&gt;
+
+Электронные ложные бомбы:
+После запуска в точке приземления генерируется электронный сигнал-ловушка, который может изменить цель атаки ударного бомбардировщика.
+
+Используются в:</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Shell_BaitTarget.label"><s>81mm电子诱饵弹</s><r>81-мм электронная бомба-ловушка</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_AutomatroidAssaultRifle.comps.1.underBarrelLabel"><s>下挂榴弹发射器</s><r>Подствольный гранатомет</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_AutomatroidAssaultRifle.description"><s>一种增加了下挂榴弹发射器的机兵突击步枪。</s><r>Добавлен мехавтомат с подствольным гранатометом.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_AutomatroidAssaultRifle.label"><s>机兵突击步枪（下挂榴弹）</s><r>Механическая штурмовая винтовка (граната прикреплена ниже)</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_AutomatroidAssaultRifle.tools.0.label"><s>stock</s><r>запас</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_AutomatroidAssaultRifle.tools.1.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_AutomatroidAssaultRifle.tools.2.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_AutomatroidAssaultRifle.verbs.0.label"><s>机兵突击步枪（下挂榴弹）</s><r>Механическая штурмовая винтовка (граната прикреплена ниже)</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_AutomatroidHeavyMachineGun.description"><s>被安装上提把的车载重机枪，大口径子弹有着很强的穿透力。</s><r>Установленный на рукоятке автомобильный крупнокалиберный пулемет обладает высокой пробивной способностью для крупнокалиберных пуль.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_AutomatroidHeavyMachineGun.label"><s>机兵链锯</s><r>Робот-бензопила</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_AutomatroidHeavyMachineGun.tools.0.label"><s>stock</s><r>запас</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_AutomatroidHeavyMachineGun.tools.1.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_AutomatroidHeavyMachineGun.tools.2.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_AutomatroidHeavyMachineGun.verbs.0.label"><s>机兵链锯</s><r>Робот-бензопила</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_AutomatroidHeavyShotgun.comps.1.underBarrelLabel"><s>闪光弹</s><r>светошумовая граната</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_AutomatroidHeavyShotgun.description"><s>只能由机械体或者装备外骨骼的战斗人员所装备的大口径霰弹枪，可以发射震撼弹。</s><r>Крупнокалиберный дробовик, который может быть оснащен только роботами или бойцами, оснащенными экзоскелетами, и может стрелять шоковыми снарядами.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_AutomatroidHeavyShotgun.label"><s>机兵重型霰弹枪</s><r>Механический тяжелый дробовик</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_AutomatroidHeavyShotgun.tools.0.label"><s>stock</s><r>запас</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_AutomatroidHeavyShotgun.tools.1.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_AutomatroidHeavyShotgun.tools.2.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_AutomatroidHeavyShotgun.verbs.0.label"><s>机兵重型霰弹枪</s><r>Механический тяжелый дробовик</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_CompetitiveRifle.comps.1.underBarrelLabel"><s>半自动模式</s><r>Полуавтоматический режим</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_CompetitiveRifle.description"><s>一种可以在半自动与全自动之间切换的竞技步枪，全自动初学者的最好选择。</s><r>Винтовка для соревнований, которая может переключаться между полуавтоматическим и полностью автоматическим режимами, лучший выбор для новичков, пользующихся полностью автоматическим оружием.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_CompetitiveRifle.label"><s>竞技步枪</s><r>винтовка для соревнований</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_CompetitiveRifle.tools.0.label"><s>stock</s><r>запас</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_CompetitiveRifle.tools.1.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_CompetitiveRifle.tools.2.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_CompetitiveRifle.verbs.0.label"><s>竞技步枪</s><r>винтовка для соревнований</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_HuntingRifle.description"><s>一款老旧的军用射手步枪。虽已不再活跃于战场，但流入民间后逐渐成为备受认可的狩猎武器。</s><r>Старая военная стрелковая винтовка. Хотя оно больше не используется на поле боя, оно постепенно стало широко признанным охотничьим оружием после того, как попало в руки гражданского населения.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_HuntingRifle.label"><s>狩猎步枪</s><r>охотничье ружье</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_HuntingRifle.tools.0.label"><s>stock</s><r>запас</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_HuntingRifle.tools.1.label"><s>barrel</s><r>бочка</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_HuntingRifle.tools.2.label"><s>muzzle</s><r>морда</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_HuntingRifle.verbs.0.label"><s>狩猎步枪</s><r>охотничье ружье</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_IED.description"><s>如你所见，这是一个遥控炸弹。最多同时丢出四个。</s><r>Как видите, это бомба с дистанционным управлением. Одновременно можно бросить максимум четыре.</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_IED.label"><s>IED</s><r>СВУ</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_IED.verbs.0.label"><s>IED</s><r>СВУ</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_Lance.description"><s>一款专为斥候设计的骑兵长枪，伤害会随着移动速度增加。
+
+&lt;i&gt;“当移速达到一定阈值后，骑枪会变得势不可挡。”&lt;/i&gt;</s><r>Кавалерийское копье, созданное специально для разведчиков. Урон увеличивается со скоростью передвижения. 
+
+&lt;i&gt; «Когда скорость движения достигнет определенного порога, копье станет невозможно остановить». &lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_Lance.label"><s>骑士长枪</s><r>Рыцарское копье</r></e>
+  <e k="D" t="ThingDef" key="DMSL_Weapon_Lance.tools.0.label"><s>枪头</s><r>наконечник пистолета</r></e>
+  <e k="D" t="ThingDef" key="DMS_GrayKnights_MainBattleTank.components.0.label"><s>turbine engine</s><r>турбинный двигатель</r></e>
+  <e k="D" t="ThingDef" key="DMS_GrayKnights_MainBattleTank.components.1.label"><s>armoured fuel tank</s><r>бронированный топливный бак</r></e>
+  <e k="D" t="ThingDef" key="DMS_GrayKnights_MainBattleTank.components.10.label"><s>right drive sprocket</s><r>правая ведущая звездочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_GrayKnights_MainBattleTank.components.11.label"><s>left tensioner wheel</s><r>левое колесо натяжителя</r></e>
+  <e k="D" t="ThingDef" key="DMS_GrayKnights_MainBattleTank.components.12.label"><s>right tensioner wheel</s><r>правое колесо натяжителя</r></e>
+  <e k="D" t="ThingDef" key="DMS_GrayKnights_MainBattleTank.components.13.label"><s>front armor Plating</s><r>лобовая броня</r></e>
+  <e k="D" t="ThingDef" key="DMS_GrayKnights_MainBattleTank.components.14.label"><s>left armor plating</s><r>левая броня</r></e>
+  <e k="D" t="ThingDef" key="DMS_GrayKnights_MainBattleTank.components.15.label"><s>right armor plating</s><r>правая броня</r></e>
+  <e k="D" t="ThingDef" key="DMS_GrayKnights_MainBattleTank.components.16.label"><s>left ERA plating</s><r>левая обшивка ERA</r></e>
+  <e k="D" t="ThingDef" key="DMS_GrayKnights_MainBattleTank.components.17.label"><s>right ERA plating</s><r>правая обшивка ERA</r></e>
+  <e k="D" t="ThingDef" key="DMS_GrayKnights_MainBattleTank.components.18.label"><s>roof armor plating</s><r>броневая обшивка крыши</r></e>
+  <e k="D" t="ThingDef" key="DMS_GrayKnights_MainBattleTank.components.19.label"><s>rear armor plating</s><r>задняя броня</r></e>
+  <e k="D" t="ThingDef" key="DMS_GrayKnights_MainBattleTank.components.20.label"><s>Main Turret</s><r>Главная турель</r></e>
+  <e k="D" t="ThingDef" key="DMS_GrayKnights_MainBattleTank.components.21.label"><s>front ERA Plating</s><r>переднее покрытие ERA</r></e>
+  <e k="D" t="ThingDef" key="DMS_GrayKnights_MainBattleTank.components.22.label"><s>turret ERA plating</s><r>обшивка башни с динамической защитой</r></e>
+  <e k="D" t="ThingDef" key="DMS_GrayKnights_MainBattleTank.components.3.label"><s>ammo rack</s><r>боеукладка</r></e>
+  <e k="D" t="ThingDef" key="DMS_GrayKnights_MainBattleTank.components.4.label"><s>transmission shaft</s><r>трансмиссионный вал</r></e>
+  <e k="D" t="ThingDef" key="DMS_GrayKnights_MainBattleTank.components.5.label"><s>left track</s><r>левый путь</r></e>
+  <e k="D" t="ThingDef" key="DMS_GrayKnights_MainBattleTank.components.6.label"><s>right track</s><r>правильный путь</r></e>
+  <e k="D" t="ThingDef" key="DMS_GrayKnights_MainBattleTank.components.7.label"><s>left road wheels</s><r>левые опорные колеса</r></e>
+  <e k="D" t="ThingDef" key="DMS_GrayKnights_MainBattleTank.components.8.label"><s>right road wheels</s><r>правые опорные колеса</r></e>
+  <e k="D" t="ThingDef" key="DMS_GrayKnights_MainBattleTank.components.9.label"><s>left drive sprocket</s><r>левая ведущая звездочка</r></e>
+  <e k="D" t="ThingDef" key="DMS_GrayKnights_MainBattleTank.description"><s>该载具目前服役于殖民舰队，设计上支持无人驾驶作战。不过出于对战场通信环境的考虑，后舱也预留了两名乘员的空间。</s><r>Эта машина в настоящее время находится на вооружении колониального флота и предназначена для поддержки беспилотного боя. Однако с учетом условий связи на поле боя в задней кабине также зарезервировано место для двух членов экипажа.</r></e>
+  <e k="D" t="ThingDef" key="DMS_GrayKnights_MainBattleTank.label"><s>灰骑士</s><r>серый рыцарь</r></e>
+  <e k="D" t="ThingDef" key="DMS_GrayKnights_MainBattleTank_Blueprint.description"><s>多用途重型底盘</s><r>Многоцелевое шасси для тяжелых условий эксплуатации.</r></e>
+  <e k="D" t="ThingDef" key="DMS_GrayKnights_MainBattleTank_Blueprint.label"><s>灰骑士</s><r>серый рыцарь</r></e>
+  <e k="D" t="ThingDef" key="Mote_DMSL_BaitTargetFlash.label"><s>Mote</s><r>Соринка</r></e>
+  <e k="D" t="ThingDef" key="Mote_DMSL_BaitTargetMarker.label"><s>Mote</s><r>Соринка</r></e>
+  <e k="D" t="ThingDef" key="Mote_DMSL_PagerCarrierMarker.label"><s>传呼器标记</s><r>тег пейджера</r></e>
+  <e k="D" t="TransportShipDef" key="DMSL_AXF12_OffsetConfig.label"><s>AXF-12「偏构」垂直起降战斗机</s><r>AXF-12 &quot;перемещенный&quot; истребитель вертикального взлета и посадки</r></e>
+  <e k="D" t="UpgradeTreeDef" key="DMS_GrayKnights_UpgradeTree.description"><s>使用复合材料重构装甲炮塔，可以抵挡高性能破甲弹与穿甲弹</s><r>Использование композиционных материалов для реконструкции бронированных башен, способных противостоять высокоэффективным бронебойным и бронебойным снарядам.</r></e>
+  <e k="D" t="UpgradeTreeDef" key="DMS_GrayKnights_UpgradeTree.label"><s>A6炮塔装甲包</s><r>Пакет брони башни А6</r></e>
+  <e k="D" t="VehicleTurretDef" key="DMSL_81mmMortar.fireModes.0.label"><s>Single Shot</s><r>Одиночный выстрел</r></e>
+  <e k="D" t="VehicleTurretDef" key="DMSL_81mmMortar.gizmoDescription"><s>81mm Mortar.
+
+Fire high-explosive shells at medium range
+
+&lt;color=#b0e0e6&gt;Ammo:&lt;/color&gt; 81mm HE Shell</s><r>81-мм миномет.
+
+Стрелять осколочно-фугасными снарядами на средней дальности
+
+&lt;color=#b0e0e6&gt;Боекомплект:&lt;/color&gt; 81-мм фугасный снаряд</r></e>
+  <e k="D" t="VehicleTurretDef" key="DMSL_81mmMortar.label"><s>81mmMortar</s><r>81-мм миномет</r></e>
+  <e k="D" t="VehicleTurretDef" key="DMSL_AAcannon.gizmoDescription"><s>Select Target.
+Fire for effect
+&lt;color=#b0e0e6&gt;CE Ammo:&lt;/color&gt; .50 BMG</s><r>Выберите Target.
+Огонь для эффекта
+&lt;color=#b0e0e6&gt;CE Патроны:&lt;/color&gt; .50 BMG</r></e>
+  <e k="D" t="VehicleTurretDef" key="DMSL_AAcannon.label"><s>Double-barrel machine gun</s><r>Двуствольный пулемет</r></e>
+  <e k="D" t="VehicleTurretDef" key="DMSL_Double_barrel_machine_gun.gizmoDescription"><s>Select Target.
+
+Fire for effect
+
+&lt;color=#b0e0e6&gt;CE Ammo:&lt;/color&gt; .50 BMG</s><r>Выберите Target.
+
+Огонь для эффекта
+
+&lt;color=#b0e0e6&gt;CE Патроны:&lt;/color&gt; .50 BMG</r></e>
+  <e k="D" t="VehicleTurretDef" key="DMSL_Double_barrel_machine_gun.label"><s>Double-barrel machine gun</s><r>Двуствольный пулемет</r></e>
+  <e k="D" t="VehicleTurretDef" key="GrayKnights_Tank_Turret.fireModes.0.label"><s>Single Shot</s><r>Одиночный выстрел</r></e>
+  <e k="D" t="VehicleTurretDef" key="GrayKnights_Tank_Turret.gizmoDescription"><s>Select Target.
+
+Fire for effect
+
+&lt;color=#b0e0e6&gt;CE Ammo:&lt;/color&gt; 120mm Cannon Shell&lt;/color&gt;</s><r>Выберите Target.
+
+Огонь для эффекта
+
+&lt;color=#b0e0e6&gt;CE Боеприпасы:&lt;/color&gt; 120-мм снаряд пушки&lt;/color&gt;</r></e>
+  <e k="D" t="VehicleTurretDef" key="GrayKnights_Tank_Turret.label"><s>主炮塔</s><r>главная башня</r></e>
+  <e k="D" t="VehicleTurretDef" key="GrayKnights_Tank_Turret_ArmorPack.fireModes.0.label"><s>Single Shot</s><r>Одиночный выстрел</r></e>
+  <e k="D" t="VehicleTurretDef" key="GrayKnights_Tank_Turret_ArmorPack.gizmoDescription"><s>Select Target.
+
+Fire for effect
+
+&lt;color=#b0e0e6&gt;CE Ammo:&lt;/color&gt; 120mm Cannon Shell&lt;/color&gt;</s><r>Выберите Target.
+
+Огонь для эффекта
+
+&lt;color=#b0e0e6&gt;CE Боеприпасы:&lt;/color&gt; 120-мм снаряд пушки&lt;/color&gt;</r></e>
+  <e k="D" t="VehicleTurretDef" key="GrayKnights_Tank_Turret_ArmorPack.label"><s>主炮塔</s><r>главная башня</r></e>
+  <e k="D" t="VehicleTurretDef" key="PZH2000_Tank_Turret.fireModes.0.label"><s>Salvo Fire</s><r>Кроме огня</r></e>
+  <e k="D" t="VehicleTurretDef" key="PZH2000_Tank_Turret.gizmoDescription"><s>Select Target.
+  
+Fire high-explosive shells at long range.
+
+&lt;color=#b0e0e6&gt;Ammo:&lt;/color&gt; 155mm HE Shell&lt;/color&gt;</s><r>Выберите Target.
+ 
+Стрелять осколочно-фугасными снарядами на большую дистанцию.
+
+&lt;color=#b0e0e6&gt;Боеприпасы:&lt;/color&gt; 155-мм фугасный снаряд&lt;/color&gt;</r></e>
+  <e k="D" t="VehicleTurretDef" key="PZH2000_Tank_Turret.label"><s>PZH2000 howitzer</s><r>Гаубица ПЖ2000</r></e>
+  <e k="D" t="WorkGiverDef" key="DMSL_WorkGiver_DrillingBargeDeepDrill.gerund"><s>正在开采深层矿脉......</s><r>Глубокие вены разрабатываются...</r></e>
+  <e k="D" t="WorkGiverDef" key="DMSL_WorkGiver_DrillingBargeDeepDrill.label"><s>开采深层矿脉</s><r>Добыча глубоких жил</r></e>
+  <e k="D" t="WorkGiverDef" key="DMSL_WorkGiver_DrillingBargeDeepDrill.verb"><s>开采深层矿脉</s><r>Добыча глубоких жил</r></e>
+  <e k="D" t="WorkGiverDef" key="DMSL_WorkGiver_FillAXF12Ammo.gerund"><s>装填航弹</s><r>Загрузка бомб</r></e>
+  <e k="D" t="WorkGiverDef" key="DMSL_WorkGiver_FillAXF12Ammo.label"><s>装填航弹</s><r>Загрузка бомб</r></e>
+  <e k="D" t="WorkGiverDef" key="DMSL_WorkGiver_FillAXF12Ammo.verb"><s>装填</s><r>загрузка</r></e>
+  <e k="D" t="WorkGiverDef" key="DMSL_WorkGiver_MechRepairMech.gerund"><s>修理中</s><r>В ремонте</r></e>
+  <e k="D" t="WorkGiverDef" key="DMSL_WorkGiver_MechRepairMech.label"><s>修理机械体</s><r>Ремонт механического кузова</r></e>
+  <e k="D" t="WorkGiverDef" key="DMSL_WorkGiver_MechRepairMech.verb"><s>修理</s><r>ремонт</r></e>
+  <e k="D" t="WorldObjectDef" key="DMSL_AXF12_OffsetConfig_Traveling.description"><s>一艘正在飞行的AXF-12「偏构」垂直起降战斗机。</s><r>Истребитель вертикального взлета и посадки &quot;косого&quot; типа AXF-12 в полете.</r></e>
+  <e k="D" t="WorldObjectDef" key="DMSL_AXF12_OffsetConfig_Traveling.label"><s>AXF-12「偏构」垂直起降战斗机</s><r>AXF-12 &quot;перемещенный&quot; истребитель вертикального взлета и посадки</r></e>
+  <e k="D" t="WorldObjectDef" key="DMSL_IndustrialHubCluster.description"><s>一个以工业中枢为核心的集群</s><r>Кластер с промышленным центром в качестве ядра</r></e>
+  <e k="D" t="WorldObjectDef" key="DMSL_IndustrialHubCluster.label"><s>工业中枢集群</s><r>Промышленный хаб-кластер</r></e>
+  <e k="K" key="DMSL_AXF12_AirspaceViolation"><s>Airspace violation</s><r>Нарушение воздушного пространства</r></e>
+  <e k="K" key="DMSL_AXF12_AmmoReserve_GizmoLabel"><s>Bomb Reserve</s><r>Бомбовый резерв</r></e>
+  <e k="K" key="DMSL_AXF12_AmmoReserve_Inspect"><s>Bombs: {0} {1} / {2}</s><r>Бомбы: {0} {1} / {2}</r></e>
+  <e k="K" key="DMSL_AXF12_AmmoReserve_Tooltip"><s>Aerial bombs required for bombing runs. Maximum reserve: 5.</s><r>Для бомбардировок необходимы авиабомбы. Максимальный резерв: 5.</r></e>
+  <e k="K" key="DMSL_AXF12_BombNoAmmo"><s>Insufficient bombs</s><r>Недостаточное количество бомб</r></e>
+  <e k="K" key="DMSL_AXF12_BombOption_Five"><s>Drop five bombs</s><r>Сбросить пять бомб</r></e>
+  <e k="K" key="DMSL_AXF12_BombOption_Four"><s>Drop four bombs</s><r>Сбросить четыре бомбы</r></e>
+  <e k="K" key="DMSL_AXF12_BombOption_One"><s>Drop one bomb</s><r>Сбросить одну бомбу</r></e>
+  <e k="K" key="DMSL_AXF12_BombOption_Three"><s>Drop three bombs</s><r>Сбросить три бомбы</r></e>
+  <e k="K" key="DMSL_AXF12_BombOption_Two"><s>Drop two bombs</s><r>Сбросить две бомбы</r></e>
+  <e k="K" key="DMSL_AXF12_BombingMode_Concentrated_Desc"><s>During bombing missions, drop bombs near the same target point.</s><r>Во время бомбардировок сбрасывайте бомбы рядом с одной и той же целевой точкой.</r></e>
+  <e k="K" key="DMSL_AXF12_BombingMode_Concentrated_Label"><s>Concentrated Bombing</s><r>Концентрированная бомбардировка</r></e>
+  <e k="K" key="DMSL_AXF12_BombingMode_MultiPoint_Desc"><s>During bombing missions, drop bombs near multiple selected target points in sequence.</s><r>Во время бомбардировок последовательно сбрасывайте бомбы рядом с несколькими выбранными целевыми точками.</r></e>
+  <e k="K" key="DMSL_AXF12_BombingMode_MultiPoint_Label"><s>Multi-point Bombing</s><r>Многоточечная бомбардировка</r></e>
+  <e k="K" key="DMSL_AXF12_CaravanFallbackDelayed"><s>AXF-12 caravan handover is not complete yet and will keep retrying. If no passenger can join a caravan or no valid world tile exists, clear an available landing space at the colony.</s><r>Передача каравана AXF-12 еще не завершена, попытки будут продолжаться. Если ни один пассажир не может присоединиться к каравану или не существует действующего тайла мира, освободите доступное место для посадки в колонии.</r></e>
+  <e k="K" key="DMSL_AXF12_CaravanFallbackText"><s>After repeated failed landing attempts, the AXF-12 has formed a caravan on the world map with all passengers and cargo, and is holding position awaiting orders.</s><r>После неоднократных неудачных попыток приземления AXF-12 сформировал на карте мира караван со всеми пассажирами и грузом и занимает позицию в ожидании приказов.</r></e>
+  <e k="K" key="DMSL_AXF12_CaravanFallbackTitle"><s>AXF-12 Converted to Caravan</s><r>AXF-12 переоборудован в караван</r></e>
+  <e k="K" key="DMSL_AXF12_CustomLanding_Desc"><s>When enabled, allows choosing a custom landing point when the AXF-12 returns.</s><r>Если эта функция включена, позволяет выбрать произвольную точку приземления, когда AXF-12 вернется.</r></e>
+  <e k="K" key="DMSL_AXF12_CustomLanding_Label"><s>Custom landing point</s><r>Пользовательская точка посадки</r></e>
+  <e k="K" key="DMSL_AXF12_Disable_InvalidFaction_Bomb"><s>Invalid target faction. Bombing unavailable.</s><r>Неверная целевая фракция. Бомбардировка невозможна.</r></e>
+  <e k="K" key="DMSL_AXF12_Disable_InvalidFaction_Generic"><s>Invalid target faction; cannot execute.</s><r>Неверная целевая фракция; не может выполнить.</r></e>
+  <e k="K" key="DMSL_AXF12_Disable_InvalidFaction_Recon"><s>Invalid target faction; cannot perform recon.</s><r>Неверная целевая фракция; не может выполнить разведку.</r></e>
+  <e k="K" key="DMSL_AXF12_Disable_MissingAmmoReserve"><s>Missing bomb reserve component.</s><r>Отсутствует запасной компонент бомбы.</r></e>
+  <e k="K" key="DMSL_AXF12_Disable_MissingLaunch_Bomb"><s>Missing launch component; cannot perform bombing.</s><r>Отсутствует компонент запуска; не может бомбить.</r></e>
+  <e k="K" key="DMSL_AXF12_Disable_MissingLaunch_Generic"><s>Missing launch component; cannot execute.</s><r>Отсутствует компонент запуска; не может выполнить.</r></e>
+  <e k="K" key="DMSL_AXF12_Disable_MissingLaunch_Intercept"><s>Missing launch component; cannot perform interception.</s><r>Отсутствует компонент запуска; не может выполнить перехват.</r></e>
+  <e k="K" key="DMSL_AXF12_Disable_MissingLaunch_Recon"><s>Missing launch component; cannot perform recon.</s><r>Отсутствует компонент запуска; не может выполнить разведку.</r></e>
+  <e k="K" key="DMSL_AXF12_Disable_MissingTransporter_Bomb"><s>Missing transporter component; cannot perform bombing.</s><r>Отсутствует компонент транспортера; не может бомбить.</r></e>
+  <e k="K" key="DMSL_AXF12_Disable_MissingTransporter_Generic"><s>Missing transporter component; cannot execute.</s><r>Отсутствует компонент транспортера; не может выполнить.</r></e>
+  <e k="K" key="DMSL_AXF12_Disable_MissingTransporter_Intercept"><s>Missing transporter component; cannot perform interception.</s><r>Отсутствует компонент транспортера; не может выполнить перехват.</r></e>
+  <e k="K" key="DMSL_AXF12_Disable_MissingTransporter_Recon"><s>Missing transporter component; cannot perform recon.</s><r>Отсутствует компонент транспортера; не может выполнить разведку.</r></e>
+  <e k="K" key="DMSL_AXF12_Disable_NoFuel"><s>Insufficient fuel</s><r>Недостаточно топлива</r></e>
+  <e k="K" key="DMSL_AXF12_Disable_NoPilot"><s>No pilot aboard. Unable to take off.</s><r>На борту нет пилота. Невозможно взлететь.</r></e>
+  <e k="K" key="DMSL_AXF12_Disable_NotReadyToLaunch"><s>Takeoff preparation not complete</s><r>Подготовка к взлету не завершена</r></e>
+  <e k="K" key="DMSL_AXF12_FillAmmo_Label"><s>Reload AXF-12</s><r>Перезарядить AXF-12</r></e>
+  <e k="K" key="DMSL_AXF12_FillAmmo_NoAmmo"><s>No aerial bombs available.</s><r>Авиабомб нет.</r></e>
+  <e k="K" key="DMSL_AXF12_InterceptNoTarget"><s>No interception target.</s><r>Нет цели перехвата.</r></e>
+  <e k="K" key="DMSL_AXF12_InterceptSuccessLetterText"><s>All incoming bombers were shot down or driven off. No bombing run will reach the colony.</s><r>Все приближавшиеся бомбардировщики были сбиты или отброшены. Никакая бомбардировка колонии не достигнет.</r></e>
+  <e k="K" key="DMSL_AXF12_InterceptSuccessLetterTitle"><s>Interception Successful</s><r>Перехват успешен</r></e>
+  <e k="K" key="DMSL_AXF12_Label_BombFuel"><s>Bomb this location. Estimated fuel cost: {0}.</s><r>Взорвите это место. Ориентировочная стоимость топлива: {0}.</r></e>
+  <e k="K" key="DMSL_AXF12_Label_BombNeedVision"><s>Bombing requires target vision.</s><r>Бомбардировка требует целевого видения.</r></e>
+  <e k="K" key="DMSL_AXF12_Label_NoReconValue"><s>No recon value at this location.</s><r>В этом месте нет значения разведки.</r></e>
+  <e k="K" key="DMSL_AXF12_Label_OutOfRange"><s>Out of effective range.</s><r>Вне зоны действия.</r></e>
+  <e k="K" key="DMSL_AXF12_Label_ReconFuel"><s>Recon this location. Estimated fuel cost: {0}.</s><r>Разведайте это место. Ориентировочная стоимость топлива: {0}.</r></e>
+  <e k="K" key="DMSL_AXF12_LandingDelayed"><s>AXF-12 cannot land safely right now and will retry automatically. After {0} consecutive failures, it will try to form a caravan near its departure point. You may also clear a landing space on the return map before that happens.</s><r>AXF-12 сейчас не может безопасно приземлиться и автоматически повторит попытку. После {0} последовательных неудач он попытается сформировать караван возле пункта отправления. Вы также можете очистить место для приземления на карте возвращения, прежде чем это произойдет.</r></e>
+  <e k="K" key="DMSL_AXF12_Message_InvalidTarget"><s>Invalid target.</s><r>Неверная цель.</r></e>
+  <e k="K" key="DMSL_AXF12_Message_LaunchFailed"><s>Launch failed.</s><r>Запуск не удался.</r></e>
+  <e k="K" key="DMSL_AXF12_Message_MapNotLoaded"><s>This map is not loaded.</s><r>Эта карта не загружена.</r></e>
+  <e k="K" key="DMSL_AXF12_Message_NoFuelCost"><s>Unable to calculate fuel consumption.</s><r>Не могу посчитать расход топлива.</r></e>
+  <e k="K" key="DMSL_AXF12_Message_NoFuelNeed"><s>Insufficient fuel. Need {0}.</s><r>Недостаточно топлива. Нужно {0}.</r></e>
+  <e k="K" key="DMSL_AXF12_Message_NoMapSelect"><s>No map currently active. Cannot select target.</s><r>В настоящее время нет активных карт. Невозможно выбрать цель.</r></e>
+  <e k="K" key="DMSL_AXF12_Message_NoSettlement"><s>No enterable location at this position.</s><r>В этой позиции нет места для ввода.</r></e>
+  <e k="K" key="DMSL_AXF12_Message_NoWorldMapPos"><s>Unable to get world map position.</s><r>Невозможно получить положение на карте мира.</r></e>
+  <e k="K" key="DMSL_AXF12_MultiBomb_Cancelled"><s>Multi-point bombing target selection canceled.</s><r>Выбор цели многоточечного бомбометания отменен.</r></e>
+  <e k="K" key="DMSL_AXF12_MultiBomb_SelectPoint"><s>Select bombing point {0}/{1}.</s><r>Выберите точку бомбардировки {0}/{1}.</r></e>
+  <e k="K" key="DMSL_AXF12_NoObservedMap"><s>No map is currently being observed.</s><r>Никакая карта в настоящее время не наблюдается.</r></e>
+  <e k="K" key="DMSL_AXF12_Reason_NoMapGen"><s>This location cannot generate a map.</s><r>Для этого местоположения невозможно создать карту.</r></e>
+  <e k="K" key="DMSL_AXF12_ReconAirspaceConfirmText"><s>Aerial reconnaissance is an airspace violation. Recon over non-hostile faction territory will severely damage relations and may even cause hostility.
+
+Are you sure you still want to recon this location?</s><r>Воздушная разведка является нарушением воздушного пространства. Разведка территории невраждебной фракции серьезно повредит отношениям и может даже вызвать враждебность.
+
+Вы уверены, что все еще хотите провести разведку этой локации?</r></e>
+  <e k="K" key="DMSL_AXF12_ReconLaunch_BombGizmoDesc"><s>Execute a bombing run on the target location. Return after bombing is complete.</s><r>Выполните бомбардировку целевой точки. Возвращайтесь после завершения бомбардировки.</r></e>
+  <e k="K" key="DMSL_AXF12_ReconLaunch_BombGizmoLabel"><s>Bomb</s><r>Бомбить</r></e>
+  <e k="K" key="DMSL_AXF12_ReconLaunch_GizmoDesc"><s>Perform reconnaissance on a world tile.</s><r>Проведите разведку на тайле мира.</r></e>
+  <e k="K" key="DMSL_AXF12_ReconLaunch_GizmoLabel"><s>Recon</s><r>Разведка</r></e>
+  <e k="K" key="DMSL_AXF12_ReconLaunch_InterceptGizmoDesc"><s>Intercept incoming bomber formation. Return after successful interception.</s><r>Перехватите приближающийся строй бомбардировщиков. Возвращение после успешного перехвата.</r></e>
+  <e k="K" key="DMSL_AXF12_ReconLaunch_InterceptGizmoLabel"><s>Intercept</s><r>Перехват</r></e>
+  <e k="K" key="DMSL_AXF12_SelectBombCell"><s>Select bomb impact point</s><r>Выберите точку падения бомбы</r></e>
+  <e k="K" key="DMSL_AXF12_StopObservingAll_Desc"><s>Stop observing all areas under AXF-12 recon. You will no longer receive vision of these areas.</s><r>Прекратите наблюдение за всеми районами, находящимися под разведкой AXF-12. Вы больше не будете видеть эти области.</r></e>
+  <e k="K" key="DMSL_AXF12_StopObservingAll_Label"><s>Stop observing all recon areas</s><r>Прекратите наблюдать за всеми районами разведки</r></e>
+  <e k="K" key="DMSL_AXF12_StopObserving_Desc"><s>Terminate intel gathering for this area.</s><r>Прекратить сбор информации в этой области.</r></e>
+  <e k="K" key="DMSL_AXF12_StopObserving_Label"><s>Stop observing this area</s><r>Прекратите наблюдать за этой областью</r></e>
+  <e k="K" key="DMSL_AerialRaidPagerIntro_LetterLabel"><s>About Aerial Raid Vanguard</s><r>О воздушном рейде «Авангард»</r></e>
+  <e k="K" key="DMSL_AerialRaidPagerIntro_LetterText"><s>As your colony grows, more factions begin to pay attention, and pirates naturally want their share. Pirate raiding parties carrying air support pagers may visit your colony. An air support pager is a portable device used to call aerial support. Pirates use it to call bombing runs to weaken your colony before launching their assault.
+
+After pirates arrive, the raider carrying the pager will first attempt to transmit bombing coordinates. If you can interrupt this process, you can prevent the follow-up bombing. If bombers are already airborne, you can fire Electronic Decoy Shells from mortars to interfere with target selection. If your colony can deploy AXF-12 fighters, you may also intercept them directly.
+
+&lt;i&gt;If you provoke the Armed Colonial Fleet, they may also dispatch bomber formations against your colony. Maybe we can handle that the same way?&lt;/i&gt;</s><r>По мере роста вашей колонии все больше фракций начинают обращать на нее внимание, и пираты, естественно, хотят получить свою долю. Пиратские группы с пейджерами воздушной поддержки могут посетить вашу колонию. Пейджер воздушной поддержки — это портативное устройство, используемое для вызова воздушной поддержки. Пираты используют его для вызова бомбардировок, чтобы ослабить вашу колонию, прежде чем начать атаку.
+
+После прибытия пиратов рейдер с пейджером сначала попытается передать координаты бомбардировки. Если вы сможете прервать этот процесс, вы сможете предотвратить последующую бомбардировку. Если бомбардировщики уже находятся в воздухе, вы можете запустить из минометов электронные ложные снаряды, чтобы помешать выбору цели. Если ваша колония может развернуть истребители AXF-12, вы также можете перехватить их напрямую.
+
+&lt;i&gt;Если вы спровоцируете Вооруженный колониальный флот, они также могут направить бомбардировочные формирования против вашей колонии. Может быть, мы справимся с этим так же?&lt;/i&gt;</r></e>
+  <e k="K" key="DMSL_AerialRaid_Army_LetterLabel"><s>Air Raid Warning</s><r>Предупреждение о воздушном налете</r></e>
+  <e k="K" key="DMSL_AerialRaid_Army_LetterText"><s>An air raid is imminent.</s><r>Воздушный налет неизбежен.</r></e>
+  <e k="K" key="DMSL_AerialRaid_AssaultStarted"><s>The enemy has begun its assault.</s><r>Противник начал наступление.</r></e>
+  <e k="K" key="DMSL_AerialRaid_Warning_Label"><s>Hostile Bombers Approaching</s><r>Враждебные бомбардировщики приближаются</r></e>
+  <e k="K" key="DMSL_AerialRaid_Warning_Text"><s>Air defense radar has picked up anomalous signals during long-range sweep.
+
+A bomber formation belonging to the Armed Colonial Fleet is approaching this region. Flight trajectory indicates a ground strike mission.
+
+Hostile aircraft are expected to enter effective attack range shortly. Without interference, their ordnance will fall directly on colony-controlled territory.
+
+You may order fighters to intercept incoming targets, or deploy electronic decoys to force the enemy to change bombing coordinates.
+
+Time is limited. Take countermeasures as soon as possible.</s><r>Радар ПВО уловил аномальные сигналы во время дальнего сканирования.
+
+К этому региону приближается группа бомбардировщиков Вооружённого колониального флота. Траектория полета указывает на миссию по наземному удару.
+
+Ожидается, что вражеские самолеты в ближайшее время выйдут на зону эффективной атаки. Без вмешательства их боеприпасы упадут прямо на территорию, контролируемую колонией.
+
+Вы можете приказать истребителям перехватить приближающиеся цели или развернуть электронные ловушки, чтобы заставить противника изменить координаты бомбардировки.
+
+Время ограничено. Примите контрмеры как можно скорее.</r></e>
+  <e k="K" key="DMSL_AerialSupport_AreaUnavailable"><s>Aerial support is not available in this area.</s><r>Воздушная поддержка в этом районе отсутствует.</r></e>
+  <e k="K" key="DMSL_AerialSupport_Cancelled"><s>Air support canceled.</s><r>Поддержка с воздуха отменена.</r></e>
+  <e k="K" key="DMSL_AerialSupport_ConfirmedMultiple"><s>{0} confirmed. {1} target(s) selected.</s><r>{0} подтверждено. {1} выбрана цель(и).</r></e>
+  <e k="K" key="DMSL_AerialSupport_ConfirmedRange"><s>{0} confirmed. Bombing area: {1} → {2}</s><r>{0} подтверждено. Зона бомбардировки: {1} → {2}</r></e>
+  <e k="K" key="DMSL_AerialSupport_ConfirmedSingle"><s>{0} confirmed. Target: {1}</s><r>{0} подтверждено. Target: {1}</r></e>
+  <e k="K" key="DMSL_AerialSupport_InterceptTooLate"><s>No air raid left to cancel by the time the interceptor arrives. It will return to its departure point.</s><r>К моменту прибытия перехватчика не осталось воздушного налета, который можно было бы отменить. Он вернется в точку отправления.</r></e>
+  <e k="K" key="DMSL_AerialSupport_InvalidConfiguration"><s>Invalid support configuration. Request cannot be processed.</s><r>Неверная конфигурация поддержки. Запрос не может быть обработан.</r></e>
+  <e k="K" key="DMSL_AerialSupport_InvalidRequest"><s>Support request is missing a map or a support type.</s><r>В запросе на поддержку отсутствует карта или тип поддержки.</r></e>
+  <e k="K" key="DMSL_AerialSupport_InvalidTargets"><s>Invalid support targets. Please select targets again.</s><r>Неверные цели поддержки. Пожалуйста, выберите цели еще раз.</r></e>
+  <e k="K" key="DMSL_AerialSupport_LineTooShort"><s>Route start and end cannot be the same.</s><r>Начало и конец маршрута не могут совпадать.</r></e>
+  <e k="K" key="DMSL_AerialSupport_PointSelected"><s>Target {0}/{1} confirmed.</s><r>Target {0}/{1} подтверждено.</r></e>
+  <e k="K" key="DMSL_AerialSupport_PreviewRadius"><s>Maximum effect radius: {0} cells (range preview)</s><r>Максимальный радиус эффекта: {0} ячеек (предварительный просмотр диапазона)</r></e>
+  <e k="K" key="DMSL_AerialSupport_RequestChanged"><s>Support conditions or cost have changed. Please submit the request again.</s><r>Условия поддержки или стоимость изменились. Пожалуйста, отправьте запрос еще раз.</r></e>
+  <e k="K" key="DMSL_AerialSupport_SelectPoint"><s>{0}: select target {1}/{2}</s><r>{0}: выберите цель {1}/{2}</r></e>
+  <e k="K" key="DMSL_AerialSupport_SupportCalled"><s>{0} support called. Target location: {1}</s><r>{0} позвонили в службу поддержки. Target местоположение: {1}</r></e>
+  <e k="K" key="DMSL_AerialSupport_Unavailable"><s>Aerial support system is temporarily unavailable.</s><r>Система воздушной поддержки временно недоступна.</r></e>
+  <e k="K" key="DMSL_AerialTroopDrop_InvalidPassengers"><s>All troops must belong to the same faction, be unspawned, and not be held by another container.</s><r>Все войска должны принадлежать к одной фракции, не создаваться и не удерживаться в другом контейнере.</r></e>
+  <e k="K" key="DMSL_AerialTroopDrop_NoFaction"><s>No faction is available for the troop drop.</s><r>Ни одна фракция не доступна для высадки войск.</r></e>
+  <e k="K" key="DMSL_AerialTroopDrop_NoLandingCells"><s>There are not enough safe landing spots in the drop zone. Please choose a more open area.</s><r>В зоне высадки недостаточно безопасных мест для приземления. Пожалуйста, выберите более открытое место.</r></e>
+  <e k="K" key="DMSL_AirSupport_RequestSent"><s>Request sent. Support will arrive shortly.</s><r>Запрос отправлен. Поддержка прибудет в ближайшее время.</r></e>
+  <e k="K" key="DMSL_Alert_AerialRaidIncoming_CountdownLine"><s>- {0} hours</s><r>- {0} часов</r></e>
+  <e k="K" key="DMSL_Alert_AerialRaidIncoming_CountdownList"><s>Countdown list:</s><r>Список обратного отсчета:</r></e>
+  <e k="K" key="DMSL_Alert_AerialRaidIncoming_ExplanationIntro"><s>Bombers are airborne and will arrive soon. Use Electronic Decoy Shells to redirect targets, or intercept them in advance!</s><r>Бомбардировщики находятся в воздухе и скоро прибудут. Используйте электронные снаряды-приманки, чтобы перенаправить цели или перехватить их заранее!</r></e>
+  <e k="K" key="DMSL_Alert_AerialRaidIncoming_LabelMultiple"><s>Air raid incoming in {0} hours ({1} total)</s><r>Воздушный налет прибудет через {0} часов (всего {1})</r></e>
+  <e k="K" key="DMSL_Alert_AerialRaidIncoming_LabelSingle"><s>Air raid incoming in {0} hours</s><r>Воздушный налет прибудет через {0} часов.</r></e>
+  <e k="K" key="DMSL_ArmyAllyIntro_LetterLabel"><s>Message from the Armed Colonial Fleet</s><r>Послание Вооруженного колониального флота</r></e>
+  <e k="K" key="DMSL_ArmyAllyIntro_LetterText"><s>As your colony has entered an alliance with the Armed Colonial Fleet, Fleet Command issues the following notice:
+
+Bombers called by air support pagers belong to the Ancient Main Battle Division. Their combat protocols still accept top-level command directives from the Fleet, and they can be ordered to return.
+
+If pirates illegally call ground bombardment via spoofed signals, the Fleet can send a recall command once confirmed, terminating the bomber formation's current attack cycle.
+
+If needed, request intervention via the comms console.</s><r>Поскольку ваша колония вступила в союз с Вооруженным колониальным флотом, командование флота выдает следующее уведомление:
+
+Бомбардировщики, вызванные пейджерами воздушной поддержки, принадлежат к Древней основной боевой дивизии. Их боевые протоколы по-прежнему принимают директивы командования высшего уровня от Флота, и им можно приказать вернуться.
+
+Если пираты незаконно вызывают наземную бомбардировку с помощью поддельных сигналов, Флот может отправить команду отзыва после подтверждения, прекращая текущий цикл атаки формирования бомбардировщиков.
+
+При необходимости запросить вмешательство через консоль связи.</r></e>
+  <e k="K" key="DMSL_BandwidthAmplifier_BufferDuration"><s>Charge available duration: {0} sec</s><r>Доступная продолжительность заряда: {0} сек.</r></e>
+  <e k="K" key="DMSL_ChannelingGate_DisabledReason"><s>State transition in progress</s><r>Государственный переход в процессе</r></e>
+  <e k="K" key="DMSL_ClusterConstruction"><s>Cluster Construction</s><r>Кластерное строительство</r></e>
+  <e k="K" key="DMSL_ClusterConstructionDesc"><s>Open the Industrial Hub Cluster construction management interface.</s><r>Откройте интерфейс управления строительством кластера промышленных хабов.</r></e>
+  <e k="K" key="DMSL_Commander_CannotBeControlledByMech"><s>Commanders cannot control other commanders.</s><r>Командиры не могут контролировать других командиров.</r></e>
+  <e k="K" key="DMSL_Commander_CannotControlAutonomous"><s>This Commander is autonomous and does not require an overseer</s><r>Этот командир автономен и не требует надзирателя.</r></e>
+  <e k="K" key="DMSL_Commander_CannotGestateCommander"><s>Commander cannot gestate another Commander.</s><r>Командир не может вынашивать другого Командира.</r></e>
+  <e k="K" key="DMSL_CommandingBirdStandbyMode_Desc"><s>When enabled, prevents the commanding bird from moving while it is not drafted.
+
+Note, this toggle may prevent the commanding bird from returning before its power is depleted.</s><r>Если этот параметр включен, предотвращает движение птицы-командира, пока она не выбрана.
+
+Обратите внимание, этот переключатель может помешать птице-командору вернуться до того, как ее сила будет исчерпана.</r></e>
+  <e k="K" key="DMSL_CommandingBirdStandbyMode_Label"><s>Standby mode</s><r>Режим ожидания</r></e>
+  <e k="K" key="DMSL_Comms_AirSupportPrompt"><s>{0} asks what kind of air support you need.</s><r>{0} спрашивает, какая поддержка с воздуха вам нужна.</r></e>
+  <e k="K" key="DMSL_Comms_BattlefieldSupportOption"><s>Request Battlefield Support</s><r>Запросить поддержку Battlefield</r></e>
+  <e k="K" key="DMSL_Comms_BomberOption"><s>Request recall of bomber formation assigned to strike the colony (Cost: {0} goodwill)</s><r>Запросить отзыв группы бомбардировщиков, назначенных для нанесения удара по колонии (Стоимость: {0} доброй воли)</r></e>
+  <e k="K" key="DMSL_Comms_ComingSoon"><s>Coming Soon</s><r>Вскоре</r></e>
+  <e k="K" key="DMSL_Comms_ConfirmSupportPrompt"><s>{0}: {1}
+
+{0} will be executed shortly. Please transmit target coordinates.</s><r>{0}: {1}
+
+{0} будет выполнено в ближайшее время. Пожалуйста, передайте координаты цели.</r></e>
+  <e k="K" key="DMSL_Comms_ExecuteSupportInArea"><s>Execute {0} in this area</s><r>Нажмите {0} в этой области.</r></e>
+  <e k="K" key="DMSL_Comms_FireStrikeOption"><s>Request Fire Strike</s><r>Запросить огненный удар</r></e>
+  <e k="K" key="DMSL_Comms_MapNotLoaded"><s>The target map is not loaded.</s><r>Целевая карта не загружена.</r></e>
+  <e k="K" key="DMSL_Comms_NoAccessibleSite"><s>There is no accessible site at this location.</s><r>По этому адресу нет доступного сайта.</r></e>
+  <e k="K" key="DMSL_Comms_NoBomberToRecall"><s>No bomber available to recall</s><r>Нет бомбардировщика, который можно было бы отозвать</r></e>
+  <e k="K" key="DMSL_Comms_NoTargetVisibility"><s>No vision on target location</s><r>Нет видения целевого местоположения</r></e>
+  <e k="K" key="DMSL_Comms_NukeStrike_Clicked"><s>Clicked</s><r>Щелкнул</r></e>
+  <e k="K" key="DMSL_Comms_NukeStrike_Connect"><s>*Connect to Nuclear Strike System*</s><r>*Подключиться к системе ядерного удара*</r></e>
+  <e k="K" key="DMSL_Comms_NukeStrike_InsufficientPermission"><s>*Insufficient Permission*</s><r>*Недостаточно разрешения*</r></e>
+  <e k="K" key="DMSL_Comms_NukeStrike_Terminal"><s>System</s><r>Система</r></e>
+  <e k="K" key="DMSL_Comms_OptionCooldown"><s>Next support is preparing. Available again in {0} hours.</s><r>Следующая поддержка готовится. Доступно снова через {0} часов.</r></e>
+  <e k="K" key="DMSL_Comms_ProvideCoordinates"><s>Provide Coordinates</s><r>Предоставить координаты</r></e>
+  <e k="K" key="DMSL_Comms_RecallSuccessDialog"><s>{0} accepted your request and claims a recall order will be sent immediately.</s><r>{0} принял ваш запрос и утверждает, что приказ об отзыве будет отправлен немедленно.</r></e>
+  <e k="K" key="DMSL_Comms_RecallSuccessLetterText"><s>The incoming bomber formation has returned to base after receiving a signal from the Armed Colonial Fleet. No bombing run will reach the colony.</s><r>Приближающаяся группа бомбардировщиков вернулась на базу после получения сигнала от Вооруженного колониального флота. Никакая бомбардировка колонии не достигнет.</r></e>
+  <e k="K" key="DMSL_Comms_RecallSuccessLetterTitle"><s>Bomber Formation Recalled</s><r>Построение бомбардировщиков отозвано</r></e>
+  <e k="K" key="DMSL_Comms_ReconEtaMessage"><s>Recon aircraft ETA to target area: {0} seconds.</s><r>Расчетное время прибытия самолета-разведчика в целевой район: {0} секунд.</r></e>
+  <e k="K" key="DMSL_Comms_ReconExecuteInArea"><s>Execute recon in this area</s><r>Провести разведку в этой области</r></e>
+  <e k="K" key="DMSL_Comms_ReconNoTargetIntel"><s>No recon value at target location</s><r>Нет значения разведки в целевом местоположении</r></e>
+  <e k="K" key="DMSL_Comms_ReconNotHostile"><s>Not hostile to this faction</s><r>Не враждебен этой фракции</r></e>
+  <e k="K" key="DMSL_Comms_ReconPrompt"><s>{0} asks which area you need intelligence on.</s><r>{0} спрашивает, в какой области вам нужна информация.</r></e>
+  <e k="K" key="DMSL_Comms_ReconTargetOption"><s>Request Recon on Target Area</s><r>Запросить разведку в районе Target</r></e>
+  <e k="K" key="DMSL_Comms_RequestAirSupport"><s>Request Air Support</s><r>Запросить поддержку с воздуха</r></e>
+  <e k="K" key="DMSL_Comms_SpecialStrikeOption"><s>Request Special Strike</s><r>Запросить специальный удар</r></e>
+  <e k="K" key="DMSL_Comms_StopReconOption"><s>Stop recon</s><r>Остановить разведку</r></e>
+  <e k="K" key="DMSL_Comms_SupportEtaMessage"><s>Target coordinates confirmed. Support ETA: {0} seconds.</s><r>Координаты Target подтверждены. Поддержка расчетного времени прибытия: {0} секунды.</r></e>
+  <e k="K" key="DMSL_Comms_SupportOptionWithCost"><s>{0} (Cost: {1} goodwill)</s><r>{0} (Стоимость: {1} гудвилл)</r></e>
+  <e k="K" key="DMSL_Comms_TargetInvalid"><s>Invalid target.</s><r>Неверная цель.</r></e>
+  <e k="K" key="DMSL_Comms_UndergroundMapRejected"><s>Air support cannot reach this area.</s><r>Воздушная поддержка не может достичь этого района.</r></e>
+  <e k="K" key="DMSL_ElectronicAngelSignal_LetterText"><s>When all colonists have lost the ability to act, a transmission from &quot;Electronic Angel&quot; cuts into the colony channel. She offers to grant us final shelter.
+
+Shall we ask for her protection?</s><r>Когда все колонисты теряют способность действовать, в канал колонии врезается передача от «Электронного Ангела». Она предлагает предоставить нам последнее убежище.
+
+Попросим ли мы ее защиты?</r></e>
+  <e k="K" key="DMSL_ElectronicAngelSignal_LetterTitle"><s>Message: &quot;Electronic Angel&quot;</s><r>Сообщение: «Электронный ангел»</r></e>
+  <e k="K" key="DMSL_ElectronicAngelSignal_OptionKeepSilent"><s>Remain silent</s><r>Молчать</r></e>
+  <e k="K" key="DMSL_ElectronicAngelSignal_OptionRequestShelter"><s>Request shelter</s><r>Запросить приют</r></e>
+  <e k="K" key="DMSL_ElisaFavor_LetterText"><s>Your orderly mech management has earned the favor of the Armed Colonial Fleet. Goodwill toward you increased by {INCREASE}.</s><r>Ваше организованное управление мехами заслужило благосклонность Вооружённого Колониального Флота. Доброжелательность к вам увеличилась на {INCREASE}.</r></e>
+  <e k="K" key="DMSL_ElisaFavor_LetterTextRoyalty"><s>In recognition of your colony, the Armed Colonial Fleet grants one colonist {AMOUNT} Honor.
+
+Who should receive this honor?</s><r>В знак признания вашей колонии Вооруженный Колониальный Флот вручает одному колонисту {AMOUNT} Чести.
+
+Кто должен получить эту честь?</r></e>
+  <e k="K" key="DMSL_ElisaFavor_LetterTitle"><s>Elisa's Favor</s><r>Благосклонность Элизы</r></e>
+  <e k="K" key="DMSL_EngineerArrival_LetterLabel"><s>Wandering Mech Arrival</s><r>Прибытие странствующего меха</r></e>
+  <e k="K" key="DMSL_EngineerArrival_LetterText"><s>A wandering mech has received a signal from the mechanitor link and wandered near your colony. You may attempt to claim control.
+
+Note: If it remains uncontrolled, it may leave the colony.</s><r>Странствующий робот получил сигнал от механитора и бродил возле вашей колонии. Вы можете попытаться потребовать контроля.
+
+Примечание: если он останется неконтролируемым, он может покинуть колонию.</r></e>
+  <e k="K" key="DMSL_FleetCommunicator_Desc"><s>Use the communicator to contact the Armed Colonial Fleet.</s><r>Используйте коммуникатор, чтобы связаться с Вооруженным Колониальным Флотом.</r></e>
+  <e k="K" key="DMSL_FleetCommunicator_FactionUnavailable"><s>The Armed Colonial Fleet cannot be contacted.</s><r>С Вооруженным Колониальным Флотом связаться нельзя.</r></e>
+  <e k="K" key="DMSL_FleetCommunicator_Label"><s>Contact the Armed Colonial Fleet</s><r>Свяжитесь с Вооруженным Колониальным Флотом</r></e>
+  <e k="K" key="DMSL_FleetCommunicator_WearerUnavailable"><s>The wearer cannot use the communicator right now.</s><r>Владелец не может использовать коммуникатор прямо сейчас.</r></e>
+  <e k="K" key="DMSL_GiftFromArmy_LetterLabel"><s>Gift from the Armed Colonial Fleet</s><r>Подарок от вооруженного колониального флота</r></e>
+  <e k="K" key="DMSL_GiftFromArmy_LetterText"><s>A transport ship from the Armed Colonial Fleet has just arrived. To maintain friendship between both sides, they have sent a gift.</s><r>Только что прибыл транспортный корабль Вооруженного колониального флота. Чтобы сохранить дружбу между обеими сторонами, они прислали подарок.</r></e>
+  <e k="K" key="DMSL_HighVoltageShock_InvalidTarget"><s>Invalid target.</s><r>Неверная цель.</r></e>
+  <e k="K" key="DMSL_HighVoltageShock_NotFlesh"><s>High-Voltage Shock can only target flesh creatures.</s><r>Высоковольтный шок может поражать только существ из плоти.</r></e>
+  <e k="K" key="DMSL_IED_Clear"><s>Clear IEDs</s><r>Очистить СВУ</r></e>
+  <e k="K" key="DMSL_IED_ClearDesc"><s>Clear all IEDs associated with this weapon on the map.</s><r>Очистите все СВУ, связанные с этим оружием, на карте.</r></e>
+  <e k="K" key="DMSL_IED_Detonate"><s>Detonate IEDs</s><r>Взорвать СВУ</r></e>
+  <e k="K" key="DMSL_IED_DetonateDesc"><s>Immediately detonate all deployed IEDs placed by this weapon.</s><r>Немедленно взорвите все установленные СВУ, установленные этим оружием.</r></e>
+  <e k="K" key="DMSL_IED_MaxDeployed"><s>Maximum number of deployed IEDs reached.</s><r>Достигнуто максимальное количество развернутых СВУ.</r></e>
+  <e k="K" key="DMSL_IED_NoIEDToClear"><s>No IEDs to clear.</s><r>Никаких самодельных взрывных устройств, которые нужно обезвреживать.</r></e>
+  <e k="K" key="DMSL_IED_NoIEDToDetonate"><s>No IEDs available to detonate.</s><r>Нет СВУ, которое можно было бы взорвать.</r></e>
+  <e k="K" key="DMSL_IntegratedDetectionArray_DecoySet"><s>Decoy coordinate set at {0} (lasts 5 hours).</s><r>Координата приманки установлена ​​на {0} (длится 5 часов).</r></e>
+  <e k="K" key="DMSL_IntegratedDetectionArray_Disable_NoPower"><s>Generating decoy coordinates requires power.</s><r>Генерация координат ложной цели требует энергии.</r></e>
+  <e k="K" key="DMSL_IntegratedDetectionArray_GenerateDecoyCoords"><s>Generate decoy signal</s><r>Генерация ложного сигнала</r></e>
+  <e k="K" key="DMSL_IntegratedDetectionArray_GenerateDecoyCoordsDesc"><s>Place a decoy signal at the chosen cell for five hours. Incoming bombers may retarget to this location.</s><r>Поместите сигнал-ловушку в выбранную ячейку на пять часов. Прибывающие бомбардировщики могут перенацелиться на это место.</r></e>
+  <e k="K" key="DMSL_IntegratedDetectionArray_LocalTargetedScan"><s>Vein targeted scan</s><r>Прицельное сканирование вен</r></e>
+  <e k="K" key="DMSL_IntegratedDetectionArray_LocalTargetedScanDesc"><s>When enabled, local vein scans will only search for the selected vein type, significantly increasing power consumption. 
+
+If the selected vein type does not generate veins, the scanned veins will still be random types.</s><r>Если этот параметр включен, локальное сканирование вен будет искать только выбранный тип вен, что значительно увеличивает энергопотребление. 
+
+Если выбранный тип вен не генерирует вены, сканируемые вены по-прежнему будут случайными типами.</r></e>
+  <e k="K" key="DMSL_IntegratedDetectionArray_ModeLocal"><s>Local vein scan</s><r>Локальное сканирование вен</r></e>
+  <e k="K" key="DMSL_IntegratedDetectionArray_ModeLocalDesc"><s>Focus on scanning for vein signals within the colony. Discovers local mineral deposits at regular intervals.</s><r>Сосредоточьтесь на сканировании венозных сигналов внутри колонии. Регулярно обнаруживает местные месторождения полезных ископаемых.</r></e>
+  <e k="K" key="DMSL_IntegratedDetectionArray_ModeLongRange"><s>Long-range vein scan</s><r>Сканирование вен на большом расстоянии</r></e>
+  <e k="K" key="DMSL_IntegratedDetectionArray_ModeLongRangeDesc"><s>Focus on scanning for vein signals at a distance. Discovers mineral deposits at other locations at regular intervals.</s><r>Сосредоточьтесь на сканировании венозных сигналов на расстоянии. Обнаруживает залежи полезных ископаемых в других местах через определенные промежутки времени.</r></e>
+  <e k="K" key="DMSL_IntegratedDetectionArray_NoBaitComponent"><s>Could not create bait target component.</s><r>Не удалось создать целевой компонент приманки.</r></e>
+  <e k="K" key="DMSL_IntegratedDetectionArray_ScanProgress"><s>Current scan progress: {0}%</s><r>Текущий прогресс сканирования: {0}%</r></e>
+  <e k="K" key="DMSL_LanceMoveSpeedDamage"><s>Knight's Lance speed bonus: current speed {0} cells/sec, melee damage {1}</s><r>Бонус к скорости Рыцарского копья: текущая скорость {0} клеток/сек, урон в ближнем бою {1}</r></e>
+  <e k="K" key="DMSL_MechCommanderBandwidth"><s>Commander bonus bandwidth: {0}</s><r>Бонусная пропускная способность командира: {0}</r></e>
+  <e k="K" key="DMSL_MechCommanderControlGroups"><s>Commander bonus control groups: {0}</s><r>Группы контроля бонусов командира: {0}</r></e>
+  <e k="K" key="DMSL_MechReconstruction_FailedMessage"><s>Can only be used on friendly mechanoid corpses.</s><r>Можно использовать только на дружественных трупах механоидов.</r></e>
+  <e k="K" key="DMSL_MechReconstruction_ReportDefault"><s>Reconstructing mech frame</s><r>Реконструкция механического каркаса</r></e>
+  <e k="K" key="DMSL_MechReconstruction_ReportWithTarget"><s>Reconstructing {0}</s><r>Реконструкция {0}</r></e>
+  <e k="K" key="DMSL_MedicalGlueNoBleedingWound"><s>Target has no tendable bleeding wounds.</s><r>Target не имеет кровоточащих ран.</r></e>
+  <e k="K" key="DMSL_MomentumMoveSpeed"><s>Sprint reaches maximum speed after {1} cells. Distance moved: {0} cells, currently at {2} of initial speed.
+
+At maximum speed, movement is no longer affected by terrain.</s><r>Спринт достигает максимальной скорости после {1} клеток. Пройденное расстояние: {0} ячеек, в настоящее время скорость равна {2} начальной скорости. 
+
+На максимальной скорости местность больше не влияет на движение.</r></e>
+  <e k="K" key="DMSL_NukeStrike_AlertExplanationIntro"><s>Nuclear strike sequence initiated.</s><r>Начата последовательность ядерных ударов.</r></e>
+  <e k="K" key="DMSL_NukeStrike_AlertLabel"><s>ETA to target coordinates: {0} hours</s><r>Расчетное время прибытия до целевых координат: {0} часов.</r></e>
+  <e k="K" key="DMSL_NukeStrike_AllowCoords"><s>&gt; Strike coordinate input enabled</s><r>&gt; Ввод координат удара включен</r></e>
+  <e k="K" key="DMSL_NukeStrike_AuthRequest"><s>&gt; Submitting permission authentication request...
+&gt; Authentication node responding</s><r>&gt; Отправка запроса на аутентификацию разрешения...
+&gt; Ответ узла аутентификации</r></e>
+  <e k="K" key="DMSL_NukeStrike_AuthResult"><s>&gt; Permission validation complete
+&gt; Result: passed.</s><r>&gt; Проверка разрешения завершена
+&gt; Результат: пройдено.</r></e>
+  <e k="K" key="DMSL_NukeStrike_ChannelEncrypted"><s>&gt; Communication channel: encrypted</s><r>&gt; Канал связи: зашифрованный</r></e>
+  <e k="K" key="DMSL_NukeStrike_Connecting"><s>&gt; Establishing communication link...</s><r>&gt; Установление связи...</r></e>
+  <e k="K" key="DMSL_NukeStrike_CooldownMessage"><s>Preparation sequence not complete. Estimated completion in {0} days.</s><r>Последовательность приготовления не завершена. Предполагаемое завершение через {0} дней.</r></e>
+  <e k="K" key="DMSL_NukeStrike_Disconnect"><s>Disconnect</s><r>Отключить</r></e>
+  <e k="K" key="DMSL_NukeStrike_DisconnectMsg"><s>&gt; Command received. Closing communication link...</s><r>&gt; Команда получена. Закрытие связи...</r></e>
+  <e k="K" key="DMSL_NukeStrike_EnterKey"><s>Enter Key</s><r>Введите ключ</r></e>
+  <e k="K" key="DMSL_NukeStrike_EtaMessage"><s>Nuclear strike ETA: {0} hours.</s><r>Ядерный удар. Расчетное время прибытия: {0} часов.</r></e>
+  <e k="K" key="DMSL_NukeStrike_IdentityConfirm"><s>&gt; Communicator identity confirmed: {0} {1}</s><r>&gt; Личность коммуникатора подтверждена: {0} {1}</r></e>
+  <e k="K" key="DMSL_NukeStrike_KeyTransferConfirm"><s>&gt; Key transfer confirmed
+&gt; Verifying...</s><r>&gt; Передача ключей подтверждена
+&gt; Проверка...</r></e>
+  <e k="K" key="DMSL_NukeStrike_KeyValidResult"><s>&gt; Key confirmed.
+&gt; Status: valid.</s><r>&gt; Ключ подтвержден.
+&gt; Статус: действителен.</r></e>
+  <e k="K" key="DMSL_NukeStrike_MapNotLoaded"><s>No vision on target.</s><r>Нет видения цели.</r></e>
+  <e k="K" key="DMSL_NukeStrike_NoMapParent"><s>This coordinate has no strike value.</s><r>Эта координата не имеет значения удара.</r></e>
+  <e k="K" key="DMSL_NukeStrike_NoMessage"><s>No system message</s><r>Нет системного сообщения</r></e>
+  <e k="K" key="DMSL_NukeStrike_PermissionAuth"><s>Execute Permission Authentication</s><r>Выполнить аутентификацию разрешения</r></e>
+  <e k="K" key="DMSL_NukeStrike_SystemOnline"><s>&gt; System status: online</s><r>&gt; Статус системы: онлайн</r></e>
+  <e k="K" key="DMSL_NukeStrike_SystemReady"><s>&gt; Nuclear strike system ready. Awaiting further command.</s><r>&gt; Система ядерного удара готова. Ждем дальнейших команд.</r></e>
+  <e k="K" key="DMSL_NukeStrike_TargetInvalid"><s>Invalid target.</s><r>Неверная цель.</r></e>
+  <e k="K" key="DMSL_NukeStrike_TransmitCoords"><s>Transmit Strike Coordinates</s><r>Передача координат удара</r></e>
+  <e k="K" key="DMSL_PagerRaid_MessageCallFailed"><s>Call failed. Enemy assault has begun.</s><r>Вызов не удался. Наступление противника началось.</r></e>
+  <e k="K" key="DMSL_PagerRaid_MessageRaidComplete"><s>Air raid phase complete. Enemy assault has begun.</s><r>Фаза воздушного налета завершена. Наступление противника началось.</r></e>
+  <e k="K" key="DMSL_RaidCall_NoPrePhaseComponent"><s>Aerial raid pre-phase component missing. Assault started immediately.</s><r>Отсутствует предварительный компонент воздушного налета. Штурм начался немедленно.</r></e>
+  <e k="K" key="DMSL_RaidCall_ReportCalling"><s>Calling aerial support</s><r>Вызов воздушной поддержки</r></e>
+  <e k="K" key="DMSL_RaidCall_ReportGotoRally"><s>Moving to rally point</s><r>Переезд к месту сбора</r></e>
+  <e k="K" key="DMSL_RepairDesignateFailedMessage"><s>This mech does not need repairs.</s><r>Этот механизм не требует ремонта.</r></e>
+  <e k="K" key="DMSL_ResourceStorage"><s>Resource Reserves</s><r>Запасы ресурсов</r></e>
+  <e k="K" key="DMSL_Settings_AudioVisualSection"><s>Audio-Visual Effects</s><r>Аудиовизуальные эффекты</r></e>
+  <e k="K" key="DMSL_Settings_AutoAddDigitalAngelFaction"><s>Automatically add Electronic Angel faction</s><r>Автоматически добавлять фракцию Электронного Ангела</r></e>
+  <e k="K" key="DMSL_Settings_AutoAddDigitalAngelFaction_Desc"><s>When loading a save, if the world is missing the Electronic Angel faction, automatically generate a hidden Electronic Angel faction.</s><r>Если при загрузке сохранения в мире отсутствует фракция Электронных ангелов, автоматически создается скрытая фракция Электронных ангелов.</r></e>
+  <e k="K" key="DMSL_Settings_ElectronicAngelNoStorytellerLimit"><s>Electronic Angel incidents ignore storyteller limits</s><r>Инциденты с Electronic Angel игнорируют ограничения рассказчика</r></e>
+  <e k="K" key="DMSL_Settings_ElectronicAngelNoStorytellerLimit_Desc"><s>When enabled, Electronic Angel-related incidents are no longer restricted by the current storyteller type.</s><r>Если эта функция включена, инциденты, связанные с Electronic Angel, больше не ограничиваются текущим типом рассказчика.</r></e>
+  <e k="K" key="DMSL_Settings_EnableAerialRaid"><s>Enable Armed Colonial Fleet bombing events</s><r>Включить события бомбардировок Вооруженного колониального флота</r></e>
+  <e k="K" key="DMSL_Settings_EnableAerialRaidPager"><s>Enable pirate aerial raid vanguard incidents</s><r>Включить авангардные инциденты с пиратскими воздушными налетами</r></e>
+  <e k="K" key="DMSL_Settings_EnableAerialRaidPager_Desc"><s>Allow pirate aerial raid vanguard incidents.</s><r>Разрешить инциденты с авангардом пиратских воздушных налетов.</r></e>
+  <e k="K" key="DMSL_Settings_EnableAerialRaid_Desc"><s>Allow Armed Colonial Fleet air raid incidents to occur. When hostile to the player, the Armed Colonial Fleet may dispatch bombers to strike your colony.</s><r>Разрешить возникновение воздушных налетов Вооруженного колониального флота. Если вооруженный колониальный флот враждебно настроен по отношению к игроку, он может отправить бомбардировщики для нанесения удара по вашей колонии.</r></e>
+  <e k="K" key="DMSL_Settings_EnableCommanderAutonomy"><s>Enable Commander autonomy</s><r>Включить автономию командира</r></e>
+  <e k="K" key="DMSL_Settings_EnableCommanderAutonomy_Desc"><s>When enabled, player-controlled Commanders no longer require an overseer.</s><r>Если эта функция включена, командирам, управляемым игроками, больше не требуется надзиратель.</r></e>
+  <e k="K" key="DMSL_Settings_EnableDrillingBargeDeepDrill"><s>Allow drilling barge to mine deep veins</s><r>Разрешить буровой барже добывать глубокие жилы</r></e>
+  <e k="K" key="DMSL_Settings_EnableDrillingBargeDeepDrill_Desc"><s>When enabled, the drilling barge can mine mineral resources like a deep drill.</s><r>При включении буровая баржа может добывать минеральные ресурсы, как глубокая буровая установка.</r></e>
+  <e k="K" key="DMSL_Settings_EnableDrillingBargeExperimentalWorkLogic"><s>Enable experimental drilling barge work logic</s><r>Включить экспериментальную логику работы буровой баржи</r></e>
+  <e k="K" key="DMSL_Settings_EnableDrillingBargeExperimentalWorkLogic_Desc"><s>Enable this option if the drilling barge causes long freezes when searching for mineable minerals. It replaces the barge's search logic with a gentler, incremental scan.
+
+Note: Enabling this adds ongoing performance cost and longer delay before new veins are assigned. Do not enable unless you experience noticeable stutter.</s><r>Включите эту опцию, если буровая баржа вызывает длительные зависания при поиске полезных ископаемых. Он заменяет логику поиска баржи более мягким инкрементным сканированием.
+
+Примечание. Включение этого параметра увеличивает текущие затраты на производительность и увеличивает задержку перед назначением новых жил. Не включайте, если не испытываете заметного заикания.</r></e>
+  <e k="K" key="DMSL_Settings_EnableElectronicAngelSupport"><s>Enable Electronic Angel support incidents</s><r>Включить поддержку инцидентов Electronic Angel</r></e>
+  <e k="K" key="DMSL_Settings_EnableElectronicAngelSupport_Desc"><s>Allow replacing Man in Black incidents with Electronic Angel support when the storyteller is Raphael or Elisa.</s><r>Разрешить замену инцидентов «Человек в черном» поддержкой Electronic Angel, если рассказчиком является Рафаэль или Элиза.</r></e>
+  <e k="K" key="DMSL_Settings_EnableExtraStopReconOption"><s>Enable extra stop recon option</s><r>Включить дополнительную опцию остановки разведки</r></e>
+  <e k="K" key="DMSL_Settings_EnableExtraStopReconOption_Desc"><s>Adds a button on the AXF-12 building and a &quot;Stop recon&quot; option in the comms console air support menu. Use these to stop maintaining the observed map when the world-map stop-observing button is missing.</s><r>Добавляет кнопку на здании AXF-12 и опцию «Остановить разведку» в меню воздушной поддержки консоли связи. Используйте их, чтобы прекратить обслуживание наблюдаемой карты, когда кнопка остановки наблюдения за картой мира отсутствует.</r></e>
+  <e k="K" key="DMSL_Settings_EnableRaphaelExtraQuest"><s>Enable Raphael extra quest component</s><r>Включить дополнительный компонент квеста Рафаэля</r></e>
+  <e k="K" key="DMSL_Settings_EnableRaphaelExtraQuest_Desc"><s>When enabled, Raphael will try to offer one extra quest per day. If this component causes issues, disable this option.</s><r>Если эта функция включена, Рафаэль попытается предложить один дополнительный квест в день. Если этот компонент вызывает проблемы, отключите эту опцию.</r></e>
+  <e k="K" key="DMSL_Settings_EnableTankCrushEffect"><s>Enable tank crush effect</s><r>Включить эффект раздавливания танка</r></e>
+  <e k="K" key="DMSL_Settings_EnableTankCrushEffect_Desc"><s>When enabled, super-heavy mechanoids deal additional blunt damage in melee based on body size difference.
+Note: This option also applies to hostile mechanoids.</s><r>Если этот параметр включен, сверхтяжелые механоиды наносят дополнительный тупой урон в ближнем бою в зависимости от разницы в размерах тела.
+Примечание: этот параметр также применим к враждебным механоидам.</r></e>
+  <e k="K" key="DMSL_Settings_EnableUnknownMechSupport"><s>Enable Unknown Mech support incidents</s><r>Включить поддержку неизвестных механизмов</r></e>
+  <e k="K" key="DMSL_Settings_EnableUnknownMechSupport_Desc"><s>Allow Unknown Mech support incidents to be generated when the storyteller is Raphael.</s><r>Разрешить генерирование инцидентов поддержки неизвестных мехов, когда рассказчиком является Рафаэль.</r></e>
+  <e k="K" key="DMSL_Settings_EventSection"><s>Event Settings</s><r>Настройки событий</r></e>
+  <e k="K" key="DMSL_Settings_GiftFromArmyValueMultiplier"><s>Gift from the Armed Colonial Fleet value multiplier</s><r>Множитель значения «Подарок от вооруженного колониального флота»</r></e>
+  <e k="K" key="DMSL_Settings_GiftFromArmyValueMultiplier_Desc"><s>Adjust the value of gifts from the Armed Colonial Fleet. Gift value is calculated as goodwill with the Armed Colonial Fleet at the time of the incident multiplied by this setting.</s><r>Отрегулируйте стоимость подарков от Вооруженного Колониального Флота. Стоимость подарка рассчитывается как доброжелательность к Вооруженному Колониальному Флоту на момент инцидента, умноженная на этот параметр.</r></e>
+  <e k="K" key="DMSL_Settings_MiscSection"><s>Misc</s><r>Разное</r></e>
+  <e k="K" key="DMSL_Settings_PagerRaidWait"><s>Adjust wait time after aerial raid vanguard arrival</s><r>Отрегулируйте время ожидания после прибытия авангарда воздушного налета.</r></e>
+  <e k="K" key="DMSL_Settings_PagerRaidWait_Desc"><s>Adjust how long aerial raid vanguard attackers wait after arriving before they begin calling for air support.</s><r>Отрегулируйте время ожидания атакующих авангарда воздушного налета после прибытия, прежде чем они начнут вызывать поддержку с воздуха.</r></e>
+  <e k="K" key="DMSL_Settings_PagerRaidWait_Value"><s>{0} seconds</s><r>{0} секунд</r></e>
+  <e k="K" key="DMSL_Settings_PlayAirRaidSiren"><s>Play air raid siren</s><r>Включить сирену воздушной тревоги</r></e>
+  <e k="K" key="DMSL_Settings_PlayAirRaidSiren_Desc"><s>Play the air raid siren when the aerial raid countdown begins.</s><r>Включите сирену воздушной тревоги, когда начнется обратный отсчет воздушного налета.</r></e>
+  <e k="K" key="DMSL_Settings_PlayIEDDetonateSound"><s>Play IED detonation sound</s><r>Воспроизвести звук детонации СВУ</r></e>
+  <e k="K" key="DMSL_Settings_PlayIEDDetonateSound_Desc"><s>Play sound when detonating IEDs.</s><r>Воспроизводить звук при взрыве СВУ.</r></e>
+  <e k="K" key="DMSL_Settings_PlayNuclearStrikeAudioVisual"><s>Play nuclear strike audio-visual effects</s><r>Воспроизвести аудиовизуальные эффекты ядерного удара</r></e>
+  <e k="K" key="DMSL_Settings_PlayNuclearStrikeAudioVisual_Desc"><s>Play white screen and tinnitus effects during nuclear strike.</s><r>Воспроизведение белого экрана и эффектов шума в ушах во время ядерного удара.</r></e>
+  <e k="K" key="DMSL_Settings_ResetToDefault"><s>Reset all settings to default</s><r>Сбросить все настройки по умолчанию</r></e>
+  <e k="K" key="DMSL_Settings_StorytellerSection"><s>Storyteller</s><r>Рассказчик</r></e>
+  <e k="K" key="DMSL_Settings_UnknownMechNoStorytellerLimit"><s>Unknown Mech support ignores storyteller limits</s><r>Поддержка неизвестных мехов игнорирует ограничения рассказчика</r></e>
+  <e k="K" key="DMSL_Settings_UnknownMechNoStorytellerLimit_Desc"><s>When enabled, Unknown Mech support incidents are no longer restricted by the current storyteller type.</s><r>Если эта функция включена, инциденты поддержки неизвестных механизмов больше не ограничиваются текущим типом рассказчика.</r></e>
+  <e k="K" key="DMSL_Settings_WorkSection"><s>Work</s><r>Работа</r></e>
+  <e k="K" key="DMSL_ShieldActivate_Label"><s>Activate Shield</s><r>Активировать щит</r></e>
+  <e k="K" key="DMSL_ShieldActive_Desc"><s>Shield is active. Click to deactivate.</s><r>Щит активен. Нажмите, чтобы деактивировать.</r></e>
+  <e k="K" key="DMSL_ShieldDeactivate_Label"><s>Deactivate Shield</s><r>Деактивировать щит</r></e>
+  <e k="K" key="DMSL_ShieldInactive_Desc"><s>Click to activate shield.</s><r>Нажмите, чтобы активировать щит.</r></e>
+  <e k="K" key="DMSL_ShieldRecharging_Message_Simple"><s>Shield requires at least 5s of charge to activate.</s><r>Для активации щита требуется не менее 5 секунд заряда.</r></e>
+  <e k="K" key="DMSL_ShieldTimer_Label"><s>Shield Charge</s><r>Щитовый заряд</r></e>
+  <e k="K" key="DMSL_ShieldTimer_Tooltip"><s>How long the shield can remain active. Recharges at 0.5s per second while inactive.</s><r>Как долго щит может оставаться активным. В неактивном состоянии перезаряжается со скоростью 0,5 секунды в секунду.</r></e>
+  <e k="K" key="DMSL_StaggerDurationMomentum"><s>At maximum sprint speed, stagger effects no longer apply.</s><r>При максимальной скорости спринта эффекты ошеломления больше не применяются.</r></e>
+  <e k="K" key="DMSL_UnknownSignal_LetterText"><s>Colonists have received a signal from an unknown source (■■■■), seemingly asking whether military assistance is needed.
+
+Shall we respond?</s><r>Колонисты получили сигнал из неизвестного источника (███████), по-видимому, спрашивающий, нужна ли военная помощь.
+
+Отреагируем ли мы?</r></e>
+  <e k="K" key="DMSL_UnknownSignal_LetterTitle"><s>Unknown Signal</s><r>Неизвестный сигнал</r></e>
+  <e k="K" key="DMSL_UnknownSignal_OptionRespond"><s>Try to respond</s><r>Попробуйте ответить</r></e>
+  <e k="K" key="DMSL_UnknownSignal_OptionSilent"><s>Remain silent</s><r>Молчать</r></e>
+  <e k="K" key="DMSL_WeaponMode_Label"><s>Mode: {0}</s><r>Режим: {0}</r></e>
+  <e k="K" key="DMSL_WeaponMode_ShotInProgress"><s>You can switch modes after the current attack finishes.</s><r>Вы можете переключать режимы после завершения текущей атаки.</r></e>
+</AutoTranslateCache>
