@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="krkr.rule56" name="[1.6] CAI 5000 - Advanced AI + Fog Of War (continued)" language="Russian" version="1">
+  <e k="D" t="HyperTextDef" key="CombatAI_DevJobTutorial1.contentString"><s> 
+            &lt;!-- isma logo --&gt;
+            &lt;img path='Isma/logo' height='350'/&gt;
+            &lt;gap height='10'/&gt;
+            &lt;p fontSize='Medium' textAnchor='UpperLeft'&gt;Thank you for participating in [color=green]CAI-5000[/color] open test&lt;/p&gt;
+            &lt;gap height='10'/&gt;
+            &lt;p fontSize='Smaller'&gt;In this tutorial you will learn how create bug reports for [color=green]CAI-5000[/color]&lt;/p&gt;
+            &lt;gap height='5'/&gt;
+            &lt;p fontSize='Tiny'&gt;[color='yellow']NOTE:[/color] This is a test build thus it's significantly slower and will consume a lot more memory&lt;/p&gt;
+        </s><r> 
+            &lt;!-- isma logo --&gt;
+ &lt;img path='Isma/logo' height='350'/&gt;
+ &lt;gap height='10'/&gt;
+ &lt;p fontSize='Medium' textAnchor='UpperLeft'&gt;Спасибо за участие в [color=green]CAI-5000[/color] открытом тесте&lt;/p&gt;
+ &lt;gap height='10'/&gt;
+ &lt;p fontSize='Smaller'&gt;В этом уроке вы узнаете, как создавать отчеты об ошибках для [color=green]CAI-5000[/color]&lt;/p&gt;
+ &lt;gap height='5'/&gt;
+ &lt;p fontSize='Tiny'&gt;[color='yellow']ПРИМЕЧАНИЕ:[/color] Это тестовая сборка, поэтому она значительно медленнее и потребляет намного больше памяти&lt;/p&gt;
+        </r></e>
+  <e k="D" t="HyperTextDef" key="CombatAI_DevJobTutorial2.contentString"><s> 
+              &lt;p fontSize='Medium'&gt;Job Logs and Troubleshooting Pawns&lt;/p&gt;
+              &lt;gap height=&quot;5&quot;/&gt;
+              &lt;p fontSize=&quot;Smaller&quot;&gt;The [color='green']job log[/color] is used to troubleshoot pawns doing something they [color=red]shouldn't[/color] be doing.&lt;/p&gt;
+              &lt;gap height=&quot;5&quot;/&gt;
+              &lt;p&gt;You can access a pawn's job log by:&lt;/p&gt;
+              &lt;gap height=&quot;5&quot; fontSize=&quot;Smaller&quot;/&gt;
+              &lt;p fontSize=&quot;Smaller&quot;&gt;1 Выберите проблемную пешку&lt;/p&gt;
+              &lt;p fontSize=&quot;Smaller&quot;&gt;2 Нажмите на кнопку [color='yellow']&quot;РАЗРАБОТЧИК: просмотр журналов заданий&quot;[/color] gizmo Кнопка показана на скриншоте (1) The window in screenshot (2) should appear&lt;/p&gt;
+              &lt;gap height=&quot;5&quot; fontSize=&quot;Smaller&quot;/&gt;
+              &lt;p fontSize=&quot;Tiny&quot;&gt;[color=yellow]WARNING:[/color]If you select a different pawn while the window is open the window will automatically switch to viewing their job log.&lt;/p&gt;
+              &lt;img path=&quot;Isma/Tutorials/JobLog/gizmo_screenshot&quot; height=&quot;180&quot;/&gt;
+              &lt;p fontSize=&quot;tiny&quot; textAnchor=&quot;MiddleCenter&quot;&gt;Screenshot (1): The job log gizmo button&lt;/p&gt;
+              &lt;gap height=&quot;10&quot;/&gt;
+              &lt;img path=&quot;Isma/Tutorials/JobLog/window_screenshot&quot; height=&quot;180&quot;/&gt;
+              &lt;p fontSize=&quot;tiny&quot; textAnchor=&quot;MiddleCenter&quot;&gt;Screenshot (2): The job log window&lt;/p&gt;
+              &lt;gap height=&quot;10&quot;/&gt;
+              &lt;p fontSize=&quot;Tiny&quot;&gt;[color=yellow]WARNING:[/color]If you select a different pawn while the window is open the window will automatically switch to viewing their job log.&lt;/p&gt;
+           </s><r> 
+              &lt;p fontSize='Medium'&gt;Job Logs and Troubleshooting Pawns&lt;/p&gt;
+              &lt;gap height=&quot;5&quot;/&gt;
+              &lt;p fontSize=&quot;Smaller&quot;&gt;The [color='green']job log[/color] is used to troubleshoot pawns doing something they [color=red]shouldn't[/color] be doing.&lt;/p&gt;
+              &lt;gap height=&quot;5&quot;/&gt;
+              &lt;p&gt;You can access a pawn's job log by:&lt;/p&gt;
+              &lt;gap height=&quot;5&quot; fontSize=&quot;Smaller&quot;/&gt;
+              &lt;p fontSize=&quot;Smaller&quot;&gt;1 Выберите проблемную пешку&lt;/p&gt;
+              &lt;p fontSize=&quot;Smaller&quot;&gt;2 Нажмите на кнопку [color='yellow']&quot;РАЗРАБОТЧИК: просмотр журналов заданий&quot;[/color] gizmo Кнопка показана на скриншоте (1) The window in screenshot (2) should appear&lt;/p&gt;
+              &lt;gap height=&quot;5&quot; fontSize=&quot;Smaller&quot;/&gt;
+              &lt;p fontSize=&quot;Tiny&quot;&gt;[color=yellow]WARNING:[/color]If you select a different pawn while the window is open the window will automatically switch to viewing their job log.&lt;/p&gt;
+              &lt;img path=&quot;Isma/Tutorials/JobLog/gizmo_screenshot&quot; height=&quot;180&quot;/&gt;
+              &lt;p fontSize=&quot;tiny&quot; textAnchor=&quot;MiddleCenter&quot;&gt;Screenshot (1): The job log gizmo button&lt;/p&gt;
+              &lt;gap height=&quot;10&quot;/&gt;
+              &lt;img path=&quot;Isma/Tutorials/JobLog/window_screenshot&quot; height=&quot;180&quot;/&gt;
+              &lt;p fontSize=&quot;tiny&quot; textAnchor=&quot;MiddleCenter&quot;&gt;Screenshot (2): The job log window&lt;/p&gt;
+              &lt;gap height=&quot;10&quot;/&gt;
+              &lt;p fontSize=&quot;Tiny&quot;&gt;[color=yellow]WARNING:[/color]If you select a different pawn while the window is open the window will automatically switch to viewing their job log.&lt;/p&gt;
+           </r></e>
+  <e k="D" t="HyperTextDef" key="CombatAI_DevJobTutorial3.contentString"><s> 
+            &lt;p fontSize='Medium'&gt;Creating an initial report&lt;/p&gt;
+            &lt;gap height=&quot;5&quot;/&gt;
+            &lt;p fontSize=&quot;Smaller&quot;&gt;1 [color=yellow]Unpause[/color] the game after opening the job log window for a second or 2 incase the job log is empty.&lt;/p&gt;
+            &lt;p fontSize=&quot;Smaller&quot;&gt;2 Нажмите на кнопку [color=green]Скопировать краткий отчет в буфер обмена[/color] в правом верхнем углу Зеленая кнопка, показанная на скриншоте (3)&lt;/p&gt;
+            &lt;p fontSize=&quot;Smaller&quot;&gt;3 Join the RocketMan discord server https://discord.gg/ftCjYB7jDe and post the report in the [color=yellow]#combat-ai-feedback channel[/color]&lt;/p&gt;
+            &lt;img path=&quot;Isma/Tutorials/JobLog/clipboard_screenshot&quot; height=&quot;180&quot;/&gt;
+            &lt;p fontSize=&quot;tiny&quot; textAnchor=&quot;MiddleCenter&quot;&gt;Screenshot (3): Copy short report to clipboard in the top right corner of the job log window.&lt;/p&gt;
+        </s><r> 
+            &lt;p fontSize='Medium'&gt;Creating an initial report&lt;/p&gt;
+            &lt;gap height=&quot;5&quot;/&gt;
+            &lt;p fontSize=&quot;Smaller&quot;&gt;1 [color=yellow]Unpause[/color] the game after opening the job log window for a second or 2 incase the job log is empty.&lt;/p&gt;
+            &lt;p fontSize=&quot;Smaller&quot;&gt;2 Нажмите на кнопку [color=green]Скопировать краткий отчет в буфер обмена[/color] в правом верхнем углу Зеленая кнопка, показанная на скриншоте (3)&lt;/p&gt;
+            &lt;p fontSize=&quot;Smaller&quot;&gt;3 Join the RocketMan discord server https://discord.gg/ftCjYB7jDe and post the report in the [color=yellow]#combat-ai-feedback channel[/color]&lt;/p&gt;
+            &lt;img path=&quot;Isma/Tutorials/JobLog/clipboard_screenshot&quot; height=&quot;180&quot;/&gt;
+            &lt;p fontSize=&quot;tiny&quot; textAnchor=&quot;MiddleCenter&quot;&gt;Screenshot (3): Copy short report to clipboard in the top right corner of the job log window.&lt;/p&gt;
+        </r></e>
+  <e k="D" t="HyperTextDef" key="CombatAI_DevJobTutorial4.contentString"><s> 
+            &lt;p fontSize='Medium'&gt;Investigating AI choices&lt;/p&gt;
+            &lt;p fontSize=&quot;Smaller&quot;&gt;Sometimes you might want to investigate AI choices like a pawn choosing a really bad cover position, pawn standing still or pawn dancing around in loops.&lt;/p&gt;
+            &lt;gap height=&quot;5&quot;/&gt;
+            &lt;p fontSize=&quot;Smaller&quot;&gt;In the job log window, when you select a job, it'll show you information about the job Example showen in screenshot (4)&lt;/p&gt;
+            &lt;img path=&quot;Isma/Tutorials/JobLog/position_screenshot&quot; height=&quot;180&quot;/&gt;
+            &lt;p fontSize=&quot;tiny&quot; textAnchor=&quot;MiddleCenter&quot;&gt;Screenshot (4): The section showing your current selection information.&lt;/p&gt;
+            &lt;gap height=&quot;5&quot;/&gt;
+            &lt;p fontSize='Medium'&gt;Investigating cover position&lt;/p&gt;
+            &lt;p fontSize=&quot;Smaller&quot;&gt;You go about investigating what job made the pawn go to a specific location by:&lt;/p&gt;
+            &lt;gap height=&quot;5&quot;/&gt;
+            &lt;p fontSize=&quot;Smaller&quot;&gt;1 Select a random job at the top of the job log.&lt;/p&gt;
+            &lt;p fontSize=&quot;Smaller&quot;&gt;2.1 In the information section clicking on the [color=green]&quot;origin:&quot;[/color] section will hightlight the cell at which the pawn made the decision.&lt;/p&gt;
+            &lt;p fontSize=&quot;Smaller&quot;&gt;2.2 В разделе &quot;Информация&quot; при нажатии на [color=green]&quot;пункт назначения&quot; в разделе [/color] высвечивается целевая ячейка, на которую хочет перейти пешка Note that if the value shown is (-1000,-1000,-1000) then that mean the selected job didn't include moving to another cell.&lt;/p&gt;
+            &lt;p fontSize=&quot;Smaller&quot;&gt;3 Повторяйте шаги 1 и 2, пока не найдете работу, соответствующую вашим ожиданиям.&lt;/p&gt;
+            &lt;gap height=&quot;5&quot;/&gt;
+            &lt;p fontSize=&quot;Smaller&quot;&gt;Несколько советов: &lt;/p&gt;
+            &lt;p fontSize=&quot;Smaller&quot;&gt;1 Jobs that involve movement start typically with the prefix &quot;Goto&quot; so any job with Goto in the name is a good place to start searching.&lt;/p&gt;
+            &lt;p fontSize=&quot;Smaller&quot;&gt;2 Если пешка не двигается, выбор заданий, начинающихся с префикса &quot;Ожидание&quot;, скорее всего, приведет к проблемному заданию.&lt;/p&gt;
+        </s><r> 
+            &lt;p fontSize='Medium'&gt;Исследование выбора ИИ&lt;/p&gt;
+ &lt;p fontSize=&quot;Smaller&quot;&gt;Иногда вам может потребоваться изучить выбор ИИ, например, пешку, выбирающую действительно плохую позицию для укрытия, пешку, стоящую на месте или пешку, танцующую в петлях.&lt;/p&gt;
+ &lt;gap height=&quot;5&quot;/&gt;
+ &lt;p fontSize=&quot;Smaller&quot;&gt;В Окно журнала заданий: при выборе задания отображается информация о задании. Пример показан на снимке экрана (4)&lt;/p&gt;
+ &lt;img path=&quot;Isma/Tutorials/JobLog/position_screenshot&quot; height=&quot;180&quot;/&gt;
+ &lt;p fontSize=&quot;tiny&quot; textAnchor=&quot;MiddleCenter&quot;&gt;Снимок экрана (4): раздел, показывающий информацию о вашем текущем выборе.&lt;/p&gt;
+ &lt;gap height=&quot;5&quot;/&gt;
+ &lt;p fontSize='Medium'&gt;Исследование позиции укрытия&lt;/p&gt;
+ &lt;p fontSize=&quot;Smaller&quot;&gt;Вы приступаете к расследованию, какое задание заставило пешку отправиться в определенное место:&lt;/p&gt;
+ &lt;gap height=&quot;5&quot;/&gt;
+ &lt;p fontSize=&quot;Smaller&quot;&gt;1 Выберите случайное задание в верхней части задания log.&lt;/p&gt;
+ &lt;p fontSize=&quot;Smaller&quot;&gt;2.1 В разделе информации нажатие на раздел [color=green]&quot;origin:&quot;[/color] выделит ячейку, в которой пешка приняла решение.&lt;/p&gt;
+ &lt;p fontSize=&quot;Smaller&quot;&gt;2.2 В разделе «Информация» при условии на [color=green]&quot;пункт назначения&quot; в разделе [/color] высвечивается целевая ячейка, на которую хочет перейти пешка. Обратите внимание, что если отображаемое значение равно (-1000,-1000,-1000), то это означает, что выбранное задание не включало переезд в другую ячейку. &lt;/p&gt;
+ &lt;p fontSize=&quot;Smaller&quot;&gt;3 Повторите шаги 1 и 2, пока не найдете работа, соответствующая вашим ожиданиям.&lt;/p&gt;
+ &lt;gap height=&quot;5&quot;/&gt;
+ &lt;p fontSize=&quot;Smaller&quot;&gt;Несколько советов: &lt;/p&gt;
+ &lt;p fontSize=&quot;Smaller&quot;&gt;1 Работы, связанные с движением, обычно начинаются с префикса «Goto», поэтому любая работа с Goto в названии является хорошим началом. поиск.&lt;/p&gt;
+ &lt;p fontSize=&quot;Smaller&quot;&gt;2 Если пешка не двигается, выбор задания, начинается с префикса &quot;Ожидание&quot;, скорее всего, приведет к проблемному заданию.&lt;/p&gt;
+        </r></e>
+  <e k="K" key="CombatAI.Settings.Basic.Presets.Easy"><s>Easy/Perf</s><r>Легко / Перф.</r></e>
+</AutoTranslateCache>
