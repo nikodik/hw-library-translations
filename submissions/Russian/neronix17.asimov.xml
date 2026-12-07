@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="neronix17.asimov" name="Asimov" language="Russian" version="1">
+  <e k="D" t="HediffDef" key="Asimov_CoolantLoss.description"><s>If this pawn loses enough coolant it will die, much in the same way humans die from blood loss.</s><r>Если эта пешка потеряет достаточно охлаждающей жидкости, она умрет, примерно так же, как люди умирают от потери крови.</r></e>
+  <e k="D" t="HediffDef" key="Asimov_CoolantLoss.label"><s>coolant loss</s><r>потеря охлаждающей жидкости</r></e>
+  <e k="D" t="HediffDef" key="Asimov_CoolantLoss.stages.0.label"><s>minor</s><r>незначительный</r></e>
+  <e k="D" t="HediffDef" key="Asimov_CoolantLoss.stages.1.label"><s>minor</s><r>незначительный</r></e>
+  <e k="D" t="HediffDef" key="Asimov_CoolantLoss.stages.2.label"><s>moderate</s><r>умеренный</r></e>
+  <e k="D" t="HediffDef" key="Asimov_CoolantLoss.stages.3.label"><s>severe</s><r>серьезный</r></e>
+  <e k="D" t="HediffDef" key="Asimov_CoolantLoss.stages.4.label"><s>extreme</s><r>крайний</r></e>
+  <e k="D" t="HediffDef" key="Asimov_EmergencyPower.description"><s>Extremely low energy, only running on emergency reserves. Without additional energy soon, the pawn will not be able to get back up.</s><r>Чрезвычайно низкое энергопотребление, работа только на аварийных резервах. Без дополнительной энергии в ближайшее время пешка не сможет подняться обратно.</r></e>
+  <e k="D" t="HediffDef" key="Asimov_EmergencyPower.label"><s>emergency power</s><r>аварийное питание</r></e>
+  <e k="D" t="HediffDef" key="Asimov_EmergencyPower.stages.0.label"><s>minor</s><r>незначительный</r></e>
+  <e k="D" t="HediffDef" key="Asimov_EmergencyPower.stages.1.label"><s>moderate</s><r>умеренный</r></e>
+  <e k="D" t="HediffDef" key="Asimov_EmergencyPower.stages.2.label"><s>severe</s><r>серьезный</r></e>
+  <e k="D" t="HediffDef" key="Asimov_EmergencyPower.stages.3.label"><s>extreme</s><r>крайний</r></e>
+  <e k="D" t="HediffDef" key="Asimov_EnergyFailure.description"><s>This pawn ran out of energy and has shut down, permanently.</s><r>У этой пешки закончилась энергия, и она отключилась навсегда.</r></e>
+  <e k="D" t="HediffDef" key="Asimov_EnergyFailure.label"><s>energy failure</s><r>энергетический сбой</r></e>
+  <e k="D" t="HediffDef" key="Asimov_EnergyShortage.description"><s>This pawn is suffering from an energy shortage, it will die without an energy supply soon.</s><r>Эта пешка страдает от нехватки энергии, без нее она скоро умрет.</r></e>
+  <e k="D" t="HediffDef" key="Asimov_EnergyShortage.label"><s>energy shortage</s><r>нехватка энергии</r></e>
+  <e k="D" t="HediffDef" key="Asimov_EnergyShortage.stages.0.label"><s>extreme</s><r>крайний</r></e>
+  <e k="D" t="JobDef" key="Asimov_ConsumeEnergySource.modExtensions.0.extraReportString"><s>recharging TargetB with TargetA.</s><r>перезарядка TargetB с помощью TargetA.</r></e>
+  <e k="D" t="JobDef" key="Asimov_ConsumeEnergySource.reportString"><s>recharging from TargetA.</s><r>перезарядка от TargetA.</r></e>
+  <e k="D" t="JobDef" key="Asimov_FillAutoCrafter.reportString"><s>hauling TargetA.</s><r>перевозка TargetA.</r></e>
+  <e k="D" t="JobDef" key="Asimov_Hibernate.reportString"><s>hibernating at TargetA.</s><r>спящий режим в TargetA.</r></e>
+  <e k="D" t="JobDef" key="Asimov_HibernateTillRepaired.reportString"><s>hibernating at TargetA.</s><r>спящий режим в TargetA.</r></e>
+  <e k="D" t="JobDef" key="Asimov_InsertChargepacks.reportString"><s>inserting chargepacks.</s><r>установка зарядных пакетов.</r></e>
+  <e k="D" t="JobDef" key="Asimov_RechargeFromSocket.reportString"><s>recharging at TargetA.</s><r>перезарядка при TargetA.</r></e>
+  <e k="D" t="JobDef" key="Asimov_RemoveChargepacks.reportString"><s>removing chargepacks.</s><r>удаление зарядных пакетов.</r></e>
+  <e k="D" t="JobDef" key="Asimov_RepairAutomaton.reportString"><s>repairing TargetA.</s><r>ремонт TargetA.</r></e>
+  <e k="D" t="MainButtonDef" key="Asimov_Automatons.description"><s>View and organize the colony's automatons.</s><r>Просматривайте и организуйте автоматы колонии.</r></e>
+  <e k="D" t="MainButtonDef" key="Asimov_Automatons.label"><s>automatons</s><r>автоматы</r></e>
+  <e k="D" t="NeedDef" key="Asimov_EnergyNeed.description"><s>Energy is the amount of electrical power stored inside the pawn. If it is at zero, the pawn will switch to emergency power mode and soon deactivate if not charged.</s><r>Энергия — это количество электроэнергии, хранящейся внутри пешки. Если он равен нулю, пешка перейдет в режим аварийного питания и вскоре отключится, если не будет заряжена.</r></e>
+  <e k="D" t="NeedDef" key="Asimov_EnergyNeed.label"><s>energy</s><r>энергия</r></e>
+  <e k="D" t="PawnColumnDef" key="Asimov_AllowedAreaAutomaton.headerTip"><s>Allowed areas only apply for automatons while doing autonomous tasks.</s><r>Разрешенные области применяются только к автоматам при выполнении автономных задач.</r></e>
+  <e k="D" t="PawnColumnDef" key="Asimov_AllowedAreaAutomaton.label"><s>allowed area</s><r>разрешенная зона</r></e>
+  <e k="D" t="PawnColumnDef" key="Asimov_AutomatonWork_Art.headerTip"><s>art</s><r>искусство</r></e>
+  <e k="D" t="PawnColumnDef" key="Asimov_AutomatonWork_BasicWorker.headerTip"><s>basic</s><r>базовый</r></e>
+  <e k="D" t="PawnColumnDef" key="Asimov_AutomatonWork_Childcare.headerTip"><s>childcare</s><r>уход за детьми</r></e>
+  <e k="D" t="PawnColumnDef" key="Asimov_AutomatonWork_Cleaning.headerTip"><s>clean</s><r>чистый</r></e>
+  <e k="D" t="PawnColumnDef" key="Asimov_AutomatonWork_Construction.headerTip"><s>construct</s><r>построить</r></e>
+  <e k="D" t="PawnColumnDef" key="Asimov_AutomatonWork_Cooking.headerTip"><s>cook</s><r>готовить</r></e>
+  <e k="D" t="PawnColumnDef" key="Asimov_AutomatonWork_Crafting.headerTip"><s>craft</s><r>ремесло</r></e>
+  <e k="D" t="PawnColumnDef" key="Asimov_AutomatonWork_Doctor.headerTip"><s>doctor</s><r>врач</r></e>
+  <e k="D" t="PawnColumnDef" key="Asimov_AutomatonWork_Firefighter.headerTip"><s>firefight</s><r>перестрелка</r></e>
+  <e k="D" t="PawnColumnDef" key="Asimov_AutomatonWork_Fishing.headerTip"><s>fish</s><r>рыба</r></e>
+  <e k="D" t="PawnColumnDef" key="Asimov_AutomatonWork_Growing.headerTip"><s>grow</s><r>расти</r></e>
+  <e k="D" t="PawnColumnDef" key="Asimov_AutomatonWork_Handling.headerTip"><s>handling</s><r>умение обращаться</r></e>
+  <e k="D" t="PawnColumnDef" key="Asimov_AutomatonWork_Hauling.headerTip"><s>haul</s><r>вытаскивать</r></e>
+  <e k="D" t="PawnColumnDef" key="Asimov_AutomatonWork_Hunting.headerTip"><s>hunt</s><r>охотиться</r></e>
+  <e k="D" t="PawnColumnDef" key="Asimov_AutomatonWork_Mining.headerTip"><s>mine</s><r>мой</r></e>
+  <e k="D" t="PawnColumnDef" key="Asimov_AutomatonWork_PlantCutting.headerTip"><s>plant cut</s><r>срез растения</r></e>
+  <e k="D" t="PawnColumnDef" key="Asimov_AutomatonWork_Research.headerTip"><s>research</s><r>исследовать</r></e>
+  <e k="D" t="PawnColumnDef" key="Asimov_AutomatonWork_Smith.headerTip"><s>smith</s><r>смит</r></e>
+  <e k="D" t="PawnColumnDef" key="Asimov_AutomatonWork_Tailoring.headerTip"><s>tailor</s><r>портные</r></e>
+  <e k="D" t="PawnColumnDef" key="Asimov_AutomatonWork_Warden.headerTip"><s>warden</s><r>надзиратель</r></e>
+  <e k="D" t="PawnColumnDef" key="Asimov_DraftAutomaton.label"><s>draft</s><r>черновик</r></e>
+  <e k="D" t="PawnColumnDef" key="Asimov_Energy.label"><s>energy</s><r>энергия</r></e>
+  <e k="D" t="PawnRenderTreeDef" key="Asimov_Automaton.root.children.0.children.0.debugLabel"><s>Wounds - pre apparel</s><r>Раны - предварительная одежда</r></e>
+  <e k="D" t="PawnRenderTreeDef" key="Asimov_Automaton.root.children.0.children.1.debugLabel"><s>Apparel root</s><r>Корень одежды</r></e>
+  <e k="D" t="PawnRenderTreeDef" key="Asimov_Automaton.root.children.0.children.2.debugLabel"><s>Wounds - post apparel</s><r>Раны - пост-одежда</r></e>
+  <e k="D" t="PawnRenderTreeDef" key="Asimov_Automaton.root.children.0.children.4.debugLabel"><s>Weapon/carried thing</s><r>Оружие/вещь</r></e>
+  <e k="D" t="PawnRenderTreeDef" key="Asimov_Automaton.root.children.1.debugLabel"><s>Head stump</s><r>Обрубок головы</r></e>
+  <e k="D" t="PawnRenderTreeDef" key="Asimov_Automaton.root.children.2.children.0.debugLabel"><s>Head wounds</s><r>Раны головы</r></e>
+  <e k="D" t="PawnRenderTreeDef" key="Asimov_Automaton.root.children.2.children.1.debugLabel"><s>Apparel root</s><r>Корень одежды</r></e>
+  <e k="D" t="PawnRenderTreeDef" key="Asimov_Automaton.root.children.2.children.3.debugLabel"><s>Status overlay</s><r>Наложение статуса</r></e>
+  <e k="D" t="PawnRenderTreeDef" key="Asimov_AutomatonAnimal.root.children.0.children.2.debugLabel"><s>Weapon/carried thing</s><r>Оружие/вещь</r></e>
+  <e k="D" t="RecipeDef" key="Asimov_CraftChargepacks.description"><s>Craft chargepacks.</s><r>Крафтовые зарядные пакеты.</r></e>
+  <e k="D" t="RecipeDef" key="Asimov_CraftChargepacks.jobString"><s>crafting chargepacks.</s><r>создание зарядных пакетов.</r></e>
+  <e k="D" t="RecipeDef" key="Asimov_CraftChargepacks.label"><s>craft chargepacks</s><r>ремесленные зарядные пакеты</r></e>
+  <e k="D" t="RecipeDef" key="Asimov_RechargeChargepack.description"><s>Recharge chargepacks.</s><r>Перезарядите зарядные пакеты.</r></e>
+  <e k="D" t="RecipeDef" key="Asimov_RechargeChargepack.jobString"><s>recharging chargepacks.</s><r>перезарядка зарядных пакетов.</r></e>
+  <e k="D" t="RecipeDef" key="Asimov_RechargeChargepack.label"><s>recharge chargepacks</s><r>перезарядка зарядных пакетов</r></e>
+  <e k="D" t="RecipeDef" key="Asimov_RechargeChargepackBulk.description"><s>Recharge chargepacks.</s><r>Перезарядите зарядные пакеты.</r></e>
+  <e k="D" t="RecipeDef" key="Asimov_RechargeChargepackBulk.jobString"><s>recharging chargepacks.</s><r>перезарядка зарядных пакетов.</r></e>
+  <e k="D" t="RecipeDef" key="Asimov_RechargeChargepackBulk.label"><s>recharge chargepacks (bulk)</s><r>пополнение зарядных пакетов (оптом)</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.description"><s>Unlocks buildings capable of wirelessly charging Automatons.</s><r>Открывает здания, способные заряжать автоматов по беспроводной сети.</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.0"><s>subject-&gt;innovation's path</s><r>subject-&gt;путь инноваций</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.1"><s>subject_story-&gt;unveiled simple truths behind complex phenomena</s><r>subject_story-&gt;раскрыл простые истины, стоящие за сложными явлениями</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.10"><s>subject-&gt;seeds of tomorrow</s><r>subject-&gt;семена завтрашнего дня</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.11"><s>subject_story-&gt;planted ideas that would grow into transformative solutions</s><r>subject_story-&gt;посадил идеи, которые переросли в преобразующие решения</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.12"><s>subject_story-&gt;cultivated a garden of knowledge, ripe with potential</s><r>subject_story-&gt;возделывал сад знаний, полный потенциала</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.13"><s>subject_story-&gt;nurtured the roots of change with care and foresight</s><r>subject_story-&gt;заботливо и дальновидно взращивали корни перемен</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.14"><s>subject_gerund-&gt;sowing the future with today’s discoveries</s><r>subject_gerund-&gt;сея будущее с сегодняшними открытиями</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.15"><s>subject-&gt;the ripple of curiosity</s><r>subject-&gt;волна любопытства</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.16"><s>subject_story-&gt;set forth waves of inquiry that echoed through time</s><r>subject_story-&gt;излагать волны исследований, которые эхом отдавались во времени</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.17"><s>subject_story-&gt;dropped pebbles of innovation into the pond of knowledge</s><r>subject_story-&gt;бросил камешки инноваций в пруд знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.18"><s>subject_story-&gt;watched as one question led to another, expanding the circle of understanding</s><r>subject_story-&gt;наблюдал, как один вопрос влек за собой другой, расширяя круг понимания</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.19"><s>subject_gerund-&gt;casting stones to create waves of progress</s><r>subject_gerund-&gt;бросать камни для создания волн прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.2"><s>subject_story-&gt;simplified the intricate to make way for practical applications</s><r>subject_story-&gt;упростил сложную задачу, освободив место для практического применения</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.20"><s>subject-&gt;the alchemy of progress</s><r>subject-&gt;алхимия прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.21"><s>subject_story-&gt;merged disparate disciplines to unlock new realms of possibility</s><r>subject_story-&gt;объединили разрозненные дисциплины, чтобы открыть новые сферы возможностей</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.22"><s>subject_story-&gt;turned the impossible into the inevitable through sheer ingenuity</s><r>subject_story-&gt;превратил невозможное в неизбежное благодаря своей изобретательности</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.23"><s>subject_story-&gt;crafted solutions that reshaped the understanding of what's achievable</s><r>subject_story-&gt;разработанные решения, которые изменили понимание того, что достижимо</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.24"><s>subject_gerund-&gt;blending science and magic into the fabric of reality</s><r>subject_gerund-&gt;смешивание науки и магии в ткань реальности</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.25"><s>subject-&gt;the tapestry of discovery</s><r>subject-&gt;гобелен открытий</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.26"><s>subject_story-&gt;wove together threads of knowledge from the four corners of the world</s><r>subject_story-&gt;сплели воедино нити знаний из четырех уголков мира</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.27"><s>subject_story-&gt;revealed patterns in the chaos, charting paths to untold innovations</s><r>subject_story-&gt;выявил закономерности в хаосе, проложив пути к неисчислимым инновациям</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.28"><s>subject_story-&gt;embroidered the annals of history with tales of serendipitous breakthroughs</s><r>subject_story-&gt;украсили анналы истории рассказами о счастливых открытиях</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.29"><s>subject_gerund-&gt;weaving the future from the loom of the present</s><r>subject_gerund-&gt;плетение будущего на станке настоящего</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.3"><s>subject_story-&gt;harnessed basic principles to achieve remarkable feats</s><r>subject_story-&gt;использовал основные принципы для достижения выдающихся подвигов</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.30"><s>subject-&gt;the crucible of creation</s><r>subject-&gt;тигель творения</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.31"><s>subject_story-&gt;fused raw elements into the building blocks of tomorrow</s><r>subject_story-&gt;соединил необработанные элементы в строительные блоки завтрашнего дня</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.32"><s>subject_story-&gt;tempered the fires of creativity to forge unprecedented technologies</s><r>subject_story-&gt;умерил огонь творчества, чтобы создать беспрецедентные технологии</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.33"><s>subject_story-&gt;quenched the thirst for knowledge with the elixir of invention</s><r>subject_story-&gt;утолил жажду знаний эликсиром изобретательности</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.34"><s>subject_gerund-&gt;molding the raw materials of today into the artifacts of the future</s><r>subject_gerund-&gt;превращение сегодняшнего сырья в артефакты будущего</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.35"><s>subject-&gt;the beacon of enlightenment</s><r>subject-&gt;маяк просвещения</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.36"><s>subject_story-&gt;illuminated the dark corners of ignorance, guiding the way forward</s><r>subject_story-&gt;освещал темные уголки невежества, указывая путь вперед</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.37"><s>subject_story-&gt;cast light on the unknown, making the unseen visible to curious minds</s><r>subject_story-&gt;пролить свет на неизведанное, сделать невидимое видимым для любопытных умов</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.38"><s>subject_story-&gt;ignited the flames of curiosity, kindling a worldwide pursuit of understanding</s><r>subject_story-&gt;зажег пламя любопытства, разжигая стремление к пониманию во всем мире.</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.39"><s>subject_gerund-&gt;lighting the torches of progress and knowledge</s><r>subject_gerund-&gt;зажигая факелы прогресса и знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.4"><s>subject_gerund-&gt;streamlining the essence of discovery</s><r>subject_gerund-&gt;оптимизация сути открытия</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.40"><s>subject-&gt;the frontier of knowledge</s><r>subject-&gt;граница знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.41"><s>subject_story-&gt;crossed new horizons in the pursuit of understanding</s><r>subject_story-&gt;пересек новые горизонты в поисках понимания</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.42"><s>subject_story-&gt;challenged the status quo with groundbreaking theories</s><r>subject_story-&gt;бросил вызов статус-кво с помощью новаторских теорий</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.43"><s>subject_story-&gt;merged ancient wisdom with modern technology for innovative solutions</s><r>subject_story-&gt;объединили древнюю мудрость с современными технологиями для инновационных решений</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.44"><s>subject_gerund-&gt;pushing the boundaries of science and art</s><r>subject_gerund-&gt;расширяя границы науки и искусства</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.45"><s>subject-&gt;the essence of innovation</s><r>subject-&gt;суть инноваций</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.46"><s>subject_story-&gt;transformed everyday materials into extraordinary tools</s><r>subject_story-&gt;превратил повседневные материалы в необычные инструменты</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.47"><s>subject_story-&gt;paved the way for future generations with sustainable practices</s><r>subject_story-&gt;проложили путь будущим поколениям с помощью устойчивых методов</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.48"><s>subject_story-&gt;harnessed the power of nature to fuel new advancements</s><r>subject_story-&gt;использовали силу природы для стимулирования новых достижений</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.49"><s>subject_gerund-&gt;fostering an ecosystem of creativity and progress</s><r>subject_gerund-&gt;содействие развитию экосистемы творчества и прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.5"><s>subject-&gt;building blocks of progress</s><r>subject-&gt;строительные блоки прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.50"><s>subject-&gt;the architects of tomorrow</s><r>subject-&gt;архитекторы завтрашнего дня</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.51"><s>subject_story-&gt;built the foundations for a utopia where technology serves all</s><r>subject_story-&gt;заложил основы утопии, где технологии служат всем</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.52"><s>subject_story-&gt;envisioned a future where harmony between technology and nature thrives</s><r>subject_story-&gt;представлял будущее, в котором процветает гармония между технологиями и природой</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.53"><s>subject_story-&gt;crafted tools that empower humanity to reach its fullest potential</s><r>subject_story-&gt;созданные инструменты, которые позволяют человечеству полностью раскрыть свой потенциал</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.54"><s>subject_gerund-&gt;laying the keystones for future landscapes</s><r>subject_gerund-&gt;закладываем краеугольные камни для будущих пейзажей</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.55"><s>subject-&gt;exploratory leaps</s><r>subject-&gt;исследовательские прыжки</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.56"><s>subject_story-&gt;stepped boldly into uncharted territories of knowledge</s><r>subject_story-&gt;смело шагнул на неизведанные территории знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.57"><s>subject_story-&gt;bridged the gap between the known and the unknown</s><r>subject_story-&gt;преодолел разрыв между известным и неизвестным</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.58"><s>subject_story-&gt;ventured where curiosity dared to lead</s><r>subject_story-&gt;рискнул туда, где любопытство осмелилось привести</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.59"><s>subject_gerund-&gt;embarking on journeys of discovery</s><r>subject_gerund-&gt;отправляясь в путешествие открытий</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.6"><s>subject_story-&gt;laid the groundwork for monumental leaps forward</s><r>subject_story-&gt;заложил основу для монументального скачка вперед</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.60"><s>subject-&gt;the essence of ingenuity</s><r>subject-&gt;суть изобретательности</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.61"><s>subject_story-&gt;transformed challenges into opportunities for growth</s><r>subject_story-&gt;превратил проблемы в возможности для роста</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.62"><s>subject_story-&gt;applied creative thinking to overcome traditional obstacles</s><r>subject_story-&gt;применил творческое мышление для преодоления традиционных препятствий</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.63"><s>subject_story-&gt;crafted elegant solutions with a blend of art and science</s><r>subject_story-&gt;созданные элегантные решения, сочетающие искусство и науку</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.64"><s>subject_gerund-&gt;unlocking potential through innovation</s><r>subject_gerund-&gt;раскрытие потенциала через инновации</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.65"><s>subject-&gt;knowledge’s harvest</s><r>subject-&gt;урожай знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.66"><s>subject_story-&gt;gathered insights as one reaps the fields at harvest</s><r>subject_story-&gt;собирал идеи, когда собираешь урожай на полях</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.67"><s>subject_story-&gt;cultivated a bounty of understanding from the seeds of inquiry</s><r>subject_story-&gt;вырастил щедрость понимания из семян исследования</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.68"><s>subject_story-&gt;shared the fruits of research with the world</s><r>subject_story-&gt;поделился плодами исследований со всем миром</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.69"><s>subject_gerund-&gt;reaping the rewards of relentless curiosity</s><r>subject_gerund-&gt;пожинать плоды неустанного любопытства</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.7"><s>subject_story-&gt;connected dots across disciplines to reveal new insights</s><r>subject_story-&gt;связали точки между дисциплинами, чтобы выявить новые идеи</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.70"><s>subject-&gt;the puzzle of progress</s><r>subject-&gt;загадка прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.71"><s>subject_story-&gt;assembled the pieces of mystery to reveal the big picture</s><r>subject_story-&gt;собрал кусочки тайны, чтобы раскрыть общую картину</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.72"><s>subject_story-&gt;matched theory with practice to solve longstanding puzzles</s><r>subject_story-&gt;сочетать теорию с практикой для решения давних загадок</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.73"><s>subject_story-&gt;uncovered hidden connections that unlocked new possibilities</s><r>subject_story-&gt;раскрыл скрытые связи, которые открыли новые возможности</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.74"><s>subject_gerund-&gt;piecing together the elements of advancement</s><r>subject_gerund-&gt;собираем воедино элементы продвижения</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.8"><s>subject_story-&gt;crafted the foundation upon which future innovations stand</s><r>subject_story-&gt;создали основу, на которой стоят будущие инновации</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.generalRules.rulesStrings.9"><s>subject_gerund-&gt;laying down the keystones of advancement</s><r>subject_gerund-&gt;закладывая краеугольные камни продвижения</r></e>
+  <e k="D" t="ResearchProjectDef" key="Asimov_WirelessCharging.label"><s>wireless charging</s><r>беспроводная зарядка</r></e>
+  <e k="D" t="ScenPartDef" key="Asimov_StartingAutomatons.label"><s>starting automatons</s><r>пусковые автоматы</r></e>
+  <e k="D" t="StatDef" key="Asimov_EnergyMultiplier.description"><s>A multiplier on how quickly a pawn loses energy.</s><r>Множитель того, как быстро пешка теряет энергию.</r></e>
+  <e k="D" t="StatDef" key="Asimov_EnergyMultiplier.label"><s>energy rate multiplier</s><r>множитель тарифа на энергию</r></e>
+  <e k="D" t="StatDef" key="Asimov_EnergyOffset.description"><s>An offset applied to the user's energy use rate.</s><r>Смещение, применяемое к норме потребления энергии пользователем.</r></e>
+  <e k="D" t="StatDef" key="Asimov_EnergyOffset.label"><s>energy rate offset</s><r>компенсация тарифа на электроэнергию</r></e>
+  <e k="D" t="ThingCategoryDef" key="Asimov_CorpsesAutomaton.label"><s>automatons</s><r>автоматы</r></e>
+  <e k="D" t="ThingDef" key="Asimov_ChargePad.description"><s>Charging pad used automatically by rechargable automatons.</s><r>Зарядная площадка, используемая автоматически перезаряжаемыми автоматами.</r></e>
+  <e k="D" t="ThingDef" key="Asimov_ChargePad.label"><s>chargepad</s><r>зарядная панель</r></e>
+  <e k="D" t="ThingDef" key="Asimov_Chargepack.description"><s>Consumable cells of energy used by automatons to recharge.</s><r>Расходуемые элементы энергии, используемые автоматами для перезарядки.</r></e>
+  <e k="D" t="ThingDef" key="Asimov_Chargepack.label"><s>chargepack (full)</s><r>зарядный пакет (полный)</r></e>
+  <e k="D" t="ThingDef" key="Asimov_ChargepackCharger.description"><s>Charging array used to bulk recharge chargepacks.</s><r>Зарядный массив, используемый для массовой перезарядки зарядных блоков.</r></e>
+  <e k="D" t="ThingDef" key="Asimov_ChargepackCharger.label"><s>chargepack charger</s><r>зарядное устройство</r></e>
+  <e k="D" t="ThingDef" key="Asimov_Chargepack_Empty.description"><s>Consumable cells of energy used by automatons to recharge. This one appears to be dead, and must be recharged before it can be used again.</s><r>Расходуемые элементы энергии, используемые автоматами для перезарядки. Похоже, он мертв, и его необходимо перезарядить, прежде чем его можно будет использовать снова.</r></e>
+  <e k="D" t="ThingDef" key="Asimov_Chargepack_Empty.label"><s>chargepack (depleted)</s><r>зарядный пакет (исчерпан)</r></e>
+  <e k="D" t="ThingDef" key="Asimov_HibernationSpot.description"><s>Designated location for pawns that have an energy need to hibernate in for conserving power, they will not leave until instructed.</s><r>Отведенное место для пешек, которым требуется энергия, чтобы впасть в спячку для сохранения энергии. Они не выйдут, пока не получат инструкции.</r></e>
+  <e k="D" t="ThingDef" key="Asimov_HibernationSpot.label"><s>hibernation spot</s><r>место спячки</r></e>
+  <e k="D" t="ThingDef" key="Asimov_LongRangeWirelessCharger.description"><s>An extremely powerful wireless energy transmitter for charging Automatons in an area. Compatible Automatons can charge from this across any distance.</s><r>Чрезвычайно мощный беспроводной передатчик энергии для зарядки автоматов на определенной территории. Совместимые автоматы могут атаковать его на любом расстоянии.</r></e>
+  <e k="D" t="ThingDef" key="Asimov_LongRangeWirelessCharger.label"><s>long range wireless charger</s><r>беспроводное зарядное устройство дальнего действия</r></e>
+  <e k="D" t="ThingDef" key="Asimov_WirelessCharger.description"><s>A wireless energy transmitter for charging Automatons in an area. Keeps any Automatons in range fully charged in periodic bursts.</s><r>Беспроводной передатчик энергии для зарядки автоматов на определенной территории. Периодическими очередями держит всех автоматов в радиусе действия полностью заряженными.</r></e>
+  <e k="D" t="ThingDef" key="Asimov_WirelessCharger.label"><s>wireless charger</s><r>беспроводное зарядное устройство</r></e>
+  <e k="D" t="ThingDef" key="Blueprint_Install_Asimov_LongRangeWirelessCharger.label"><s>long range wireless charger (проект)</s><r>беспроводное зарядное устройство дальнего действия (проект)</r></e>
+  <e k="D" t="WorkGiverDef" key="Asimov_DoBillsMedicalAutomatonOperation.gerund"><s>operating on</s><r>работает на</r></e>
+  <e k="D" t="WorkGiverDef" key="Asimov_DoBillsMedicalAutomatonOperation.label"><s>operate on automatons</s><r>работать на автоматах</r></e>
+  <e k="D" t="WorkGiverDef" key="Asimov_DoBillsMedicalAutomatonOperation.verb"><s>operate on</s><r>действовать на</r></e>
+  <e k="D" t="WorkGiverDef" key="Asimov_InsertChargepacks.gerund"><s>filling</s><r>наполнение</r></e>
+  <e k="D" t="WorkGiverDef" key="Asimov_InsertChargepacks.label"><s>haul to charger</s><r>отвезти на зарядное устройство</r></e>
+  <e k="D" t="WorkGiverDef" key="Asimov_InsertChargepacks.verb"><s>fill</s><r>наполнять</r></e>
+  <e k="D" t="WorkGiverDef" key="Asimov_RemoveChargepacks.gerund"><s>filling</s><r>наполнение</r></e>
+  <e k="D" t="WorkGiverDef" key="Asimov_RemoveChargepacks.label"><s>empty charger</s><r>пустое зарядное устройство</r></e>
+  <e k="D" t="WorkGiverDef" key="Asimov_RemoveChargepacks.verb"><s>fill</s><r>наполнять</r></e>
+  <e k="D" t="WorkGiverDef" key="Asimov_RepairOthers.gerund"><s>repairing </s><r>ремонт </r></e>
+  <e k="D" t="WorkGiverDef" key="Asimov_RepairOthers.label"><s>repair subject</s><r>предмет ремонта</r></e>
+  <e k="D" t="WorkGiverDef" key="Asimov_RepairOthers.verb"><s>repair </s><r>ремонт </r></e>
+  <e k="D" t="WorkGiverDef" key="Asimov_RepairSelf.gerund"><s>repairing </s><r>ремонт </r></e>
+  <e k="D" t="WorkGiverDef" key="Asimov_RepairSelf.label"><s>repair self</s><r>ремонт самостоятельно</r></e>
+  <e k="D" t="WorkGiverDef" key="Asimov_RepairSelf.verb"><s>repair </s><r>ремонт </r></e>
+  <e k="K" key="Asimov.Apply"><s>Apply</s><r>Применять</r></e>
+  <e k="K" key="Asimov.AutoHibernateDescription"><s>If enabled, when energy is low and no power source is available the pawn can use, they will seek a hibernation spot instead.</s><r>Если этот параметр включен, то, когда энергии мало и нет источника энергии, который пешка могла бы использовать, вместо этого она будет искать место для спячки.</r></e>
+  <e k="K" key="Asimov.AutoHibernateLabel"><s>Auto Hibernate</s><r>Автоматический переход в спящий режим</r></e>
+  <e k="K" key="Asimov.Automatons"><s>Automatons</s><r>Автоматы</r></e>
+  <e k="K" key="Asimov.BeginProcessingEarlyDesc"><s>Allows you to manually begin the recharging process if there aren't enough empty chargepacks to fill the machine. There is no downside to doing so, other than it being a smaller quantity recharged in this run of the device.</s><r>Позволяет вручную начать процесс перезарядки, если пустых зарядных пакетов недостаточно для заполнения машины. В этом нет недостатков, за исключением того, что при этом запуске устройства перезаряжается меньшее количество.</r></e>
+  <e k="K" key="Asimov.BeginProcessingEarlyLabel"><s>Begin Recharging</s><r>Начать перезарядку</r></e>
+  <e k="K" key="Asimov.CannotDraftDownedAutomaton"><s>Cannot draft (Downed)</s><r>Невозможно сделать драфт (сбит)</r></e>
+  <e k="K" key="Asimov.CannotDraftEmergencyPower"><s>Cannot Draft (Running on Emergency Power)</s><r>Невозможно сделать тягу (работает от аварийного питания)</r></e>
+  <e k="K" key="Asimov.CannotRepair"><s>Cannot Repair {0}</s><r>Невозможно восстановить {0}</r></e>
+  <e k="K" key="Asimov.ColorTitle"><s>Color Picker</s><r>Выбор цвета</r></e>
+  <e k="K" key="Asimov.CommandAutomatonSpotOwnerDesc"><s>Assign spot to a specific automaton, only they will hibernate/charge here.</s><r>Назначьте место конкретному автомату, только он будет гибернировать/заряжаться здесь.</r></e>
+  <e k="K" key="Asimov.ConsumeEnergySource"><s>Charge from energy source</s><r>Заряд от источника энергии</r></e>
+  <e k="K" key="Asimov.CurrentState"><s>Current State:</s><r>Текущее состояние:</r></e>
+  <e k="K" key="Asimov.DeleteAutoBillTip"><s>Cancels current production recipe.</s><r>Отменяет текущий рецепт производства.</r></e>
+  <e k="K" key="Asimov.FirstColorDescription"><s>Changes the primary colour of the pawn.</s><r>Изменяет основной цвет пешки.</r></e>
+  <e k="K" key="Asimov.FirstColorLabel"><s>Primary Color</s><r>Основной цвет</r></e>
+  <e k="K" key="Asimov.GoHibernateDescription"><s>Seek out and hibernate at the closest available hibernation spot.</s><r>Найдите и впадите в спячку в ближайшем доступном месте гибернации.</r></e>
+  <e k="K" key="Asimov.GoHibernateLabel"><s>Hibernate</s><r>Спящий режим</r></e>
+  <e k="K" key="Asimov.GoRechargeDescription"><s>Seek out and recharge from the closest available charging socket/platform.</s><r>Найдите и подзарядите аккумулятор от ближайшей доступной зарядной розетки/платформы.</r></e>
+  <e k="K" key="Asimov.GoRechargeLabel"><s>Recharge</s><r>Перезарядка</r></e>
+  <e k="K" key="Asimov.HexColorCodeIsIllFormer"><s>Hex color code is not valid.</s><r>Шестнадцатеричный код цвета недействителен.</r></e>
+  <e k="K" key="Asimov.HexLabel"><s>Hexcode</s><r>Шестнадцатеричный код</r></e>
+  <e k="K" key="Asimov.Hibernate"><s>Hibernate {0} Here</s><r>Спящий режим {0} здесь</r></e>
+  <e k="K" key="Asimov.HibernateFail"><s>Cannot Hibernate (unknown reason)</s><r>Невозможно перейти в спящий режим (неизвестная причина)</r></e>
+  <e k="K" key="Asimov.HibernateFailNoPower"><s>Cannot Hibernate (no power)</s><r>Невозможно перейти в спящий режим (нет питания)</r></e>
+  <e k="K" key="Asimov.HibernateFailReserveOrReach"><s>Cannot Hibernate (can't reach)</s><r>Невозможно перейти в спящий режим (невозможно связаться)</r></e>
+  <e k="K" key="Asimov.HibernateTillRepaired"><s>Hibernate {0} Here till fully repaired</s><r>Спящий режим {0} Здесь до полного ремонта.</r></e>
+  <e k="K" key="Asimov.LowEnergyHibernation"><s>{0} is going to hibernate due to a lack of energy and no usable sources.</s><r>{0} перейдет в спячку из-за нехватки энергии и пригодных для использования источников.</r></e>
+  <e k="K" key="Asimov.NeedChargingOptions"><s>Need Charging Options</s><r>Нужны варианты зарядки</r></e>
+  <e k="K" key="Asimov.NeedChargingOptionsExplanation"><s>You have automatons in your colony that need some way to charge their energy need, depending on what is available to them you'll need some form of Chagepack Charger, Chargepad or Wireless Charger. Just having some chargepacks without a way to recharge them is not a long term solution and will not satisfy this alert.
+
+In the meantime to prevent them draining completely you can use Hibernation Spots, where they'll automatically go when they are low on energy and cannot charge, you can also instruct them to hibernate on a spot once placed.
+
+This alert can be disabled in the Asimov settings.</s><r>В вашей колонии есть автоматы, которым нужен какой-то способ пополнить свои потребности в энергии. В зависимости от того, что им доступно, вам понадобится зарядное устройство Chagepack, зарядная панель или беспроводное зарядное устройство. Просто иметь несколько зарядных пакетов без возможности их перезарядки не является долгосрочным решением и не удовлетворяет этому предупреждению.
+
+В то же время, чтобы предотвратить их полную разрядку, вы можете использовать точки гибернации, куда они автоматически переходят, когда у них мало энергии и они не могут заряжаться, вы также можете дать им указание перейти в спящий режим на месте после размещения.
+
+Это предупреждение можно отключить в настройках Asimov.</r></e>
+  <e k="K" key="Asimov.NoConnectedBatteries"><s>No connected batteries, will not be able to charge.</s><r>Без подключенных аккумуляторов зарядка невозможна.</r></e>
+  <e k="K" key="Asimov.NoEmptyChargepacksFound"><s>No drained Chargepacks found.</s><r>Разряженных зарядных пакетов не обнаружено.</r></e>
+  <e k="K" key="Asimov.NoHibernationSpot"><s>No reachable and unreserved hibernation spot found.</s><r>Доступное и незарезервированное место гибернации не найдено.</r></e>
+  <e k="K" key="Asimov.RandomAutomaton"><s>Random Automaton</s><r>Случайный автомат</r></e>
+  <e k="K" key="Asimov.RenameAutomaton"><s>Rename automaton</s><r>Переименовать автомат</r></e>
+  <e k="K" key="Asimov.Repair"><s>Repair {0}</s><r>Ремонт {0}</r></e>
+  <e k="K" key="Asimov.RepairNotRequired"><s>Not Required</s><r>Не требуется</r></e>
+  <e k="K" key="Asimov.RepeatAutoBillTip"><s>Repeats current production recipe.</s><r>Повторяет текущий рецепт производства.</r></e>
+  <e k="K" key="Asimov.SecondColorDescription"><s>Changes the secondary colour of the pawn.</s><r>Изменяет дополнительный цвет пешки.</r></e>
+  <e k="K" key="Asimov.SecondColorLabel"><s>Secondary Color</s><r>Вторичный цвет</r></e>
+  <e k="K" key="Asimov.SetAutoBill"><s>Set Production</s><r>Производство комплектов</r></e>
+  <e k="K" key="Asimov.Setting_ChargingOptionsAlert"><s>Charging Options Alert</s><r>Оповещение о вариантах зарядки</r></e>
+  <e k="K" key="Asimov.Setting_ChargingOptionsAlertDesc"><s>If enabled (default), the game will now display an alert if you have automatons requiring charging, but no options available for sustainable recharging. Having a chargepack charger, chargepad, or wireless charger on the map is enough to satisfy the alert.</s><r>Если этот параметр включен (по умолчанию), игра теперь будет отображать предупреждение, если у вас есть автоматы, требующие зарядки, но нет доступных вариантов устойчивой подзарядки. Наличие зарядного устройства, зарядной панели или беспроводного зарядного устройства на карте достаточно, чтобы вызвать предупреждение.</r></e>
+  <e k="K" key="Asimov.Setting_DesperateThreshold"><s>Desperate Threshold: {0}</s><r>Порог отчаяния: {0}</r></e>
+  <e k="K" key="Asimov.Setting_DesperateThresholdNote"><s>The level at which automatons with an energy need will prioritize looking to recharge over their current tasks.</s><r>Уровень, на котором автоматы, нуждающиеся в энергии, будут уделять приоритетное внимание перезарядке своих текущих задач.</r></e>
+  <e k="K" key="Asimov.Setting_EnergyDrainRate"><s>Energy Drain Multiplier: {0}</s><r>Множитель потери энергии: {0}</r></e>
+  <e k="K" key="Asimov.Setting_EnergyNeedLabel"><s>Energy Need</s><r>Потребность в энергии</r></e>
+  <e k="K" key="Asimov.Setting_EnergyNeedNote"><s>Low should always be more than Desperate, best is to separate them by 5-10% at minimum.</s><r>Низкое всегда должно быть больше, чем Отчаянное, лучше всего разделить их как минимум на 5-10%.</r></e>
+  <e k="K" key="Asimov.Setting_ForceShowTechnology"><s>Force Enable Energy Tech</s><r>Принудительное включение Energy Tech</r></e>
+  <e k="K" key="Asimov.Setting_ForceShowTechnologyDesc"><s>Force the chargepacks, chargepads, wireless chargers and hibernation spots to be active regardless of if any automatons are found that need them. If you need to use this you may have worse problems.</s><r>Включите зарядные блоки, зарядные панели, беспроводные зарядные устройства и точки гибернации независимо от того, обнаружены ли какие-либо автоматы, которым они нужны. Если вам нужно это использовать, у вас могут возникнуть проблемы похуже.</r></e>
+  <e k="K" key="Asimov.Setting_LowThreshold"><s>Low Threshold: {0}</s><r>Низкий порог: {0}</r></e>
+  <e k="K" key="Asimov.Setting_LowThresholdNote"><s>The level at which automatons with an energy need will begin considering looking to recharge but prioritize work.</s><r>Уровень, на котором автоматы, нуждающиеся в энергии, начнут задумываться о необходимости подзарядки, но расставлять приоритеты в работе.</r></e>
+  <e k="K" key="Asimov.State_AwaitingInput"><s>Awaiting Depleted Chargepacks</s><r>Ожидание исчерпанных зарядных блоков</r></e>
+  <e k="K" key="Asimov.State_Finished"><s>Finished</s><r>Законченный</r></e>
+  <e k="K" key="Asimov.State_Inactive"><s>Inactive</s><r>Неактивный</r></e>
+  <e k="K" key="Asimov.State_Invalid"><s>Invalid</s><r>Неверный</r></e>
+  <e k="K" key="Asimov.State_ProductRemoved"><s>Resetting...</s><r>Сброс...</r></e>
+  <e k="K" key="Asimov.State_Working"><s>Recharging {0}</s><r>Перезарядка {0}</r></e>
+  <e k="K" key="Asimov.TabAutoCraft"><s>Crafting</s><r>Крафт</r></e>
+  <e k="K" key="Asimov.TabSkills"><s>Skills</s><r>Навыки</r></e>
+  <e k="K" key="Asimov.WorkDisabledByProgramming"><s>{0} disabled by {1}</s><r>{0} отключено {1}</r></e>
+</AutoTranslateCache>
