@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="evileyeguy.custombaseframework" name="Custom Base Framework" language="Russian" version="1">
+  <e k="D" t="DungeonProfileDef" key="CBF_Dungeon_Dungeon.label"><s>подземелье dungeon</s><r>подземелье dungeon</r></e>
+  <e k="D" t="PieceCategoryDef" key="CBF_MO_Annex_Trophy.label"><s>CBF_MO_Annex_Трофия</s><r>CBF_MO_Annex_Трофия</r></e>
+  <e k="D" t="PieceCategoryDef" key="CBF_MO_Treasury.label"><s>CBF_MO_Treasury - Денежное обеспечение</s><r>CBF_MO_Treasury - Денежное обеспечение</r></e>
+  <e k="D" t="PieceCategoryDef" key="Workshop.label"><s>workshop</s><r>мастерская</r></e>
+  <e k="D" t="QuestScriptDef" key="CBF_MO_Quest_ContestedSite.questDescriptionRules.rulesStrings.0"><s>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], asks for urgent help. [angreiferFaction_pawnsPlural] of [angreiferFaction_name] are storming one of [asker_possessive] settlements. The walls are breached and parts of it are burning. The defenders are still holding out, but they will not last long on their own.
+
+Help them drive off the attackers. If the defenders fall before the attackers are beaten, the settlement is lost.</s><r>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] из [asker_faction_name], просит о срочной помощи. [angreiferFaction_pawnsPlural] из [angreiferFaction_name] штурмуют одно из [asker_possessive] поселений. Стены разрушены, некоторые части горят. Защитники еще держатся, но в одиночку долго не продержатся.
+
+Помогите им отогнать нападающих. Если защитники падут до того, как нападающие будут побеждены, поселение будет потеряно.</r></e>
+  <e k="D" t="QuestScriptDef" key="CBF_MO_Quest_ContestedSite.questNameRules.rulesStrings.0"><s>questName-&gt;The Siege of [asker_nameDef]'s [place]</s><r>questName-&gt;Осада [asker_nameDef] [place]</r></e>
+  <e k="D" t="QuestScriptDef" key="CBF_MO_Quest_ContestedSite.questNameRules.rulesStrings.1"><s>questName-&gt;[place] under Attack</s><r>questName-&gt;[place] под атакой</r></e>
+  <e k="D" t="QuestScriptDef" key="CBF_MO_Quest_ContestedSite.questNameRules.rulesStrings.2"><s>questName-&gt;Relief for [asker_nameDef]</s><r>questName-&gt;Облегчение для [asker_nameDef]</r></e>
+  <e k="D" t="QuestScriptDef" key="CBF_MO_Quest_ContestedSite.questNameRules.rulesStrings.3"><s>place-&gt;Village</s><r>place-&gt;Деревня</r></e>
+  <e k="D" t="QuestScriptDef" key="CBF_MO_Quest_ContestedSite.questNameRules.rulesStrings.4"><s>place-&gt;Settlement</s><r>place-&gt;Урегулирование</r></e>
+  <e k="D" t="QuestScriptDef" key="CBF_MO_Quest_ContestedSite.questNameRules.rulesStrings.5"><s>place-&gt;Town</s><r>place-&gt;Город</r></e>
+  <e k="D" t="QuestScriptDef" key="CBF_MO_Quest_ContestedSite.root.nodes.15.node.nodes.0.label.slateRef"><s>Quest failed: [resolvedQuestName]</s><r>Квест провален: [resolvedQuestName]</r></e>
+  <e k="D" t="QuestScriptDef" key="CBF_MO_Quest_ContestedSite.root.nodes.15.node.nodes.0.text.slateRef"><s>We did not arrive in time. The settlement has fallen to the attackers. The quest [resolvedQuestName] has failed.</s><r>Мы не прибыли вовремя. Поселение досталось нападавшим. Квест [resolvedQuestName] провален.</r></e>
+  <e k="D" t="QuestScriptDef" key="CBF_MO_Quest_ContestedSite.root.nodes.16.node.nodes.0.label.slateRef"><s>Quest failed: [resolvedQuestName]</s><r>Квест провален: [resolvedQuestName]</r></e>
+  <e k="D" t="QuestScriptDef" key="CBF_MO_Quest_ContestedSite.root.nodes.16.node.nodes.0.text.slateRef"><s>The last defenders have fallen. The settlement is lost. The quest [resolvedQuestName] has failed.</s><r>Последние защитники пали. Поселение потеряно. Квест [resolvedQuestName] провален.</r></e>
+  <e k="D" t="QuestScriptDef" key="CBF_MO_Quest_ContestedSite.root.nodes.17.node.nodes.0.label.slateRef"><s>Quest failed: [resolvedQuestName]</s><r>Квест провален: [resolvedQuestName]</r></e>
+  <e k="D" t="QuestScriptDef" key="CBF_MO_Quest_ContestedSite.root.nodes.17.node.nodes.0.text.slateRef"><s>We left the settlement while the attackers were still there. The quest [resolvedQuestName] has ended.</s><r>Мы покинули поселок, пока там находились нападавшие. Квест [resolvedQuestName] завершен.</r></e>
+  <e k="D" t="QuestScriptDef" key="CBF_MO_Quest_ContestedSite.root.nodes.18.node.customLetterLabel.slateRef"><s>Payment arrived</s><r>Платеж прибыл</r></e>
+  <e k="D" t="QuestScriptDef" key="CBF_MO_Quest_ContestedSite.root.nodes.18.node.customLetterText.slateRef"><s>The attackers are beaten and the settlement is saved.
+
+The payment from [asker_faction_name] has arrived.</s><r>Нападавшие побеждены, а поселение спасено.
+
+Платеж от [asker_faction_name] прибыл.</r></e>
+  <e k="D" t="QuestScriptDef" key="CBF_MO_Quest_ContestedSite.root.nodes.18.node.nodeIfChosenPawnSignalUsed.text.slateRef"><s>These colonists took part in the fight for [resolvedQuestName]. [asker_definite] wants to know who should receive the [royalFavorReward_amount] [asker_faction_royalFavorLabel] for this service.</s><r>Эти колонисты приняли участие в борьбе за [resolvedQuestName]. [asker_definite] хочет знать, кто должен получить [royalFavorReward_amount] [asker_faction_royalFavorLabel] за эту услугу.</r></e>
+  <e k="D" t="QuestScriptDef" key="CBF_MO_Quest_RaidedSite.questDescriptionRules.rulesStrings.0"><s>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], asks for help. [siteFaction_pawnsPlural] of [siteFaction_name] have overrun one of [asker_possessive] settlements. Parts of it are burnt and the walls are breached.
+
+[asker_nameDef] asks us to drive them out. Whatever is left in the settlement will be our reward.
+
+After the fight we decide: leave the settlement to [asker_faction_name] for goodwill, or take what the bandits left behind. If the settlement goes back to [asker_faction_name], taking items or claiming buildings there costs goodwill.</s><r>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] из [asker_faction_name], просит о помощи. [siteFaction_pawnsPlural] из [siteFaction_name] захватили одно из [asker_possessive] поселений. Части его сожжены, а стены проломлены.
+
+[asker_nameDef] просит нас их выгнать. Все, что останется в поселении, будет нашей наградой.
+
+После боя решаем: покинуть поселение [asker_faction_name] по доброй воле или забрать то, что оставили бандиты. Если поселение вернется к [asker_faction_name], захват предметов или претензий на здания будет стоить репутации.</r></e>
+  <e k="D" t="QuestScriptDef" key="CBF_MO_Quest_RaidedSite.questNameRules.rulesStrings.0"><s>questName-&gt;The Raided [place]</s><r>questName-&gt;Набег [place]</r></e>
+  <e k="D" t="QuestScriptDef" key="CBF_MO_Quest_RaidedSite.questNameRules.rulesStrings.1"><s>questName-&gt;Bandits in [asker_nameDef]'s [place]</s><r>questName-&gt;Бандиты в [asker_nameDef]'s [place]</r></e>
+  <e k="D" t="QuestScriptDef" key="CBF_MO_Quest_RaidedSite.questNameRules.rulesStrings.2"><s>questName-&gt;[asker_nameDef] and the Raided [place]</s><r>questName-&gt;[asker_nameDef] и рейдовый [place]</r></e>
+  <e k="D" t="QuestScriptDef" key="CBF_MO_Quest_RaidedSite.questNameRules.rulesStrings.3"><s>place-&gt;Village</s><r>place-&gt;Деревня</r></e>
+  <e k="D" t="QuestScriptDef" key="CBF_MO_Quest_RaidedSite.questNameRules.rulesStrings.4"><s>place-&gt;Settlement</s><r>place-&gt;Урегулирование</r></e>
+  <e k="D" t="QuestScriptDef" key="CBF_MO_Quest_RaidedSite.questNameRules.rulesStrings.5"><s>place-&gt;Town</s><r>place-&gt;Город</r></e>
+  <e k="D" t="QuestScriptDef" key="CBF_MO_Quest_RaidedSite.root.nodes.12.node.nodes.0.label.slateRef"><s>Quest expired: [resolvedQuestName]</s><r>Срок действия квеста истек: [resolvedQuestName]</r></e>
+  <e k="D" t="QuestScriptDef" key="CBF_MO_Quest_RaidedSite.root.nodes.12.node.nodes.0.text.slateRef"><s>The bandits have looted the settlement and moved on. The quest [resolvedQuestName] has expired.</s><r>Бандиты разграбили поселение и двинулись дальше. Срок действия квеста [resolvedQuestName] истек.</r></e>
+  <e k="D" t="QuestScriptDef" key="CBF_MO_Quest_RaidedSite.root.nodes.13.node.nodes.0.label.slateRef"><s>Quest failed: [resolvedQuestName]</s><r>Квест провален: [resolvedQuestName]</r></e>
+  <e k="D" t="QuestScriptDef" key="CBF_MO_Quest_RaidedSite.root.nodes.13.node.nodes.0.text.slateRef"><s>We left the settlement before the bandits were driven out. The quest [resolvedQuestName] has ended.</s><r>Мы покинули поселок до того, как бандитов выгнали. Квест [resolvedQuestName] завершен.</r></e>
+  <e k="D" t="SettlementPlanDef" key="CBF_Plan_Classical_Urbs.label"><s>города (VFE Classic)</s><r>города (VFE Classic)</r></e>
+  <e k="D" t="SettlementPlanDef" key="CBF_Plan_Classical_Vicus.label"><s>викус (VFE Classic)</s><r>выкус (VFE Classic)</r></e>
+  <e k="D" t="SettlementPlanDef" key="CBF_Plan_VFEM2_FortressCity.label"><s>город-крепость (VFE Medieval 2)</s><r>город-крепость (VFE Medieval 2)</r></e>
+  <e k="D" t="SettlementPlanDef" key="CBF_Plan_VFEM2_MarketTown.label"><s>рыночный город (VFE Medieval 2)</s><r>рыночный город (VFE Medieval 2)</r></e>
+  <e k="D" t="SettlementPlanDef" key="CBF_Plan_VFEM2_Village.label"><s>деревня (VFE Medieval 2)</s><r>деревня (VFE Medieval 2)</r></e>
+  <e k="D" t="StyleDef" key="Standard.label"><s>standard</s><r>стандартный</r></e>
+  <e k="D" t="ThingDef" key="Blueprint_Install_CBF_Descent_1x2_Stairs.label"><s>way down (проект)</s><r>way down (проект)</r></e>
+  <e k="D" t="ThingDef" key="Blueprint_Install_CBF_Descent_2x2_Stairs.label"><s>stairs down (проект)</s><r>лестница вниз (проект)</r></e>
+  <e k="D" t="ThingDef" key="Blueprint_Install_CBF_DungeonStairsDown.label"><s>stairs down (проект)</s><r>лестница вниз (проект)</r></e>
+  <e k="D" t="ThingDef" key="Blueprint_Install_CBF_DungeonStairsUp.label"><s>stairs up (проект)</s><r>лестница вверх (проект)</r></e>
+  <e k="D" t="ThingDef" key="Blueprint_Install_CBF_MO_ArmorStand_Red.label"><s>ornate armor stand (проект)</s><r>декоративная подставка для доспехов (проект)</r></e>
+  <e k="D" t="ThingDef" key="Blueprint_Install_CBF_MO_ArmorStand_White.label"><s>armor stand (проект)</s><r>armor stand (проект)</r></e>
+  <e k="D" t="ThingDef" key="Blueprint_Install_CBF_MO_CobbleWall.label"><s>rubble stone wall (проект)</s><r>rubble stone wall (проект)</r></e>
+  <e k="D" t="ThingDef" key="Blueprint_Install_CBF_MO_MineSupport.label"><s>mine support (проект)</s><r>горнодобывающая поддержка (проект)</r></e>
+  <e k="D" t="ThingDef" key="Blueprint_Install_CBF_Sarcophagus.label"><s>sarcophagus (проект)</s><r>sarcophagus (проект)</r></e>
+</AutoTranslateCache>
