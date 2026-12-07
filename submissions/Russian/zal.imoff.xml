@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="zal.imoff" name="I'm Off (Continued)" language="Russian" version="1">
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.questDescriptionRules.rulesStrings.0"><s>questDescription(asker_factionLeader==True)-&gt;[askerName] of [asker_faction_name] has extra beds at a local colony.
+
+[asker_pronoun] is asking for [colonistCountToLend] to [action] there &lt;color=#B24BF3&gt;permanently&lt;/color&gt;.
+
+[willSendShuttle]</s><r>questDescription(asker_factionLeader==True)-&gt;[askerName] из [asker_faction_name] имеет дополнительные кровати в местной колонии.
+
+[asker_pronoun] просит там от [colonistCountToLend] до [action] &lt;color=#B24BF3&gt;навсегда&lt;/color&gt;.
+
+[willSendShuttle]</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.questDescriptionRules.rulesStrings.1"><s>disease-&gt;flu</s><r>disease-&gt;грипп</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.questDescriptionRules.rulesStrings.10"><s>colonistCountToLend(colonistsToLendCount==1)-&gt;1 colonist</s><r>colonistCountToLend(colonistsToLendCount==1)-&gt;1 колонист</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.questDescriptionRules.rulesStrings.11"><s>colonistCountToLend(colonistsToLendCount&gt;1)-&gt;[colonistsToLendCount] colonists</s><r>colonistCountToLend(colonistsToLendCount&gt;1)-&gt;[colonistsToLendCount] колонисты</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.questDescriptionRules.rulesStrings.14"><s>willSendShuttle-&gt;[asker_pronoun] will send a shuttle to pick up the [colonists].</s><r>willSendShuttle-&gt;[asker_pronoun] отправит шаттл, чтобы забрать [colonists].</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.questDescriptionRules.rulesStrings.15"><s>colonists(colonistsToLendCount==1)-&gt;colonist</s><r>colonists(colonistsToLendCount==1)-&gt;колонист</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.questDescriptionRules.rulesStrings.16"><s>colonists(colonistsToLendCount&gt;1)-&gt;colonists</s><r>colonists(colonistsToLendCount&gt;1)-&gt;колонисты</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.questDescriptionRules.rulesStrings.17"><s>pawnListHaveConjugation(colonistsToLendCount==1)-&gt;has</s><r>pawnListHaveConjugation(colonistsToLendCount==1)-&gt;имеет</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.questDescriptionRules.rulesStrings.18"><s>pawnListHaveConjugation(colonistsToLendCount&gt;1)-&gt;have</s><r>pawnListHaveConjugation(colonistsToLendCount&gt;1)-&gt;иметь</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.questDescriptionRules.rulesStrings.2"><s>disease-&gt;plague</s><r>disease-&gt;чума</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.questDescriptionRules.rulesStrings.3"><s>disease-&gt;malaria</s><r>disease-&gt;малярия</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.questDescriptionRules.rulesStrings.4"><s>disease-&gt;infection</s><r>disease-&gt;инфекция</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.questDescriptionRules.rulesStrings.5"><s>action-&gt;move</s><r>action-&gt;двигаться</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.questDescriptionRules.rulesStrings.6"><s>action-&gt;live</s><r>action-&gt;жить</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.questDescriptionRules.rulesStrings.7"><s>action-&gt;work</s><r>action-&gt;работа</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.questDescriptionRules.rulesStrings.8"><s>questDescription(asker_royalInCurrentFaction==True)-&gt;[askerName] of [asker_faction_name] is looking to &lt;color=#B24BF3&gt;permanently&lt;/color&gt; hire people to [dutyRoyalDescription].
+
+[asker_pronoun] is asking you to give [colonistCountToLend] to serve [asker_objective] in this royal duty.
+
+[willSendShuttle]</s><r>questDescription(asker_royalInCurrentFaction==True)-&gt;[askerName] из [asker_faction_name] ищет &lt;color=#B24BF3&gt;на постоянной основе&lt;/color&gt; нанять людей в [dutyRoyalDescription]. 
+
+[asker_pronoun] просит вас дать [colonistCountToLend] для службы [asker_objective] в этом королевском обязанность.
+
+[willSendShuttle]</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.questDescriptionRules.rulesStrings.9"><s>questDescription-&gt;After an outbreak of [disease] at a local colony, [askerName] of [asker_faction_name] is looking for [colonistCountToLend] to [action] there &lt;color=#B24BF3&gt;permanently&lt;/color&gt;.
+
+[willSendShuttle]</s><r>questDescription-&gt;После вспышки [disease] в местной колонии, [askerName] из [asker_faction_name] ищет там от [colonistCountToLend] до [action] &lt;color=#B24BF3&gt;постоянно&lt;/color&gt;.
+
+[willSendShuttle]</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.questNameRules.rulesStrings.0"><s>questName-&gt;Opening for [worker]s</s><r>questName-&gt;Открытие на [worker]s</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.questNameRules.rulesStrings.1"><s>questName-&gt;Looking for [worker]s</s><r>questName-&gt;Ищу [worker]s</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.questNameRules.rulesStrings.2"><s>questName-&gt;Giving [worker]s</s><r>questName-&gt;Дарю [worker]s</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.questNameRules.rulesStrings.3"><s>questName-&gt;Requesting [worker]s</s><r>questName-&gt;Запрос [worker]с</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.questNameRules.rulesStrings.4"><s>worker-&gt;Colonist</s><r>worker-&gt;Колонист</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.questNameRules.rulesStrings.5"><s>worker-&gt;Worker</s><r>worker-&gt;Рабочий</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.questNameRules.rulesStrings.6"><s>worker-&gt;Laborer</s><r>worker-&gt;Разнорабочий</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.questNameRules.rulesStrings.7"><s>worker-&gt;Helper</s><r>worker-&gt;Помощник</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.questNameRules.rulesStrings.8"><s>worker-&gt;Friend</s><r>worker-&gt;Друг</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.root.nodes.11.node.nodes.0.label.slateRef"><s>Colonists arrived</s><r>Колонисты прибыли</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.root.nodes.5.nodes.0.nodes.1.value.slateRef"><s>{PAWNS} [pawnListHaveConjugation] arrived at the [asker_faction_name] colony safely.</s><r>{PAWNS} [pawnListHaveConjugation] благополучно прибыли в колонию [asker_faction_name].</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.root.nodes.5.nodes.1.nodes.1.rules.slateRef"><s>&lt;rulesStrings&gt;&lt;li&gt;dutyRoyalDescription-&amp;gt;prepare ceremonies&lt;/li&gt;&lt;li&gt;dutyRoyalDescription-&amp;gt;negotiate with tribes&lt;/li&gt;&lt;li&gt;dutyRoyalDescription-&amp;gt;explore swamps&lt;/li&gt;&lt;li&gt;dutyRoyalDescription-&amp;gt;translate books&lt;/li&gt;&lt;li&gt;dutyRoyalDescription-&amp;gt;set up training grounds&lt;/li&gt;&lt;li&gt;dutyRoyalDescription-&amp;gt;harvest crops&lt;/li&gt;&lt;/rulesStrings&gt;</s><r>&lt;rulesStrings&gt;&lt;li&gt;dutyRoyalDescription-&gt;подготовить церемонии&lt;/li&gt;&lt;li&gt;dutyRoyalDescription-&gt;вести переговоры с племенами&lt;/li&gt;&lt;li&gt;dutyRoyalDescription-&gt;исследовать болота&lt;/li&gt;&lt;li&gt;dutyRoyalDescription-&gt;перевести книги&lt;/li&gt;&lt;li&gt;dutyRoyalDescription-&gt;обустроить тренировочные площадки&lt;/li&gt;&lt;li&gt;dutyRoyalDescription-&gt;собирать урожай&lt;/li&gt;&lt;/rulesStrings&gt;</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.root.nodes.5.nodes.1.nodes.2.value.slateRef"><s>{PAWNS} [pawnListHaveConjugation] arrived to serve [askerName] safely.</s><r>{PAWNS} [pawnListHaveConjugation] благополучно прибыл на службу в [askerName].</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.root.nodes.8.node.nodes.1.label.slateRef"><s>Shuttle arrived</s><r>Шаттл прибыл</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.root.nodes.8.node.nodes.1.text.slateRef"><s>The shuttle has arrived to collect [colonistsToLendCount] of your colonists.</s><r>Шаттл прибыл, чтобы забрать [colonistsToLendCount] ваших колонистов.</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.root.nodes.9.node.nodes.0.label.slateRef"><s>Shuttle destroyed</s><r>Шаттл уничтожен</r></e>
+  <e k="D" t="QuestScriptDef" key="CDPawnGive.root.nodes.9.node.nodes.0.text.slateRef"><s>The shuttle sent to collect colonists has been destroyed.</s><r>Шаттл, отправленный за колонистами, был уничтожен.</r></e>
+</AutoTranslateCache>
