@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="rabiosus.funnelmilian" name="rabiosus.funnelmilian" language="Russian" version="1">
+  <e k="D" t="AbilityDef" key="Ability_Milira_FunnelBit_LinearShield.description"><s>Projects a straight defensive screen between two selected points.
+
+Drag to set the start and end points of the shield. Release to create the shield, or right-click while dragging to cancel.
+The shield intercepts incoming projectiles. Shorter shields have higher durability, while longer shields have lower durability.</s><r>Создает прямой защитный экран между двумя выбранными точками.
+
+Потяните, чтобы задать начальную и конечную точки щита. Отпустите, чтобы создать щит, или щелкните правой кнопкой во время перетаскивания, чтобы отменить.
+Щит перехватывает летящие снаряды. Короткие щиты имеют более высокую прочность, а длинные - меньшую.</r></e>
+  <e k="D" t="AbilityDef" key="Ability_Milira_FunnelBit_LinearShield.label"><s>hardlight screen</s><r>твердосветовой экран</r></e>
+  <e k="D" t="AbilityDef" key="FunnelBit_G_AreaLaser.description"><s>Locks onto up to six nearby enemies within the selected area and fires a simultaneous laser volley from the drones.</s><r>Захватывает цель до шести ближайших врагов в выбранной области и производит одновременный лазерный залп из дронов.</r></e>
+  <e k="D" t="AbilityDef" key="FunnelBit_G_AreaLaser.label"><s>Multi-lock laser</s><r>Мультизахват лазером</r></e>
+  <e k="D" t="AbilityDef" key="Milira_CombatDrone_FunnelBitB_Ability_A.description"><s>Creates a pulse barrier in a fixed position, providing cover from enemy fire until the barrier reaches its durability limit. The barrier is not permanent and will disappear after time has passed.</s><r>Создает импульсный барьер на фиксированной позиции, обеспечивающий укрытие от огня противника до тех пор, пока барьер не достигнет предела прочности. Барьер не постоянен и исчезнет через некоторое время.</r></e>
+  <e k="D" t="AbilityDef" key="Milira_CombatDrone_FunnelBitB_Ability_A.label"><s>Pulse protection</s><r>Импульсная защита</r></e>
+  <e k="D" t="AbilityDef" key="Milira_CombatDrone_FunnelBitB_Ability_C.description"><s>Attacks all targets in a straight line with a high-output laser.
+Requires a long emergency recharge after use, during which the drone is disabled.</s><r>Атакует все цели по прямой линии мощным лазером.
+Требует долгой аварийной перезарядки после использования, во время которой дрон отключается.</r></e>
+  <e k="D" t="AbilityDef" key="Milira_CombatDrone_FunnelBitB_Ability_C.label"><s>Hypercharge</s><r>Гиперзаряд</r></e>
+  <e k="D" t="DamageDef" key="Milira_FunnelBit_C_HeavyLaser.deathMessage"><s>{0} has been shot to death.</s><r>{0} был застрелен насмерть.</r></e>
+  <e k="D" t="DamageDef" key="Milira_FunnelBit_C_HeavyLaser.label"><s>Heavy laser</s><r>Тяжелый лазер</r></e>
+  <e k="D" t="DamageDef" key="Milira_FunnelBit_C_SuperLaser.deathMessage"><s>{0} has been shot to death.</s><r>{0} был застрелен насмерть.</r></e>
+  <e k="D" t="DamageDef" key="Milira_FunnelBit_C_SuperLaser.label"><s>Heavy laser</s><r>Тяжелый лазер</r></e>
+  <e k="D" t="DamageDef" key="Milira_FunnelBit_D_cut.deathMessage"><s>{0} has been cut to death.</s><r>{0} был зарезан насмерть.</r></e>
+  <e k="D" t="DamageDef" key="Milira_FunnelBit_D_cut.label"><s>cut charged</s><r>заряженный разрез</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.12.messages.0.text"><s>{slot} / LAUNCH</s><r>{slot} / ЗАПУСК</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.12.messages.1.text"><s>{slot} / RTB</s><r>{slot} / ВОЗВРАТ НА БАЗУ</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.12.messages.10.text"><s>{slot} / MISSION END</s><r>{slot} / МИССИЯ ЗАВЕРШЕНА</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.12.messages.11.text"><s>{slot} / TARGET UPDATE</s><r>{slot} / ОБНОВЛЕНИЕ ЦЕЛИ</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.12.messages.12.text"><s>SYS / SYNC START</s><r>SYS / НАЧАЛО СИНХРОНИЗАЦИИ</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.12.messages.13.text"><s>SYS / SYNC END</s><r>SYS / КОНЕЦ СИНХРОНИЗАЦИИ</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.12.messages.14.text"><s>SYS / SYNC ABORT</s><r>SYS / ОТМЕНА СИНХРОНИЗАЦИИ</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.12.messages.15.text"><s>SYS / FIRE {state}</s><r>SYS / ОГОНЬ {state}</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.12.messages.16.text"><s>SYS / FOCUS {state}</s><r>SYS / ФОКУС {state}</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.12.messages.17.text"><s>SYS / TARGET SYNC {state}</s><r>SYS / СИНХРОНИЗАЦИЯ ЦЕЛИ {state}</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.12.messages.18.text"><s>SYS / AUTO FIRE {state}</s><r>SYS / АВТООГОНЬ {state}</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.12.messages.19.text"><s>SYS / DRAFT ONLY {state}</s><r>SYS / ТОЛЬКО В БОЕВОМ РЕЖИМЕ {state}</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.12.messages.2.text"><s>{slot} / DOCKED</s><r>{slot} / ПРИСТЫКОВАН</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.12.messages.20.text"><s>SYS / WORK SUPPORT {state}</s><r>SYS / РАБОЧАЯ ПОДДЕРЖКА {state}</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.12.messages.3.text"><s>{slot} / SIGNAL LOST</s><r>{slot} / СИГНАЛ ПОТЕРЯН</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.12.messages.4.text"><s>{slot} / CHARGING</s><r>{slot} / ЗАРЯДКА</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.12.messages.5.text"><s>{slot} / READY</s><r>{slot} / ГОТОВ</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.12.messages.6.text"><s>{slot} / {work} START</s><r>{slot} / {work} НАЧАЛО</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.12.messages.7.text"><s>{slot} / {work} END</s><r>{slot} / {work} КОНЕЦ</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.12.messages.8.text"><s>{slot} / WORK ABORT</s><r>{slot} / ОТМЕНА РАБОТЫ</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.12.messages.9.text"><s>{slot} / MISSION ON</s><r>{slot} / МИССИЯ АКТИВНА</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.12.workNames.3.text"><s>PLANT CUT</s><r>СРЕЗАТЬ РАСТЕНИЕ</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.0.text"><s>kernel: tick accounting ok</s><r>kernel: учет тиков в норме</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.1.text"><s>kernel: softirq queue drained</s><r>kernel: очередь softirq очищена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.10.text"><s>sched: runqueue balanced</s><r>sched: очередь выполнения сбалансирована</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.100.text"><s>nav: route graph checked</s><r>nav: граф маршрутов проверен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.101.text"><s>nav: waypoint cache valid</s><r>nav: кэш путевых точек валиден</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.102.text"><s>nav: path cost refreshed</s><r>nav: стоимость пути обновлена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.103.text"><s>nav: obstacle map current</s><r>nav: карта препятствий актуальна</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.104.text"><s>nav: trajectory fit passed</s><r>nav: расчет траектории пройден</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.105.text"><s>nav: heading filter stable</s><r>nav: фильтр курса стабилен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.106.text"><s>nav: position fix retained</s><r>nav: фиксация позиции сохранена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.107.text"><s>nav: velocity estimate ok</s><r>nav: оценка скорости в норме</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.108.text"><s>nav: guidance tick done</s><r>nav: тик наведения выполнен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.109.text"><s>nav: path cache hit</s><r>nav: попадание в кэш пути</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.11.text"><s>sched: idle task selected</s><r>sched: выбрана задача простоя</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.110.text"><s>sensor: sample integrity ok</s><r>sensor: целостность выборки в норме</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.111.text"><s>sensor: baseline updated</s><r>sensor: базовый уровень обновлен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.112.text"><s>sensor: gain stage nominal</s><r>sensor: усиление в норме</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.113.text"><s>sensor: timestamp aligned</s><r>sensor: временная метка синхронизирована</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.114.text"><s>sensor: data freshness ok</s><r>сенсор: данные свежие</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.115.text"><s>sensor: filter convergence ok</s><r>сенсор: сходимость фильтра ок</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.116.text"><s>pwr: bus voltage stable</s><r>пит: напряжение шины стабильно</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.117.text"><s>pwr: rail monitor ok</s><r>пит: монитор рельса ок</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.118.text"><s>pwr: current budget valid</s><r>пит: бюджет тока корректен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.119.text"><s>pwr: load estimate updated</s><r>пит: оценка нагрузки обновлена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.12.text"><s>sched: cpu load nominal</s><r>план: загрузка цп номинальна</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.120.text"><s>pwr: dc link nominal</s><r>пит: линия пост. тока номинальна</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.121.text"><s>pwr: charge table synced</s><r>пит: таблица заряда синхр.</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.122.text"><s>pwr: energy reserve checked</s><r>пит: запас энергии проверен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.123.text"><s>pwr: power state retained</s><r>пит: состояние питания сохранено</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.124.text"><s>pwr: standby rail active</s><r>пит: дежурный рельс активен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.125.text"><s>pwr: discharge limit ok</s><r>пит: лимит разряда ок</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.126.text"><s>bms: cell balance nominal</s><r>бму: баланс ячеек номинален</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.127.text"><s>bms: state of charge polled</s><r>бму: уровень заряда опрошен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.128.text"><s>bms: pack telemetry ok</s><r>бму: телеметрия блока ок</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.129.text"><s>bms: thermal margin valid</s><r>бму: тепловой запас корректен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.13.text"><s>sched: worker pool available</s><r>план: пул воркеров доступен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.130.text"><s>bms: charge profile ready</s><r>бму: профиль заряда готов</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.131.text"><s>therm: sensor sweep done</s><r>терм: обход сенсоров завершён</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.132.text"><s>therm: junction temp nominal</s><r>терм: темп. перехода номинальна</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.133.text"><s>therm: cooling margin ok</s><r>терм: запас охлаждения ок</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.134.text"><s>therm: throttle not required</s><r>терм: дросселирование не требуется</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.135.text"><s>therm: heat model updated</s><r>терм: тепловая модель обновлена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.136.text"><s>pmic: regulator status ok</s><r>ски: статус регулятора ок</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.137.text"><s>pmic: load switch verified</s><r>ски: переключатель нагрузки проверен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.138.text"><s>pmic: power good asserted</s><r>ски: сигнал питания в норме</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.139.text"><s>pmic: fault latch clear</s><r>ски: фиксатор ошибок сброшен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.14.text"><s>sched: deadline queue empty</s><r>план: очередь дедлайнов пуста</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.140.text"><s>pmic: supply monitor alive</s><r>ски: монитор питания активен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.141.text"><s>fcs: solution cache valid</s><r>сус: кэш решений корректен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.142.text"><s>fcs: target table synced</s><r>сус: таблица целей синхр.</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.143.text"><s>fcs: aim filter idle</s><r>сус: фильтр наведения в простое</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.144.text"><s>fcs: intercept solver ready</s><r>сус: решатель перехвата готов</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.145.text"><s>fcs: ballistic map current</s><r>сус: баллистическая карта актуальна</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.146.text"><s>fcs: guidance loop nominal</s><r>сус: контур наведения номинален</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.147.text"><s>fcs: track age checked</s><r>сус: возраст трека проверен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.148.text"><s>fcs: lock manager idle</s><r>сус: менеджер захвата в простое</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.149.text"><s>fcs: firing gate checked</s><r>сус: ворота стрельбы проверены</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.15.text"><s>sched: task affinity valid</s><r>план: привязка задач корректна</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.150.text"><s>fcs: vector estimate stable</s><r>сус: оценка вектора стабильна</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.151.text"><s>fcs: target priority cached</s><r>сус: приоритет цели закэширован</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.152.text"><s>fcs: safety interlock ok</s><r>сус: блокировка безопасности ок</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.153.text"><s>beam: emitter state polled</s><r>луч: состояние эмиттера опрошено</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.154.text"><s>beam: phase table verified</s><r>луч: таблица фаз проверена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.155.text"><s>beam: output gate closed</s><r>луч: выходные ворота закрыты</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.156.text"><s>beam: waveform buffer valid</s><r>луч: буфер волны корректен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.157.text"><s>beam: discharge path ready</s><r>луч: путь разряда готов</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.158.text"><s>beam: thermal budget checked</s><r>луч: тепловой бюджет проверен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.159.text"><s>beam: optics state nominal</s><r>луч: состояние оптики номинально</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.16.text"><s>sched: dispatch cycle done</s><r>план: цикл диспетчеризации завершён</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.160.text"><s>beam: duty cycle updated</s><r>луч: рабочий цикл обновлён</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.161.text"><s>weapon: trigger queue empty</s><r>оружие: очередь спуска пуста</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.162.text"><s>weapon: fire permit checked</s><r>оружие: разрешение на огонь проверено</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.163.text"><s>weapon: inhibit mask valid</s><r>оружие: маска блокировки корректна</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.164.text"><s>weapon: cooldown state ok</s><r>оружие: состояние охлаждения ок</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.165.text"><s>weapon: actuator ready</s><r>оружие: привод готов</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.166.text"><s>diag: self-check passed</s><r>диаг: самопроверка пройдена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.167.text"><s>diag: status vector current</s><r>диаг: вектор статуса актуален</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.168.text"><s>diag: sensor health ok</s><r>диаг: состояние сенсоров ок</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.169.text"><s>diag: telemetry sampled</s><r>диаг: телеметрия снята</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.17.text"><s>sched: context state saved</s><r>план: состояние контекста сохранено</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.170.text"><s>diag: error counters stable</s><r>диаг: счётчики ошибок стабильны</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.171.text"><s>diag: event ring scanned</s><r>диаг: кольцо событий просканировано</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.172.text"><s>diag: fault mask clear</s><r>диаг: маска сбоев очищена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.173.text"><s>diag: monitor pass complete</s><r>диаг: проход монитора завершён</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.174.text"><s>diag: integrity flags valid</s><r>диаг: флаги целостности верны</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.175.text"><s>diag: subsystem poll done</s><r>диаг: опрос подсистем завершён</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.176.text"><s>sys: config checksum valid</s><r>сист: контрольная сумма конфигурации верна</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.177.text"><s>sys: runtime state synced</s><r>сист: состояние среды синхронизировано</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.178.text"><s>sys: service table ready</s><r>сист: таблица служб готова</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.179.text"><s>sys: state snapshot saved</s><r>сист: снимок состояния сохранён</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.18.text"><s>sched: background task done</s><r>план: фоновая задача выполнена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.180.text"><s>sys: housekeeping done</s><r>сист: обслуживание выполнено</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.181.text"><s>sys: diagnostics idle</s><r>сист: диагностика в режиме покоя</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.182.text"><s>sys: timestamp cache valid</s><r>сист: кэш отметок времени верен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.183.text"><s>sys: heartbeat propagated</s><r>сист: сигнал пульса распространён</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.184.text"><s>sys: control plane ready</s><r>сист: плоскость управления готова</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.185.text"><s>sys: periodic check done</s><r>сист: периодическая проверка выполнена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.186.text"><s>log: ring cursor advanced</s><r>журн: курсор кольца продвинут</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.187.text"><s>log: buffer occupancy ok</s><r>журн: заполнение буфера в норме</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.188.text"><s>log: sequence index valid</s><r>журн: индекс последовательности верен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.189.text"><s>log: flush not required</s><r>журн: сброс не требуется</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.19.text"><s>sched: periodic tick handled</s><r>план: периодический тик обработан</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.190.text"><s>log: record header valid</s><r>журн: заголовок записи верен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.191.text"><s>rf0: retry completed</s><r>rf0: повтор выполнен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.192.text"><s>rf0: clock offset trimmed</s><r>rf0: смещение часов подстроено</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.193.text"><s>net: out-of-order frame</s><r>сеть: кадр не по порядку</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.194.text"><s>net: stale route replaced</s><r>сеть: устаревший маршрут заменён</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.195.text"><s>net: ack timeout recovered</s><r>сеть: тайм-аут подтверждения устранён</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.196.text"><s>sensor: outlier rejected</s><r>датч: аномалия отклонена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.197.text"><s>sensor: drift compensation ok</s><r>датч: компенсация дрейфа в норме</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.198.text"><s>sensor: sample gap filled</s><r>датч: пропуск выборки заполнен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.199.text"><s>imu: bias correction applied</s><r>imu: коррекция смещения применена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.2.text"><s>kernel: idle loop resumed</s><r>ядро: цикл простоя восстановлен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.20.text"><s>wdt: heartbeat received</s><r>wdt: сигнал пульса получен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.200.text"><s>nav: path cache invalidated</s><r>навиг: кэш пути сброшен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.201.text"><s>nav: route cost adjusted</s><r>навиг: стоимость маршрута скорректирована</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.202.text"><s>sched: delayed work resumed</s><r>план: отложенная работа возобновлена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.203.text"><s>sched: wakeup latency sampled</s><r>план: задержка пробуждения измерена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.204.text"><s>mem: cache line invalidated</s><r>пам: строка кэша сброшена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.205.text"><s>mem: deferred reclaim done</s><r>пам: отложенное освобождение выполнено</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.206.text"><s>dma: descriptor retried</s><r>dma: дескриптор повторён</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.207.text"><s>ipc: expired token cleared</s><r>ipc: просроченный токен очищен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.208.text"><s>drone: stale lease renewed</s><r>дрон: устаревшая аренда продлена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.209.text"><s>drone: command seq resynced</s><r>дрон: последовательность команд ресинхронизирована</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.21.text"><s>wdt: counter serviced</s><r>wdt: счётчик обслужен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.210.text"><s>drone: telemetry gap closed</s><r>дрон: пропуск телеметрии устранён</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.211.text"><s>pwr: load transient filtered</s><r>пит: переходная нагрузка отфильтрована</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.212.text"><s>bms: estimate corrected</s><r>bms: оценка скорректирована</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.213.text"><s>fcs: stale track removed</s><r>сус: устаревший трек удалён</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.214.text"><s>beam: phase offset trimmed</s><r>луч: фазовое смещение подстроено</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.22.text"><s>wdt: window check passed</s><r>wdt: проверка окна пройдена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.23.text"><s>wdt: supervisor alive</s><r>wdt: супервизор активен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.24.text"><s>wdt: health check passed</s><r>wdt: проверка исправности пройдена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.25.text"><s>mem: page cache stable</s><r>пам: кэш страниц стабилен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.26.text"><s>mem: heap integrity ok</s><r>пам: целостность кучи в норме</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.27.text"><s>mem: slab cache trimmed</s><r>пам: кэш слабов очищен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.28.text"><s>mem: free list checked</s><r>пам: список свободных блоков проверен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.29.text"><s>mem: allocator state ok</s><r>пам: состояние распределителя в норме</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.3.text"><s>kernel: deferred work done</s><r>kernel: отложенная работа выполнена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.30.text"><s>mem: pool usage nominal</s><r>mem: использование пула в норме</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.31.text"><s>mem: buffer map valid</s><r>mem: карта буфера валидна</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.32.text"><s>mem: cache pressure low</s><r>mem: нагрузка на кэш низкая</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.33.text"><s>mem: deferred free done</s><r>mem: отложенное освобождение выполнено</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.34.text"><s>mem: reclaim not required</s><r>mem: освобождение памяти не требуется</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.35.text"><s>dma: ring head advanced</s><r>dma: голова кольца продвинута</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.36.text"><s>dma: ring tail verified</s><r>dma: хвост кольца проверен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.37.text"><s>dma: descriptors recycled</s><r>dma: дескрипторы переработаны</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.38.text"><s>dma: transfer fence passed</s><r>dma: fence передачи пройден</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.39.text"><s>dma: channel idle</s><r>dma: канал простаивает</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.4.text"><s>kernel: timer wheel synced</s><r>kernel: колесо таймера синхронизировано</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.40.text"><s>dma: buffer aligned</s><r>dma: буфер выровнен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.41.text"><s>dma: queue flushed</s><r>dma: очередь сброшена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.42.text"><s>dma: mapping retained</s><r>dma: привязка сохранена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.43.text"><s>ipc: shared ring healthy</s><r>ipc: общее кольцо исправно</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.44.text"><s>ipc: mailbox poll complete</s><r>ipc: опрос почтового ящика завершён</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.45.text"><s>ipc: semaphore state ok</s><r>ipc: состояние семафора ок</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.46.text"><s>ipc: message queue idle</s><r>ipc: очередь сообщений простаивает</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.47.text"><s>ipc: payload checksum ok</s><r>ipc: контрольная сумма пакета верна</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.48.text"><s>ipc: channel ready</s><r>ipc: канал готов</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.49.text"><s>ipc: stale entries purged</s><r>ipc: устаревшие записи очищены</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.5.text"><s>kernel: workqueue idle</s><r>kernel: очередь задач простаивает</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.50.text"><s>drone: telemetry rx ok</s><r>drone: телеметрия принята</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.51.text"><s>drone: command queue idle</s><r>drone: очередь команд простаивает</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.52.text"><s>drone: slot table valid</s><r>drone: таблица слотов валидна</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.53.text"><s>drone: endpoint map synced</s><r>drone: карта точек синхронизирована</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.54.text"><s>drone: dock state polled</s><r>drone: состояние стыковки опрошено</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.55.text"><s>drone: heartbeat acknowledged</s><r>drone: пульс подтверждён</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.56.text"><s>drone: flight state cached</s><r>drone: состояние полёта закэшировано</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.57.text"><s>drone: dispatch table ready</s><r>drone: таблица диспетчеризации готова</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.58.text"><s>drone: actuator status ok</s><r>drone: состояние актуаторов ок</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.59.text"><s>drone: health vector updated</s><r>drone: вектор состояния обновлён</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.6.text"><s>kernel: preempt count zero</s><r>kernel: счётчик вытеснений ноль</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.60.text"><s>drone: idle fleet verified</s><r>drone: простаивающий флот проверен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.61.text"><s>drone: control cycle done</s><r>drone: цикл управления завершён</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.62.text"><s>drone: failsafe armed</s><r>drone: аварийная защита активирована</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.63.text"><s>drone: link lease renewed</s><r>drone: аренда канала продлена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.64.text"><s>drone: return path cached</s><r>drone: путь возврата закэширован</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.65.text"><s>drone: task token verified</s><r>drone: токен задачи проверен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.66.text"><s>drone: control bus nominal</s><r>drone: шина управления в норме</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.67.text"><s>drone: motor limits checked</s><r>drone: пределы двигателей проверены</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.68.text"><s>drone: dock index synced</s><r>drone: индекс стыковки синхронизирован</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.69.text"><s>drone: slot ownership valid</s><r>drone: владение слотом подтверждено</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.7.text"><s>kernel: irq latency nominal</s><r>kernel: задержка прерываний в норме</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.70.text"><s>fleet: peer table updated</s><r>fleet: таблица соседей обновлена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.71.text"><s>fleet: route slots checked</s><r>fleet: слоты маршрутов проверены</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.72.text"><s>fleet: dispatch sync ok</s><r>fleet: синхронизация диспетчеризации ок</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.73.text"><s>fleet: state mirror valid</s><r>fleet: зеркало состояния валидно</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.74.text"><s>fleet: command epoch current</s><r>fleet: эпоха команд актуальна</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.75.text"><s>rf0: carrier lock stable</s><r>rf0: захват несущей стабилен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.76.text"><s>rf0: link quality nominal</s><r>rf0: качество связи в норме</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.77.text"><s>rf0: channel scan done</s><r>rf0: сканирование каналов завершено</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.78.text"><s>rf0: tx queue drained</s><r>rf0: очередь передачи опустошена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.79.text"><s>rf0: frame crc passed</s><r>rf0: crc кадра пройдена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.8.text"><s>kernel: monotonic clock ok</s><r>kernel: монотонные часы ок</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.80.text"><s>rf0: retry counter clear</s><r>rf0: счётчик повторов сброшен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.81.text"><s>rf0: beacon received</s><r>rf0: маяк получен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.82.text"><s>rf0: rssi sample updated</s><r>rf0: замер rssi обновлён</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.83.text"><s>rf0: clock skew corrected</s><r>rf0: сдвиг частоты скорректирован</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.84.text"><s>rf0: pll lock retained</s><r>rf0: синхронизация pll сохранена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.85.text"><s>rf0: uplink path valid</s><r>rf0: канал восходящей линии исправен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.86.text"><s>rf0: downlink path valid</s><r>rf0: канал нисходящей линии исправен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.87.text"><s>net: peer route refreshed</s><r>сеть: маршрут к узлу обновлен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.88.text"><s>net: socket state checked</s><r>сеть: состояние сокета проверено</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.89.text"><s>net: ack window synced</s><r>сеть: окно подтверждений синхронизировано</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.9.text"><s>kernel: rcu grace period end</s><r>ядро: льготный период rcu завершен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.90.text"><s>net: session lease valid</s><r>сеть: аренда сессии действительна</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.91.text"><s>net: seq counter advanced</s><r>сеть: счетчик последовательности увеличен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.92.text"><s>net: stale packet dropped</s><r>сеть: устаревший пакет отброшен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.93.text"><s>net: rx budget restored</s><r>сеть: бюджет приема восстановлен</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.94.text"><s>net: packet age nominal</s><r>сеть: возраст пакета в норме</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.95.text"><s>imu: bias estimate updated</s><r>imu: оценка смещения обновлена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.96.text"><s>imu: sample window valid</s><r>imu: окно выборки действительно</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.97.text"><s>imu: attitude estimate ok</s><r>imu: оценка положения в норме</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.98.text"><s>imu: calibration retained</s><r>imu: калибровка сохранена</r></e>
+  <e k="D" t="FunnelBitGizmoLayoutDef" key="Milian_FunnelGizmo_G.elements.13.randomMessages.99.text"><s>nav: local frame aligned</s><r>навигация: локальная система координат выровнена</r></e>
+  <e k="D" t="JobDef" key="AM_LaunchAssignedMechRepairDrone.reportString"><s>launching repair drone to TargetA.</s><r>запускает дрона-ремонтника к TargetA.</r></e>
+  <e k="D" t="JobDef" key="FunnelBit_CastAreaLaser.reportString"><s>locking laser targets.</s><r>захватывает лазерные цели.</r></e>
+  <e k="D" t="PawnKindDef" key="Mechlord_Milian_Mechanoid_BishopIII_ArsenalCarrier.label"><s>Mechlord Фианкетто</s><r>Мехлорд Фианкетто</r></e>
+  <e k="D" t="ThingDef" key="AM_BeamSegmentDissolve.label"><s>beam segment dissolve</s><r>распад сегмента луча</r></e>
+  <e k="D" t="ThingDef" key="Bullet_Milira_FunnelBit_C_A.label"><s>Strike drone: Gevurah</s><r>Ударный дрон: Гевура</r></e>
+  <e k="D" t="ThingDef" key="Bullet_Milira_FunnelBit_C_B.label"><s>Strike drone: Gevurah</s><r>Ударный дрон: Гевура</r></e>
+  <e k="D" t="ThingDef" key="Bullet_Milira_FunnelBit_D.label"><s>Strike drone: Keter(Plasma Blade)</s><r>Ударный дрон: Кетер (плазменный клинок)</r></e>
+  <e k="D" t="ThingDef" key="Bullet_Milira_FunnelBit_D_subA_A.label"><s>Strike drone: Keter(Laser)</s><r>Ударный дрон: Кетер (лазер)</r></e>
+  <e k="D" t="ThingDef" key="Bullet_Milira_FunnelBit_D_subA_B.label"><s>Strike drone: Keter(Laser)</s><r>Ударный дрон: Кетер (лазер)</r></e>
+  <e k="D" t="ThingDef" key="Bullet_Milira_FunnelBit_D_subB_A.label"><s>Strike drone: Keter(Particle Beam)</s><r>Ударный дрон: Кетер (луч частиц)</r></e>
+  <e k="D" t="ThingDef" key="Bullet_Milira_FunnelBit_D_subB_B.label"><s>Strike drone: Keter(Particle Beam)</s><r>Ударный дрон: Кетер (луч частиц)</r></e>
+  <e k="D" t="ThingDef" key="Bullet_Milira_FunnelBit_D_subB_C.label"><s>Strike drone: Keter(Particle Beam)</s><r>Ударный дрон: Кетер (луч частиц)</r></e>
+  <e k="D" t="ThingDef" key="Bullet_Milira_FunnelBit_D_subB_D.label"><s>Strike drone: Keter(Particle Beam)</s><r>Ударный дрон: Кетер (луч частиц)</r></e>
+  <e k="D" t="ThingDef" key="Bullet_Milira_FunnelBit_E_A.label"><s>Strike drone: Tiphereth</s><r>Ударный дрон: Тиферет</r></e>
+  <e k="D" t="ThingDef" key="Bullet_Milira_FunnelBit_E_B.label"><s>Strike drone: Tiphereth</s><r>Ударный дрон: Тиферет</r></e>
+  <e k="D" t="ThingDef" key="Bullet_Milira_FunnelBit_G2_Left.label"><s>Strike drone: Chesed</s><r>Ударный дрон: Хесед</r></e>
+  <e k="D" t="ThingDef" key="Bullet_Milira_FunnelBit_G2_Right.label"><s>Strike drone: Chesed</s><r>Ударный дрон: Хесед</r></e>
+  <e k="D" t="ThingDef" key="Bullet_Milira_FunnelBit_G_Left.label"><s>Strike drone: Chesed</s><r>Ударный дрон: Хесед</r></e>
+  <e k="D" t="ThingDef" key="Bullet_Milira_FunnelBit_G_Right.label"><s>Strike drone: Chesed</s><r>Ударный дрон: Хесед</r></e>
+  <e k="D" t="ThingDef" key="ForceField_Malkuth_CracksShieldBreak.label"><s>Mote</s><r>Мошка</r></e>
+  <e k="D" t="ThingDef" key="ForceField_Malkuth_FlashShieldBreak.label"><s>Mote</s><r>Мошка</r></e>
+  <e k="D" t="ThingDef" key="FunnelBit_Mote_AreaLaserArea.label"><s>Mote</s><r>Мошка</r></e>
+  <e k="D" t="ThingDef" key="FunnelBit_Mote_AreaLaserGuide.label"><s>Mote</s><r>Мошка</r></e>
+  <e k="D" t="ThingDef" key="FunnelBit_Mote_AreaLaserMarker.label"><s>Mote</s><r>Мошка</r></e>
+  <e k="D" t="ThingDef" key="FunnelBit_Mote_AreaLaserShot.label"><s>Mote</s><r>Мошка</r></e>
+  <e k="D" t="ThingDef" key="FunnelBit_ShieldSpot.comps.1.countdownLabel"><s>Burnout in</s><r>Выгорание через</r></e>
+  <e k="D" t="ThingDef" key="FunnelBit_ShieldSpot.description"><s>[Murderous rage.]
+
+Bishiop II is in a murderous rage.
+She is going to kill Fianchetto.
+
+The final straw was: Stole my job.</s><r>[Смертоносная ярость.]
+
+Бишиоп II охвачена смертоносной яростью.
+Она собирается убить Фианкетто.
+
+Последней каплей стало: украла мою работу.</r></e>
+  <e k="D" t="ThingDef" key="FunnelBit_ShieldSpot.label"><s>Pulse protection</s><r>Защита от импульса</r></e>
+  <e k="D" t="ThingDef" key="MiliraTurret_CombatDrone_FunnelBitC.description"><s>It's slow and there are only two.
+Your Milian is happy because there is less to think about.</s><r>Он медленный, и их всего два.
+Ваш милианин счастлив, потому что думать приходится о меньшем.</r></e>
+  <e k="D" t="ThingDef" key="MiliraTurret_CombatDrone_FunnelBitC.label"><s>Strike drone: Gevurah</s><r>Ударный дрон: Гевура</r></e>
+  <e k="D" t="ThingDef" key="MiliraTurret_CombatDrone_FunnelBitC.verbs.0.label"><s>Strike drone: Gevurah</s><r>Ударный дрон: Гевура</r></e>
+  <e k="D" t="ThingDef" key="MiliraTurret_CombatDrone_FunnelBitD.description"><s>Please give way when a Milian equipped with this system is trying to pass through a doorway. And please, pray for the door frame.</s><r>Пожалуйста, уступайте дорогу милианину, оснащенному этой системой, когда он пытается пройти через дверной проем. И, пожалуйста, помолитесь за дверную коробку.</r></e>
+  <e k="D" t="ThingDef" key="MiliraTurret_CombatDrone_FunnelBitD.label"><s>Strike drone: Keter</s><r>Ударный дрон: Кетер</r></e>
+  <e k="D" t="ThingDef" key="MiliraTurret_CombatDrone_FunnelBitD.verbs.0.label"><s>Strike drone: Keter</s><r>Ударный дрон: Кетер</r></e>
+  <e k="D" t="ThingDef" key="MiliraTurret_CombatDrone_FunnelBitE.description"><s>No, the repair beam doesn't work on humans... Hey, cut it out!</s><r>Нет, ремонтный луч не действует на людей... Эй, хватит!</r></e>
+  <e k="D" t="ThingDef" key="MiliraTurret_CombatDrone_FunnelBitE.label"><s>Strike drone: Tiphereth</s><r>Ударный дрон: Тиферет</r></e>
+  <e k="D" t="ThingDef" key="MiliraTurret_CombatDrone_FunnelBitE.verbs.0.label"><s>Strike drone: Tiphereth</s><r>Ударный дрон: Тиферет</r></e>
+  <e k="D" t="ThingDef" key="MiliraTurret_CombatDrone_FunnelBitG.description"><s>“Sometimes she spreads her wings at me for no reason. What does that mean? Does she like me?”
+
+“She's actually threatening you.”</s><r>«Иногда она без всякой причины раскрывает передо мной крылья. Что это значит? Она меня любит?»
+
+«На самом деле она тебе угрожает».</r></e>
+  <e k="D" t="ThingDef" key="MiliraTurret_CombatDrone_FunnelBitG.label"><s>Strike drone: Chesed</s><r>Ударный дрон: Хесед</r></e>
+  <e k="D" t="ThingDef" key="MiliraTurret_CombatDrone_FunnelBitG.verbs.0.label"><s>Strike drone: Chesed</s><r>Ударный дрон: Хесед</r></e>
+  <e k="D" t="ThingDef" key="Milira_CombatDrone_FunnelBitC.description"><s>A heavy strike drone equipped with a devastating heavy laser. It excels at breaching armored targets and fortified structures, making it ideal for neutralizing high-threat mechanoids or high-value targets like enemy commanders.
+
+The Gevurah was originally conceived as a remote beam platform armed with gamma-ray lasers designed to pierce momentum repulsor fields. However, the development logic collapsed after a single, casual remark: &quot;Why don't we just fly a drone inside the shield and shoot the core?&quot; The project was abruptly pivoted, resulting in a drone that simply mounts a standardized heavy laser onto the already-completed chassis.</s><r>Тяжелый ударный дрон, оснащенный разрушительным тяжелым лазером. Он отлично справляется с пробиванием бронированных целей и укрепленных сооружений, что делает его идеальным для нейтрализации особо опасных механоидов или ценных целей, таких как командиры противника.
+
+Гевура изначально задумывалась как дистанционная лучевая платформа, оснащенная гамма-лазерами, предназначенными для пробивания импульсных репульсорных полей. Однако логика разработки рухнула после одного небрежного замечания: «А почему мы просто не отправим дрона внутрь щита и не выстрелим в ядро?» Проект резко изменил направление, в результате чего получился дрон, на уже готовое шасси которого просто установили стандартный тяжелый лазер.</r></e>
+  <e k="D" t="ThingDef" key="Milira_CombatDrone_FunnelBitC.label"><s>Strike drone: Gevurah</s><r>Ударный дрон: Гевура</r></e>
+  <e k="D" t="ThingDef" key="Milira_CombatDrone_FunnelBitD.description"><s>A massive composite weapon system comprised of multiple specialized drones. It is highly effective against all engagement types, from armored and soft targets to dense enemy clusters.
+
+The system deploys two heavy melee drones equipped with plasma blades, two heavy drones armed with laser cannons, and four light drones utilizing converged particle beams. While a single Milian unit can project firepower equivalent to a standard infantry squad, it requires a significantly higher bandwidth to maintain operational control.</s><r>Массивная составная оружейная система, состоящая из нескольких специализированных дронов. Она крайне эффективна против всех типов целей, от бронированных и небронированных до плотных скоплений противника.
+
+Система развертывает двух тяжелых дронов ближнего боя, оснащенных плазменными клинками, двух тяжелых дронов с лазерными пушками и четырех легких дронов, использующих сведенные лучи частиц. Хотя один милианский юнит способен обеспечить огневую мощь, сравнимую со стандартным пехотным отделением, для поддержания оперативного управления ему требуется значительно более высокая пропускная способность.</r></e>
+  <e k="D" t="ThingDef" key="Milira_CombatDrone_FunnelBitD.label"><s>Strike drone: Keter</s><r>Ударный дрон: Кетер</r></e>
+  <e k="D" t="ThingDef" key="Milira_CombatDrone_FunnelBitE.description"><s>A utility support drone equipped with a low-output hardlight emitter. The Tiphereth is designed to perform non-combat tasks such as cleaning, fabrication assistance, and emergency repair support for allied Milian units.
+
+The unit employs a low-grade hardlight machining emitter derived from industrial laser CNC systems and force-field projection technology. By maintaining continuous contact with a target surface, it can remove debris, cut through timber, assist in component assembly, or apply micron-scale corrections to unfinished structures.
+
+In combat, the Tiphereth primarily functions as a repair unit. Through the Fianchetto's neural control link, it assists allied Milians by translating the host's parallel processing into precise repair guidance, accelerating recovery far beyond standard autonomous routines.
+Its attack mode is merely a repurposed work beam. While capable of damaging soft targets, it lacks the power and stability of a dedicated weapon system.
+
+Two Tiphereth drones can also project a hardlight shield between themselves, forming a temporary interception screen against incoming fire.</s><r>Вспомогательный дрон, оснащенный маломощным эмиттером твердого света. «Тифард» предназначен для выполнения небоевых задач: уборки, помощи в производстве и экстренной починки союзных милианских юнитов.
+
+Юнит использует маломощный обрабатывающий эмиттер твердого света, созданный на основе промышленных лазерных ЧПУ-систем и технологии проекции силового поля. Поддерживая непрерывный контакт с поверхностью цели, он способен удалять мусор, резать древесину, помогать в сборке компонентов или вносить микронные поправки в недостроенные конструкции.
+
+В бою «Тифард» в первую очередь выполняет роль устройства починки. Через нейросвязь Фианкетто он помогает союзным милианам, преобразуя параллельную обработку данных носителя в точные указания по ремонту, что ускоряет восстановление далеко за пределы возможностей стандартных автономных процедур.
+Его боевой режим — это просто переоборудованный рабочий луч. Он способен повредить мягкие цели, но ему не хватает мощности и стабильности выделенной оружейной системы.
+
+Два дрона «Тифард» также могут создать щит из твердого света между собой, образуя временный экран-перехватчик против входящего огня.</r></e>
+  <e k="D" t="ThingDef" key="Milira_CombatDrone_FunnelBitE.label"><s>Strike drone: Tiphereth</s><r>Ударный дрон: Тифард</r></e>
+  <e k="D" t="ThingDef" key="Milira_CombatDrone_FunnelBitG.description"><s>A next-generation strike drone system powered by new solar crystal batteries. Its particle beams deliver exceptional stopping power, disrupting enemy movement, while integrated work modules provide versatile support. For rapid recharging, the compact drones dock directly with a large platform that doubles as their control interface.
+
+The Chesed was designed personally by Helmi Ervasti after the Fianchetto project's cancellation, outside the 03 System Command. A friend who had helped themselves to a remaining prototype requested small drones with serious firepower and work capabilities. Helmi obliged. The enormous charger was apparently not covered by the size requirement.</s><r>Ударная дроновая система нового поколения, работающая на новых батареях из солнечных кристаллов. Ее лучи частиц обладают исключительной останавливающей силой, нарушая движение противника, а встроенные рабочие модули обеспечивают разностороннюю поддержку. Для быстрой подзарядки компактные дроны стыкуются напрямую с крупной платформой, которая одновременно служит интерфейсом управления.
+
+«Хесед» был разработан лично Хелми Эрвасти после отмены проекта «Фианкетто», вне рамок командования системы 03. Друг, которому досталась часть оставшихся прототипов, попросил небольшие дроны с серьезной огневой мощью и рабочими возможностями. Хелми не отказала. Огромное зарядное устройство, судя по всему, требованием к размеру не ограничивалось.</r></e>
+  <e k="D" t="ThingDef" key="Milira_CombatDrone_FunnelBitG.label"><s>Strike drone: Chesed</s><r>Ударный дрон: Хесед</r></e>
+  <e k="D" t="ThingDef" key="Milira_FunnelBit_B_subProjectile_overrun.label"><s>focused particle beam overrun</s><r>выброс сфокусированного луча частиц</r></e>
+  <e k="D" t="ThingDef" key="Milira_FunnelBit_B_subProjectile_overrunB.label"><s>focused particle beam overrun inner</s><r>внутренний выброс сфокусированного луча частиц</r></e>
+  <e k="D" t="ThingDef" key="Milira_FunnelBit_C_SuperLaser_Beam.label"><s>Mote</s><r>Мошка</r></e>
+  <e k="D" t="ThingDef" key="Milira_FunnelBit_C_SuperLaser_ParticleA.label"><s>Mote</s><r>Мошка</r></e>
+  <e k="D" t="ThingDef" key="Milira_FunnelBit_C_SuperLaser_ParticleB.label"><s>Mote</s><r>Мошка</r></e>
+  <e k="D" t="ThingDef" key="Milira_FunnelBit_C_subProjectile.label"><s>heavy laser</s><r>тяжелый лазер</r></e>
+  <e k="D" t="ThingDef" key="Milira_FunnelBit_D_subProjectile.label"><s>modulated energy beam</s><r>модулированный энергетический луч</r></e>
+  <e k="D" t="ThingDef" key="Milira_FunnelBit_D_subProjectileB.label"><s>focused particle beam</s><r>сфокусированный луч частиц</r></e>
+  <e k="D" t="ThingDef" key="Milira_FunnelBit_G2_subProjectile.label"><s>focused particle beam</s><r>сфокусированный луч частиц</r></e>
+  <e k="D" t="ThingDef" key="Milira_FunnelBit_G_ArcVolleyStrongLarge_subProjectile.label"><s>heavy laser</s><r>тяжелый лазер</r></e>
+  <e k="D" t="ThingDef" key="Milira_FunnelBit_G_ArcVolleyStrongSmall_subProjectile.label"><s>modulated energy beam</s><r>модулированный энергетический луч</r></e>
+  <e k="D" t="ThingDef" key="Milira_FunnelBit_G_ArcVolleyWeak_subProjectile.label"><s>focused particle beam</s><r>сфокусированный луч частиц</r></e>
+  <e k="D" t="ThingDef" key="Milira_FunnelBit_G_AreaLaser_subProjectile.label"><s>heavy laser</s><r>тяжелый лазер</r></e>
+  <e k="D" t="ThingDef" key="Milira_FunnelBit_G_subProjectile.label"><s>focused particle beam</s><r>сфокусированный луч частиц</r></e>
+  <e k="D" t="ThingDef" key="Milira_FunnelBit_Mote_BeamHitSplash.label"><s>Mote</s><r>Мошка</r></e>
+  <e k="D" t="ThingDef" key="Milira_FunnelBit_ShieldSpotLinear.comps.1.countdownLabel"><s>Burnout in</s><r>Перегрев через</r></e>
+  <e k="D" t="ThingDef" key="Milira_FunnelBit_ShieldSpotLinear.description"><s>desc.</s><r>описание.</r></e>
+  <e k="D" t="ThingDef" key="Milira_FunnelBit_ShieldSpotLinear.label"><s>LineShieldSpotBase</s><r>LineShieldSpotBase</r></e>
+  <e k="D" t="ThingDef" key="Mote_ForceField_Malkuth_barGauge.label"><s>Mote</s><r>Мошка</r></e>
+  <e k="D" t="ThingDef" key="Mote_Milira_FunnelBit_BeamTiphereth.label"><s>Mote</s><r>Мошка</r></e>
+  <e k="D" t="ThingDef" key="Mote_Milira_FunnelBit_DroneWorkBeam.label"><s>Mote</s><r>Мошка</r></e>
+  <e k="D" t="ThingDef" key="Mote_Milira_FunnelBit_DroneWorkBeam_large.label"><s>Mote</s><r>Мошка</r></e>
+  <e k="D" t="ThingDef" key="Mote_Milira_FunnelBit_DroneWorkBeam_mechRepair.label"><s>Mote</s><r>Мошка</r></e>
+  <e k="D" t="ThingDef" key="Mote_Milira_FunnelBit_G_AreaLaserGuide.label"><s>Mote</s><r>Мошка</r></e>
+  <e k="D" t="ThingDef" key="Mote_Milira_FunnelBit_G_CrossSweepBeam.label"><s>Mote</s><r>Мошка</r></e>
+  <e k="D" t="ThingDef" key="Mote_Milira_FunnelBit_G_EscortBeam.label"><s>Mote</s><r>Мошка</r></e>
+  <e k="K" key="FunnelBit_BarrierTooLong"><s>Barrier is too long.</s><r>Барьер слишком длинный.</r></e>
+  <e k="K" key="FunnelBit_BarrierTooShort"><s>Barrier is too short.</s><r>Барьер слишком короткий.</r></e>
+  <e k="K" key="FunnelBit_LaserDronesUnavailable"><s>All six drone slots must exist.</s><r>Должны существовать все шесть слотов дронов.</r></e>
+  <e k="K" key="FunnelBit_LaserMissingSource"><s>Requires FunnelBit_G.</s><r>Требуется FunnelBit_G.</r></e>
+  <e k="K" key="FunnelBit_NoDroneAvailable"><s>No drones available.</s><r>Нет доступных дронов.</r></e>
+  <e k="K" key="FunnelBit_Toggle_TurretDroneWorkEnabled"><s>Toggle Work Assist.
+
+When enabled, drones will automatically assist with tasks.</s><r>Переключить рабочую помощь.
+
+Если включено, дроны будут автоматически помогать с задачами.</r></e>
+</AutoTranslateCache>
