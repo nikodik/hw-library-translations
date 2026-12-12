@@ -1,0 +1,726 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="robtrg.hotelsandrecreation" name="Hotels and Recreation" language="Russian" version="1">
+  <e k="D" t="FactionDef" key="ROBTRG_CommunalGout.fixedName"><s>Communal Gout</s><r>Коммунальная подагра</r></e>
+  <e k="D" t="FactionDef" key="ROBTRG_CommunalGout.messageDefendersAttacking"><s>{0} from {1} are attacking your {2}.</s><r>{0} из {1} атакуют ваш {2}.</r></e>
+  <e k="D" t="InteractionDef" key="ROBTRG_Chatter.logRulesInitiator.rulesStrings.0"><s>r_logentry-&gt;[INITIATOR_nameDef] says something to [RECIPIENT_nameDef].</s><r>r_logentry-&gt;[INITIATOR_nameDef] что-то говорит [RECIPIENT_nameDef].</r></e>
+  <e k="D" t="MemeDef" key="ROBTRG_Neutral.generalRules.rulesStrings.0"><s>memeAdjective-&gt;neutral</s><r>memeAdjective-&gt;нейтральный</r></e>
+  <e k="D" t="MemeDef" key="ROBTRG_Neutral.generalRules.rulesStrings.1"><s>memeAdjective-&gt;even-handed</s><r>memeAdjective-&gt;беспристрастный</r></e>
+  <e k="D" t="MemeDef" key="ROBTRG_Neutral.generalRules.rulesStrings.2"><s>memeCreed-&gt;balance</s><r>memeCreed-&gt;баланс</r></e>
+  <e k="D" t="MemeDef" key="ROBTRG_Neutral.generalRules.rulesStrings.3"><s>memeCreed-&gt;middle way</s><r>memeCreed-&gt;средний путь</r></e>
+  <e k="D" t="MemeDef" key="ROBTRG_Neutral.generalRules.rulesStrings.4"><s>memeConcept-&gt;neutrality</s><r>memeConcept-&gt;нейтралитет</r></e>
+  <e k="D" t="MemeDef" key="ROBTRG_Neutral.generalRules.rulesStrings.5"><s>memeLeaderNoun-&gt;host</s><r>memeLeaderNoun-&gt;хозяин</r></e>
+  <e k="D" t="MemeDef" key="ROBTRG_Neutral.generalRules.rulesStrings.6"><s>memeLeaderNoun-&gt;steward</s><r>memeLeaderNoun-&gt;стюард</r></e>
+  <e k="D" t="MemeDef" key="ROBTRG_Neutral.generalRules.rulesStrings.7"><s>memeLeaderAdjective-&gt;kindly</s><r>memeLeaderAdjective-&gt;любезно</r></e>
+  <e k="D" t="MemeDef" key="ROBTRG_Neutral.generalRules.rulesStrings.8"><s>memeMoralist-&gt;mediator</s><r>memeMoralist-&gt;посредник</r></e>
+  <e k="D" t="MemeDef" key="ROBTRG_Neutral.generalRules.rulesStrings.9"><s>memeHyphenPrefix-&gt;neutral</s><r>memeHyphenPrefix-&gt;нейтральный</r></e>
+  <e k="D" t="MemeDef" key="ROBTRG_PleasureHouse.generalRules.rulesStrings.0"><s>memeAdjective-&gt;sensual</s><r>memeAdjective-&gt;чувственный</r></e>
+  <e k="D" t="MemeDef" key="ROBTRG_PleasureHouse.generalRules.rulesStrings.1"><s>memeAdjective-&gt;carnal</s><r>memeAdjective-&gt;плотской</r></e>
+  <e k="D" t="MemeDef" key="ROBTRG_PleasureHouse.generalRules.rulesStrings.2"><s>memeCreed-&gt;house</s><r>memeCreed-&gt;дом</r></e>
+  <e k="D" t="MemeDef" key="ROBTRG_PleasureHouse.generalRules.rulesStrings.3"><s>memeCreed-&gt;embrace</s><r>memeCreed-&gt;объятие</r></e>
+  <e k="D" t="MemeDef" key="ROBTRG_PleasureHouse.generalRules.rulesStrings.4"><s>memeHyphenPrefix-&gt;pleasure</s><r>memeHyphenPrefix-&gt;удовольствие</r></e>
+  <e k="D" t="MemeDef" key="ROBTRG_PleasureHouse.generalRules.rulesStrings.5"><s>memeConcept-&gt;pleasure</s><r>memeConcept-&gt;удовольствие</r></e>
+  <e k="D" t="MemeDef" key="ROBTRG_PleasureHouse.generalRules.rulesStrings.6"><s>memeConcept-&gt;desire</s><r>memeConcept-&gt;желание</r></e>
+  <e k="D" t="MemeDef" key="ROBTRG_PleasureHouse.generalRules.rulesStrings.7"><s>memeLeaderNoun-&gt;madam</s><r>memeLeaderNoun-&gt;мадам</r></e>
+  <e k="D" t="MemeDef" key="ROBTRG_Repopulation.generalRules.rulesStrings.0"><s>memeAdjective-&gt;fruitful</s><r>memeAdjective-&gt;плодотворный</r></e>
+  <e k="D" t="MemeDef" key="ROBTRG_Repopulation.generalRules.rulesStrings.1"><s>memeAdjective-&gt;generous</s><r>memeAdjective-&gt;щедрый</r></e>
+  <e k="D" t="MemeDef" key="ROBTRG_Repopulation.generalRules.rulesStrings.2"><s>memeCreed-&gt;cradle</s><r>memeCreed-&gt;колыбель</r></e>
+  <e k="D" t="MemeDef" key="ROBTRG_Repopulation.generalRules.rulesStrings.3"><s>memeHyphenPrefix-&gt;repopulation</s><r>memeHyphenPrefix-&gt;повторное заселение</r></e>
+  <e k="D" t="MemeDef" key="ROBTRG_Repopulation.generalRules.rulesStrings.4"><s>memeConcept-&gt;renewal</s><r>memeConcept-&gt;обновление</r></e>
+  <e k="D" t="MemeDef" key="ROBTRG_Repopulation.generalRules.rulesStrings.5"><s>memeConcept-&gt;kinship</s><r>memeConcept-&gt;родство</r></e>
+  <e k="D" t="MemeDef" key="ROBTRG_Repopulation.generalRules.rulesStrings.6"><s>memeLeaderNoun-&gt;matron</s><r>memeLeaderNoun-&gt;матрона</r></e>
+  <e k="D" t="PawnKindDef" key="ROBTRG_GoutDirector.labelPlural"><s>directors</s><r>режиссеры</r></e>
+  <e k="D" t="RulePackDef" key="ROBTRG_NamerGoutBase.rulePack.rulesStrings.10"><s>quality-&gt;Honest</s><r>quality-&gt;Честный</r></e>
+  <e k="D" t="RulePackDef" key="ROBTRG_NamerGoutBase.rulePack.rulesStrings.11"><s>building-&gt;Tower</s><r>building-&gt;Башня</r></e>
+  <e k="D" t="RulePackDef" key="ROBTRG_NamerGoutBase.rulePack.rulesStrings.12"><s>building-&gt;Plaza</s><r>building-&gt;Плаза</r></e>
+  <e k="D" t="RulePackDef" key="ROBTRG_NamerGoutBase.rulePack.rulesStrings.13"><s>building-&gt;Offices</s><r>building-&gt;Офисы</r></e>
+  <e k="D" t="RulePackDef" key="ROBTRG_NamerGoutBase.rulePack.rulesStrings.14"><s>building-&gt;Chambers</s><r>building-&gt;Чемберс</r></e>
+  <e k="D" t="RulePackDef" key="ROBTRG_NamerGoutBase.rulePack.rulesStrings.15"><s>building-&gt;Annex</s><r>building-&gt;Приложение</r></e>
+  <e k="D" t="RulePackDef" key="ROBTRG_NamerGoutBase.rulePack.rulesStrings.16"><s>building-&gt;Heights</s><r>building-&gt;Высоты</r></e>
+  <e k="D" t="RulePackDef" key="ROBTRG_NamerGoutBase.rulePack.rulesStrings.17"><s>building-&gt;Centre</s><r>building-&gt;Центр</r></e>
+  <e k="D" t="RulePackDef" key="ROBTRG_NamerGoutBase.rulePack.rulesStrings.18"><s>building-&gt;Institute</s><r>building-&gt;Институт</r></e>
+  <e k="D" t="RulePackDef" key="ROBTRG_NamerGoutBase.rulePack.rulesStrings.19"><s>concept-&gt;Decency</s><r>concept-&gt;Порядочность</r></e>
+  <e k="D" t="RulePackDef" key="ROBTRG_NamerGoutBase.rulePack.rulesStrings.2"><s>r_name(p=0.4)-&gt;[building] of [concept]</s><r>r_name(p=0.4)-&gt;[building] из [concept]</r></e>
+  <e k="D" t="RulePackDef" key="ROBTRG_NamerGoutBase.rulePack.rulesStrings.20"><s>concept-&gt;Purity</s><r>concept-&gt;Чистота</r></e>
+  <e k="D" t="RulePackDef" key="ROBTRG_NamerGoutBase.rulePack.rulesStrings.21"><s>concept-&gt;Good Conduct</s><r>concept-&gt;Хорошее поведение</r></e>
+  <e k="D" t="RulePackDef" key="ROBTRG_NamerGoutBase.rulePack.rulesStrings.22"><s>concept-&gt;Family Values</s><r>concept-&gt;Семейные ценности</r></e>
+  <e k="D" t="RulePackDef" key="ROBTRG_NamerGoutBase.rulePack.rulesStrings.23"><s>concept-&gt;Respectability</s><r>concept-&gt;Респектабельность</r></e>
+  <e k="D" t="RulePackDef" key="ROBTRG_NamerGoutBase.rulePack.rulesStrings.3"><s>quality-&gt;Decent</s><r>quality-&gt;Приличный</r></e>
+  <e k="D" t="RulePackDef" key="ROBTRG_NamerGoutBase.rulePack.rulesStrings.4"><s>quality-&gt;Righteous</s><r>quality-&gt;Праведный</r></e>
+  <e k="D" t="RulePackDef" key="ROBTRG_NamerGoutBase.rulePack.rulesStrings.5"><s>quality-&gt;Wholesome</s><r>quality-&gt;Полезный</r></e>
+  <e k="D" t="RulePackDef" key="ROBTRG_NamerGoutBase.rulePack.rulesStrings.6"><s>quality-&gt;Virtuous</s><r>quality-&gt;Добродетельный</r></e>
+  <e k="D" t="RulePackDef" key="ROBTRG_NamerGoutBase.rulePack.rulesStrings.7"><s>quality-&gt;Upright</s><r>quality-&gt;Вертикальный</r></e>
+  <e k="D" t="RulePackDef" key="ROBTRG_NamerGoutBase.rulePack.rulesStrings.8"><s>quality-&gt;Proper</s><r>quality-&gt;Правильный</r></e>
+  <e k="D" t="RulePackDef" key="ROBTRG_NamerGoutBase.rulePack.rulesStrings.9"><s>quality-&gt;Modest</s><r>quality-&gt;Скромный</r></e>
+  <e k="D" t="RulePackDef" key="ROBTRG_NamerRoleRepopulation.rulePack.rulesStrings.0"><s>firstPart-&gt;cradle</s><r>firstPart-&gt;колыбель</r></e>
+  <e k="D" t="RulePackDef" key="ROBTRG_NamerRoleRepopulation.rulePack.rulesStrings.1"><s>firstPart-&gt;kin</s><r>firstPart-&gt;родственник</r></e>
+  <e k="D" t="RulePackDef" key="ROBTRG_NamerRoleRepopulation.rulePack.rulesStrings.2"><s>firstPart-&gt;seed</s><r>firstPart-&gt;семя</r></e>
+  <e k="D" t="RulePackDef" key="ROBTRG_NamerRoleRepopulation.rulePack.rulesStrings.3"><s>firstPart-&gt;hearth</s><r>firstPart-&gt;очаг</r></e>
+  <e k="D" t="RulePackDef" key="ROBTRG_NamerRoleRepopulation.rulePack.rulesStrings.4"><s>firstPart-&gt;brood</s><r>firstPart-&gt;выводок</r></e>
+  <e k="D" t="SpeechStyleDef" key="ROBTRG_Speech_British.description"><s>Talks like a proper London Cockney: dropped letters, rhyming-slang flavour and a lot of mate. English only.</s><r>Разговаривает как настоящий лондонский кокни: пропущенные буквы, рифмованный сленг и много мата. Только английский.</r></e>
+  <e k="D" t="SpeechStyleDef" key="ROBTRG_Speech_British.label"><s>British</s><r>Британский</r></e>
+  <e k="D" t="SpeechStyleDef" key="ROBTRG_Speech_Scottish.description"><s>Talks like they are from Scotland: aye, wee, och and ken. English only.</s><r>Разговаривает так, будто они из Шотландии: да, ви, оч и кен. Только английский.</r></e>
+  <e k="D" t="SpeechStyleDef" key="ROBTRG_Speech_Scottish.label"><s>Scottish</s><r>Шотландский</r></e>
+  <e k="D" t="SpeechStyleDef" key="ROBTRG_Speech_Scouse.description"><s>Talks like they are from Liverpool: la, sound, boss and dead good. English only.</s><r>Разговаривает так, будто они из Ливерпуля: ла, звук, босс и чертовски хорош. Только английский.</r></e>
+  <e k="D" t="SpeechStyleDef" key="ROBTRG_Speech_Scouse.label"><s>Scouse</s><r>Скаус</r></e>
+  <e k="D" t="SpeechStyleDef" key="ROBTRG_Speech_Yorkie.description"><s>Talks like they are from Yorkshire: blunt, thrifty with words, fond of t' and nowt. English only.</s><r>Разговаривает так, как будто они из Йоркшира: прямолинейны, экономны на словах, любят всякую всячину. Только английский.</r></e>
+  <e k="D" t="SpeechStyleDef" key="ROBTRG_Speech_Yorkie.label"><s>Yorkie</s><r>Йорки</r></e>
+  <e k="D" t="ThingDef" key="ROBTRG_CondomDispenser.comps.1.fuelGizmoLabel"><s>Condoms</s><r>Презервативы</r></e>
+  <e k="D" t="ThingDef" key="ROBTRG_CondomDispenser.comps.1.fuelLabel"><s>Condoms</s><r>Презервативы</r></e>
+  <e k="D" t="ThingDef" key="ROBTRG_CondomDispenser.comps.1.outOfFuelMessage"><s>No condoms</s><r>Никаких презервативов</r></e>
+  <e k="D" t="ThingDef" key="ROBTRG_ParkedShuttle.description"><s>A shuttle on the landing pad, waiting for its passengers.</s><r>Шаттл на посадочной площадке в ожидании пассажиров.</r></e>
+  <e k="D" t="ThingDef" key="ROBTRG_ParkedShuttle.label"><s>shuttle</s><r>шаттл</r></e>
+  <e k="D" t="ThingDef" key="ROBTRG_ShuttleArriving.label"><s>shuttle (arriving)</s><r>шаттл (прибытие)</r></e>
+  <e k="D" t="ThingDef" key="ROBTRG_ShuttleLeaving.label"><s>shuttle (leaving)</s><r>шаттл (уходящий)</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Post_1"><s>innit</s><r>innit</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Post_10"><s>cheers then</s><r>тогда ура</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Post_11"><s>if you ask me</s><r>если ты спросишь меня</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Post_12"><s>believe it</s><r>поверь в это</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Post_13"><s>dead right</s><r>совершенно верно</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Post_14"><s>you know</s><r>ты знаешь</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Post_15"><s>wouldn't you say</s><r>ты бы не сказал</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Post_16"><s>that's the truth</s><r>это правда</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Post_2"><s>mate</s><r>приятель</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Post_3"><s>me old china</s><r>я старый фарфор</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Post_4"><s>no word of a lie</s><r>ни слова лжи</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Post_5"><s>I tell ya</s><r>Я говорю тебе</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Post_6"><s>know what I mean</s><r>знаю, что я имею в виду</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Post_7"><s>ya get me</s><r>да, пойми меня</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Post_8"><s>bruv</s><r>брув</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Post_9"><s>on me mum's life</s><r>на мне жизнь мамы</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Pre_1"><s>Oi!</s><r>Привет!</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Pre_10"><s>Lawks!</s><r>Лоукс!</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Pre_11"><s>Bless me!</s><r>Благослови меня!</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Pre_12"><s>Cor blimey!</s><r>Чертов цвет!</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Pre_13"><s>Well I never!</s><r>Ну я никогда!</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Pre_14"><s>Gawd bless!</s><r>Господи, благослови!</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Pre_15"><s>Blimey O'Reilly!</s><r>Черт возьми, О'Рейли!</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Pre_16"><s>'Ello, 'ello!</s><r>«Это, это!»</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Pre_2"><s>Blimey!</s><r>Черт возьми!</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Pre_3"><s>Cor!</s><r>Кор!</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Pre_4"><s>Gor blimey!</s><r>Gor blimey!</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Pre_5"><s>Strewth!</s><r>Стрют!</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Pre_6"><s>'Ere,</s><r>'Э,</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Pre_7"><s>Well, strike me!</s><r>Ну, ударь меня!</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Pre_8"><s>Oi oi!</s><r>Привет, привет!</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Pre_9"><s>Crikey!</s><r>Черт возьми!</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_1"><s>my|me</s><r>мой|я</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_10"><s>very|proper</s><r>очень|правильный</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_11"><s>truly|proper</s><r>действительно|правильный</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_12"><s>really|well</s><r>правда|ну</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_13"><s>good|top</s><r>хорошо|топ</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_14"><s>nothing|nuffink</s><r>ничего | тупица</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_15"><s>something|summink</s><r>что-то|сводить</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_16"><s>everything|everyfink</s><r>всё | всё</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_17"><s>anything|anyfink</s><r>что угодно | что угодно</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_18"><s>money|readies</s><r>деньги|готово</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_19"><s>silver|dosh</s><r>серебро | дош</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_2"><s>you|ya</s><r>ты|да</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_20"><s>cash|dosh</s><r>наличные | дош</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_21"><s>coin|quid</s><r>монета|что</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_22"><s>coins|quid</s><r>монеты|фунт</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_23"><s>room|gaff</s><r>комната|гаф</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_24"><s>house|gaff</s><r>дом|гаф</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_25"><s>tired|knackered</s><r>усталый|измотанный</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_26"><s>eyes|mincers</s><r>глаза|мясорубки</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_27"><s>think|fink</s><r>думать|думать</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_28"><s>thing|fing</s><r>вещь|фин</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_29"><s>things|fings</s><r>вещи|пальцы</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_3"><s>your|yer</s><r>твой|твой</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_30"><s>thought|fort</s><r>мысль|форт</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_31"><s>thank|fank</s><r>спасибо|фанк</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_32"><s>thanks|fanks</s><r>спасибо|спасибо</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_33"><s>with|wiv</s><r>с|вив</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_34"><s>this|dis</s><r>это|дис</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_35"><s>that|dat</s><r>это|что</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_36"><s>that's|dat's</s><r>это|это</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_37"><s>them|'em</s><r>они | они</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_38"><s>mother|muvver</s><r>мать|муввер</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_39"><s>brother|bruvver</s><r>брат|бруввер</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_4"><s>you're|yer</s><r>ты | да</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_40"><s>hey|oi</s><r>эй|ой</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_41"><s>hello|'ello</s><r>привет</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_42"><s>food|grub</s><r>еда|жратва</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_43"><s>meal|nosh</s><r>еда|нош</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_44"><s>dinner|scran</s><r>ужин|сбежать</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_45"><s>breakfast|brekkie</s><r>завтрак</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_46"><s>tea|cuppa</s><r>чай|чашка</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_47"><s>drinks|bevvies</s><r>напитки|закуски</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_48"><s>bar|boozer</s><r>бар | пьяница</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_49"><s>toilet|khazi</s><r>туалет|хази</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_5"><s>yes|yeah</s><r>да|да</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_50"><s>sleep|kip</s><r>спать|кип</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_51"><s>tomorrow|tomorrer</s><r>завтра|завтра</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_52"><s>morning|mornin'</s><r>утро|утро</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_53"><s>evening|evenin'</s><r>вечер|вечер</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_54"><s>always|allus</s><r>всегда|аллус</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_55"><s>about|'bout</s><r>о|о</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_56"><s>just|jus'</s><r>просто|просто</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_57"><s>what|wot</s><r>что|что</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_58"><s>out|aht</s><r>вне|ах</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_59"><s>hungry|starvin'</s><r>голодный | голодный</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_6"><s>isn't|ain't</s><r>нет | нет</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_60"><s>nice|lush</s><r>красивый|пышный</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_61"><s>lovely|luvverly</s><r>прекрасный|роскошный</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_62"><s>wonderful|cracking</s><r>чудесно|потрясающе</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_63"><s>brilliant|ace</s><r>блестящий | туз</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_64"><s>splendid|smashin'</s><r>великолепно|потрясающе</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_65"><s>fine|sorted</s><r>штраф|отсортированный</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_66"><s>happy|chuffed</s><r>счастливый | довольный</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_67"><s>sad|gutted</s><r>грустный|выпотрошенный</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_68"><s>stupid|daft</s><r>глупый|безумный</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_69"><s>dirty|mucky</s><r>грязный | грязный</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_7"><s>aren't|ain't</s><r>нет | нет</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_70"><s>cold|parky</s><r>холодный|парковый</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_71"><s>hot|boilin'</s><r>горячий|кипящий</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_72"><s>believe|reckon</s><r>верить|считать</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_73"><s>quite|dead</s><r>совсем|мертвый</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_74"><s>moment|mo</s><r>момент|мес</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_75"><s>minute|tick</s><r>минута|тик</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_76"><s>party|knees-up</s><r>вечеринка|на коленях</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_77"><s>music|tunes</s><r>музыка|мелодии</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_78"><s>kids|nippers</s><r>дети|щипцы</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_79"><s>mess|shambles</s><r>беспорядок | бардак</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_8"><s>friend|mate</s><r>друг | приятель</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_80"><s>head|loaf</s><r>голова|буханка</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_81"><s>feet|plates</s><r>ноги|плиты</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_82"><s>hands|mitts</s><r>руки|рукавицы</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_83"><s>nose|conk</s><r>нос|конк</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_84"><s>teeth|choppers</s><r>зубы|чопперы</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_85"><s>stairs|apples and pears</s><r>лестница|яблоки и груши</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_86"><s>face|boat race</s><r>лицо|гонка на лодках</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_87"><s>stomach|guts</s><r>желудок|кишки</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_88"><s>bye|ta-ra</s><r>пока|та-ра</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_89"><s>people|folk</s><r>люди|народ</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_9"><s>friends|mates</s><r>друзья|товарищи</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_90"><s>gone|gorn</s><r>ушел|горн</r></e>
+  <e k="K" key="ROBTRG_Speech_British_Sub_91"><s>paid|forked out</s><r>заплатил | раскошелился</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_100"><s>thing|trinket</s><r>вещь|безделушка</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_101"><s>things|trinkets</s><r>вещи|безделушки</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_36"><s>everyone|all hands</s><r>все | все в руки</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_37"><s>someone|a shipmate</s><r>кто-то | товарищ по плаванию</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_38"><s>nothing|naught</s><r>ничего | ничего</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_39"><s>stairs|ladder</s><r>лестница|лестница</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_40"><s>floor|deck</s><r>пол|палуба</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_41"><s>door|hatch</s><r>дверь|люк</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_42"><s>window|porthole</s><r>окно|иллюминатор</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_43"><s>wall|bulkhead</s><r>стена|переборка</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_44"><s>lamp|lantern</s><r>лампа|фонарь</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_45"><s>table|mess table</s><r>стол|столовая</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_46"><s>desk|helm</s><r>стол|шлем</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_47"><s>music|shanty</s><r>музыка|лачуга</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_48"><s>dance|jig</s><r>танец|джиг</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_49"><s>sleep|kip</s><r>спать|кип</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_50"><s>tired|weary</s><r>усталый | утомленный</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_51"><s>lovely|fine</s><r>прекрасный|хорошо</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_52"><s>wonderful|bonny</s><r>замечательный|красивый</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_53"><s>brilliant|shipshape</s><r>блестящий|форма корабля</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_54"><s>good|grand</s><r>хорошо|великолепно</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_55"><s>terrible|cursed</s><r>ужасный|проклятый</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_56"><s>bad|foul</s><r>плохой | фол</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_57"><s>happy|merry</s><r>счастливый|веселый</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_58"><s>quiet|becalmed</s><r>тихо|спокойно</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_59"><s>very|mighty</s><r>очень|могучий</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_60"><s>oh|arr</s><r>ох|арр</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_61"><s>ah|arr</s><r>ах|арр</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_62"><s>honestly|in truth</s><r>честно | по правде говоря</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_63"><s>maybe|belike</s><r>может быть | похоже</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_64"><s>never|ne'er</s><r>никогда | никогда</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_65"><s>of|o'</s><r>из|о'</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_66"><s>for|fer</s><r>для | для</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_67"><s>and|an'</s><r>и |</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_68"><s>here|aboard</s><r>здесь|на борту</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_69"><s>there|yonder</s><r>там|там</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_70"><s>down|below</s><r>вниз|ниже</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_71"><s>out|ashore</s><r>на берегу | на берегу</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_72"><s>back|aft</s><r>назад|на корму</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_73"><s>behind|astern</s><r>позади | за кормой</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_74"><s>before|afore</s><r>до | до</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_75"><s>see|spy</s><r>видеть|шпионить</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_76"><s>look|spy</s><r>смотреть|шпионить</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_77"><s>stop|belay</s><r>остановка|страховка</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_78"><s>wait|stand by</s><r>ждать | ждать</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_79"><s>waiting|standing by</s><r>ожидание | ожидание</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_80"><s>find|spot</s><r>найти|найти</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_81"><s>go|sail</s><r>идти | плыть</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_82"><s>going|sailing</s><r>собирается | плывет</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_83"><s>stay|moor</s><r>остаться | пришвартоваться</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_84"><s>eat|scoff</s><r>есть|издеваться</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_85"><s>enjoy|savour</s><r>наслаждаться|наслаждаться</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_86"><s>buy|barter</s><r>покупать|обменять</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_87"><s>think|reckon</s><r>думать|считать</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_88"><s>talk|parley</s><r>разговор|переговоры</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_89"><s>wake|rouse</s><r>будить | будить</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_90"><s>laughed|hooted</s><r>засмеялся | ухнул</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_91"><s>please|pray</s><r>пожалуйста|помолитесь</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_92"><s>gift|treasure</s><r>подарок|сокровище</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_93"><s>luck|fortune</s><r>удача|удача</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_94"><s>rich|loaded</s><r>богатый|нагруженный</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_95"><s>tonight|this night</s><r>сегодня вечером | этой ночью</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_96"><s>evening|dusk</s><r>вечер|сумерки</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_97"><s>morning|dawn</s><r>утро|рассвет</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_98"><s>hour|bell</s><r>час|колокольчик</r></e>
+  <e k="K" key="ROBTRG_Speech_Pirate_Sub_99"><s>price|fee</s><r>цена|плата</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Post_1"><s>ken</s><r>кен</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Post_10"><s>me auld pal</s><r>я, старый приятель</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Post_11"><s>ye ken</s><r>да, ты знаешь</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Post_12"><s>no bad</s><r>не плохо</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Post_13"><s>wee bit</s><r>чуть-чуть</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Post_14"><s>is that no' braw</s><r>это не бравада</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Post_15"><s>dinnae fash</s><r>не модно</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Post_16"><s>cheers the noo</s><r>ура, ноо</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Post_2"><s>so it is</s><r>так это</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Post_3"><s>pal</s><r>приятель</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Post_4"><s>an' that</s><r>и это</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Post_5"><s>aye right</s><r>да, верно</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Post_6"><s>och aye</s><r>и да</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Post_7"><s>if ye ken what I mean</s><r>если ты понимаешь, что я имею в виду</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Post_8"><s>so ye are</s><r>так что ты</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Post_9"><s>by the way</s><r>кстати</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Pre_1"><s>Och!</s><r>И!</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Pre_10"><s>Hoots!</s><r>Ух!</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Pre_11"><s>Och, I see!</s><r>И я вижу!</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Pre_12"><s>Michty me!</s><r>Мичти меня!</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Pre_13"><s>Well, well!</s><r>Ну, ну!</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Pre_14"><s>Aye, so!</s><r>Мир, скажи!</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Pre_15"><s>Ach, dear!</s><r>Ах, дорогой!</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Pre_2"><s>Aye, well!</s><r>Да, ну!</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Pre_3"><s>Wheesht!</s><r>Вот это да!</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Pre_4"><s>Jings!</s><r>Джинс!</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Pre_5"><s>Crivvens!</s><r>Криввенс!</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Pre_6"><s>Och aye!</s><r>И да!</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Pre_7"><s>Well, ken!</s><r>Ну, Кен!</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Pre_8"><s>Haud yer horses!</s><r>Да здравствуют ваши лошади!</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Pre_9"><s>Ah, bonnie!</s><r>Ах, Бонни!</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_1"><s>yes|aye</s><r>да|да</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_10"><s>isn't|isnae</s><r>не |не</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_100"><s>told|tellt</s><r>рассказал | рассказал</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_11"><s>wasn't|wasnae</s><r>не было | не было</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_12"><s>couldn't|couldnae</s><r>не мог | не мог</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_13"><s>wouldn't|wouldnae</s><r>не стал бы | не стал бы</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_14"><s>doesn't|disnae</s><r>не|не отрицает</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_15"><s>know|ken</s><r>знать|кен</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_16"><s>small|wee</s><r>маленький | крошечный</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_17"><s>little|wee</s><r>маленький | крошка</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_18"><s>very|awfy</s><r>очень|ужасно</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_19"><s>home|hame</s><r>дом|дом</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_2"><s>no|nae</s><r>нет|нет</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_20"><s>own|ain</s><r>собственный | свой</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_21"><s>old|auld</s><r>старый|старый</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_22"><s>after|efter</s><r>после|после</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_23"><s>from|fae</s><r>от|фейри</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_24"><s>out|oot</s><r>вне|выход</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_25"><s>about|aboot</s><r>о|о</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_26"><s>house|hoose</s><r>дом|дом</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_27"><s>down|doon</s><r>вниз | дун</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_28"><s>now|noo</s><r>сейчас|нет</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_29"><s>too|tae</s><r>цвет</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_3"><s>not|no'</s><r>нет|нет'</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_30"><s>to|tae</s><r>то|тае</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_31"><s>of|o'</s><r>из|о'</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_32"><s>all|a'</s><r>все|а'</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_33"><s>good|braw</s><r>хорошо|браво</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_34"><s>lovely|bonnie</s><r>милая|бонни</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_35"><s>cold|baltic</s><r>холодный|балтийский</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_36"><s>child|wean</s><r>ребенок|отнимать от груди</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_37"><s>friend|pal</s><r>друг|приятель</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_38"><s>friends|pals</s><r>друзья|приятели</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_39"><s>look|keek</s><r>смотреть | смотреть</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_4"><s>my|ma</s><r>моя|ма</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_40"><s>looking|keekin'</s><r>смотрю|смотрю</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_41"><s>talk|blether</s><r>болтать|болтать</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_42"><s>right|richt</s><r>верно|рихт</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_43"><s>night|nicht</s><r>ночь|нет</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_44"><s>tomorrow|the morn</s><r>завтра | утро</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_45"><s>today|the day</s><r>сегодня | день</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_46"><s>something|somethin'</s><r>что-то | что-то</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_47"><s>nothing|nothin'</s><r>ничего | ничего</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_48"><s>every|ilka</s><r>каждый|илка</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_49"><s>just|jist</s><r>просто|суть</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_5"><s>you|ye</s><r>ты|да</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_50"><s>maybe|mibbe</s><r>может быть|миббе</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_51"><s>what|whit</s><r>что|что</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_52"><s>there|thaur</s><r>там|таур</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_53"><s>their|thair</s><r>их|волосы</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_54"><s>these|thae</s><r>эти|галстук</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_55"><s>when|whan</s><r>когда|когда</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_56"><s>with|wi'</s><r>с|с'</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_57"><s>for|fur</s><r>для|меха</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_58"><s>room|chaumer</s><r>комната|чаумер</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_59"><s>food|scran</s><r>еда|сканировать</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_6"><s>your|yer</s><r>твой|твой</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_60"><s>silver|siller</s><r>серебро | серебро</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_61"><s>window|windae</s><r>окно|винда</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_62"><s>floor|flair</s><r>пол|чутье</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_63"><s>one|ane</s><r>один | ане</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_64"><s>much|muckle</s><r>много | беспорядок</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_65"><s>was|wis</s><r>был|мудрый</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_66"><s>have|hae</s><r>есть|хэ</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_67"><s>do|dae</s><r>до|дэ</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_68"><s>going|gaun</s><r>собирается|гаун</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_69"><s>give|gie</s><r>дать|ги</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_7"><s>can't|cannae</s><r>не могу | не могу</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_70"><s>make|mak</s><r>сделать|мак</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_71"><s>people|fowk</s><r>люди|фук</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_72"><s>eyes|een</s><r>глаза|а</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_73"><s>happy|gled</s><r>счастливый|довольный</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_74"><s>tired|wabbit</s><r>усталый | заяц</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_75"><s>well|weel</s><r>ну|хорошо</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_76"><s>nice|bonnie</s><r>милая|бонни</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_77"><s>thanks|ta</s><r>спасибо|та</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_78"><s>oh|och</s><r>ох|и</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_79"><s>yeah|aye</s><r>да|да</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_8"><s>won't|willnae</s><r>не буду | не буду</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_80"><s>if|gin</s><r>если|джин</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_81"><s>but|bit</s><r>но|немного</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_82"><s>really|affa</s><r>правда|аффа</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_83"><s>wait|bide</s><r>ждать | ждать</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_84"><s>sleep|kip</s><r>спать|кип</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_85"><s>busy|thrang</s><r>занят | перегружен</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_86"><s>hot|het</s><r>горячо|это</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_87"><s>full|fou</s><r>полный|четыре</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_88"><s>angry|crabbit</s><r>злой|кролик</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_89"><s>afraid|feart</s><r>боюсь|особенность</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_9"><s>didn't|didnae</s><r>не | не сделал</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_90"><s>laugh|lauch</s><r>смеяться | смеяться</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_91"><s>cake|bannock</s><r>торт|баннок</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_92"><s>coin|bawbee</s><r>монета|баби</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_93"><s>pay|pey</s><r>платить | платить</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_94"><s>ears|lugs</s><r>уши|ушки</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_95"><s>hour|oor</s><r>час|ухо</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_96"><s>stomach|wame</s><r>желудок</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_97"><s>legs|shanks</s><r>ноги|голени</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_98"><s>cannot|cannae</s><r>не могу | канны</r></e>
+  <e k="K" key="ROBTRG_Speech_Scottish_Sub_99"><s>never|nivver</s><r>никогда|ниввер</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Post_1"><s>innit</s><r>innit</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Post_10"><s>sound as a pound</s><r>звук как фунт</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Post_11"><s>ta-ra</s><r>та-ра</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Post_12"><s>give over</s><r>сдаваться</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Post_13"><s>calm down</s><r>успокоиться</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Post_14"><s>say no more</s><r>не говори больше</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Post_15"><s>hear me</s><r>послушай меня</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Post_16"><s>not bad at all</s><r>совсем не плохо</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Post_2"><s>la</s><r>тот</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Post_3"><s>like</s><r>нравиться</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Post_4"><s>me old mucker</s><r>я, старый придурок</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Post_5"><s>dead good, that</s><r>чертовски хорошо, что</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Post_6"><s>so it is</s><r>так это</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Post_7"><s>wack</s><r>дурак</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Post_8"><s>to be fair</s><r>быть справедливым</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Post_9"><s>I swear down</s><r>Я клянусь</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Pre_1"><s>Ey!</s><r>Эй!</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Pre_10"><s>Ey, wack,</s><r>Эй, вак,</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Pre_11"><s>Gerroff!</s><r>Джеррофф!</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Pre_12"><s>Ah, go on then,</s><r>Ах, продолжай тогда,</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Pre_13"><s>Right, listen,</s><r>Хорошо, слушай,</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Pre_14"><s>Ahh, lovely,</s><r>Ах, мило</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Pre_15"><s>Hiya, la,</s><r>Эй, ла,</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Pre_16"><s>Sound, la,</s><r>Звук, ля,</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Pre_17"><s>Well, I never,</s><r>Ну, я никогда,</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Pre_2"><s>Ey up, la,</s><r>Эй, ла,</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Pre_3"><s>Aw, la,</s><r>Да, ла,</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Pre_4"><s>Calm down, calm down!</s><r>Успокойся, успокойся!</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Pre_5"><s>Dead good,</s><r>Чертовски хорошо,</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Pre_6"><s>Well sound,</s><r>Ну звук,</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Pre_7"><s>Blimey!</s><r>Черт возьми!</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Pre_8"><s>Crikey!</s><r>Черт возьми!</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Pre_9"><s>Oh, la,</s><r>О боже,</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_1"><s>my|me</s><r>мой|я</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_10"><s>fine|sound</s><r>хорошо|хорошо</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_11"><s>perfect|boss</s><r>идеальный|босс</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_12"><s>tired|knackered</s><r>усталый|измотанный</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_13"><s>food|scran</s><r>еда|сканировать</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_14"><s>meal|scran</s><r>еда|скран</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_15"><s>money|wedge</s><r>деньги|клин</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_16"><s>silver|dosh</s><r>серебро | дош</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_17"><s>room|gaff</s><r>комната|гаф</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_18"><s>hotel|gaff</s><r>отель|гаф</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_19"><s>sleep|kip</s><r>спать|кип</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_2"><s>your|yer</s><r>твой|твой</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_20"><s>dinner|tea</s><r>ужин|чай</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_21"><s>friend|wack</s><r>друг|ненормальный</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_22"><s>eat|scoff</s><r>есть|издеваться</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_23"><s>hungry|clammin'</s><r>голодный | хохотать</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_24"><s>yes|aye</s><r>да|да</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_25"><s>thanks|ta</s><r>спасибо|та</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_26"><s>stop|give over</s><r>остановиться | сдать</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_27"><s>really|proper</s><r>действительно|правильный</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_28"><s>truly|proper</s><r>действительно|правильный</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_29"><s>honestly|straight up</s><r>честно | прямо</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_3"><s>you|youse</s><r>ты|ты</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_30"><s>nothing|nowt</s><r>ничего|ничего</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_31"><s>something|somethin'</s><r>что-то | что-то</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_32"><s>anything|owt</s><r>что-нибудь |</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_33"><s>everything|the lot</s><r>все | много</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_34"><s>oh|ah</s><r>ох|ах</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_35"><s>think|reckon</s><r>думать|считать</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_36"><s>look|lookit</s><r>смотреть|смотреть</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_37"><s>because|'cos</s><r>потому что | потому что</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_38"><s>what|wha'</s><r>что|что</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_39"><s>music|tunes</s><r>музыка|мелодии</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_4"><s>them|em</s><r>они|эм</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_40"><s>morning|mornin'</s><r>утро|утро</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_41"><s>evening|night</s><r>вечер|ночь</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_42"><s>tomorrow|tomorra</s><r>завтра|томорра</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_43"><s>shoes|boots</s><r>туфли|сапоги</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_44"><s>cold|perishin'</s><r>холодно | погибает</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_45"><s>hot|roasting</s><r>горячий|обжарка</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_46"><s>dirty|manky</s><r>грязный|грязный</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_47"><s>brilliant|boss</s><r>гениальный|босс</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_48"><s>wonderful|boss</s><r>замечательный|босс</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_49"><s>splendid|sound</s><r>великолепно|звучно</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_5"><s>myself|meself</s><r>сам | я</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_50"><s>beautiful|boss</s><r>красивая|босс</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_51"><s>problem|pickle</s><r>проблема|мариновать</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_52"><s>stuff|gear</s><r>вещи|снаряжение</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_53"><s>gift|pressie</s><r>подарок|давление</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_54"><s>mum|our mam</s><r>мама|наша мама</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_55"><s>brother|our kid</s><r>брат|наш ребенок</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_56"><s>customer|punter</s><r>клиент|покупатель</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_57"><s>guest|punter</s><r>гость | игрок</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_58"><s>coin|quid</s><r>монета|что</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_59"><s>coins|quid</s><r>монеты|фунт</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_6"><s>very|dead</s><r>очень|мертвый</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_60"><s>rich|minted</s><r>богатый|отчеканенный</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_61"><s>poor|skint</s><r>бедняк | шкура</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_62"><s>lucky|jammy</s><r>повезло|джемми</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_63"><s>sad|gutted</s><r>грустный|выпотрошенный</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_64"><s>thirsty|parched</s><r>жаждущий | пересохший</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_65"><s>isn't|int</s><r>не |целое</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_66"><s>don't|dun't</s><r>не | не</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_67"><s>i'm|ah'm</s><r>я|ааа</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_68"><s>soup|scouse</s><r>суп|скаус</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_69"><s>bread|barm</s><r>хлеб|барм</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_7"><s>lovely|mint</s><r>прекрасный|мятный</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_70"><s>dust|muck</s><r>пыль | грязь</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_71"><s>ages|donkey's years</s><r>возраст|ослиные годы</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_72"><s>told|telt</s><r>таможня|палатка</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_73"><s>quickly|sharpish</s><r>быстро | резко</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_74"><s>maybe|mebbe</s><r>может быть|может быть</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_75"><s>talk|natter</s><r>болтовня|болтовня</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_76"><s>stomach|belly</s><r>желудок | живот</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_77"><s>head|noggin</s><r>голова | голова</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_78"><s>hands|mitts</s><r>руки|рукавицы</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_79"><s>feet|plates</s><r>ноги|плиты</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_8"><s>good|sound</s><r>хорошо|хорошо</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_80"><s>face|mush</s><r>лицо|каша</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_81"><s>eyes|peepers</s><r>глаза|гляделки</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_82"><s>nose|hooter</s><r>нос|гудок</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_83"><s>legs|pins</s><r>ножки|булавки</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_84"><s>ears|lugs</s><r>уши|ушки</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_85"><s>cash|dosh</s><r>наличные | дош</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_86"><s>pounds|quid</s><r>фунты|фунты</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_87"><s>toilet|bog</s><r>туалет|болото</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_88"><s>bed|kip</s><r>кровать|курица</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_89"><s>dance|bop</s><r>танец|боп</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_9"><s>nice|boss</s><r>хороший|босс</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_90"><s>party|do</s><r>вечеринка|делать</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_91"><s>song|tune</s><r>песня|мелодия</r></e>
+  <e k="K" key="ROBTRG_Speech_Scouse_Sub_92"><s>fun|a laugh</s><r>веселье|смех</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_100"><s>that's|that is</s><r>это|это</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_101"><s>won't|will not</s><r>не будет | не будет</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_102"><s>didn't|did not</s><r>не | не сделал</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_103"><s>oh|good heavens</s><r>ох|боже мой</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_104"><s>ugh|dear me</s><r>тьфу | боже мой</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_105"><s>thanks|many thanks</s><r>спасибо|большое спасибо</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_106"><s>today|this very day</s><r>сегодня | в этот самый день</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_40"><s>bread|brioche</s><r>хлеб|булочка</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_41"><s>soup|consomme</s><r>суп|потреблять</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_42"><s>cake|gateau</s><r>торт|торт</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_43"><s>staff|household</s><r>персонал|бытовое хозяйство</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_44"><s>waiter|footman</s><r>официант|лакей</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_45"><s>host|proprietor</s><r>хозяин|владелец</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_46"><s>coin|guinea</s><r>монета|гвинея</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_47"><s>coins|guineas</s><r>монеты|гини</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_48"><s>purse|reticule</s><r>кошелек|ридикюль</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_49"><s>price|tariff</s><r>цена|тариф</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_50"><s>buy|procure</s><r>купить|закупить</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_51"><s>everything|the whole lot</s><r>всё | всё</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_52"><s>someone|a soul</s><r>кто-то | душа</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_53"><s>somebody|a soul</s><r>кто-то | душа</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_54"><s>anyone|any soul</s><r>кто угодно | любая душа</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_55"><s>nobody|not a soul</s><r>никто | ни души</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_56"><s>everyone|every soul</s><r>все | каждая душа</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_57"><s>tonight|this evening</s><r>сегодня вечером | сегодня вечером</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_58"><s>morning|forenoon</s><r>утро | полдень</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_59"><s>moment|instant</s><r>момент|мгновенный</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_60"><s>birthday|natal day</s><r>день рождения | день рождения</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_61"><s>door|entrance</s><r>дверь|вход</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_62"><s>window|casement</s><r>окно|створка</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_63"><s>chair|settee</s><r>стул|диван</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_64"><s>floor|parquet</s><r>пол|паркет</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_65"><s>curtains|drapes</s><r>шторы|портьеры</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_66"><s>feet|extremities</s><r>ноги|конечности</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_67"><s>eyes|orbs</s><r>глаза|шарья</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_68"><s>heart|bosom</s><r>сердце|грудь</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_69"><s>luck|fortune</s><r>удача|удача</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_70"><s>idea|notion</s><r>идея | понятие</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_71"><s>word|expression</s><r>слово|выражение</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_72"><s>life|existence</s><r>жизнь|существование</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_73"><s>lobby|foyer</s><r>вестибюль|фойе</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_74"><s>corridor|passage</s><r>коридор|проход</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_75"><s>hall|vestibule</s><r>зал|прихожая</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_76"><s>desk|bureau</s><r>стол|бюро</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_77"><s>bags|luggage</s><r>сумки|багаж</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_78"><s>box|casket</s><r>коробка|шкатулка</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_79"><s>shoes|brogues</s><r>обувь|броги</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_80"><s>party|soiree</s><r>вечеринка|вечеринка</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_81"><s>quickly|with alacrity</s><r>быстро | с готовностью</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_82"><s>soon|shortly</s><r>скоро | скоро</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_83"><s>again|once more</s><r>еще раз | еще раз</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_84"><s>maybe|perhaps</s><r>возможно | возможно</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_85"><s>hello|good day</s><r>здравствуйте|добрый день</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_86"><s>goodbye|cheerio</s><r>до свидания|здравствуйте</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_87"><s>okay|very well</s><r>окей | очень хорошо</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_88"><s>bit|trifle</s><r>немного | мелочь</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_89"><s>honestly|frankly</s><r>честно | откровенно</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_90"><s>truly|indubitably</s><r>действительно | несомненно</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_91"><s>sure|certain</s><r>уверен | уверен</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_92"><s>always|invariably</s><r>всегда|неизменно</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_93"><s>my|one's</s><r>мой|один</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_94"><s>me|one</s><r>я|один</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_95"><s>isn't|is not</s><r>нет | нет</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_96"><s>don't|do not</s><r>не | не</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_97"><s>can't|cannot</s><r>не могу | не могу</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_98"><s>i'm|I am</s><r>я|я</r></e>
+  <e k="K" key="ROBTRG_Speech_UpperClass_Sub_99"><s>it's|it is</s><r>это|это</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Post_1"><s>innit</s><r>innit</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Post_10"><s>duck</s><r>утка</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Post_11"><s>pet</s><r>домашний питомец</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Post_12"><s>champion</s><r>чемпион</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Post_13"><s>and that's a fact</s><r>и это факт</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Post_14"><s>'appen</s><r>'приложение</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Post_15"><s>straight up</s><r>прямо вверх</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Post_16"><s>mind</s><r>разум</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Post_2"><s>me old mucker</s><r>я, старый придурок</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Post_3"><s>if tha asks me</s><r>если ты спросишь меня</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Post_4"><s>reet enough</s><r>достаточно перечитывать</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Post_5"><s>I'll tell thee that for nowt</s><r>Я скажу тебе это пока</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Post_6"><s>and no mistake</s><r>и никакой ошибки</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Post_7"><s>I'll be bound</s><r>Я буду связан</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Post_8"><s>for sure</s><r>конечно</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Post_9"><s>mate</s><r>приятель</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Pre_1"><s>Blimey!</s><r>Черт возьми!</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Pre_10"><s>Now then,</s><r>Итак,</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Pre_11"><s>Right then,</s><r>Прямо тогда,</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Pre_12"><s>Oh aye,</s><r>О да,</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Pre_13"><s>Well now,</s><r>Ну, теперь,</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Pre_14"><s>Ah, well,</s><r>Ах, ну,</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Pre_15"><s>Happen,</s><r>Случаться,</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Pre_16"><s>Eh, bless us,</s><r>Эх, благослови нас,</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Pre_2"><s>Crikey!</s><r>Черт возьми!</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Pre_3"><s>Ey up,</s><r>Эй, вверх,</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Pre_4"><s>By 'eck,</s><r>Черт возьми,</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Pre_5"><s>Ee by gum,</s><r>Ээ по жвачке,</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Pre_6"><s>Nay,</s><r>Нет,</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Pre_7"><s>Aye,</s><r>Да,</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Pre_8"><s>Well I'll go to t' foot of our stairs,</s><r>Что ж, я пойду к подножию нашей лестницы,</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Pre_9"><s>Well, I never,</s><r>Ну, я никогда,</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_1"><s>the|t'</s><r>|т'</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_10"><s>anything|owt</s><r>что-нибудь |</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_100"><s>drink|brew</s><r>пить|заваривать</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_101"><s>drinks|brews</s><r>напитки|варения</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_102"><s>cake|parkin</s><r>торт|паркин</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_103"><s>bread|barm</s><r>хлеб|барм</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_104"><s>soup|broth</s><r>суп|бульон</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_105"><s>sofa|settee</s><r>диван|диван</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_106"><s>boss|gaffer</s><r>босс|начальник</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_107"><s>hungry|clemmed</s><r>голодный|зажатый</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_108"><s>wallet|purse</s><r>кошелек|кошелек</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_11"><s>something|summat</s><r>что-то | сумма</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_12"><s>everything|everythin'</s><r>всё | всё</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_13"><s>isn't|in't</s><r>нет | нет</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_14"><s>wasn't|weren't</s><r>не было | не было</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_15"><s>was|were</s><r>был | были</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_16"><s>very|reet</s><r>очень|очень</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_17"><s>right|reet</s><r>верно|рет</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_18"><s>good|grand</s><r>хорошо|великолепно</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_19"><s>lovely|champion</s><r>прекрасный|чемпион</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_2"><s>am|be</s><r>я | буду</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_20"><s>dinner|tea</s><r>ужин|чай</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_21"><s>food|grub</s><r>еда|жратва</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_22"><s>ate|et</s><r>ел|и</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_23"><s>mad|barmy</s><r>безумный | сумасшедший</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_24"><s>silly|daft</s><r>глупо|безумно</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_25"><s>talk|natter</s><r>болтовня|болтовня</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_26"><s>fine|reet fine</s><r>хорошо|очень хорошо</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_27"><s>money|brass</s><r>деньги|латунь</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_28"><s>coin|copper</s><r>монета|медь</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_29"><s>coins|coppers</s><r>монеты|медь</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_3"><s>are|be</s><r>являются|быть</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_30"><s>tired|fair worn out</s><r>устал | изрядно устал</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_31"><s>cold|parky</s><r>холодный|парковый</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_32"><s>look|gander</s><r>смотреть|смотреть</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_33"><s>of|o'</s><r>из|о'</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_34"><s>out|aht</s><r>вне|ах</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_35"><s>about|abaht</s><r>о|абате</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_36"><s>with|wi'</s><r>с|с'</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_37"><s>without|wi'out</s><r>без|без</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_38"><s>from|fro'</s><r>откуда|откуда'</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_39"><s>than|nor</s><r>чем|ни</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_4"><s>my|me</s><r>мой|я</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_40"><s>has|'as</s><r>имеет|'как</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_41"><s>have|'ave</s><r>иметь | иметь</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_42"><s>had|'ad</s><r>имел объявление</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_43"><s>don't|dunt</s><r>не | не дуйся</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_44"><s>doesn't|dunt</s><r>не|тупит</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_45"><s>going|goin'</s><r>иду | иду</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_46"><s>coming|comin'</s><r>придёт | придёт</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_47"><s>getting|gettin'</s><r>получать | получать</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_48"><s>waiting|waitin'</s><r>ожидание | ожидание</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_49"><s>watching|watchin'</s><r>смотрю|смотрю</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_5"><s>you|tha</s><r>ты|та</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_50"><s>always|allus</s><r>всегда|аллус</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_51"><s>never|neer</s><r>никогда | вниз</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_52"><s>again|agen</s><r>снова|аген</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_53"><s>before|afore</s><r>до | до</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_54"><s>because|'cos</s><r>потому что | потому что</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_55"><s>maybe|mebbe</s><r>может быть|может быть</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_56"><s>tomorrow|tomorrer</s><r>завтра|завтра</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_57"><s>night|neet</s><r>ночь|нет</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_58"><s>tonight|t'neet</s><r>сегодня вечером|нет</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_59"><s>morning|mornin'</s><r>утро|утро</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_6"><s>you're|tha's</s><r>ты|это</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_60"><s>house|'ouse</s><r>дом|дом</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_61"><s>here|'ere</s><r>здесь | здесь</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_62"><s>there|theer</s><r>там|там</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_63"><s>there's|theer's</s><r>есть | есть</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_64"><s>where|wheer</s><r>где|где</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_65"><s>them|'em</s><r>они | они</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_66"><s>our|us</s><r>наш|нас</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_67"><s>hot|'ot</s><r>жарко|не</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_68"><s>hard|'ard</s><r>жесткий | жесткий</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_69"><s>heart|'eart</s><r>сердце|'сердце</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_7"><s>yes|aye</s><r>да|да</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_70"><s>hear|'ear</s><r>слышать|ухо</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_71"><s>head|'ead</s><r>голова|'голова</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_72"><s>hand|'and</s><r>рука|'и</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_73"><s>hour|'our</s><r>час|'наш</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_74"><s>how|'ow</s><r>как|оу</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_75"><s>think|reckon</s><r>думать|считать</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_76"><s>friend|mate</s><r>друг | приятель</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_77"><s>friends|mates</s><r>друзья|товарищи</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_78"><s>enough|enow</s><r>достаточно | достаточно</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_79"><s>really|proper</s><r>действительно|правильный</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_8"><s>no|nay</s><r>нет|нет</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_80"><s>brilliant|smashin'</s><r>блестящий | потрясающий</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_81"><s>splendid|top hole</s><r>великолепная|верхняя дырка</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_82"><s>happy|chuffed</s><r>счастливый | довольный</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_83"><s>glad|reet pleased</s><r>рад|очень доволен</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_84"><s>expensive|dear</s><r>дорогой | дорогой</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_85"><s>dirty|mucky</s><r>грязный | грязный</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_86"><s>tasty|scrumptious</s><r>вкусно|восхитительно</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_87"><s>sleep|kip</s><r>спать|кип</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_88"><s>moment|mo</s><r>момент|мес</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_89"><s>thanks|ta</s><r>спасибо|та</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_9"><s>nothing|nowt</s><r>ничего|ничего</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_90"><s>smell|pong</s><r>запах|понг</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_91"><s>move|shift</s><r>переместить | сдвинуть</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_92"><s>around|round</s><r>вокруг | круглый</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_93"><s>and|an'</s><r>и |</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_94"><s>now|nah</s><r>сейчас|нет</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_95"><s>told|telt</s><r>таможня|палатка</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_96"><s>came|come</s><r>пришел | пришел</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_97"><s>knew|knowed</s><r>знал | знал</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_98"><s>myself|meself</s><r>сам | я</r></e>
+  <e k="K" key="ROBTRG_Speech_Yorkie_Sub_99"><s>beer|ale</s><r>пиво|эль</r></e>
+</AutoTranslateCache>
