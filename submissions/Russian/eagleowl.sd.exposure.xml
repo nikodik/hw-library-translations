@@ -1,0 +1,817 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="eagleowl.sd.exposure" name="[OWL] Shame &amp; Desire: Exposure" language="Russian" version="1">
+  <e k="D" t="ActionDef" key="SD_Action_SeekAudience.label"><s>seek an audience</s><r>искать аудиторию</r></e>
+  <e k="D" t="ActionDef" key="SD_Action_ShowOff.label"><s>show off</s><r>выпендриваться</r></e>
+  <e k="D" t="ActionDef" key="SD_Action_ShowStep.label"><s>undress for someone</s><r>раздеться для кого-то</r></e>
+  <e k="D" t="ActionDef" key="SD_Action_Watch.label"><s>go and watch</s><r>иди и посмотри</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_ExpressExhibitionist.goalText"><s>Be seen masturbating or having sex.</s><r>Вас увидят мастурбирующим или занимающимся сексом.</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_ExpressExhibitionist.label"><s>craving an audience</s><r>жажду публики</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_ExpressVoyeur.goalText"><s>Watch someone without being noticed.</s><r>Наблюдайте за кем-то, оставаясь незамеченным.</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_ExpressVoyeur.label"><s>looking for a view</s><r>ищу вид</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_GuiltExhibitionist.goalText"><s>Stay out of sight. If it happens again, this fails.</s><r>Держись вне поля зрения. Если это произойдет снова, это не удастся.</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_GuiltExhibitionist.label"><s>trying to stop</s><r>пытаюсь остановить</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_GuiltVoyeur.goalText"><s>Keep their eyes to themselves. If it happens again, this fails.</s><r>Держите их глаза при себе. Если это произойдет снова, это не удастся.</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_GuiltVoyeur.label"><s>trying not to look</s><r>пытаюсь не смотреть</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_LetGoExhibitionist.goalText"><s>The feeling is fading. Only acting on it would stop that.</s><r>Ощущение угасает. Только действуя в соответствии с этим, можно остановить это.</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_LetGoExhibitionist.label"><s>letting go</s><r>отпускание</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_LetGoVoyeur.goalText"><s>The feeling is fading. Only acting on it would stop that.</s><r>Ощущение угасает. Только действуя в соответствии с этим, можно остановить это.</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_LetGoVoyeur.label"><s>letting go</s><r>отпускание</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_OpenUpColony.goalText"><s>Nobody here minds. Be seen undressed until it stops mattering.</s><r>Никто здесь не возражает. Пусть вас видят раздетой, пока это не перестанет иметь значение.</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_OpenUpColony.label"><s>getting used to it</s><r>привыкнуть к этому</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_OpenUpLover.goalText"><s>Be seen undressed by a lover a few times.</s><r>Несколько раз вас увидит раздетым возлюбленный.</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_OpenUpLover.label"><s>learning to trust</s><r>учусь доверять</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_SeeAnyone.goalText"><s>See {TARGET_labelShort} naked.</s><r>См. {TARGET_labelShort} обнаженным.</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_SeeAnyone.label"><s>can't stop thinking about someone</s><r>не могу перестать думать о ком-то</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_SeeLover.goalText"><s>See {TARGET_labelShort} naked.</s><r>См. {TARGET_labelShort} обнаженным.</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_SeeLover.label"><s>wants to see their lover</s><r>хочет увидеть своего возлюбленного</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_Step_Show.goalText"><s>Take the next step in being seen.</s><r>Сделайте следующий шаг к тому, чтобы вас заметили.</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_Step_Show.label"><s>wants to show a little more</s><r>хочет показать немного больше</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_Step_Watch.goalText"><s>Take the next step in watching.</s><r>Сделайте следующий шаг в просмотре.</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_Step_Watch.label"><s>wants to see a little more</s><r>хочет увидеть немного больше</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_TurnExhibitionist.goalText"><s>Be seen during sex or masturbation on three different days.</s><r>Быть замеченным во время секса или мастурбации в три разных дня.</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_TurnExhibitionist.label"><s>on the edge of something</s><r>на краю чего-то</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_TurnPrude.goalText"><s>Stay covered and out of sight until the feeling settles.</s><r>Оставайтесь укрытыми и вне поля зрения, пока чувство не утихнет.</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_TurnPrude.label"><s>withdrawing</s><r>вывод</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_TurnVoyeur.goalText"><s>Watch others several times without being noticed.</s><r>Наблюдайте за другими несколько раз, оставаясь незамеченным.</r></e>
+  <e k="D" t="FixationDef" key="SD_Fix_TurnVoyeur.label"><s>can't look away</s><r>не могу отвести взгляд</r></e>
+  <e k="D" t="HediffDef" key="SD_CoverBody.description"><s>Trying to keep people from seeing their naked body by holding it tightly.</s><r>Пытаюсь не дать людям увидеть свое обнаженное тело, крепко сжимая его.</r></e>
+  <e k="D" t="HediffDef" key="SD_CoverBody.label"><s>covering body</s><r>покрывающее тело</r></e>
+  <e k="D" t="HediffDef" key="SD_CoverBody.stages.0.label"><s>one hand free</s><r>одна рука свободна</r></e>
+  <e k="D" t="HediffDef" key="SD_CoverBody.stages.1.label"><s>one hand free</s><r>одна рука свободна</r></e>
+  <e k="D" t="HediffDef" key="SD_CoverBody.stages.2.label"><s>using both hands</s><r>используя обе руки</r></e>
+  <e k="D" t="HediffDef" key="SD_NakedTime.description"><s>naked time</s><r>обнаженное время</r></e>
+  <e k="D" t="HediffDef" key="SD_NakedTime.label"><s>naked time</s><r>обнаженное время</r></e>
+  <e k="D" t="HediffDef" key="SD_NakedTime.stages.0.label"><s>naked time</s><r>обнаженное время</r></e>
+  <e k="D" t="HediffDef" key="SD_NipSlip.description"><s>Clothing adjusts or rearranges with movement.</s><r>Одежда подстраивается или перестраивается вместе с движением.</r></e>
+  <e k="D" t="HediffDef" key="SD_NipSlip.label"><s>clothing shift</s><r>смена одежды</r></e>
+  <e k="D" t="HediffDef" key="SD_NipSlip.stages.0.label"><s>nipple</s><r>сосок</r></e>
+  <e k="D" t="HediffDef" key="SD_NotCovering.description"><s>this pawn is not covering their body.</s><r>эта пешка не прикрывает их тело.</r></e>
+  <e k="D" t="HediffDef" key="SD_NotCovering.label"><s>not covering body</s><r>не прикрывая тело</r></e>
+  <e k="D" t="HediffDef" key="SD_NotCovering.stages.0.label"><s>minor</s><r>незначительный</r></e>
+  <e k="D" t="HediffDef" key="SD_PrudeBrokenTracker.description"><s>prude broken tracker</s><r>скромный сломанный трекер</r></e>
+  <e k="D" t="HediffDef" key="SD_PrudeBrokenTracker.label"><s>prude broken tracker</s><r>скромный сломанный трекер</r></e>
+  <e k="D" t="HediffDef" key="SD_PrudeBrokenTracker.stages.0.label"><s>prude broken tracker</s><r>скромный сломанный трекер</r></e>
+  <e k="D" t="HediffDef" key="SD_PrudeDrafted.description"><s>gra gra gra gra</s><r>игра игра игра игра</r></e>
+  <e k="D" t="HediffDef" key="SD_PrudeDrafted.label"><s>this prude is drafted</s><r>эта скромница призвана</r></e>
+  <e k="D" t="HediffDef" key="SD_PrudeDrafted.stages.0.label"><s>dra</s><r>дра</r></e>
+  <e k="D" t="IdentityDef" key="SD_Identity_Exhibitionist.label"><s>exhibitionist</s><r>эксгибиционист</r></e>
+  <e k="D" t="IdentityDef" key="SD_Identity_Prude.label"><s>prude</s><r>ханжа</r></e>
+  <e k="D" t="IdentityDef" key="SD_Identity_Voyeur.label"><s>voyeur</s><r>вуайерист</r></e>
+  <e k="D" t="InteractionDef" key="SD_SceneComplain.label"><s>complaint</s><r>жалоба</r></e>
+  <e k="D" t="InteractionDef" key="SD_SceneComplain.logRulesInitiator.rulesStrings.0"><s>r_logentry-&gt;[INITIATOR_nameDef] told [RECIPIENT_nameDef] that some things should be done behind a closed door.</s><r>r_logentry-&gt;[INITIATOR_nameDef] сказал [RECIPIENT_nameDef], что некоторые дела следует делать за закрытой дверью.</r></e>
+  <e k="D" t="InteractionDef" key="SD_SceneComplain.logRulesInitiator.rulesStrings.1"><s>r_logentry-&gt;[INITIATOR_nameDef] complained to [RECIPIENT_nameDef] about having had to see [RECIPIENT_objective] at it.</s><r>r_logentry-&gt;[INITIATOR_nameDef] пожаловался [RECIPIENT_nameDef] на то, что ему пришлось увидеть [RECIPIENT_objective].</r></e>
+  <e k="D" t="InteractionDef" key="SD_SceneComplain.logRulesInitiator.rulesStrings.2"><s>r_logentry-&gt;[INITIATOR_nameDef] gave [RECIPIENT_nameDef] a piece of [INITIATOR_possessive] mind about decency.</s><r>r_logentry-&gt;[INITIATOR_nameDef] дал [RECIPIENT_nameDef] часть мыслей [INITIATOR_possessive] о порядочности.</r></e>
+  <e k="D" t="InteractionDef" key="SD_SceneCompliment.label"><s>compliment</s><r>комплимент</r></e>
+  <e k="D" t="InteractionDef" key="SD_SceneCompliment.logRulesInitiator.rulesStrings.0"><s>r_logentry-&gt;[INITIATOR_nameDef] quietly told [RECIPIENT_nameDef] that [RECIPIENT_pronoun] had looked good earlier.</s><r>r_logentry-&gt;[INITIATOR_nameDef] тихо сказал [RECIPIENT_nameDef], что [RECIPIENT_pronoun] раньше выглядел хорошо.</r></e>
+  <e k="D" t="InteractionDef" key="SD_SceneCompliment.logRulesInitiator.rulesStrings.1"><s>r_logentry-&gt;[INITIATOR_nameDef] admitted to [RECIPIENT_nameDef] that [INITIATOR_pronoun] had liked the view.</s><r>r_logentry-&gt;[INITIATOR_nameDef] признался [RECIPIENT_nameDef], что [INITIATOR_pronoun] понравился вид.</r></e>
+  <e k="D" t="InteractionDef" key="SD_SceneCompliment.logRulesInitiator.rulesStrings.2"><s>r_logentry-&gt;[INITIATOR_nameDef] paid [RECIPIENT_nameDef] a compliment about earlier.</s><r>r_logentry-&gt;[INITIATOR_nameDef] сделал [RECIPIENT_nameDef] комплимент по поводу ранее.</r></e>
+  <e k="D" t="IssueDef" key="Exhibitionism.label"><s>exhibitionism</s><r>эксгибиционизм</r></e>
+  <e k="D" t="JobDef" key="SD_GivePrivateShow.reportString"><s>Doing something.</s><r>Что-то делаю.</r></e>
+  <e k="D" t="JobDef" key="SD_ShowOff.reportString"><s>Doing something.</s><r>Что-то делаю.</r></e>
+  <e k="D" t="JobDef" key="SD_Watch.reportString"><s>Doing something.</s><r>Что-то делаю.</r></e>
+  <e k="D" t="JobDef" key="SD_WatchPrivateShow.reportString"><s>Doing something.</s><r>Что-то делаю.</r></e>
+  <e k="D" t="LadderDef" key="SD_Ladder_Show.label"><s>showing, step by step</s><r>показываю, шаг за шагом</r></e>
+  <e k="D" t="LadderDef" key="SD_Ladder_Watch.label"><s>watching, step by step</s><r>смотрю, шаг за шагом</r></e>
+  <e k="D" t="LawSituationDef" key="SD_Law_Lactation.label"><s>lactating</s><r>кормящий</r></e>
+  <e k="D" t="LawSituationDef" key="SD_Law_Nudity.label"><s>nudity</s><r>нагота</r></e>
+  <e k="D" t="LawSituationDef" key="SD_Law_PublicMasturbation.label"><s>public masturbation</s><r>публичная мастурбация</r></e>
+  <e k="D" t="LawSituationDef" key="SD_Law_PublicSex.label"><s>public sex</s><r>публичный секс</r></e>
+  <e k="D" t="NicheDef" key="SD_Niche_Exhibitionist.label"><s>exhibitionist</s><r>эксгибиционист</r></e>
+  <e k="D" t="NicheDef" key="SD_Niche_Shy.label"><s>shy one</s><r>застенчивый</r></e>
+  <e k="D" t="PreceptDef" key="Exhibitionism_Acceptable.description"><s>People fuck and touch themselves where others might see. Nobody has the energy to make a scandal of it.</s><r>Люди трахают и трогают себя там, где другие могут это видеть. Ни у кого нет сил устраивать из этого скандал.</r></e>
+  <e k="D" t="PreceptDef" key="Exhibitionism_Acceptable.label"><s>acceptable</s><r>приемлемый</r></e>
+  <e k="D" t="PreceptDef" key="Exhibitionism_Approved.description"><s>Being seen naked, fucking, or coming stirs something most people pretend they don't feel.</s><r>То, что их видят обнаженными, трахающимися или кончающими, вызывает у большинства людей то, чего они, притворяясь, не чувствуют.</r></e>
+  <e k="D" t="PreceptDef" key="Exhibitionism_Approved.label"><s>approved</s><r>одобренный</r></e>
+  <e k="D" t="PreceptDef" key="Exhibitionism_Disapproved.description"><s>Being seen fucking or masturbating is shameful, and watching it is an embarrassment.</s><r>Быть замеченным трахающимся или мастурбирующим – это стыдно, а наблюдать за этим – смущение.</r></e>
+  <e k="D" t="PreceptDef" key="Exhibitionism_Disapproved.label"><s>disapproved</s><r>отклонен</r></e>
+  <e k="D" t="QuirkDef" key="SD_PrudeQuirk.description"><s>{pawn} guards their modesty above almost anything.</s><r>{pawn} превыше всего ценит свою скромность.</r></e>
+  <e k="D" t="QuirkDef" key="SD_PrudeQuirk.label"><s>Prude</s><r>Скромница</r></e>
+  <e k="D" t="QuirkDef" key="SD_VoyeurQuirk.description"><s>{pawn} likes to watch others have sex.</s><r>{pawn} любит смотреть, как другие занимаются сексом.</r></e>
+  <e k="D" t="QuirkDef" key="SD_VoyeurQuirk.label"><s>Voyeur</s><r>Вуайерист</r></e>
+  <e k="D" t="SignalDef" key="SD_StayedToWatch.label"><s>stayed to watch</s><r>остался посмотреть</r></e>
+  <e k="D" t="ThemeDef" key="SD_Exposure.description"><s>Showing and watching, for nudity and sex alike, and covering up.</s><r>Показ и просмотр, как наготы, так и секса, а также прикрытие.</r></e>
+  <e k="D" t="ThemeDef" key="SD_Exposure.label"><s>exposure</s><r>контакт</r></e>
+  <e k="D" t="ThoughtDef" key="SD_BathIntruded.stages.0.description"><s>Naked in the water, and walked in on. Don't we knock?</s><r>Обнаженный в воде, и пошел дальше. Не постучимся?</r></e>
+  <e k="D" t="ThoughtDef" key="SD_BathIntruded.stages.0.label"><s>{0} walked in on my bath</s><r>{0} зашёл ко мне в ванну</r></e>
+  <e k="D" t="ThoughtDef" key="SD_BathIntrudedPrude.stages.0.description"><s>I thought the bath hid me. It didn't. I feel sick.</s><r>Я думал, что ванна спрятала меня. Это не так. Меня тошнит.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_BathIntrudedPrude.stages.0.label"><s>{0} walked in on my bath</s><r>{0} зашёл ко мне в ванну</r></e>
+  <e k="D" t="ThoughtDef" key="SD_BlindfoldedWatched.stages.0.description"><s>I could not see who was looking. I knew someone was. Every inch of me knew.</s><r>Я не мог видеть, кто смотрел. Я знал, что кто-то есть. Каждый дюйм моего тела знал.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_BlindfoldedWatched.stages.0.label"><s>watched in the dark</s><r>смотрел в темноте</r></e>
+  <e k="D" t="ThoughtDef" key="SD_CannotCover.stages.0.description"><s>Too weak to hide. My body is out whether I want the eyes or not.</s><r>Слишком слаб, чтобы спрятаться. Мое тело отсутствует, хочу я глаз или нет.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_CannotCover.stages.0.label"><s>cannot cover myself</s><r>не могу прикрыть себя</r></e>
+  <e k="D" t="ThoughtDef" key="SD_CannotCoverPrude.stages.0.description"><s>I can't cover. I am naked here for all the world to see.</s><r>Я не могу прикрыть. Я здесь обнажен на всеобщее обозрение.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_CannotCoverPrude.stages.0.label"><s>cannot cover myself</s><r>не могу прикрыть себя</r></e>
+  <e k="D" t="ThoughtDef" key="SD_CaughtPeepingBath.stages.0.label"><s>intruded on my bath</s><r>вторгся в мою ванну</r></e>
+  <e k="D" t="ThoughtDef" key="SD_CaughtPeepingBathPrude.stages.0.label"><s>intruded on my bath</s><r>вторгся в мою ванну</r></e>
+  <e k="D" t="ThoughtDef" key="SD_CaughtPeepingShower.stages.0.label"><s>intruded on my shower</s><r>вторгся в мой душ</r></e>
+  <e k="D" t="ThoughtDef" key="SD_CaughtPeepingShowerPrude.stages.0.label"><s>intruded on my shower</s><r>вторгся в мой душ</r></e>
+  <e k="D" t="ThoughtDef" key="SD_CoveringBody.stages.0.description"><s>Naked around people, hiding what I can with my hands. Humiliating.</s><r>Обнаженная среди людей, прячущая все, что могу, руками. Унизительно.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_CoveringBody.stages.0.label"><s>naked around people</s><r>обнаженный среди людей</r></e>
+  <e k="D" t="ThoughtDef" key="SD_CoveringBodyPrude.stages.0.description"><s>My arms stay over my body. Nobody gets the rest of the look.</s><r>Мои руки остаются над телом. Остальной вид никто не увидит.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_CoveringBodyPrude.stages.0.label"><s>naked</s><r>голый</r></e>
+  <e k="D" t="ThoughtDef" key="SD_CoveringBreasts.stages.0.description"><s>Topless, hands over my breasts, and it is exhausting.</s><r>Топлесс, руки на моей груди, и это утомительно.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_CoveringBreasts.stages.0.label"><s>topless around people</s><r>топлесс среди людей</r></e>
+  <e k="D" t="ThoughtDef" key="SD_CoveringBreastsPrude.stages.0.description"><s>My arms stay over my breasts. They are not moving.</s><r>Мои руки остаются на груди. Они не двигаются.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_CoveringBreastsPrude.stages.0.label"><s>topless</s><r>топлесс</r></e>
+  <e k="D" t="ThoughtDef" key="SD_CoveringGenitals.stages.0.description"><s>Naked where I most need cover, and my hands are all I have. Humiliating.</s><r>Нагим там, где мне больше всего нужно прикрытие, и мои руки — это все, что у меня есть. Унизительно.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_CoveringGenitals.stages.0.label"><s>naked around people</s><r>обнаженный среди людей</r></e>
+  <e k="D" t="ThoughtDef" key="SD_CoveringGenitalsPrude.stages.0.description"><s>No one look at me. My hands stay where the shame is.</s><r>Никто не смотрит на меня. Мои руки остаются там, где стыд.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_CoveringGenitalsPrude.stages.0.label"><s>naked</s><r>голый</r></e>
+  <e k="D" t="ThoughtDef" key="SD_DefiantlyUncovered.stages.0.description"><s>I am supposed to cover. I don't. Let them look at all of me.</s><r>Я должен прикрыть. Я не. Пусть они посмотрят на меня целиком.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_DefiantlyUncovered.stages.0.label"><s>uncovered, rules or not</s><r>раскрыто, правила или нет</r></e>
+  <e k="D" t="ThoughtDef" key="SD_EmbarrassedByCumpilation.stages.0.description"><s>They saw the cum on my skin. I felt filthy and exposed.</s><r>Они увидели сперму на моей коже. Я чувствовал себя грязным и разоблаченным.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_EmbarrassedByCumpilation.stages.0.label"><s>seen covered in cum</s><r>видели покрытым спермой</r></e>
+  <e k="D" t="ThoughtDef" key="SD_EmbarrassedByExposure.stages.0.description"><s>Someone saw my hips and the rest before I could cover.</s><r>Кто-то увидел мои бедра и все остальное, прежде чем я успел прикрыться.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_EmbarrassedByExposure.stages.0.label"><s>exposed and embarrassed</s><r>разоблачен и смущен</r></e>
+  <e k="D" t="ThoughtDef" key="SD_EnjoyedTheView.stages.0.label"><s>enjoyed the view</s><r>наслаждался видом</r></e>
+  <e k="D" t="ThoughtDef" key="SD_EnjoyedTheirAttention.stages.0.label"><s>enjoyed their attention</s><r>наслаждался их вниманием</r></e>
+  <e k="D" t="ThoughtDef" key="SD_EnjoyedWatching.stages.0.description"><s>Why look away? Nobody minds, and that naked body was worth the stare.</s><r>Зачем отводить взгляд? Никто не возражает, и это обнаженное тело стоило того, чтобы на него посмотреть.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_EnjoyedWatching.stages.0.label"><s>enjoyed the view</s><r>наслаждался видом</r></e>
+  <e k="D" t="ThoughtDef" key="SD_ExhibScoreHigh.stages.0.description"><s>These people have seen my hips, my thighs, all of me. They know my body better than I do, and I like it.</s><r>Эти люди видели мои бедра, мои бедра, всю меня. Они знают мое тело лучше, чем я, и мне оно нравится.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_ExhibScoreHigh.stages.0.label"><s>exhibitionist thrilled</s><r>эксгибиционист в восторге</r></e>
+  <e k="D" t="ThoughtDef" key="SD_ExhibScoreLow.stages.0.description"><s>Someone looked at me naked. A small thrill, and a filthy one.</s><r>Кто-то посмотрел на меня обнаженной. Маленький кайф, и грязный.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_ExhibScoreLow.stages.0.label"><s>exhibitionist amused</s><r>эксгибиционист позабавил</r></e>
+  <e k="D" t="ThoughtDef" key="SD_ExhibScoreMid.stages.0.description"><s>I've been seen naked lately. The stares are still sitting warm on my skin.</s><r>Недавно меня видели обнаженной. Взгляды все еще теплые на моей коже.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_ExhibScoreMid.stages.0.label"><s>exhibitionist pleased</s><r>эксгибиционист доволен</r></e>
+  <e k="D" t="ThoughtDef" key="SD_ExhibScoreNone.stages.0.description"><s>I just want someone to see me naked. Hips, thighs, all of it. The waiting itches.</s><r>Я просто хочу, чтобы кто-нибудь увидел меня обнаженной. Бедра, бедра и все такое. Ожидание зудит.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_ExhibScoreNone.stages.0.label"><s>exhibitionist frustrated</s><r>эксгибиционист разочарован</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationABeauty.stages.0.description"><s>I'm so struck by {OTHERPAWN_objective} that I keep wondering what's under the clothes.</s><r>Меня настолько поразил {OTHERPAWN_objective}, что я все время задаюсь вопросом, что же там под одеждой.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationABeauty.stages.0.label"><s>thinking about {0} naked</s><r>думаю о {0} голой</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationABoobs.stages.0.description"><s>I keep wondering what {OTHERPAWN_possessive} breasts look like under there.</s><r>Мне все время интересно, как там выглядит грудь {OTHERPAWN_possessive}.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationABoobs.stages.0.label"><s>thinking about {0} naked</s><r>думаю о {0} голой</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationABoobsRepeat.stages.0.description"><s>I can't hold the picture of {OTHERPAWN_possessive} breasts. I want it sharp again.</s><r>Я не могу удержать фотографию груди {OTHERPAWN_possessive}. Я хочу, чтобы оно снова было острым.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationABoobsRepeat.stages.0.label"><s>thinking about {0} naked</s><r>думаю о {0} голой</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationALovers.stages.0.description"><s>We're lovers. {OTHERPAWN_pronoun} might let me see {OTHERPAWN_objective} naked, hips and all.</s><r>Мы любовники. {OTHERPAWN_pronoun} может позволить мне увидеть {OTHERPAWN_objective} обнаженным, с бедрами и всем остальным.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationALovers.stages.0.label"><s>thinking about {0} naked</s><r>думаю о {0} голой</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationARepeat.stages.0.description"><s>I can't hold what {OTHERPAWN_pronoun} looks like naked. The picture is already going thin.</s><r>Я не могу удержать то, что {OTHERPAWN_pronoun} выглядит обнаженным. Картина уже становится тоньше.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationARepeat.stages.0.label"><s>thinking about {0} naked</s><r>думаю о {0} голой</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationAVoyeur.stages.0.description"><s>I want to know what {OTHERPAWN_pronoun} looks like under those clothes.</s><r>Я хочу знать, как {OTHERPAWN_pronoun} выглядит под этой одеждой.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationAVoyeur.stages.0.label"><s>thinking about {0} naked</s><r>думаю о {0} голой</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationBBeauty.stages.0.description"><s>What a gift it would be to see {OTHERPAWN_objective} naked. Hips, thighs, all of {OTHERPAWN_objective}.</s><r>Каким подарком было бы увидеть {OTHERPAWN_objective} обнаженной. Бедра, бедра, все {OTHERPAWN_objective}.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationBBeauty.stages.0.label"><s>want to see {0} naked</s><r>хочу увидеть {0} голым</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationBBoobs.stages.0.description"><s>That chest is teasing me. I want {OTHERPAWN_possessive} breasts naked.</s><r>Этот сундук меня дразнит. Я хочу {OTHERPAWN_possessive} обнаженную грудь.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationBBoobs.stages.0.label"><s>want to see {0} naked</s><r>хочу увидеть {0} голым</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationBLovers.stages.0.description"><s>I could just take {OTHERPAWN_possessive} clothes off. I want {OTHERPAWN_objective} naked.</s><r>Я мог бы просто снять {OTHERPAWN_possessive} одежду. Я хочу {OTHERPAWN_objective} голую.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationBLovers.stages.0.label"><s>want to see {0} naked</s><r>хочу увидеть {0} голым</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationBVoyeur.stages.0.description"><s>How do I see {OTHERPAWN_objective} naked without {OTHERPAWN_objective} noticing?</s><r>Как мне увидеть {OTHERPAWN_objective} обнаженным, не заметив {OTHERPAWN_objective}?</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationBVoyeur.stages.0.label"><s>want to see {0} naked</s><r>хочу увидеть {0} голым</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationCBeauty.stages.0.description"><s>I would do anything to see {OTHERPAWN_objective} naked. It's all I think about.</s><r>Я бы сделал все, чтобы увидеть {OTHERPAWN_objective} голым. Это все, о чем я думаю.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationCBeauty.stages.0.label"><s>dying to see {0} naked</s><r>очень хочу увидеть {0} голым</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationCBoobs.stages.0.description"><s>I need to see {OTHERPAWN_possessive} breasts. How big, the nipple, all of it.</s><r>Мне нужно увидеть грудь {OTHERPAWN_possessive}. Какой большой сосок и все такое.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationCBoobs.stages.0.label"><s>dying to see {0} naked</s><r>очень хочу увидеть {0} голым</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationCLovers.stages.0.description"><s>I can't get {OTHERPAWN_objective} out of my head. I need to see {OTHERPAWN_objective} naked now.</s><r>Я не могу выбросить {OTHERPAWN_objective} из головы. Мне нужно увидеть {OTHERPAWN_objective} обнаженной прямо сейчас.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationCLovers.stages.0.label"><s>dying to see {0} naked</s><r>очень хочу увидеть {0} голым</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationCVoyeur.stages.0.description"><s>It's all I think about. I can't keep my eyes off {OTHERPAWN_objective}, and I still haven't seen {OTHERPAWN_objective} naked.</s><r>Это все, о чем я думаю. Я не могу оторвать глаз от {OTHERPAWN_objective} и до сих пор не видела {OTHERPAWN_objective} обнаженной.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationCVoyeur.stages.0.label"><s>dying to see {0} naked</s><r>очень хочу увидеть {0} голым</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationCaughtLooking.stages.0.description"><s>They saw me staring at a body. Everyone will know what I am.</s><r>Они увидели, как я смотрю на тело. Все узнают, кто я.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationCaughtLooking.stages.0.label"><s>caught looking</s><r>пойман на просмотре</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationDBeauty.stages.0.description"><s>I must not be worthy of {OTHERPAWN_objective} naked. I should let it go. I can't.</s><r>Я не должен быть достоин {OTHERPAWN_objective} обнаженным. Я должен отпустить это. Я не могу.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationDBeauty.stages.0.label"><s>never going to see {0} naked</s><r>никогда не увижу {0} голым</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationDBoobs.stages.0.description"><s>Maybe someone else got to see {OTHERPAWN_possessive} breasts. It isn't going to be me.</s><r>Может быть, кто-то еще увидел грудь {OTHERPAWN_possessive}. Это буду не я.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationDBoobs.stages.0.label"><s>never going to see {0} naked</s><r>никогда не увижу {0} голым</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationDLovers.stages.0.description"><s>I don't think {OTHERPAWN_pronoun} will ever be naked for me. I'm starting to believe it.</s><r>Я не думаю, что {OTHERPAWN_pronoun} когда-нибудь будет для меня обнаженной. Я начинаю в это верить.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationDLovers.stages.0.label"><s>never going to see {0} naked</s><r>никогда не увижу {0} голым</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationDVoyeur.stages.0.description"><s>I need to move on. That naked body is a view I'm not going to steal.</s><r>Мне нужно двигаться дальше. Это обнаженное тело — вид, который я не собираюсь красть.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FixationDVoyeur.stages.0.label"><s>never going to see {0} naked</s><r>никогда не увижу {0} голым</r></e>
+  <e k="D" t="ThoughtDef" key="SD_FlauntedThemselves.stages.0.label"><s>flaunted themselves</s><r>выставляли напоказ себя</r></e>
+  <e k="D" t="ThoughtDef" key="SD_GuiltyThrill.stages.0.description"><s>I shouldn't have enjoyed being seen naked. I got hot anyway.</s><r>Мне не должно было нравиться, когда меня видят обнаженной. Мне все равно стало жарко.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_GuiltyThrill.stages.0.label"><s>guilty thrill</s><r>виноватое волнение</r></e>
+  <e k="D" t="ThoughtDef" key="SD_GuiltyWatching.stages.0.description"><s>I should have looked away from that naked body. I didn't want to, and I didn't.</s><r>Мне следовало отвести взгляд от этого обнаженного тела. Я не хотел и не сделал этого.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_GuiltyWatching.stages.0.label"><s>guilty about looking</s><r>виноват в том, что посмотрел</r></e>
+  <e k="D" t="ThoughtDef" key="SD_HidesFromUs.stages.0.description"><s>Among us they still hide their body, as if a look would ruin them.</s><r>У нас они до сих пор прячут свое тело, как будто взгляд может их испортить.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_HidesFromUs.stages.0.label"><s>hides from us</s><r>прячется от нас</r></e>
+  <e k="D" t="ThoughtDef" key="SD_Humiliated.stages.0.description"><s>I was seen naked, and everything I believe says that body should have stayed covered.</s><r>Меня видели обнаженным, и все, что я считаю, говорит о том, что тело должно было оставаться прикрытым.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_Humiliated.stages.0.label"><s>humiliated</s><r>униженный</r></e>
+  <e k="D" t="ThoughtDef" key="SD_NakedAlone.stages.0.description"><s>Naked, and alone. My body can just be a body. This feels alright.</s><r>Голый и одинокий. Мое тело может быть просто телом. Это нормально.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_NakedAlone.stages.0.label"><s>naked by myself</s><r>голый один</r></e>
+  <e k="D" t="ThoughtDef" key="SD_NakedAlonePrude.stages.0.description"><s>Naked, and terrified someone will walk in and see all of me.</s><r>Голая и в ужасе, что кто-то войдет и увидит меня целиком.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_NakedAlonePrude.stages.0.label"><s>naked by myself</s><r>голый один</r></e>
+  <e k="D" t="ThoughtDef" key="SD_NakedHostile.stages.0.description"><s>No cover. The fight matters more than who sees me naked.</s><r>Никакого покрытия. Драка важнее, чем то, кто увидит меня голым.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_NakedHostile.stages.0.label"><s>not covering body</s><r>не прикрывая тело</r></e>
+  <e k="D" t="ThoughtDef" key="SD_NakedHostilePrude.stages.0.description"><s>Naked in a fight, and everyone can see me. How did I get here.</s><r>Голая в драке, и все меня видят. Как я сюда попал.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_NakedHostilePrude.stages.0.label"><s>not covering body</s><r>не прикрывая тело</r></e>
+  <e k="D" t="ThoughtDef" key="SD_NakedWithOthers.stages.0.description"><s>I am fine with these people seeing me naked. Hips, thighs, the lot.</s><r>Меня устраивает, что эти люди видят меня обнаженной. Бедра, бедра, много всего.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_NakedWithOthers.stages.0.label"><s>naked around others</s><r>обнаженный среди других</r></e>
+  <e k="D" t="ThoughtDef" key="SD_NegativeHelped.stages.0.description"><s>They announced my nipple. That was humiliating.</s><r>Они объявили мой сосок. Это было унизительно.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_NegativeHelped.stages.0.label"><s>{0} told me my nipple was out</s><r>{0} сказал мне, что у меня выпал сосок</r></e>
+  <e k="D" t="ThoughtDef" key="SD_NegativeHelpedPrude.stages.0.description"><s>They saw my nipple and said so out loud. I need to crawl in a hole.</s><r>Они увидели мой сосок и сказали об этом вслух. Мне нужно залезть в нору.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_NegativeHelpedPrude.stages.0.label"><s>{0} told me my nipple was out</s><r>{0} сказал мне, что у меня выпал сосок</r></e>
+  <e k="D" t="ThoughtDef" key="SD_OffendedBySight.stages.0.description"><s>Some bodies should stay covered. I didn't need those hips in my head.</s><r>Некоторые тела должны оставаться прикрытыми. Мне не нужны были эти бедра в моей голове.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_OffendedBySight.stages.0.label"><s>offended by what I saw</s><r>оскорблен тем, что я увидел</r></e>
+  <e k="D" t="ThoughtDef" key="SD_PositiveHelped.stages.0.description"><s>Glad someone I trust saw the nipple and told me before the room did.</s><r>Рад, что кто-то, кому я доверяю, увидел сосок и рассказал мне об этом до того, как это сделала комната.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_PositiveHelped.stages.0.label"><s>{0} told me my nipple was out</s><r>{0} сказал мне, что у меня выпал сосок</r></e>
+  <e k="D" t="ThoughtDef" key="SD_PositiveHelpedPrude.stages.0.description"><s>My nipple was out. Mortifying, but at least the warning came from someone I trust.</s><r>Мой сосок выпал. Унизительно, но, по крайней мере, предупреждение пришло от человека, которому я доверяю.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_PositiveHelpedPrude.stages.0.label"><s>{0} told me my nipple was out</s><r>{0} сказал мне, что у меня выпал сосок</r></e>
+  <e k="D" t="ThoughtDef" key="SD_ProudlySeen.stages.0.description"><s>I have nothing to hide. I liked their eyes on my hips and the rest of me.</s><r>Мне нечего скрывать. Мне нравились их взгляды на моих бедрах и на остальном теле.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_ProudlySeen.stages.0.label"><s>liked being seen</s><r>нравилось, когда меня видели</r></e>
+  <e k="D" t="ThoughtDef" key="SD_PrudeSawCumpilationCoverage.stages.0.description"><s>Seeing someone dripping with cum made my skin crawl.</s><r>При виде кого-то, истекающего спермой, у меня по коже побежали мурашки.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_PrudeSawCumpilationCoverage.stages.0.label"><s>uncomfortable messy sight</s><r>неприятное, грязное зрелище</r></e>
+  <e k="D" t="ThoughtDef" key="SD_PrudeScoreHigh.stages.0.description"><s>I have been seen naked. This is unimaginable. I want to disappear.</s><r>Меня видели обнаженной. Это невообразимо. Я хочу исчезнуть.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_PrudeScoreHigh.stages.0.label"><s>modesty stripped</s><r>скромность лишена</r></e>
+  <e k="D" t="ThoughtDef" key="SD_PrudeScoreLow.stages.0.description"><s>Someone saw more of me than I allow. I feel sick.</s><r>Кто-то видел меня больше, чем я позволяю. Меня тошнит.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_PrudeScoreLow.stages.0.label"><s>modesty breached</s><r>скромность нарушена</r></e>
+  <e k="D" t="ThoughtDef" key="SD_PrudeScoreMid.stages.0.description"><s>People have seen my body. Hips, skin, things I never wanted them to have.</s><r>Люди видели мое тело. Бедра, кожа, то, чего я никогда не хотел, чтобы они имели.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_PrudeScoreMid.stages.0.label"><s>modesty compromised</s><r>скромность нарушена</r></e>
+  <e k="D" t="ThoughtDef" key="SD_PrudeScoreNone.stages.0.description"><s>I'm in control of my body. Covered, unseen, as it should be.</s><r>Я контролирую свое тело. Скрытый, невидимый, как и должно быть.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_PrudeScoreNone.stages.0.label"><s>modesty intact</s><r>скромность нетронута</r></e>
+  <e k="D" t="ThoughtDef" key="SD_PrudeUncomfortable.stages.0.description"><s>An unwanted naked sight is stuck in my head. I feel unclean.</s><r>Нежелательный обнаженный взгляд застрял в моей голове. Я чувствую себя нечистым.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_PrudeUncomfortable.stages.0.label"><s>uncomfortable memory</s><r>неприятные воспоминания</r></e>
+  <e k="D" t="ThoughtDef" key="SD_PublicBeddingAshamed.stages.0.description"><s>The law wanted it, so {1} and I did it in front of all the guests. I can't stop burning.</s><r>Закон хотел этого, поэтому мы с {1} сделали это на глазах у всех гостей. Я не могу перестать гореть.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_PublicBeddingAshamed.stages.0.label"><s>bedded before everyone</s><r>лег раньше всех</r></e>
+  <e k="D" t="ThoughtDef" key="SD_PublicBeddingLetDown.stages.0.description"><s>{1} wouldn't be bedded before the guests, the way it should be done.</s><r>{1} не уложат спать перед гостями, как это должно быть.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_PublicBeddingLetDown.stages.0.label"><s>no bedding</s><r>нет постельного белья</r></e>
+  <e k="D" t="ThoughtDef" key="SD_PublicBeddingProud.stages.0.description"><s>Everyone at the wedding saw {1} and me. That's how a marriage should start.</s><r>Все на свадьбе видели {1} и меня. Именно так должен начинаться брак.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_PublicBeddingProud.stages.0.label"><s>bedded before the guests</s><r>спать перед гостями</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SawMeExposed.stages.0.label"><s>saw me exposed</s><r>видел меня разоблаченным</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SawMeExposedPrude.stages.0.label"><s>saw me exposed</s><r>видел меня разоблаченным</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenABeauty.stages.0.description"><s>{OTHERPAWN_pronoun} naked was better than I imagined. Hips, thighs, all of {OTHERPAWN_objective}.</s><r>{OTHERPAWN_pronoun} голая оказалась лучше, чем я себе представлял. Бедра, бедра, все {OTHERPAWN_objective}.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenABeauty.stages.0.label"><s>saw {0} naked</s><r>видел {0} голым</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenABoobs.stages.0.description"><s>I did not think {OTHERPAWN_possessive} breasts were that big. Better than the guess.</s><r>Я не думала, что грудь {OTHERPAWN_possessive} такая большая. Лучше, чем предположение.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenABoobs.stages.0.label"><s>saw {0} naked</s><r>видел {0} голым</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenABoobsRepeat.stages.0.description"><s>{OTHERPAWN_possessive} breasts again. Still perfect. I wasn't wrong to want them.</s><r>{OTHERPAWN_possessive} снова грудь. Все еще идеально. Я не ошибся, желая их.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenABoobsRepeat.stages.0.label"><s>saw {0} naked</s><r>видел {0} голым</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenABot.stages.0.description"><s>Naked from the waist down. Hips and thighs. I wasn't ready, and it was better than ready.</s><r>Обнаженная ниже пояса. Бедра и бедра. Я не был готов, и это было лучше, чем готово.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenABot.stages.0.label"><s>saw {0} bottomless</s><r>увидел {0} бездонный</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenALovers.stages.0.description"><s>{OTHERPAWN_pronoun} trusts me enough to be naked. I looked at every inch.</s><r>{OTHERPAWN_pronoun} доверяет мне настолько, что раздевается. Я рассмотрел каждый дюйм.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenALovers.stages.0.label"><s>saw {0} naked</s><r>видел {0} голым</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenATop.stages.0.description"><s>Those breasts, naked. Worth every day I wanted them.</s><r>Эти груди, обнаженные. Стоят каждый день, когда я их хотел.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenATop.stages.0.label"><s>saw {0}'s breasts</s><r>увидел грудь {0}</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenATopBoobs.stages.0.description"><s>I did not think those breasts were that big. Naked, they ended the argument.</s><r>Я не думала, что эта грудь такая большая. Обнаженные, они закончили спор.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenATopBoobs.stages.0.label"><s>saw {0}'s breasts</s><r>увидел грудь {0}</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenATopBoobsRepeat.stages.0.description"><s>Those breasts again. I forgot they were that much. Still perfect.</s><r>Опять эта грудь. Я забыл, что их было так много. Все еще идеально.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenATopBoobsRepeat.stages.0.label"><s>saw {0}'s breasts</s><r>увидел грудь {0}</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenAVoyeur.stages.0.description"><s>{OTHERPAWN_pronoun} naked, and I didn't breathe. Better than I imagined.</s><r>{OTHERPAWN_pronoun} голый, и я не дышал. Лучше, чем я себе представлял.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenAVoyeur.stages.0.label"><s>saw {0} naked</s><r>видел {0} голым</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenBBeauty.stages.0.description"><s>That naked body is one of the most beautiful things I've seen. Worth wanting.</s><r>Это обнаженное тело — одна из самых красивых вещей, которые я когда-либо видел. Стоит желать.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenBBeauty.stages.0.label"><s>saw {0} naked</s><r>видел {0} голым</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenBBoobs.stages.0.description"><s>Those breasts are a work of art. I saw them. I'm satisfied.</s><r>Эта грудь - произведение искусства. Я их видел. Я доволен.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenBBoobs.stages.0.label"><s>saw {0} naked</s><r>видел {0} голым</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenBBot.stages.0.description"><s>Naked hips and thighs. That look will stay with me, and it's enough.</s><r>Обнаженные бедра и бедра. Этот взгляд останется со мной, и этого достаточно.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenBBot.stages.0.label"><s>saw {0} bottomless</s><r>увидел {0} бездонный</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenBLovers.stages.0.description"><s>{OTHERPAWN_pronoun} was naked for me. I took {OTHERPAWN_objective} in, and I'm satisfied.</s><r>{OTHERPAWN_pronoun} был для меня голым. Я взял {OTHERPAWN_objective} и остался доволен.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenBLovers.stages.0.label"><s>saw {0} naked</s><r>видел {0} голым</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenBTop.stages.0.description"><s>I saw those breasts. A good day. I can stop guessing.</s><r>Я видела эти груди. Хороший день. Я могу перестать гадать.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenBTop.stages.0.label"><s>saw {0}'s breasts</s><r>увидел грудь {0}</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenBTopBoobs.stages.0.description"><s>{OTHERPAWN_possessive} breasts are a work of art. I saw them naked, just like I wanted.</s><r>{OTHERPAWN_possessive} грудь — произведение искусства. Я увидел их обнаженными, как и хотел.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenBTopBoobs.stages.0.label"><s>saw {0}'s breasts</s><r>увидел грудь {0}</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenBVoyeur.stages.0.description"><s>I saw every bit of {OTHERPAWN_objective}. My secret, and enough.</s><r>Я видел каждую частицу {OTHERPAWN_objective}. Мой секрет, и этого достаточно.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenBVoyeur.stages.0.label"><s>saw {0} naked</s><r>видел {0} голым</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenCBeauty.stages.0.description"><s>I'm lucky I saw {OTHERPAWN_objective} naked. One look already feels thin. I want more.</s><r>Мне повезло, что я увидел {OTHERPAWN_objective} голым. Один взгляд уже кажется тонким. Я хочу большего.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenCBeauty.stages.0.label"><s>saw {0} naked</s><r>видел {0} голым</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenCBoobs.stages.0.description"><s>I never want to forget those breasts, which means I already want another look.</s><r>Я никогда не хочу забыть эту грудь, а это значит, что мне уже хочется взглянуть еще раз.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenCBoobs.stages.0.label"><s>saw {0} naked</s><r>видел {0} голым</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenCBot.stages.0.description"><s>Bottomless, and a glance. I want a longer look at those hips.</s><r>Бездонность и взгляд. Я хочу подольше взглянуть на эти бедра.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenCBot.stages.0.label"><s>saw {0} bottomless</s><r>увидел {0} бездонный</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenCLovers.stages.0.description"><s>{OTHERPAWN_pronoun} showed {OTHERPAWN_objective}self to me. I already want it slower, and again.</s><r>{OTHERPAWN_pronoun} показал мне {OTHERPAWN_objective}. Я уже хочу помедленнее, и еще раз.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenCLovers.stages.0.label"><s>saw {0} naked</s><r>видел {0} голым</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenCTop.stages.0.description"><s>Those breasts were great, and once already isn't enough.</s><r>Грудь была великолепна, и одного раза уже недостаточно.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenCTop.stages.0.label"><s>saw {0}'s breasts</s><r>увидел грудь {0}</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenCTopBoobs.stages.0.description"><s>I never want to forget those breasts. Once is not going to be enough.</s><r>Я никогда не хочу забывать эту грудь. Одного раза будет недостаточно.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenCTopBoobs.stages.0.label"><s>saw {0}'s breasts</s><r>увидел грудь {0}</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenCVoyeur.stages.0.description"><s>I will think about {OTHERPAWN_objective} naked forever. I already want another look.</s><r>Я буду думать об {OTHERPAWN_objective} обнаженной вечно. Я уже хочу еще раз взглянуть.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SeenCVoyeur.stages.0.label"><s>saw {0} naked</s><r>видел {0} голым</r></e>
+  <e k="D" t="ThoughtDef" key="SD_ShowerIntruded.stages.0.description"><s>Wet, naked, and walked in on. Don't we knock?</s><r>Мокрый, голый и вошел дальше. Не постучимся?</r></e>
+  <e k="D" t="ThoughtDef" key="SD_ShowerIntruded.stages.0.label"><s>{0} walked in on my shower</s><r>{0} зашёл ко мне в душ</r></e>
+  <e k="D" t="ThoughtDef" key="SD_ShowerIntrudedPrude.stages.0.description"><s>I thought the shower hid me. It didn't. I feel sick.</s><r>Я думала, душ скрыл меня. Это не так. Меня тошнит.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_ShowerIntrudedPrude.stages.0.label"><s>{0} walked in on my shower</s><r>{0} зашёл ко мне в душ</r></e>
+  <e k="D" t="ThoughtDef" key="SD_ShowingBody.stages.0.description"><s>I'm not allowed to cover. I'll pretend the eyes aren't on my body.</s><r>Мне не разрешено прикрываться. Я сделаю вид, что глаза не направлены на мое тело.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_ShowingBody.stages.0.label"><s>not allowed to cover up</s><r>не разрешено прикрываться</r></e>
+  <e k="D" t="ThoughtDef" key="SD_ShowingBodyPrude.stages.0.description"><s>Not allowed to cover. Every eye can have my naked body. This is a living nightmare.</s><r>Не разрешается накрывать. Каждый глаз может иметь мое обнаженное тело. Это живой кошмар.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_ShowingBodyPrude.stages.0.label"><s>not allowed to cover up</s><r>не разрешено прикрываться</r></e>
+  <e k="D" t="ThoughtDef" key="SD_ShownInsecure.stages.0.description"><s>{1} saw my body. All I could think of was everything wrong with it.</s><r>{1} увидел мое тело. Все, о чем я мог думать, это то, что с этим все не так.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_ShownInsecure.stages.0.label"><s>seen, and ashamed of my body</s><r>видел и стыдился своего тела</r></e>
+  <e k="D" t="ThoughtDef" key="SD_ShownWithPride.stages.0.description"><s>{1} saw my body. I like it, so let them look.</s><r>{1} увидел мое тело. Мне нравится, так что пусть смотрят.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_ShownWithPride.stages.0.label"><s>seen, and proud of it</s><r>видел и горжусь этим</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipBAwareNoCare.stages.0.description"><s>My nipple is out. I don't care.</s><r>Мой сосок вышел. Мне все равно.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipBAwareNoCare.stages.0.label"><s>my nipple is out</s><r>мой сосок вышел</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipBCannotFix.stages.0.description"><s>My nipple is naked and I can't get it covered.</s><r>Мой сосок обнажен, и я не могу его прикрыть.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipBCannotFix.stages.0.label"><s>my nipple is out</s><r>мой сосок вышел</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipBCannotFixPrude.stages.0.description"><s>My nipple is naked and I am helpless to cover it.</s><r>Мой сосок обнажен, и я не могу его прикрыть.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipBCannotFixPrude.stages.0.label"><s>my nipple is out</s><r>мой сосок вышел</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipBFixed.stages.0.description"><s>My nipple was out. These clothes are a joke.</s><r>Мой сосок выпал. Эта одежда — шутка.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipBFixed.stages.0.label"><s>my nipple was out</s><r>мой сосок вышел наружу</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipBFixedPrude.stages.0.description"><s>My nipple was out. I really hope no one saw it.</s><r>Мой сосок выпал. Я очень надеюсь, что никто этого не видел.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipBFixedPrude.stages.0.label"><s>my nipple was out</s><r>мой сосок вышел наружу</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipBUnaware.stages.0.description"><s>There shouldn't be a breeze on skin that's meant to be covered.</s><r>На коже, которая должна быть закрыта, не должно быть дуновения ветерка.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipBUnaware.stages.0.label"><s>I feel a breeze</s><r>Я чувствую ветерок</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipCAwareNoCare.stages.0.description"><s>My breast is out. I couldn't be bothered to mind.</s><r>Моя грудь вышла. Мне было все равно.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipCAwareNoCare.stages.0.label"><s>my breast is out</s><r>моя грудь вышла</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipCCannotFix.stages.0.description"><s>My breast is out and my hands can't hide it.</s><r>Моя грудь выставлена ​​наружу, и мои руки не могут ее скрыть.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipCCannotFix.stages.0.label"><s>my breast is out</s><r>моя грудь вышла</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipCCannotFixPrude.stages.0.description"><s>My breast is out. I can't hide it, and I want to disappear.</s><r>Моя грудь вышла. Я не могу это скрыть и хочу исчезнуть.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipCCannotFixPrude.stages.0.label"><s>my breast is out</s><r>моя грудь вышла</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipCFixed.stages.0.description"><s>My whole breast was out. I need clothes that can keep it.</s><r>У меня вся грудь вылезла. Мне нужна одежда, которая сможет его сохранить.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipCFixed.stages.0.label"><s>my breast was out</s><r>моя грудь вылезла наружу</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipCFixedPrude.stages.0.description"><s>How long was my breast out? I feel sick not knowing who looked.</s><r>Как долго у меня была грудь? Мне плохо, не зная, кто смотрел.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipCFixedPrude.stages.0.label"><s>my breast was out</s><r>моя грудь вылезла наружу</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipCUnaware.stages.0.description"><s>Something on my chest feels far too free, and I haven't worked out why.</s><r>Что-то в моей груди кажется слишком свободным, и я не понимаю, почему.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipCUnaware.stages.0.label"><s>I feel a breeze</s><r>Я чувствую ветерок</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipFixedCover.stages.0.description"><s>My breasts keep slipping out. Someone definitely saw.</s><r>Моя грудь продолжает выскальзывать. Кто-то точно видел.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipFixedCover.stages.0.label"><s>can't keep my breasts covered</s><r>не могу держать грудь прикрытой</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipFixedCoverPrude.stages.0.description"><s>My breasts won't stay in. I really hope no one saw them.</s><r>Моя грудь не останется. Я очень надеюсь, что ее никто не видел.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_SlipFixedCoverPrude.stages.0.label"><s>can't keep my breasts covered</s><r>не могу держать грудь прикрытой</r></e>
+  <e k="D" t="ThoughtDef" key="SD_StaredAtForCovering.stages.0.description"><s>Everyone here goes naked. They stared because I covered, and I felt like the strange one.</s><r>Здесь все ходят обнаженными. Они смотрели, потому что я прикрылся и чувствовал себя странным.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_StaredAtForCovering.stages.0.label"><s>stared at for covering</s><r>смотрел, чтобы прикрыть</r></e>
+  <e k="D" t="ThoughtDef" key="SD_Uneasy.stages.0.description"><s>Nobody here thinks anything of a naked body. I still wish they hadn't looked at mine.</s><r>Никто здесь ничего не думает о обнаженном теле. Мне все еще хотелось бы, чтобы они не смотрели на мою.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_Uneasy.stages.0.label"><s>uneasy about being seen</s><r>беспокоюсь о том, что тебя увидят</r></e>
+  <e k="D" t="ThoughtDef" key="SD_VoyScoreHigh.stages.0.description"><s>This place is heaven. Naked skin, and me allowed to stare.</s><r>Это место - рай. Обнаженная кожа, и на меня можно было смотреть.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_VoyScoreHigh.stages.0.label"><s>voyeur thrilled</s><r>вуайерист в восторге</r></e>
+  <e k="D" t="ThoughtDef" key="SD_VoyScoreLow.stages.0.description"><s>I saw skin I wasn't owed. Unexpected, and I am still looking at it in my head.</s><r>Я увидел кожу, которая мне не была причитается. Неожиданно, и я все еще смотрю на это в своей голове.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_VoyScoreLow.stages.0.label"><s>voyeur pleased</s><r>вуайерист доволен</r></e>
+  <e k="D" t="ThoughtDef" key="SD_VoyScoreMid.stages.0.description"><s>Naked bodies, and I get to look. I'm really enjoying this colony.</s><r>Обнаженные тела, и я могу посмотреть. Мне очень нравится эта колония.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_VoyScoreMid.stages.0.label"><s>voyeur pleased</s><r>вуайерист доволен</r></e>
+  <e k="D" t="ThoughtDef" key="SD_VoyScoreNone.stages.0.description"><s>Everyone's so covered. I am starving for a naked body.</s><r>Все такие накрытые. Я жажду обнаженного тела.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_VoyScoreNone.stages.0.label"><s>voyeur frustrated</s><r>вуайерист разочарован</r></e>
+  <e k="D" t="ThoughtDef" key="SD_WokeNaked.stages.0.description"><s>Naked, and I don't know if I fell asleep this way or who saw me.</s><r>Голая, и не знаю, то ли я так заснула, то ли кто меня видел.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_WokeNaked.stages.0.label"><s>woke up naked</s><r>проснулся голым</r></e>
+  <e k="D" t="ThoughtDef" key="SD_WokeNakedExhib.stages.0.description"><s>Anyone could have seen me naked. I hope they looked.</s><r>Любой мог увидеть меня обнаженной. Надеюсь, они посмотрели.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_WokeNakedExhib.stages.0.label"><s>woke up naked</s><r>проснулся голым</r></e>
+  <e k="D" t="ThoughtDef" key="SD_WokeNakedPrude.stages.0.description"><s>Anyone could have seen me naked. I feel sick.</s><r>Любой мог увидеть меня обнаженной. Меня тошнит.</r></e>
+  <e k="D" t="ThoughtDef" key="SD_WokeNakedPrude.stages.0.label"><s>woke up naked</s><r>проснулся голым</r></e>
+  <e k="D" t="TrackDef" key="SD_Show.description"><s>How {PAWN_nameDef} feels about others seeing {PAWN_objective} naked: from hiding every inch to wanting an audience.</s><r>Что {PAWN_nameDef} чувствует, когда другие видят {PAWN_objective} обнаженным: от сокрытия каждого дюйма до желания публики.</r></e>
+  <e k="D" t="TrackDef" key="SD_Show.label"><s>exposure</s><r>контакт</r></e>
+  <e k="D" t="TrackDef" key="SD_Show.stages.0.label"><s>prude</s><r>ханжа</r></e>
+  <e k="D" t="TrackDef" key="SD_Show.stages.1.label"><s>shy</s><r>застенчивый</r></e>
+  <e k="D" t="TrackDef" key="SD_Show.stages.2.label"><s>reserved</s><r>сдержанный</r></e>
+  <e k="D" t="TrackDef" key="SD_Show.stages.3.label"><s>comfortable</s><r>комфортный</r></e>
+  <e k="D" t="TrackDef" key="SD_Show.stages.4.label"><s>bold</s><r>смелый</r></e>
+  <e k="D" t="TrackDef" key="SD_Show.stages.5.label"><s>exhibitionist</s><r>эксгибиционист</r></e>
+  <e k="D" t="TrackDef" key="SD_Watch.description"><s>How {PAWN_nameDef} reacts to seeing others naked or having sex: from looking away to seeking it out.</s><r>Как {PAWN_nameDef} реагирует на то, что видит других обнаженными или занимается сексом: от отвода взгляда до поиска этого.</r></e>
+  <e k="D" t="TrackDef" key="SD_Watch.label"><s>voyeur</s><r>вуайерист</r></e>
+  <e k="D" t="TrackDef" key="SD_Watch.stages.0.label"><s>averts eyes</s><r>отводит глаза</r></e>
+  <e k="D" t="TrackDef" key="SD_Watch.stages.1.label"><s>indifferent</s><r>безразличный</r></e>
+  <e k="D" t="TrackDef" key="SD_Watch.stages.2.label"><s>curious</s><r>любопытный</r></e>
+  <e k="D" t="TrackDef" key="SD_Watch.stages.3.label"><s>voyeur</s><r>вуайерист</r></e>
+  <e k="D" t="TraitDef" key="SD_Exhibitionist.degreeDatas.0.description"><s>{PAWN_nameDef} wants people to see {PAWN_objective} naked, and will go to odd lengths for the thrill of being stared at.</s><r>{PAWN_nameDef} хочет, чтобы люди видели {PAWN_objective} обнаженным, и пойдет на все, чтобы получить удовольствие от пристального взгляда на него.</r></e>
+  <e k="D" t="TraitDef" key="SD_Exhibitionist.degreeDatas.0.label"><s>exhibitionist</s><r>эксгибиционист</r></e>
+  <e k="D" t="TraitDef" key="SD_Prude.degreeDatas.0.description"><s>{PAWN_nameDef}'s modesty is {PAWN_possessive} most guarded possession. {PAWN_pronoun} would sometimes rather die than be seen naked.</s><r>Скромность {PAWN_nameDef} — самая охраняемая собственность {PAWN_possessive}. {PAWN_pronoun} иногда скорее умрет, чем будет замечена обнаженной.</r></e>
+  <e k="D" t="TraitDef" key="SD_Prude.degreeDatas.0.label"><s>prudish</s><r>ханжеский</r></e>
+  <e k="D" t="TraitDef" key="SD_Voyeur.degreeDatas.0.description"><s>{PAWN_nameDef} obsesses about seeing people naked. If {PAWN_pronoun} is looking at someone, {PAWN_pronoun} is probably thinking about the body under the clothes.</s><r>{PAWN_nameDef} одержим желанием видеть людей обнаженными. Если {PAWN_pronoun} смотрит на кого-то, {PAWN_pronoun}, вероятно, думает о теле под одеждой.</r></e>
+  <e k="D" t="TraitDef" key="SD_Voyeur.degreeDatas.0.label"><s>voyeur</s><r>вуайерист</r></e>
+  <e k="K" key="SD.Acts.SD_StayedToWatch.By"><s>Stayed to watch someone</s><r>Остался посмотреть на кого-то</r></e>
+  <e k="K" key="SD.Acts.SD_StayedToWatch.To"><s>Had someone stay to watch</s><r>Если бы кто-то остался посмотреть</r></e>
+  <e k="K" key="SD.Compat.Hotels"><s>Hotels and Recreation</s><r>Гостиницы и отдых</r></e>
+  <e k="K" key="SD.Compat.HotelsPrivateShow"><s>Exhibitionists sell private shows</s><r>Эксгибиционисты продают частные шоу</r></e>
+  <e k="K" key="SD.Compat.HotelsPrivateShowTip"><s>A guest may pay a willing Exhibitionist for a private strip show. The more they love being watched, the higher the price and the demand. Needs Exposure.</s><r>Гость может заплатить желающему эксгибиционисту за частное стриптиз-шоу. Чем больше им нравится, когда за ними наблюдают, тем выше цена и спрос. Требуется разоблачение.</r></e>
+  <e k="K" key="SD.Compat.HotelsWillingness"><s>Identities decide who is willing to do sex work</s><r>Идентичность решает, кто готов заниматься секс-работой</r></e>
+  <e k="K" key="SD.Compat.HotelsWillingnessTip"><s>Exhibitionists, Seducers and Hotwives will do sex work; prudes and monogamous pawns will not unless they have the Willing entertainer trait. A lover reacts by the Sex Work precept.</s><r>Эксгибиционистки, соблазнительницы и хотвайвы будут заниматься секс-работой; ханжи и моногамные пешки не будут этого делать, если у них нет черты «Желающий артист». Любовник реагирует согласно предписанию секс-работы.</r></e>
+  <e k="K" key="SD.Compat.PsycheFlee"><s>Ashamed and naked: flee instead of covering up</s><r>Стыдно и обнаженно: бежать вместо того, чтобы прикрыться</r></e>
+  <e k="K" key="SD.Compat.PsycheFleeOff"><s>Rimpsyche's own &quot;hide in shame&quot; setting is off, so ashamed pawns cover up.</s><r>Собственная настройка Римпсихе «прятаться от стыда» отключена, поэтому пристыженные пешки прячутся.</r></e>
+  <e k="K" key="SD.Compat.PsycheFleeTip"><s>S&amp;D decides who feels ashamed. On: an ashamed pawn may flee in shame (Rimpsyche) instead of covering up. Off: they cover up and never flee.</s><r>S&amp;D решает, кому стыдно. Вкл.: пристыженная пешка может со стыдом бежать (Римпсихия), вместо того чтобы прикрыться. Выключено: они прячутся и никогда не убегают.</r></e>
+  <e k="K" key="SD.Compat.Rimpsyche"><s>Rimpsyche - Disposition</s><r>Римпсихея – Макет</r></e>
+  <e k="K" key="SD.Event.LadderJump.SD_Ladder_Show"><s>Seen all the way at once: {TIER}{OTHER}.</s><r>Видно сразу со всех сторон: {TIER}{OTHER}.</r></e>
+  <e k="K" key="SD.Event.LadderJump.SD_Ladder_Watch"><s>Saw it all at once: {TIER}{OTHER}.</s><r>Увидел все сразу: {TIER}{OTHER}.</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Show.AtHome"><s>was seen naked at home</s><r>его видели голым дома</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Show.AtHome.Goal"><s>Be seen naked by colonists at home, three times.</s><r>Трижды быть увиденным дома колонистами обнаженным.</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Show.AtHome.Want"><s>wants to be at ease undressed at home</s><r>хочет чувствовать себя непринужденно, раздеваясь дома</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Show.Everyone"><s>was seen naked by everyone</s><r>все видели обнаженным</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Show.Everyone.Goal"><s>Be seen naked by five different people.</s><r>Вас увидят обнаженными пять разных людей.</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Show.Everyone.Want"><s>wants everyone to see</s><r>хочет, чтобы все увидели</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Show.ForLover"><s>was seen naked by their lover</s><r>их любовник видел обнаженным</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Show.ForLover.Goal"><s>Be seen naked by your lover.</s><r>Пусть ваш возлюбленный увидит вас обнаженным.</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Show.ForLover.Want"><s>wants the lover to see</s><r>хочет, чтобы любовник увидел</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Show.InTheOpen"><s>was seen naked in the open</s><r>был замечен обнаженным на открытом воздухе</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Show.InTheOpen.Goal"><s>Be seen naked in a public room, three times.</s><r>Быть замеченным обнаженным в общественном месте три раза.</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Show.InTheOpen.Want"><s>wants to be seen in the open</s><r>хочет, чтобы его видели в открытую</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Show.Several"><s>was seen naked by several people</s><r>несколько человек видели обнаженным</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Show.Several.Goal"><s>Be seen naked by three different people.</s><r>Вас увидят обнаженными три разных человека.</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Show.Several.Want"><s>wants more eyes on them</s><r>хочет, чтобы на них смотрели больше</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Show.Skin"><s>showed a little skin to their lover</s><r>показал немного кожи своему возлюбленному</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Show.Skin.Goal"><s>Let your lover see a little of you uncovered.</s><r>Пусть ваш возлюбленный увидит вас немного раскрытым.</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Show.Skin.Want"><s>wants to show a little skin</s><r>хочет показать немного кожи</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Show.SomeoneElse"><s>was seen naked by someone else</s><r>был замечен обнаженным кем-то другим</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Show.SomeoneElse.Goal"><s>Be seen naked by someone who is not your lover.</s><r>Быть увиденным обнаженным кем-то, кто не является вашим любовником.</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Show.SomeoneElse.Want"><s>wants someone else to see</s><r>хочет, чтобы кто-то еще увидел</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Show.UsedToIt"><s>got used to being naked for their lover</s><r>привык быть обнаженным перед своим любовником</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Show.UsedToIt.Goal"><s>Be seen naked by your lover three times, a day apart.</s><r>Пусть ваш возлюбленный увидит вас обнаженным три раза с интервалом в день.</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Show.UsedToIt.Want"><s>wants to be naked for the lover without blushing</s><r>хочет раздеться перед любовником, не краснея</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Watch.Glances"><s>stole a glance</s><r>украдкой взглянул</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Watch.Glances.Goal"><s>See someone naked, twice.</s><r>Увидеть кого-то обнаженным дважды.</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Watch.Glances.Want"><s>wants to look</s><r>хочет посмотреть</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Watch.Habit"><s>made a habit of peeking</s><r>взял привычку подглядывать</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Watch.Habit.Goal"><s>Watch someone naked unnoticed four times, a day apart.</s><r>Наблюдайте за кем-то обнаженным незамеченным четыре раза с интервалом в день.</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Watch.Habit.Want"><s>wants to peek again</s><r>хочет еще раз заглянуть</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Watch.LongLook"><s>took a long look</s><r>долго смотрел</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Watch.LongLook.Goal"><s>See someone naked four times.</s><r>Увидеть кого-то обнаженным четыре раза.</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Watch.LongLook.Want"><s>wants a longer look</s><r>хочет посмотреть подольше</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Watch.Oral"><s>watched someone use their mouth, unseen</s><r>наблюдал, как кто-то использует рот, невидимый</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Watch.Oral.Goal"><s>Watch an oral act without being noticed.</s><r>Наблюдайте за устным актом, оставаясь незамеченным.</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Watch.Oral.Want"><s>wants to watch more than touching</s><r>хочет смотреть больше, чем трогать</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Watch.Peek"><s>peeked unseen</s><r>заглянул невидимым</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Watch.Peek.Goal"><s>Watch someone naked without being noticed, twice.</s><r>Дважды наблюдать за кем-то обнаженным, оставаясь незамеченным.</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Watch.Peek.Want"><s>wants to look without being seen</s><r>хочет смотреть, чтобы его не видели</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Watch.Several"><s>watched several people unseen</s><r>наблюдал за несколькими людьми незамеченными</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Watch.Several.Goal"><s>Watch three different people naked, unnoticed.</s><r>Наблюдайте за тремя разными людьми обнаженными, незаметно.</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Watch.Several.Want"><s>wants to watch someone new</s><r>хочет посмотреть кого-то нового</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Watch.Touching"><s>watched someone touched, unseen</s><r>смотрел, как кто-то трогал, невидимый</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Watch.Touching.Goal"><s>Watch people touch each other without being noticed.</s><r>Наблюдайте, как люди касаются друг друга, оставаясь незамеченными.</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Watch.Touching.Want"><s>wants to watch someone touched</s><r>хочет посмотреть, как кого-то трогают</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Watch.WatchAll"><s>watched it all, unseen</s><r>смотрел все это, не видел</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Watch.WatchAll.Goal"><s>Watch people have sex without being noticed.</s><r>Наблюдайте, как люди занимаются сексом, оставаясь незамеченными.</r></e>
+  <e k="K" key="SD.Ladder.SD_Ladder_Watch.WatchAll.Want"><s>wants to watch it all</s><r>хочет посмотреть все это</r></e>
+  <e k="K" key="SD.NakedTime.Label"><s>Drunk and naked</s><r>Пьяный и голый</r></e>
+  <e k="K" key="SD.NakedTime.Sober1"><s>{0} just realized {1} is naked and does not want to be.</s><r>{0} только что понял, что {1} голый и не хочет быть.</r></e>
+  <e k="K" key="SD.NakedTime.Sober2"><s>{0} is suddenly ashamed of being naked.</s><r>{0} внезапно стало стыдно за то, что он голый.</r></e>
+  <e k="K" key="SD.NakedTime.Sober3"><s>{0} just realized {1} is still naked, hips and all.</s><r>{0} только что понял, что {1} все еще голый, с бедрами и всем остальным.</r></e>
+  <e k="K" key="SD.NakedTime.SoberLabel"><s>Sobered up</s><r>Трезвый</r></e>
+  <e k="K" key="SD.NakedTime.StoppedCaring"><s>{0} stopped caring who saw {1} naked body.</s><r>{0} перестало волновать, кто видел обнаженное тело {1}.</r></e>
+  <e k="K" key="SD.NakedTime.Topless1"><s>{0} felt the heat and took {1} top off.</s><r>{0} почувствовал жар и снял {1} верхнюю часть.</r></e>
+  <e k="K" key="SD.NakedTime.Topless2"><s>{0}, slurring, pulled {1} top off and didn't care who saw.</s><r>{0}, невнятно стянул {1} верхушку и не заботился о том, кто это увидит.</r></e>
+  <e k="K" key="SD.NakedTime.Topless3"><s>{0} suddenly yanked {1} shirt off.</s><r>{0} внезапно сдернул с {1} рубашку.</r></e>
+  <e k="K" key="SD.NakedTime.Undress1"><s>{0} got too messed up and stripped every stitch.</s><r>{0} слишком запуталась и сорвала каждый стежок.</r></e>
+  <e k="K" key="SD.NakedTime.Undress2"><s>{0}, drunk, decided everyone could see the naked body.</s><r>{0}, пьяный, решил, что все могут видеть обнаженное тело.</r></e>
+  <e k="K" key="SD.NakedTime.Undress3"><s>{0} suddenly stripped naked.</s><r>{0} внезапно разделся донага.</r></e>
+  <e k="K" key="SD.Notification.CaughtPeeping.Label"><s>Caught peeping</s><r>Пойман за подглядыванием</r></e>
+  <e k="K" key="SD.Notification.CaughtPeepingBath"><s>{0} caught {1} trying to watch them take a bath.</s><r>{0} пойман {1} пытающимся посмотреть, как они принимают ванну.</r></e>
+  <e k="K" key="SD.Notification.CaughtPeepingShower"><s>{0} caught {1} trying to watch them shower.</s><r>{0} поймал {1}, пытающегося посмотреть, как они принимают душ.</r></e>
+  <e k="K" key="SD.PrudeDraft"><s>{0_labelShort}'s arms stay firmly planted on {0_possessive} body.</s><r>Руки {0_labelShort} твердо прижаты к телу {0_possessive}.</r></e>
+  <e k="K" key="SD.PrudeDraft.Label"><s>Covering up</s><r>Сокрытие</r></e>
+  <e k="K" key="SD.Settings.BodyNotice"><s>Tell me about covering, drunk stripping and peeping with</s><r>Расскажи мне о прикрытии, раздевании в пьяном виде и подглядывании с</r></e>
+  <e k="K" key="SD.Settings.BodyNotice.Tip"><s>How you are told when a prude covers up while drafted, a drunk pawn strips or sobers up, or someone is caught peeping at a bath.</s><r>Как вам рассказывают, когда скромница прикрывается, когда ее призвали в армию, пьяная пешка раздевается или трезвеет, или кого-то ловят за подглядыванием в ванну.</r></e>
+  <e k="K" key="SD.Settings.ComplimentChance"><s>Compliments after a pleasing sight: {0}%</s><r>Комплименты после приятного зрелища: {0}%</r></e>
+  <e k="K" key="SD.Settings.ComplimentChance.Tip"><s>How often someone who enjoyed seeing a pawn naked later tells them so in private. 0 turns compliments off.</s><r>Как часто тот, кому нравилось видеть пешку обнаженной, позже говорит ему об этом наедине. 0 отключает комплименты.</r></e>
+  <e k="K" key="SD.Settings.DrunkStripping"><s>Drunk stripping</s><r>Пьяный раздевание</r></e>
+  <e k="K" key="SD.Settings.ExtraPrudeBehaviors"><s>Extra prude behaviors (more covering)</s><r>Чрезмерное ханжеское поведение (более прикрытое)</r></e>
+  <e k="K" key="SD.Settings.GuestExhibitionist"><s>Guests who arrive as Exhibitionists: {0}</s><r>Гости, прибывшие как эксгибиционисты: {0}</r></e>
+  <e k="K" key="SD.Settings.GuestExhibitionist.Tip"><s>Share of peaceful guests who arrive as Exhibitionists. More if their belief approves of nudity, never if it disapproves. 0% turns it off.</s><r>Доля мирных гостей, приезжающих как эксгибиционисты. Больше, если их вера одобряет наготу, и никогда, если она не одобряет. 0% выключает его.</r></e>
+  <e k="K" key="SD.Settings.GuestPrude"><s>Guests who arrive as Prudes: {0}</s><r>Гости, пришедшие как Скромники: {0}</r></e>
+  <e k="K" key="SD.Settings.GuestPrude.Tip"><s>Share of peaceful guests who arrive as Prudes. More if their belief forbids nudity, never if it approves. 0% turns it off.</s><r>Доля мирных гостей, пришедших в образе ханж. Больше, если их вера запрещает наготу, и никогда, если она одобряет. 0% выключает его.</r></e>
+  <e k="K" key="SD.Settings.GuestVoyeur"><s>Guests who arrive as Voyeurs: {0}</s><r>Гости, пришедшие как вуайеристы: {0}</r></e>
+  <e k="K" key="SD.Settings.GuestVoyeur.Tip"><s>Share of peaceful guests who arrive as Voyeurs. 0% turns it off.</s><r>Доля мирных гостей, пришедших в качестве вуайеристов. 0% выключает его.</r></e>
+  <e k="K" key="SD.Settings.NipSlips"><s>Nip slips</s><r>Соскальзывания</r></e>
+  <e k="K" key="SD.Settings.PrudeFlash"><s>Flash effect for prudes</s><r>Флэш-эффект для скромниц</r></e>
+  <e k="K" key="SD.Settings.PrudeFlashOften"><s>Flash effect more often</s><r>Вспышка-эффект чаще</r></e>
+  <e k="K" key="SD.Settings.ShowHands"><s>Show hands</s><r>Показать руки</r></e>
+  <e k="K" key="SD.Settings.ShowOffChance"><s>How often pawns show off on their own: {0}</s><r>Как часто пешки выставляют себя напоказ: {0}</r></e>
+  <e k="K" key="SD.Settings.ShowOffChance.Tip"><s>How often a pawn shows off to someone without being asked: an exhibitionist who notices a watcher, or a want to be seen. 0% stops them. An exhibitionist shows off to someone they noticed at most once in two hours, and not in their Work hours (with that setting on). Shows you order, or that a lover or the harem leader asks for, are not affected.</s><r>Как часто пешка хвастается перед кем-то без просьбы: эксгибиционист, который замечает наблюдателя или хочет, чтобы его увидели. 0% останавливает их. Эксгибиционист хвастается перед тем, кого замечает, максимум раз в два часа, и не в рабочее время (при включенной настройке). Показывает вам порядок или то, о чем просит любовник или лидер гарема, не затрагивается.</r></e>
+  <e k="K" key="SD.Settings.SlipChance"><s>How often slips happen: {0}% an hour</s><r>Как часто случаются промахи: {0}% в час</r></e>
+  <e k="K" key="SD.Settings.SlipChance.Tip"><s>Chance per hour that a dressed pawn's top slips. Loose or worn clothes, large breasts, dancing, fighting and sleep make it likelier. 1% is about once every four days. 0 turns slips off.</s><r>Шанс в час, что у одетой пешки соскользнет верх. Свободная или изношенная одежда, большая грудь, танцы, драки и сон повышают вероятность этого. 1% — это примерно раз в четыре дня. 0 оборотов соскальзывает.</r></e>
+  <e k="K" key="SD.Settings.SocialFeelings"><s>Feelings at being seen and seeing (embarrassment, voyeurs, exhibitionists, prudes)</s><r>Чувства от того, что тебя видят и видят (смущение, вуайеризм, эксгибиционисты, ханжи)</r></e>
+  <e k="K" key="SD.Settings.SocialFeelingsTip"><s>Short moods from what pawns actually see. An ideoligion's law replaces the voyeur's, exhibitionist's and prude's mood with its own.</s><r>Короткие настроения из того, что на самом деле видят пешки. Закон идеологии заменяет настроение вуайериста, эксгибициониста и ханжи своим собственным.</r></e>
+  <e k="K" key="SD.Story.PublicBedding"><s>Bedded before the wedding guests with {OTHER}</s><r>Уложили перед свадьбой гостей с {OTHER}</r></e>
+  <e k="K" key="SD.Story.PublicBeddingRefused"><s>Refused to be bedded before the guests with {OTHER}</s><r>Отказался ложиться спать раньше гостей с {OTHER}</r></e>
+  <e k="K" key="SD.Tab.Covering.Both"><s>covering up</s><r>прикрытие</r></e>
+  <e k="K" key="SD.Tab.Covering.Bottom"><s>covering the groin</s><r>прикрывающий пах</r></e>
+  <e k="K" key="SD.Tab.Covering.Top"><s>covering the chest</s><r>прикрывающий грудь</r></e>
+  <e k="K" key="SD.Tab.Defiant"><s>uncovered against the rules</s><r>раскрыто против правил</r></e>
+  <e k="K" key="SD.Tab.DrunkStripped"><s>stripped while drunk</s><r>разделся в пьяном виде</r></e>
+  <e k="K" key="SD.Tab.SeeAttraction"><s>The target is someone they are drawn to.</s><r>Цель — это тот, к кому они тянутся.</r></e>
+  <e k="K" key="SD.Tab.SeeHalf"><s>Saw only part, which set it back.</s><r>Видел только часть, которая ставила его обратно.</r></e>
+  <e k="K" key="SD.Tab.SeeLevel"><s>Level {0} of {1}.</s><r>Уровень {0} из {1}.</r></e>
+  <e k="K" key="SD.Tab.SeeLover"><s>The target is a lover.</s><r>Цель — любовник.</r></e>
+  <e k="K" key="SD.Tab.SeeRepeat"><s>Has seen all of them before.</s><r>Видел их всех раньше.</r></e>
+  <e k="K" key="SD.Tab.SlipUnaware"><s>a slip they have not noticed</s><r>промах, который они не заметили</r></e>
+  <e k="K" key="SD.Text.ActionDef.SD_Action_SeekAudience.label"><s>seek an audience</s><r>искать аудиторию</r></e>
+  <e k="K" key="SD.Text.ActionDef.SD_Action_ShowOff.label"><s>show off</s><r>выпендриваться</r></e>
+  <e k="K" key="SD.Text.ActionDef.SD_Action_ShowStep.label"><s>undress for someone</s><r>раздеться для кого-то</r></e>
+  <e k="K" key="SD.Text.ActionDef.SD_Action_Watch.label"><s>go and watch</s><r>иди и посмотри</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_ExpressExhibitionist.goalText"><s>Be seen masturbating or having sex.</s><r>Вас увидят мастурбирующим или занимающимся сексом.</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_ExpressExhibitionist.label"><s>craving an audience</s><r>жажду публики</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_ExpressVoyeur.goalText"><s>Watch someone without being noticed.</s><r>Наблюдайте за кем-то, оставаясь незамеченным.</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_ExpressVoyeur.label"><s>looking for a view</s><r>ищу вид</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_GuiltExhibitionist.goalText"><s>Stay out of sight. If it happens again, this fails.</s><r>Держись вне поля зрения. Если это произойдет снова, это не удастся.</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_GuiltExhibitionist.label"><s>trying to stop</s><r>пытаюсь остановить</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_GuiltVoyeur.goalText"><s>Keep their eyes to themselves. If it happens again, this fails.</s><r>Держите их глаза при себе. Если это произойдет снова, это не удастся.</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_GuiltVoyeur.label"><s>trying not to look</s><r>пытаюсь не смотреть</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_LetGoExhibitionist.goalText"><s>The feeling is fading. Only acting on it would stop that.</s><r>Ощущение угасает. Только действуя в соответствии с этим, можно остановить это.</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_LetGoExhibitionist.label"><s>letting go</s><r>отпускание</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_LetGoVoyeur.goalText"><s>The feeling is fading. Only acting on it would stop that.</s><r>Ощущение угасает. Только действуя в соответствии с этим, можно остановить это.</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_LetGoVoyeur.label"><s>letting go</s><r>отпускание</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_OpenUpColony.goalText"><s>Nobody here minds. Be seen undressed until it stops mattering.</s><r>Никто здесь не возражает. Пусть вас видят раздетой, пока это не перестанет иметь значение.</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_OpenUpColony.label"><s>getting used to it</s><r>привыкнуть к этому</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_OpenUpLover.goalText"><s>Be seen undressed by a lover a few times.</s><r>Несколько раз вас увидит раздетым возлюбленный.</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_OpenUpLover.label"><s>learning to trust</s><r>учусь доверять</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_SeeAnyone.goalText"><s>See {TARGET_labelShort} naked.</s><r>См. {TARGET_labelShort} обнаженным.</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_SeeAnyone.label"><s>can't stop thinking about someone</s><r>не могу перестать думать о ком-то</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_SeeLover.goalText"><s>See {TARGET_labelShort} naked.</s><r>См. {TARGET_labelShort} обнаженным.</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_SeeLover.label"><s>wants to see their lover</s><r>хочет увидеть своего возлюбленного</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_Step_Show.goalText"><s>Take the next step in being seen.</s><r>Сделайте следующий шаг к тому, чтобы вас заметили.</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_Step_Show.label"><s>wants to show a little more</s><r>хочет показать немного больше</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_Step_Watch.goalText"><s>Take the next step in watching.</s><r>Сделайте следующий шаг в просмотре.</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_Step_Watch.label"><s>wants to see a little more</s><r>хочет увидеть немного больше</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_TurnExhibitionist.goalText"><s>Be seen during sex or masturbation on three different days.</s><r>Быть замеченным во время секса или мастурбации в три разных дня.</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_TurnExhibitionist.label"><s>on the edge of something</s><r>на краю чего-то</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_TurnPrude.goalText"><s>Stay covered and out of sight until the feeling settles.</s><r>Оставайтесь укрытыми и вне поля зрения, пока чувство не утихнет.</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_TurnPrude.label"><s>withdrawing</s><r>вывод</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_TurnVoyeur.goalText"><s>Watch others several times without being noticed.</s><r>Наблюдайте за другими несколько раз, оставаясь незамеченным.</r></e>
+  <e k="K" key="SD.Text.FixationDef.SD_Fix_TurnVoyeur.label"><s>can't look away</s><r>не могу отвести взгляд</r></e>
+  <e k="K" key="SD.Text.HediffDef.SD_CoverBody.description"><s>Trying to keep people from seeing their naked body by holding it tightly.</s><r>Пытаюсь не дать людям увидеть свое обнаженное тело, крепко сжимая его.</r></e>
+  <e k="K" key="SD.Text.HediffDef.SD_CoverBody.label"><s>covering body</s><r>покрывающее тело</r></e>
+  <e k="K" key="SD.Text.HediffDef.SD_CoverBody.stage0.label"><s>one hand free</s><r>одна рука свободна</r></e>
+  <e k="K" key="SD.Text.HediffDef.SD_CoverBody.stage1.label"><s>one hand free</s><r>одна рука свободна</r></e>
+  <e k="K" key="SD.Text.HediffDef.SD_CoverBody.stage2.label"><s>using both hands</s><r>используя обе руки</r></e>
+  <e k="K" key="SD.Text.HediffDef.SD_NakedTime.description"><s>naked time</s><r>обнаженное время</r></e>
+  <e k="K" key="SD.Text.HediffDef.SD_NakedTime.label"><s>naked time</s><r>обнаженное время</r></e>
+  <e k="K" key="SD.Text.HediffDef.SD_NakedTime.stage0.label"><s>naked time</s><r>обнаженное время</r></e>
+  <e k="K" key="SD.Text.HediffDef.SD_NipSlip.description"><s>Clothing adjusts or rearranges with movement.</s><r>Одежда подстраивается или перестраивается вместе с движением.</r></e>
+  <e k="K" key="SD.Text.HediffDef.SD_NipSlip.label"><s>clothing shift</s><r>смена одежды</r></e>
+  <e k="K" key="SD.Text.HediffDef.SD_NipSlip.stage0.label"><s>nipple</s><r>сосок</r></e>
+  <e k="K" key="SD.Text.HediffDef.SD_NotCovering.description"><s>this pawn is not covering their body.</s><r>эта пешка не прикрывает их тело.</r></e>
+  <e k="K" key="SD.Text.HediffDef.SD_NotCovering.label"><s>not covering body</s><r>не прикрывая тело</r></e>
+  <e k="K" key="SD.Text.HediffDef.SD_NotCovering.stage0.label"><s>minor</s><r>незначительный</r></e>
+  <e k="K" key="SD.Text.HediffDef.SD_PrudeBrokenTracker.description"><s>prude broken tracker</s><r>скромный сломанный трекер</r></e>
+  <e k="K" key="SD.Text.HediffDef.SD_PrudeBrokenTracker.label"><s>prude broken tracker</s><r>скромный сломанный трекер</r></e>
+  <e k="K" key="SD.Text.HediffDef.SD_PrudeBrokenTracker.stage0.label"><s>prude broken tracker</s><r>скромный сломанный трекер</r></e>
+  <e k="K" key="SD.Text.HediffDef.SD_PrudeDrafted.description"><s>gra gra gra gra</s><r>игра игра игра игра</r></e>
+  <e k="K" key="SD.Text.HediffDef.SD_PrudeDrafted.label"><s>this prude is drafted</s><r>эта скромница призвана</r></e>
+  <e k="K" key="SD.Text.HediffDef.SD_PrudeDrafted.stage0.label"><s>dra</s><r>дра</r></e>
+  <e k="K" key="SD.Text.IdentityDef.SD_Identity_Exhibitionist.label"><s>exhibitionist</s><r>эксгибиционист</r></e>
+  <e k="K" key="SD.Text.IdentityDef.SD_Identity_Prude.label"><s>prude</s><r>ханжа</r></e>
+  <e k="K" key="SD.Text.IdentityDef.SD_Identity_Voyeur.label"><s>voyeur</s><r>вуайерист</r></e>
+  <e k="K" key="SD.Text.InteractionDef.SD_SceneComplain.label"><s>complaint</s><r>жалоба</r></e>
+  <e k="K" key="SD.Text.InteractionDef.SD_SceneComplain.r_logentry.1"><s>[INITIATOR_nameDef] told [RECIPIENT_nameDef] that some things should be done behind a closed door.</s><r>[INITIATOR_nameDef] сказал [RECIPIENT_nameDef], что некоторые дела следует делать за закрытой дверью.</r></e>
+  <e k="K" key="SD.Text.InteractionDef.SD_SceneComplain.r_logentry.2"><s>[INITIATOR_nameDef] complained to [RECIPIENT_nameDef] about having had to see [RECIPIENT_objective] at it.</s><r>[INITIATOR_nameDef] пожаловался [RECIPIENT_nameDef] на то, что ему пришлось увидеть [RECIPIENT_objective].</r></e>
+  <e k="K" key="SD.Text.InteractionDef.SD_SceneComplain.r_logentry.3"><s>[INITIATOR_nameDef] gave [RECIPIENT_nameDef] a piece of [INITIATOR_possessive] mind about decency.</s><r>[INITIATOR_nameDef] дал [RECIPIENT_nameDef] часть мыслей [INITIATOR_possessive] о порядочности.</r></e>
+  <e k="K" key="SD.Text.InteractionDef.SD_SceneCompliment.label"><s>compliment</s><r>комплимент</r></e>
+  <e k="K" key="SD.Text.InteractionDef.SD_SceneCompliment.r_logentry.1"><s>[INITIATOR_nameDef] quietly told [RECIPIENT_nameDef] that [RECIPIENT_pronoun] had looked good earlier.</s><r>[INITIATOR_nameDef] тихо сказал [RECIPIENT_nameDef], что [RECIPIENT_pronoun] раньше выглядел хорошо.</r></e>
+  <e k="K" key="SD.Text.InteractionDef.SD_SceneCompliment.r_logentry.2"><s>[INITIATOR_nameDef] admitted to [RECIPIENT_nameDef] that [INITIATOR_pronoun] had liked the view.</s><r>[INITIATOR_nameDef] признался [RECIPIENT_nameDef], что [INITIATOR_pronoun] понравился вид.</r></e>
+  <e k="K" key="SD.Text.InteractionDef.SD_SceneCompliment.r_logentry.3"><s>[INITIATOR_nameDef] paid [RECIPIENT_nameDef] a compliment about earlier.</s><r>[INITIATOR_nameDef] сделал [RECIPIENT_nameDef] комплимент по поводу ранее.</r></e>
+  <e k="K" key="SD.Text.IssueDef.Exhibitionism.label"><s>exhibitionism</s><r>эксгибиционизм</r></e>
+  <e k="K" key="SD.Text.JobDef.SD_GivePrivateShow.reportString"><s>giving TargetA a private show.</s><r>устраиваю TargetA частное шоу.</r></e>
+  <e k="K" key="SD.Text.JobDef.SD_ShowOff.reportString"><s>showing off to TargetA.</s><r>хвастаясь TargetA.</r></e>
+  <e k="K" key="SD.Text.JobDef.SD_Watch.reportString"><s>watching TargetA.</s><r>смотрю TargetA.</r></e>
+  <e k="K" key="SD.Text.JobDef.SD_WatchPrivateShow.reportString"><s>watching TargetA's private show.</s><r>смотрю приватное шоу TargetA.</r></e>
+  <e k="K" key="SD.Text.LadderDef.SD_Ladder_Show.label"><s>showing, step by step</s><r>показываю, шаг за шагом</r></e>
+  <e k="K" key="SD.Text.LadderDef.SD_Ladder_Watch.label"><s>watching, step by step</s><r>смотрю, шаг за шагом</r></e>
+  <e k="K" key="SD.Text.LawSituationDef.SD_Law_Lactation.label"><s>lactating</s><r>кормящий</r></e>
+  <e k="K" key="SD.Text.LawSituationDef.SD_Law_Nudity.label"><s>nudity</s><r>нагота</r></e>
+  <e k="K" key="SD.Text.LawSituationDef.SD_Law_PublicMasturbation.label"><s>public masturbation</s><r>публичная мастурбация</r></e>
+  <e k="K" key="SD.Text.LawSituationDef.SD_Law_PublicSex.label"><s>public sex</s><r>публичный секс</r></e>
+  <e k="K" key="SD.Text.NicheDef.SD_Niche_Exhibitionist.label"><s>exhibitionist</s><r>эксгибиционист</r></e>
+  <e k="K" key="SD.Text.NicheDef.SD_Niche_Shy.label"><s>shy one</s><r>застенчивый</r></e>
+  <e k="K" key="SD.Text.PreceptDef.Exhibitionism_Acceptable.description"><s>People fuck and touch themselves where others might see. Nobody has the energy to make a scandal of it.</s><r>Люди трахают и трогают себя там, где другие могут это видеть. Ни у кого нет сил устраивать из этого скандал.</r></e>
+  <e k="K" key="SD.Text.PreceptDef.Exhibitionism_Acceptable.label"><s>acceptable</s><r>приемлемый</r></e>
+  <e k="K" key="SD.Text.PreceptDef.Exhibitionism_Approved.description"><s>Being seen naked, fucking, or coming stirs something most people pretend they don't feel.</s><r>То, что их видят обнаженными, трахающимися или кончающими, вызывает у большинства людей то, чего они, притворяясь, не чувствуют.</r></e>
+  <e k="K" key="SD.Text.PreceptDef.Exhibitionism_Approved.label"><s>approved</s><r>одобренный</r></e>
+  <e k="K" key="SD.Text.PreceptDef.Exhibitionism_Disapproved.description"><s>Being seen fucking or masturbating is shameful, and watching it is an embarrassment.</s><r>Быть замеченным трахающимся или мастурбирующим – это стыдно, а наблюдать за этим – смущение.</r></e>
+  <e k="K" key="SD.Text.PreceptDef.Exhibitionism_Disapproved.label"><s>disapproved</s><r>отклонен</r></e>
+  <e k="K" key="SD.Text.QuirkDef.SD_PrudeQuirk.description"><s>{pawn} guards their modesty above almost anything.</s><r>{pawn} превыше всего ценит свою скромность.</r></e>
+  <e k="K" key="SD.Text.QuirkDef.SD_PrudeQuirk.label"><s>Prude</s><r>Скромница</r></e>
+  <e k="K" key="SD.Text.QuirkDef.SD_VoyeurQuirk.description"><s>{pawn} likes to watch others have sex.</s><r>{pawn} любит смотреть, как другие занимаются сексом.</r></e>
+  <e k="K" key="SD.Text.QuirkDef.SD_VoyeurQuirk.label"><s>Voyeur</s><r>Вуайерист</r></e>
+  <e k="K" key="SD.Text.SignalDef.SD_StayedToWatch.label"><s>stayed to watch</s><r>остался посмотреть</r></e>
+  <e k="K" key="SD.Text.ThemeDef.SD_Exposure.description"><s>Showing and watching, for nudity and sex alike, and covering up.</s><r>Показ и просмотр, как наготы, так и секса, а также прикрытие.</r></e>
+  <e k="K" key="SD.Text.ThemeDef.SD_Exposure.label"><s>exposure</s><r>контакт</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_BathIntruded.description"><s>Naked in the water, and walked in on. Don't we knock?</s><r>Обнаженный в воде, и пошел дальше. Не постучимся?</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_BathIntruded.label"><s>{0} walked in on my bath</s><r>{0} зашёл ко мне в ванну</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_BathIntrudedPrude.description"><s>I thought the bath hid me. It didn't. I feel sick.</s><r>Я думал, что ванна спрятала меня. Это не так. Меня тошнит.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_BathIntrudedPrude.label"><s>{0} walked in on my bath</s><r>{0} зашёл ко мне в ванну</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_BlindfoldedWatched.description"><s>I could not see who was looking. I knew someone was. Every inch of me knew.</s><r>Я не мог видеть, кто смотрел. Я знал, что кто-то есть. Каждый дюйм моего тела знал.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_BlindfoldedWatched.label"><s>watched in the dark</s><r>смотрел в темноте</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_CannotCover.description"><s>Too weak to hide. My body is out whether I want the eyes or not.</s><r>Слишком слаб, чтобы спрятаться. Мое тело отсутствует, хочу я глаз или нет.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_CannotCover.label"><s>cannot cover myself</s><r>не могу прикрыть себя</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_CannotCoverPrude.description"><s>I can't cover. I am naked here for all the world to see.</s><r>Я не могу прикрыть. Я здесь обнажен на всеобщее обозрение.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_CannotCoverPrude.label"><s>cannot cover myself</s><r>не могу прикрыть себя</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_CaughtPeepingBath.label"><s>intruded on my bath</s><r>вторгся в мою ванну</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_CaughtPeepingBathPrude.label"><s>intruded on my bath</s><r>вторгся в мою ванну</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_CaughtPeepingShower.label"><s>intruded on my shower</s><r>вторгся в мой душ</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_CaughtPeepingShowerPrude.label"><s>intruded on my shower</s><r>вторгся в мой душ</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_CoveringBody.description"><s>Naked around people, hiding what I can with my hands. Humiliating.</s><r>Обнаженная среди людей, прячущая все, что могу, руками. Унизительно.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_CoveringBody.label"><s>naked around people</s><r>обнаженный среди людей</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_CoveringBodyPrude.description"><s>My arms stay over my body. Nobody gets the rest of the look.</s><r>Мои руки остаются над телом. Остальной вид никто не увидит.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_CoveringBodyPrude.label"><s>naked</s><r>голый</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_CoveringBreasts.description"><s>Topless, hands over my breasts, and it is exhausting.</s><r>Топлесс, руки на моей груди, и это утомительно.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_CoveringBreasts.label"><s>topless around people</s><r>топлесс среди людей</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_CoveringBreastsPrude.description"><s>My arms stay over my breasts. They are not moving.</s><r>Мои руки остаются на груди. Они не двигаются.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_CoveringBreastsPrude.label"><s>topless</s><r>топлесс</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_CoveringGenitals.description"><s>Naked where I most need cover, and my hands are all I have. Humiliating.</s><r>Нагим там, где мне больше всего нужно прикрытие, и мои руки — это все, что у меня есть. Унизительно.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_CoveringGenitals.label"><s>naked around people</s><r>обнаженный среди людей</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_CoveringGenitalsPrude.description"><s>No one look at me. My hands stay where the shame is.</s><r>Никто не смотрит на меня. Мои руки остаются там, где стыд.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_CoveringGenitalsPrude.label"><s>naked</s><r>голый</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_DefiantlyUncovered.description"><s>I am supposed to cover. I don't. Let them look at all of me.</s><r>Я должен прикрыть. Я не. Пусть они посмотрят на меня целиком.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_DefiantlyUncovered.label"><s>uncovered, rules or not</s><r>раскрыто, правила или нет</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_EmbarrassedByCumpilation.description"><s>They saw the cum on my skin. I felt filthy and exposed.</s><r>Они увидели сперму на моей коже. Я чувствовал себя грязным и разоблаченным.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_EmbarrassedByCumpilation.label"><s>seen covered in cum</s><r>видели покрытым спермой</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_EmbarrassedByExposure.description"><s>Someone saw my hips and the rest before I could cover.</s><r>Кто-то увидел мои бедра и все остальное, прежде чем я успел прикрыться.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_EmbarrassedByExposure.label"><s>exposed and embarrassed</s><r>разоблачен и смущен</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_EnjoyedTheView.label"><s>enjoyed the view</s><r>наслаждался видом</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_EnjoyedTheirAttention.label"><s>enjoyed their attention</s><r>наслаждался их вниманием</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_EnjoyedWatching.description"><s>Why look away? Nobody minds, and that naked body was worth the stare.</s><r>Зачем отводить взгляд? Никто не возражает, и это обнаженное тело стоило того, чтобы на него посмотреть.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_EnjoyedWatching.label"><s>enjoyed the view</s><r>наслаждался видом</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_ExhibScoreHigh.description"><s>These people have seen my hips, my thighs, all of me. They know my body better than I do, and I like it.</s><r>Эти люди видели мои бедра, мои бедра, всю меня. Они знают мое тело лучше, чем я, и мне оно нравится.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_ExhibScoreHigh.label"><s>exhibitionist thrilled</s><r>эксгибиционист в восторге</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_ExhibScoreLow.description"><s>Someone looked at me naked. A small thrill, and a filthy one.</s><r>Кто-то посмотрел на меня обнаженной. Маленький кайф, и грязный.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_ExhibScoreLow.label"><s>exhibitionist amused</s><r>эксгибиционист позабавил</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_ExhibScoreMid.description"><s>I've been seen naked lately. The stares are still sitting warm on my skin.</s><r>Недавно меня видели обнаженной. Взгляды все еще теплые на моей коже.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_ExhibScoreMid.label"><s>exhibitionist pleased</s><r>эксгибиционист доволен</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_ExhibScoreNone.description"><s>I just want someone to see me naked. Hips, thighs, all of it. The waiting itches.</s><r>Я просто хочу, чтобы кто-нибудь увидел меня обнаженной. Бедра, бедра и все такое. Ожидание зудит.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_ExhibScoreNone.label"><s>exhibitionist frustrated</s><r>эксгибиционист разочарован</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationABeauty.description"><s>I'm so struck by {OTHERPAWN_objective} that I keep wondering what's under the clothes.</s><r>Меня настолько поразил {OTHERPAWN_objective}, что я все время задаюсь вопросом, что же там под одеждой.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationABeauty.label"><s>thinking about {0} naked</s><r>думаю о {0} голой</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationABoobs.description"><s>I keep wondering what {OTHERPAWN_possessive} breasts look like under there.</s><r>Мне все время интересно, как там выглядит грудь {OTHERPAWN_possessive}.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationABoobs.label"><s>thinking about {0} naked</s><r>думаю о {0} голой</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationABoobsRepeat.description"><s>I can't hold the picture of {OTHERPAWN_possessive} breasts. I want it sharp again.</s><r>Я не могу удержать фотографию груди {OTHERPAWN_possessive}. Я хочу, чтобы оно снова было острым.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationABoobsRepeat.label"><s>thinking about {0} naked</s><r>думаю о {0} голой</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationALovers.description"><s>We're lovers. {OTHERPAWN_pronoun} might let me see {OTHERPAWN_objective} naked, hips and all.</s><r>Мы любовники. {OTHERPAWN_pronoun} может позволить мне увидеть {OTHERPAWN_objective} обнаженным, с бедрами и всем остальным.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationALovers.label"><s>thinking about {0} naked</s><r>думаю о {0} голой</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationARepeat.description"><s>I can't hold what {OTHERPAWN_pronoun} looks like naked. The picture is already going thin.</s><r>Я не могу удержать то, что {OTHERPAWN_pronoun} выглядит обнаженным. Картина уже становится тоньше.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationARepeat.label"><s>thinking about {0} naked</s><r>думаю о {0} голой</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationAVoyeur.description"><s>I want to know what {OTHERPAWN_pronoun} looks like under those clothes.</s><r>Я хочу знать, как {OTHERPAWN_pronoun} выглядит под этой одеждой.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationAVoyeur.label"><s>thinking about {0} naked</s><r>думаю о {0} голой</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationBBeauty.description"><s>What a gift it would be to see {OTHERPAWN_objective} naked. Hips, thighs, all of {OTHERPAWN_objective}.</s><r>Каким подарком было бы увидеть {OTHERPAWN_objective} обнаженной. Бедра, бедра, все {OTHERPAWN_objective}.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationBBeauty.label"><s>want to see {0} naked</s><r>хочу увидеть {0} голым</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationBBoobs.description"><s>That chest is teasing me. I want {OTHERPAWN_possessive} breasts naked.</s><r>Этот сундук меня дразнит. Я хочу {OTHERPAWN_possessive} обнаженную грудь.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationBBoobs.label"><s>want to see {0} naked</s><r>хочу увидеть {0} голым</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationBLovers.description"><s>I could just take {OTHERPAWN_possessive} clothes off. I want {OTHERPAWN_objective} naked.</s><r>Я мог бы просто снять {OTHERPAWN_possessive} одежду. Я хочу {OTHERPAWN_objective} голую.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationBLovers.label"><s>want to see {0} naked</s><r>хочу увидеть {0} голым</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationBVoyeur.description"><s>How do I see {OTHERPAWN_objective} naked without {OTHERPAWN_objective} noticing?</s><r>Как мне увидеть {OTHERPAWN_objective} обнаженным, не заметив {OTHERPAWN_objective}?</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationBVoyeur.label"><s>want to see {0} naked</s><r>хочу увидеть {0} голым</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationCBeauty.description"><s>I would do anything to see {OTHERPAWN_objective} naked. It's all I think about.</s><r>Я бы сделал все, чтобы увидеть {OTHERPAWN_objective} голым. Это все, о чем я думаю.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationCBeauty.label"><s>dying to see {0} naked</s><r>очень хочу увидеть {0} голым</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationCBoobs.description"><s>I need to see {OTHERPAWN_possessive} breasts. How big, the nipple, all of it.</s><r>Мне нужно увидеть грудь {OTHERPAWN_possessive}. Какой большой сосок и все такое.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationCBoobs.label"><s>dying to see {0} naked</s><r>очень хочу увидеть {0} голым</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationCLovers.description"><s>I can't get {OTHERPAWN_objective} out of my head. I need to see {OTHERPAWN_objective} naked now.</s><r>Я не могу выбросить {OTHERPAWN_objective} из головы. Мне нужно увидеть {OTHERPAWN_objective} обнаженной прямо сейчас.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationCLovers.label"><s>dying to see {0} naked</s><r>очень хочу увидеть {0} голым</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationCVoyeur.description"><s>It's all I think about. I can't keep my eyes off {OTHERPAWN_objective}, and I still haven't seen {OTHERPAWN_objective} naked.</s><r>Это все, о чем я думаю. Я не могу оторвать глаз от {OTHERPAWN_objective} и до сих пор не видела {OTHERPAWN_objective} обнаженной.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationCVoyeur.label"><s>dying to see {0} naked</s><r>очень хочу увидеть {0} голым</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationCaughtLooking.description"><s>They saw me staring at a body. Everyone will know what I am.</s><r>Они увидели, как я смотрю на тело. Все узнают, кто я.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationCaughtLooking.label"><s>caught looking</s><r>пойман на просмотре</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationDBeauty.description"><s>I must not be worthy of {OTHERPAWN_objective} naked. I should let it go. I can't.</s><r>Я не должен быть достоин {OTHERPAWN_objective} обнаженным. Я должен отпустить это. Я не могу.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationDBeauty.label"><s>never going to see {0} naked</s><r>никогда не увижу {0} голым</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationDBoobs.description"><s>Maybe someone else got to see {OTHERPAWN_possessive} breasts. It isn't going to be me.</s><r>Может быть, кто-то еще увидел грудь {OTHERPAWN_possessive}. Это буду не я.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationDBoobs.label"><s>never going to see {0} naked</s><r>никогда не увижу {0} голым</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationDLovers.description"><s>I don't think {OTHERPAWN_pronoun} will ever be naked for me. I'm starting to believe it.</s><r>Я не думаю, что {OTHERPAWN_pronoun} когда-нибудь будет для меня обнаженной. Я начинаю в это верить.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationDLovers.label"><s>never going to see {0} naked</s><r>никогда не увижу {0} голым</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationDVoyeur.description"><s>I need to move on. That naked body is a view I'm not going to steal.</s><r>Мне нужно двигаться дальше. Это обнаженное тело — вид, который я не собираюсь красть.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FixationDVoyeur.label"><s>never going to see {0} naked</s><r>никогда не увижу {0} голым</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_FlauntedThemselves.label"><s>flaunted themselves</s><r>выставляли напоказ себя</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_GuiltyThrill.description"><s>I shouldn't have enjoyed being seen naked. I got hot anyway.</s><r>Мне не должно было нравиться, когда меня видят обнаженной. Мне все равно стало жарко.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_GuiltyThrill.label"><s>guilty thrill</s><r>виноватое волнение</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_GuiltyWatching.description"><s>I should have looked away from that naked body. I didn't want to, and I didn't.</s><r>Мне следовало отвести взгляд от этого обнаженного тела. Я не хотел и не сделал этого.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_GuiltyWatching.label"><s>guilty about looking</s><r>виноват в том, что посмотрел</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_HidesFromUs.description"><s>Among us they still hide their body, as if a look would ruin them.</s><r>У нас они до сих пор прячут свое тело, как будто взгляд может их испортить.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_HidesFromUs.label"><s>hides from us</s><r>прячется от нас</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_Humiliated.description"><s>I was seen naked, and everything I believe says that body should have stayed covered.</s><r>Меня видели обнаженным, и все, что я считаю, говорит о том, что тело должно было оставаться прикрытым.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_Humiliated.label"><s>humiliated</s><r>униженный</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_NakedAlone.description"><s>Naked, and alone. My body can just be a body. This feels alright.</s><r>Голый и одинокий. Мое тело может быть просто телом. Это нормально.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_NakedAlone.label"><s>naked by myself</s><r>голый один</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_NakedAlonePrude.description"><s>Naked, and terrified someone will walk in and see all of me.</s><r>Голая и в ужасе, что кто-то войдет и увидит меня целиком.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_NakedAlonePrude.label"><s>naked by myself</s><r>голый один</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_NakedHostile.description"><s>No cover. The fight matters more than who sees me naked.</s><r>Никакого покрытия. Драка важнее, чем то, кто увидит меня голым.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_NakedHostile.label"><s>not covering body</s><r>не прикрывая тело</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_NakedHostilePrude.description"><s>Naked in a fight, and everyone can see me. How did I get here.</s><r>Голая в драке, и все меня видят. Как я сюда попал.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_NakedHostilePrude.label"><s>not covering body</s><r>не прикрывая тело</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_NakedWithOthers.description"><s>I am fine with these people seeing me naked. Hips, thighs, the lot.</s><r>Меня устраивает, что эти люди видят меня обнаженной. Бедра, бедра, много всего.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_NakedWithOthers.label"><s>naked around others</s><r>обнаженный среди других</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_NegativeHelped.description"><s>They announced my nipple. That was humiliating.</s><r>Они объявили мой сосок. Это было унизительно.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_NegativeHelped.label"><s>{0} told me my nipple was out</s><r>{0} сказал мне, что у меня выпал сосок</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_NegativeHelpedPrude.description"><s>They saw my nipple and said so out loud. I need to crawl in a hole.</s><r>Они увидели мой сосок и сказали об этом вслух. Мне нужно залезть в нору.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_NegativeHelpedPrude.label"><s>{0} told me my nipple was out</s><r>{0} сказал мне, что у меня выпал сосок</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_OffendedBySight.description"><s>Some bodies should stay covered. I didn't need those hips in my head.</s><r>Некоторые тела должны оставаться прикрытыми. Мне не нужны были эти бедра в моей голове.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_OffendedBySight.label"><s>offended by what I saw</s><r>оскорблен тем, что я увидел</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_PositiveHelped.description"><s>Glad someone I trust saw the nipple and told me before the room did.</s><r>Рад, что кто-то, кому я доверяю, увидел сосок и рассказал мне об этом до того, как это сделала комната.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_PositiveHelped.label"><s>{0} told me my nipple was out</s><r>{0} сказал мне, что у меня выпал сосок</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_PositiveHelpedPrude.description"><s>My nipple was out. Mortifying, but at least the warning came from someone I trust.</s><r>Мой сосок выпал. Унизительно, но, по крайней мере, предупреждение пришло от человека, которому я доверяю.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_PositiveHelpedPrude.label"><s>{0} told me my nipple was out</s><r>{0} сказал мне, что у меня выпал сосок</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_ProudlySeen.description"><s>I have nothing to hide. I liked their eyes on my hips and the rest of me.</s><r>Мне нечего скрывать. Мне нравились их взгляды на моих бедрах и на остальном теле.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_ProudlySeen.label"><s>liked being seen</s><r>нравилось, когда меня видели</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_PrudeSawCumpilationCoverage.description"><s>Seeing someone dripping with cum made my skin crawl.</s><r>При виде кого-то, истекающего спермой, у меня по коже побежали мурашки.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_PrudeSawCumpilationCoverage.label"><s>uncomfortable messy sight</s><r>неприятное, грязное зрелище</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_PrudeScoreHigh.description"><s>I have been seen naked. This is unimaginable. I want to disappear.</s><r>Меня видели обнаженной. Это невообразимо. Я хочу исчезнуть.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_PrudeScoreHigh.label"><s>modesty stripped</s><r>скромность лишена</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_PrudeScoreLow.description"><s>Someone saw more of me than I allow. I feel sick.</s><r>Кто-то видел меня больше, чем я позволяю. Меня тошнит.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_PrudeScoreLow.label"><s>modesty breached</s><r>скромность нарушена</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_PrudeScoreMid.description"><s>People have seen my body. Hips, skin, things I never wanted them to have.</s><r>Люди видели мое тело. Бедра, кожа, то, чего я никогда не хотел, чтобы они имели.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_PrudeScoreMid.label"><s>modesty compromised</s><r>скромность нарушена</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_PrudeScoreNone.description"><s>I'm in control of my body. Covered, unseen, as it should be.</s><r>Я контролирую свое тело. Скрытый, невидимый, как и должно быть.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_PrudeScoreNone.label"><s>modesty intact</s><r>скромность нетронута</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_PrudeUncomfortable.description"><s>An unwanted naked sight is stuck in my head. I feel unclean.</s><r>Нежелательный обнаженный взгляд застрял в моей голове. Я чувствую себя нечистым.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_PrudeUncomfortable.label"><s>uncomfortable memory</s><r>неприятные воспоминания</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_PublicBeddingAshamed.description"><s>The law wanted it, so {0} and I did it in front of all the guests. I can't stop burning.</s><r>Закон этого хотел, поэтому мы с {0} сделали это на глазах у всех гостей. Я не могу перестать гореть.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_PublicBeddingAshamed.label"><s>bedded before everyone</s><r>лег раньше всех</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_PublicBeddingLetDown.description"><s>{0} wouldn't be bedded before the guests, the way it should be done.</s><r>{0} не уложат спать перед гостями, как это должно быть.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_PublicBeddingLetDown.label"><s>no bedding</s><r>нет постельного белья</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_PublicBeddingProud.description"><s>Everyone at the wedding saw {0} and me. That's how a marriage should start.</s><r>Все на свадьбе видели {0} и меня. Именно так должен начинаться брак.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_PublicBeddingProud.label"><s>bedded before the guests</s><r>спать перед гостями</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SawMeExposed.label"><s>saw me exposed</s><r>видел меня разоблаченным</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SawMeExposedPrude.label"><s>saw me exposed</s><r>видел меня разоблаченным</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenABeauty.description"><s>{OTHERPAWN_pronoun} naked was better than I imagined. Hips, thighs, all of {OTHERPAWN_objective}.</s><r>{OTHERPAWN_pronoun} голая оказалась лучше, чем я себе представлял. Бедра, бедра, все {OTHERPAWN_objective}.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenABeauty.label"><s>saw {0} naked</s><r>видел {0} голым</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenABoobs.description"><s>I did not think {OTHERPAWN_possessive} breasts were that big. Better than the guess.</s><r>Я не думала, что грудь {OTHERPAWN_possessive} такая большая. Лучше, чем предположение.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenABoobs.label"><s>saw {0} naked</s><r>видел {0} голым</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenABoobsRepeat.description"><s>{OTHERPAWN_possessive} breasts again. Still perfect. I wasn't wrong to want them.</s><r>{OTHERPAWN_possessive} снова грудь. Все еще идеально. Я не ошибся, желая их.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenABoobsRepeat.label"><s>saw {0} naked</s><r>видел {0} голым</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenABot.description"><s>Naked from the waist down. Hips and thighs. I wasn't ready, and it was better than ready.</s><r>Обнаженная ниже пояса. Бедра и бедра. Я не был готов, и это было лучше, чем готово.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenABot.label"><s>saw {0} bottomless</s><r>увидел {0} бездонный</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenALovers.description"><s>{OTHERPAWN_pronoun} trusts me enough to be naked. I looked at every inch.</s><r>{OTHERPAWN_pronoun} доверяет мне настолько, что раздевается. Я рассмотрел каждый дюйм.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenALovers.label"><s>saw {0} naked</s><r>видел {0} голым</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenATop.description"><s>Those breasts, naked. Worth every day I wanted them.</s><r>Эти груди, обнаженные. Стоят каждый день, когда я их хотел.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenATop.label"><s>saw {0}'s breasts</s><r>увидел грудь {0}</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenATopBoobs.description"><s>I did not think those breasts were that big. Naked, they ended the argument.</s><r>Я не думала, что эта грудь такая большая. Обнаженные, они закончили спор.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenATopBoobs.label"><s>saw {0}'s breasts</s><r>увидел грудь {0}</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenATopBoobsRepeat.description"><s>Those breasts again. I forgot they were that much. Still perfect.</s><r>Опять эта грудь. Я забыл, что их было так много. Все еще идеально.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenATopBoobsRepeat.label"><s>saw {0}'s breasts</s><r>увидел грудь {0}</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenAVoyeur.description"><s>{OTHERPAWN_pronoun} naked, and I didn't breathe. Better than I imagined.</s><r>{OTHERPAWN_pronoun} голый, и я не дышал. Лучше, чем я себе представлял.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenAVoyeur.label"><s>saw {0} naked</s><r>видел {0} голым</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenBBeauty.description"><s>That naked body is one of the most beautiful things I've seen. Worth wanting.</s><r>Это обнаженное тело — одна из самых красивых вещей, которые я когда-либо видел. Стоит желать.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenBBeauty.label"><s>saw {0} naked</s><r>видел {0} голым</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenBBoobs.description"><s>Those breasts are a work of art. I saw them. I'm satisfied.</s><r>Эта грудь - произведение искусства. Я их видел. Я доволен.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenBBoobs.label"><s>saw {0} naked</s><r>видел {0} голым</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenBBot.description"><s>Naked hips and thighs. That look will stay with me, and it's enough.</s><r>Обнаженные бедра и бедра. Этот взгляд останется со мной, и этого достаточно.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenBBot.label"><s>saw {0} bottomless</s><r>увидел {0} бездонный</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenBLovers.description"><s>{OTHERPAWN_pronoun} was naked for me. I took {OTHERPAWN_objective} in, and I'm satisfied.</s><r>{OTHERPAWN_pronoun} был для меня голым. Я взял {OTHERPAWN_objective} и остался доволен.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenBLovers.label"><s>saw {0} naked</s><r>видел {0} голым</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenBTop.description"><s>I saw those breasts. A good day. I can stop guessing.</s><r>Я видела эти груди. Хороший день. Я могу перестать гадать.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenBTop.label"><s>saw {0}'s breasts</s><r>увидел грудь {0}</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenBTopBoobs.description"><s>{OTHERPAWN_possessive} breasts are a work of art. I saw them naked, just like I wanted.</s><r>{OTHERPAWN_possessive} грудь — произведение искусства. Я увидел их обнаженными, как и хотел.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenBTopBoobs.label"><s>saw {0}'s breasts</s><r>увидел грудь {0}</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenBVoyeur.description"><s>I saw every bit of {OTHERPAWN_objective}. My secret, and enough.</s><r>Я видел каждую частицу {OTHERPAWN_objective}. Мой секрет, и этого достаточно.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenBVoyeur.label"><s>saw {0} naked</s><r>видел {0} голым</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenCBeauty.description"><s>I'm lucky I saw {OTHERPAWN_objective} naked. One look already feels thin. I want more.</s><r>Мне повезло, что я увидел {OTHERPAWN_objective} голым. Один взгляд уже кажется тонким. Я хочу большего.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenCBeauty.label"><s>saw {0} naked</s><r>видел {0} голым</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenCBoobs.description"><s>I never want to forget those breasts, which means I already want another look.</s><r>Я никогда не хочу забыть эту грудь, а это значит, что мне уже хочется взглянуть еще раз.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenCBoobs.label"><s>saw {0} naked</s><r>видел {0} голым</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenCBot.description"><s>Bottomless, and a glance. I want a longer look at those hips.</s><r>Бездонность и взгляд. Я хочу подольше взглянуть на эти бедра.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenCBot.label"><s>saw {0} bottomless</s><r>увидел {0} бездонный</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenCLovers.description"><s>{OTHERPAWN_pronoun} showed {OTHERPAWN_objective}self to me. I already want it slower, and again.</s><r>{OTHERPAWN_pronoun} показал мне {OTHERPAWN_objective}. Я уже хочу помедленнее, и еще раз.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenCLovers.label"><s>saw {0} naked</s><r>видел {0} голым</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenCTop.description"><s>Those breasts were great, and once already isn't enough.</s><r>Грудь была великолепна, и одного раза уже недостаточно.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenCTop.label"><s>saw {0}'s breasts</s><r>увидел грудь {0}</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenCTopBoobs.description"><s>I never want to forget those breasts. Once is not going to be enough.</s><r>Я никогда не хочу забывать эту грудь. Одного раза будет недостаточно.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenCTopBoobs.label"><s>saw {0}'s breasts</s><r>увидел грудь {0}</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenCVoyeur.description"><s>I will think about {OTHERPAWN_objective} naked forever. I already want another look.</s><r>Я буду думать об {OTHERPAWN_objective} обнаженной вечно. Я уже хочу еще раз взглянуть.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SeenCVoyeur.label"><s>saw {0} naked</s><r>видел {0} голым</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_ShowerIntruded.description"><s>Wet, naked, and walked in on. Don't we knock?</s><r>Мокрый, голый и вошел дальше. Не постучимся?</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_ShowerIntruded.label"><s>{0} walked in on my shower</s><r>{0} зашёл ко мне в душ</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_ShowerIntrudedPrude.description"><s>I thought the shower hid me. It didn't. I feel sick.</s><r>Я думала, душ скрыл меня. Это не так. Меня тошнит.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_ShowerIntrudedPrude.label"><s>{0} walked in on my shower</s><r>{0} зашёл ко мне в душ</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_ShowingBody.description"><s>I'm not allowed to cover. I'll pretend the eyes aren't on my body.</s><r>Мне не разрешено прикрываться. Я сделаю вид, что глаза не направлены на мое тело.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_ShowingBody.label"><s>not allowed to cover up</s><r>не разрешено прикрываться</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_ShowingBodyPrude.description"><s>Not allowed to cover. Every eye can have my naked body. This is a living nightmare.</s><r>Не разрешается накрывать. Каждый глаз может иметь мое обнаженное тело. Это живой кошмар.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_ShowingBodyPrude.label"><s>not allowed to cover up</s><r>не разрешено прикрываться</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_ShownInsecure.description"><s>{0} saw my body. All I could think of was everything wrong with it.</s><r>{0} увидел мое тело. Все, о чем я мог думать, это то, что с этим все не так.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_ShownInsecure.label"><s>seen, and ashamed of my body</s><r>видел и стыдился своего тела</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_ShownWithPride.description"><s>{0} saw my body. I like it, so let them look.</s><r>{0} увидел мое тело. Мне нравится, так что пусть смотрят.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_ShownWithPride.label"><s>seen, and proud of it</s><r>видел и горжусь этим</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipBAwareNoCare.description"><s>My nipple is out. I don't care.</s><r>Мой сосок вышел. Мне все равно.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipBAwareNoCare.label"><s>my nipple is out</s><r>мой сосок вышел</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipBCannotFix.description"><s>My nipple is naked and I can't get it covered.</s><r>Мой сосок обнажен, и я не могу его прикрыть.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipBCannotFix.label"><s>my nipple is out</s><r>мой сосок вышел</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipBCannotFixPrude.description"><s>My nipple is naked and I am helpless to cover it.</s><r>Мой сосок обнажен, и я не могу его прикрыть.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipBCannotFixPrude.label"><s>my nipple is out</s><r>мой сосок вышел</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipBFixed.description"><s>My nipple was out. These clothes are a joke.</s><r>Мой сосок выпал. Эта одежда — шутка.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipBFixed.label"><s>my nipple was out</s><r>мой сосок вышел наружу</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipBFixedPrude.description"><s>My nipple was out. I really hope no one saw it.</s><r>Мой сосок выпал. Я очень надеюсь, что никто этого не видел.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipBFixedPrude.label"><s>my nipple was out</s><r>мой сосок вышел наружу</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipBUnaware.description"><s>There shouldn't be a breeze on skin that's meant to be covered.</s><r>На коже, которая должна быть закрыта, не должно быть дуновения ветерка.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipBUnaware.label"><s>I feel a breeze</s><r>Я чувствую ветерок</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipCAwareNoCare.description"><s>My breast is out. I couldn't be bothered to mind.</s><r>Моя грудь вышла. Мне было все равно.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipCAwareNoCare.label"><s>my breast is out</s><r>моя грудь вышла</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipCCannotFix.description"><s>My breast is out and my hands can't hide it.</s><r>Моя грудь выставлена ​​наружу, и мои руки не могут ее скрыть.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipCCannotFix.label"><s>my breast is out</s><r>моя грудь вышла</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipCCannotFixPrude.description"><s>My breast is out. I can't hide it, and I want to disappear.</s><r>Моя грудь вышла. Я не могу это скрыть и хочу исчезнуть.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipCCannotFixPrude.label"><s>my breast is out</s><r>моя грудь вышла</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipCFixed.description"><s>My whole breast was out. I need clothes that can keep it.</s><r>У меня вся грудь вылезла. Мне нужна одежда, которая сможет его сохранить.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipCFixed.label"><s>my breast was out</s><r>моя грудь вылезла наружу</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipCFixedPrude.description"><s>How long was my breast out? I feel sick not knowing who looked.</s><r>Как долго у меня была грудь? Мне плохо, не зная, кто смотрел.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipCFixedPrude.label"><s>my breast was out</s><r>моя грудь вылезла наружу</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipCUnaware.description"><s>Something on my chest feels far too free, and I haven't worked out why.</s><r>Что-то в моей груди кажется слишком свободным, и я не понимаю, почему.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipCUnaware.label"><s>I feel a breeze</s><r>Я чувствую ветерок</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipFixedCover.description"><s>My breasts keep slipping out. Someone definitely saw.</s><r>Моя грудь продолжает выскальзывать. Кто-то точно видел.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipFixedCover.label"><s>can't keep my breasts covered</s><r>не могу держать грудь прикрытой</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipFixedCoverPrude.description"><s>My breasts won't stay in. I really hope no one saw them.</s><r>Моя грудь не останется. Я очень надеюсь, что ее никто не видел.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_SlipFixedCoverPrude.label"><s>can't keep my breasts covered</s><r>не могу держать грудь прикрытой</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_StaredAtForCovering.description"><s>Everyone here goes naked. They stared because I covered, and I felt like the strange one.</s><r>Здесь все ходят обнаженными. Они смотрели, потому что я прикрылся и чувствовал себя странным.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_StaredAtForCovering.label"><s>stared at for covering</s><r>смотрел, чтобы прикрыть</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_Uneasy.description"><s>Nobody here thinks anything of a naked body. I still wish they hadn't looked at mine.</s><r>Никто здесь ничего не думает о обнаженном теле. Мне все еще хотелось бы, чтобы они не смотрели на мою.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_Uneasy.label"><s>uneasy about being seen</s><r>беспокоюсь о том, что тебя увидят</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_VoyScoreHigh.description"><s>This place is heaven. Naked skin, and me allowed to stare.</s><r>Это место - рай. Обнаженная кожа, и на меня можно было смотреть.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_VoyScoreHigh.label"><s>voyeur thrilled</s><r>вуайерист в восторге</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_VoyScoreLow.description"><s>I saw skin I wasn't owed. Unexpected, and I am still looking at it in my head.</s><r>Я увидел кожу, которая мне не была причитается. Неожиданно, и я все еще смотрю на это в своей голове.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_VoyScoreLow.label"><s>voyeur pleased</s><r>вуайерист доволен</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_VoyScoreMid.description"><s>Naked bodies, and I get to look. I'm really enjoying this colony.</s><r>Обнаженные тела, и я могу посмотреть. Мне очень нравится эта колония.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_VoyScoreMid.label"><s>voyeur pleased</s><r>вуайерист доволен</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_VoyScoreNone.description"><s>Everyone's so covered. I am starving for a naked body.</s><r>Все такие накрытые. Я жажду обнаженного тела.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_VoyScoreNone.label"><s>voyeur frustrated</s><r>вуайерист разочарован</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_WokeNaked.description"><s>Naked, and I don't know if I fell asleep this way or who saw me.</s><r>Голая, и не знаю, то ли я так заснула, то ли кто меня видел.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_WokeNaked.label"><s>woke up naked</s><r>проснулся голым</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_WokeNakedExhib.description"><s>Anyone could have seen me naked. I hope they looked.</s><r>Любой мог увидеть меня обнаженной. Надеюсь, они посмотрели.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_WokeNakedExhib.label"><s>woke up naked</s><r>проснулся голым</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_WokeNakedPrude.description"><s>Anyone could have seen me naked. I feel sick.</s><r>Любой мог увидеть меня обнаженной. Меня тошнит.</r></e>
+  <e k="K" key="SD.Text.ThoughtDef.SD_WokeNakedPrude.label"><s>woke up naked</s><r>проснулся голым</r></e>
+  <e k="K" key="SD.Text.TrackDef.SD_Show.description"><s>How {PAWN_nameDef} feels about others seeing {PAWN_objective} naked: from hiding every inch to wanting an audience.</s><r>Что {PAWN_nameDef} чувствует, когда другие видят {PAWN_objective} обнаженным: от сокрытия каждого дюйма до желания публики.</r></e>
+  <e k="K" key="SD.Text.TrackDef.SD_Show.label"><s>exposure</s><r>контакт</r></e>
+  <e k="K" key="SD.Text.TrackDef.SD_Show.stage0.label"><s>prude</s><r>ханжа</r></e>
+  <e k="K" key="SD.Text.TrackDef.SD_Show.stage1.label"><s>shy</s><r>застенчивый</r></e>
+  <e k="K" key="SD.Text.TrackDef.SD_Show.stage2.label"><s>reserved</s><r>сдержанный</r></e>
+  <e k="K" key="SD.Text.TrackDef.SD_Show.stage3.label"><s>comfortable</s><r>комфортный</r></e>
+  <e k="K" key="SD.Text.TrackDef.SD_Show.stage4.label"><s>bold</s><r>смелый</r></e>
+  <e k="K" key="SD.Text.TrackDef.SD_Show.stage5.label"><s>exhibitionist</s><r>эксгибиционист</r></e>
+  <e k="K" key="SD.Text.TrackDef.SD_Watch.description"><s>How {PAWN_nameDef} reacts to seeing others naked or having sex: from looking away to seeking it out.</s><r>Как {PAWN_nameDef} реагирует на то, что видит других обнаженными или занимается сексом: от отвода взгляда до поиска этого.</r></e>
+  <e k="K" key="SD.Text.TrackDef.SD_Watch.label"><s>voyeur</s><r>вуайерист</r></e>
+  <e k="K" key="SD.Text.TrackDef.SD_Watch.stage0.label"><s>averts eyes</s><r>отводит глаза</r></e>
+  <e k="K" key="SD.Text.TrackDef.SD_Watch.stage1.label"><s>indifferent</s><r>безразличный</r></e>
+  <e k="K" key="SD.Text.TrackDef.SD_Watch.stage2.label"><s>curious</s><r>любопытный</r></e>
+  <e k="K" key="SD.Text.TrackDef.SD_Watch.stage3.label"><s>voyeur</s><r>вуайерист</r></e>
+  <e k="K" key="SD.Text.TraitDef.SD_Exhibitionist.description"><s>{PAWN_nameDef} wants people to see {PAWN_objective} naked, and will go to odd lengths for the thrill of being stared at.</s><r>{PAWN_nameDef} хочет, чтобы люди видели {PAWN_objective} обнаженным, и пойдет на все, чтобы получить удовольствие от пристального взгляда на него.</r></e>
+  <e k="K" key="SD.Text.TraitDef.SD_Exhibitionist.label"><s>exhibitionist</s><r>эксгибиционист</r></e>
+  <e k="K" key="SD.Text.TraitDef.SD_Prude.description"><s>{PAWN_nameDef}'s modesty is {PAWN_possessive} most guarded possession. {PAWN_pronoun} would sometimes rather die than be seen naked.</s><r>Скромность {PAWN_nameDef} — самая охраняемая собственность {PAWN_possessive}. {PAWN_pronoun} иногда скорее умрет, чем будет замечена обнаженной.</r></e>
+  <e k="K" key="SD.Text.TraitDef.SD_Prude.label"><s>prudish</s><r>ханжеский</r></e>
+  <e k="K" key="SD.Text.TraitDef.SD_Voyeur.description"><s>{PAWN_nameDef} obsesses about seeing people naked. If {PAWN_pronoun} is looking at someone, {PAWN_pronoun} is probably thinking about the body under the clothes.</s><r>{PAWN_nameDef} одержим желанием видеть людей обнаженными. Если {PAWN_pronoun} смотрит на кого-то, {PAWN_pronoun}, вероятно, думает о теле под одеждой.</r></e>
+  <e k="K" key="SD.Text.TraitDef.SD_Voyeur.label"><s>voyeur</s><r>вуайерист</r></e>
+  <e k="K" key="SD.Wedding.Variant.PublicBedding"><s>public bedding: before the wedding guests</s><r>общественные постельные принадлежности: перед свадьбой гостей</r></e>
+  <e k="K" key="SD_Niche_Exhibitionist"><s>Exhibitionist</s><r>Эксгибиционист</r></e>
+  <e k="K" key="SD_Niche_Exhibitionist_Desc"><s>Loves being watched, and it shows: the show is half the fun for the guest.</s><r>Любит, когда за ним наблюдают, и это показывает: шоу — это половина удовольствия для гостя.</r></e>
+  <e k="K" key="SD_Niche_Shy"><s>Shy one</s><r>Застенчивый</r></e>
+  <e k="K" key="SD_Niche_Shy_Desc"><s>A prude who works anyway. Every blush is real, and rare enough that guests ask for it.</s><r>Скромник, который все равно работает. Каждый румянец настоящий и достаточно редкий, чтобы гости просили об этом.</r></e>
+</AutoTranslateCache>
