@@ -1,0 +1,575 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="lazyfridaystudio.uirethemed.colonistcard" name="[LFS] UI Rethemed - Colonist Card" language="Russian" version="1">
+  <e k="D" t="CardBlockDef" key="Addiction.description"><s>Whether a drug is addictive, how much, and to what.</s><r>Вызывает ли наркотик привыкание, насколько и к чему.</r></e>
+  <e k="D" t="CardBlockDef" key="Addiction.label"><s>addiction</s><r>зависимость</r></e>
+  <e k="D" t="CardBlockDef" key="ApparelCondition.description"><s>How worn it is, and whether it was taken off the dead.</s><r>Насколько он изношен и снят ли с мертвых.</r></e>
+  <e k="D" t="CardBlockDef" key="ApparelCondition.label"><s>condition</s><r>состояние</r></e>
+  <e k="D" t="CardBlockDef" key="ApparelCoverage.description"><s>What it covers on a person.</s><r>Что оно охватывает на человеке.</r></e>
+  <e k="D" t="CardBlockDef" key="ApparelCoverage.label"><s>covers</s><r>обложки</r></e>
+  <e k="D" t="CardBlockDef" key="ApparelLayers.description"><s>Which layers it's worn on.</s><r>На каких слоях он носится.</r></e>
+  <e k="D" t="CardBlockDef" key="ApparelLayers.label"><s>layers</s><r>слои</r></e>
+  <e k="D" t="CardBlockDef" key="ArmorBlunt.description"><s>Its armor against blunt damage, the bar full at 200%.</s><r>Его броня от тупого урона, шкала заполнена на 200%.</r></e>
+  <e k="D" t="CardBlockDef" key="ArmorBlunt.label"><s>blunt armor</s><r>тупая броня</r></e>
+  <e k="D" t="CardBlockDef" key="ArmorHeat.description"><s>Its armor against heat, the bar full at 200%.</s><r>Его броня от жары, полоса заполнена на 200%.</r></e>
+  <e k="D" t="CardBlockDef" key="ArmorHeat.label"><s>heat armor</s><r>тепловая броня</r></e>
+  <e k="D" t="CardBlockDef" key="ArmorSharp.description"><s>Its armor against sharp damage, the bar full at 200%.</s><r>Его броня от резкого урона, шкала заполнена на 200%.</r></e>
+  <e k="D" t="CardBlockDef" key="ArmorSharp.label"><s>sharp armor</s><r>острая броня</r></e>
+  <e k="D" t="CardBlockDef" key="Battery.description"><s>How much power a battery holds.</s><r>Сколько энергии держит аккумулятор.</r></e>
+  <e k="D" t="CardBlockDef" key="Battery.label"><s>stored power</s><r>запасенная мощность</r></e>
+  <e k="D" t="CardBlockDef" key="BedFor.description"><s>Who the bed is for: colonists, prisoners in orange or slaves, or a mod's guests.</s><r>Для кого кровать: колонисты, заключенные в оранжевом или рабы, или гости мода.</r></e>
+  <e k="D" t="CardBlockDef" key="BedFor.label"><s>bed for</s><r>кровать для</r></e>
+  <e k="D" t="CardBlockDef" key="BedOwners.description"><s>Who the bed belongs to. A prisoner's name is orange, and a medical bed says so.</s><r>Кому принадлежит кровать. Имя заключенного оранжевое, и так написано на медицинской койке.</r></e>
+  <e k="D" t="CardBlockDef" key="BedOwners.label"><s>owners</s><r>владельцы</r></e>
+  <e k="D" t="CardBlockDef" key="Bills.description"><s>The bench's bills in order, each with what it makes and how many. Suspended and paused bills are faint. Click it for the Bills tab.</s><r>Счета лавочки по порядку, на каждой указано, что она делает и сколько. Приостановленные и приостановленные купюры тусклые. Нажмите на нее, чтобы перейти на вкладку «Счета».</r></e>
+  <e k="D" t="CardBlockDef" key="Bills.label"><s>bills</s><r>счета</r></e>
+  <e k="D" t="CardBlockDef" key="Biome.description"><s>The tile's biome.</s><r>Биом плитки.</r></e>
+  <e k="D" t="CardBlockDef" key="Biome.label"><s>biome</s><r>биом</r></e>
+  <e k="D" t="CardBlockDef" key="Deteriorating.description"><s>That it's deteriorating where it lies, and why: unroofed, outdoors, raining or its floor, with how much it loses a day. Yellow, red once it would fall apart within three days. Shows only while it's deteriorating. Hover it for how long it lasts at this rate.</s><r>Что портится там, где лежит и почему: без крыши, на улице, под дождем или на полу, сколько он теряет за день. Желтый, красный однажды развалится в течение трех дней. Показывает только пока оно ухудшается. Наведите указатель мыши на то, как долго это продлится с такой скоростью.</r></e>
+  <e k="D" t="CardBlockDef" key="Deteriorating.label"><s>deteriorating</s><r>ухудшающийся</r></e>
+  <e k="D" t="CardBlockDef" key="Distance.description"><s>How far it is from your nearest colony, in tiles.</s><r>Как далеко это от вашей ближайшей колонии (в плитках).</r></e>
+  <e k="D" t="CardBlockDef" key="Distance.label"><s>distance</s><r>расстояние</r></e>
+  <e k="D" t="CardBlockDef" key="DrillProgress.description"><s>How far the drilling is to the next portion it brings up, as a bar. Gray while it can't be drilled for want of power. Hover it for whether it's being drilled and what a portion brings up.</s><r>Насколько далеко бурение находится до следующей порции, которую оно поднимает, в виде стержня. Серый, пока его нельзя просверлить из-за нехватки мощности. Наведите курсор на него, чтобы узнать, сверлится ли он и какую часть показывает.</r></e>
+  <e k="D" t="CardBlockDef" key="DrillProgress.label"><s>next portion</s><r>следующая порция</r></e>
+  <e k="D" t="CardBlockDef" key="DrillResource.description"><s>What the drill brings up next, with its picture. Green with a resource within reach, yellow once only the rock's chunks are left, red with nothing below at all. Hover it for how much is left within reach.</s><r>Что упражнение выдаст дальше, с его изображением. Зеленый — ресурс в пределах досягаемости, желтый — когда от камня остались только куски, красный — когда внизу вообще ничего нет. Наведите указатель мыши на то, сколько осталось в пределах досягаемости.</r></e>
+  <e k="D" t="CardBlockDef" key="DrillResource.label"><s>resource below</s><r>ресурс ниже</r></e>
+  <e k="D" t="CardBlockDef" key="Elevation.description"><s>The tile's height above the sea.</s><r>Высота плитки над морем.</r></e>
+  <e k="D" t="CardBlockDef" key="Elevation.label"><s>elevation</s><r>высота</r></e>
+  <e k="D" t="CardBlockDef" key="Faction.description"><s>The faction it belongs to, and its goodwill with you from -100 to 100, its natural goodwill marked.</s><r>Фракция, к которой он принадлежит, и его доброжелательность к вам от -100 до 100, отмечена его естественная доброжелательность.</r></e>
+  <e k="D" t="CardBlockDef" key="Faction.label"><s>faction</s><r>фракция</r></e>
+  <e k="D" t="CardBlockDef" key="FactionType.description"><s>What kind of faction it is, and its tech level.</s><r>Что это за фракция и ее технический уровень.</r></e>
+  <e k="D" t="CardBlockDef" key="FactionType.label"><s>faction type</s><r>тип фракции</r></e>
+  <e k="D" t="CardBlockDef" key="FishPopulation.description"><s>How full of fish the zone's water is, on average, with the population it stops at marked. Hover it for how many fish there are.</s><r>Отмечено, насколько в среднем богата рыбой вода зоны, с указанием численности популяции, на которой она останавливается. Наведите указатель мыши на количество рыб.</r></e>
+  <e k="D" t="CardBlockDef" key="FishPopulation.label"><s>fish</s><r>рыба</r></e>
+  <e k="D" t="CardBlockDef" key="FishStock.description"><s>How much fish the colony has, against the count the zone stops at.</s><r>Сколько рыбы имеется в колонии по счету, на котором останавливается зона.</r></e>
+  <e k="D" t="CardBlockDef" key="FishStock.label"><s>fish stored</s><r>рыба хранится</r></e>
+  <e k="D" t="CardBlockDef" key="FishingState.description"><s>Whether the zone is being fished, or why not.</s><r>То ли зона облавливается, то ли почему нет.</r></e>
+  <e k="D" t="CardBlockDef" key="FishingState.label"><s>fishing</s><r>рыбалка</r></e>
+  <e k="D" t="CardBlockDef" key="FoodKind.description"><s>What kind of food it is, from raw to lavish.</s><r>Какая это еда, от сырой до обильной.</r></e>
+  <e k="D" t="CardBlockDef" key="FoodKind.label"><s>food</s><r>еда</r></e>
+  <e k="D" t="CardBlockDef" key="FoodPoison.description"><s>The chance it gives food poisoning. Shows only while there's any.</s><r>Вероятность это дает пищевое отравление. Показывает только пока он есть.</r></e>
+  <e k="D" t="CardBlockDef" key="FoodPoison.label"><s>food poisoning</s><r>пищевое отравление</r></e>
+  <e k="D" t="CardBlockDef" key="Freshness.description"><s>How fresh it is, and how long until it rots where it is.</s><r>Насколько он свеж и сколько времени пройдет, прежде чем он сгниет там, где находится.</r></e>
+  <e k="D" t="CardBlockDef" key="Freshness.label"><s>freshness</s><r>свежесть</r></e>
+  <e k="D" t="CardBlockDef" key="Fuel.description"><s>How full of fuel, shells or charges it is.</s><r>Насколько он полон топлива, снарядов или зарядов.</r></e>
+  <e k="D" t="CardBlockDef" key="Fuel.label"><s>fuel</s><r>топливо</r></e>
+  <e k="D" t="CardBlockDef" key="GridExcess.description"><s>What its power grid makes beyond what it uses, and what the grid's batteries hold. Green with power to spare, yellow while batteries cover the shortfall, red once they're empty. Hover it for what the grid makes, uses and stores.</s><r>Что производит ее энергосистема сверх того, что она использует, и что содержат батареи сети. Зеленый — запас энергии, желтый — когда батареи покрывают дефицит, красный — когда они разряжены. Наведите указатель мыши на то, что сетка производит, использует и хранит.</r></e>
+  <e k="D" t="CardBlockDef" key="GridExcess.label"><s>grid excess</s><r>избыток сетки</r></e>
+  <e k="D" t="CardBlockDef" key="GrowingSeason.description"><s>When the crop grows on this map through the year.</s><r>Когда на этой карте растет урожай в течение года.</r></e>
+  <e k="D" t="CardBlockDef" key="GrowingSeason.label"><s>growing season</s><r>вегетационный период</r></e>
+  <e k="D" t="CardBlockDef" key="HitPoints.description"><s>How damaged it is.</s><r>Насколько он поврежден.</r></e>
+  <e k="D" t="CardBlockDef" key="HitPoints.label"><s>hit points</s><r>очки жизни</r></e>
+  <e k="D" t="CardBlockDef" key="InfoText.description"><s>The game's info text about what's selected, as the card's list, with lines that mods add. It gives room first when the card is full.</s><r>Информационный текст игры о том, что выбрано, в виде списка карт со строками, добавляемыми модами. Он освобождает место первым, когда карта заполнена.</r></e>
+  <e k="D" t="CardBlockDef" key="InfoText.label"><s>info text</s><r>информационный текст</r></e>
+  <e k="D" t="CardBlockDef" key="Insulation.description"><s>How far it lets its wearer go into the cold, and into the heat.</s><r>Как далеко он позволяет своему владельцу зайти и в холод, и в жару.</r></e>
+  <e k="D" t="CardBlockDef" key="Insulation.label"><s>insulation</s><r>изоляция</r></e>
+  <e k="D" t="CardBlockDef" key="Material.description"><s>What it's made of. Left out while the material tag is on the card, as it says the same.</s><r>Из чего оно сделано. Не указано, пока бирка материала находится на карте, поскольку там написано то же самое.</r></e>
+  <e k="D" t="CardBlockDef" key="Material.label"><s>material</s><r>материал</r></e>
+  <e k="D" t="CardBlockDef" key="MeleeArmorPen.description"><s>How well the weapon's attacks get through armor, on average.</s><r>Насколько хорошо атаки оружия проникают через броню в среднем.</r></e>
+  <e k="D" t="CardBlockDef" key="MeleeArmorPen.label"><s>armor penetration</s><r>бронепробитие</r></e>
+  <e k="D" t="CardBlockDef" key="MeleeCooldown.description"><s>How long the weapon takes between attacks, against the usual. Shows only where it differs.</s><r>Сколько времени проходит оружие между атаками, по сравнению с обычным. Показывает только то, где оно отличается.</r></e>
+  <e k="D" t="CardBlockDef" key="MeleeCooldown.label"><s>cooldown</s><r>остывать</r></e>
+  <e k="D" t="CardBlockDef" key="MeleeDps.description"><s>The weapon's average melee damage a second, across its attacks.</s><r>Средний урон оружия в ближнем бою в секунду за все его атаки.</r></e>
+  <e k="D" t="CardBlockDef" key="MeleeDps.label"><s>damage a second</s><r>повредить секунду</r></e>
+  <e k="D" t="CardBlockDef" key="MovementDifficulty.description"><s>How hard the tile is for a caravan to cross, roads and all.</s><r>Насколько трудно пересечь плитку каравану, дороги и все такое.</r></e>
+  <e k="D" t="CardBlockDef" key="MovementDifficulty.label"><s>movement difficulty</s><r>затруднение движения</r></e>
+  <e k="D" t="CardBlockDef" key="Needs.description"><s>The pawn's needs, as the glance's needs card, in as many columns as fit. It lists the ones ticked in the settings' &quot;Needs shown&quot;, which leaves minor ones such as beauty and comfort off to begin with. Mood and mech energy are readouts of their own.</s><r>Потребности пешки, как и карта потребностей взгляда, в любом количестве столбцов. В нем перечислены те, которые отмечены в настройках «Показаны потребности», при этом второстепенные, такие как красота и комфорт, изначально не учитываются. Настроение и энергия механизма сами по себе являются показателями.</r></e>
+  <e k="D" t="CardBlockDef" key="Needs.label"><s>needs</s><r>потребности</r></e>
+  <e k="D" t="CardBlockDef" key="Nutrition.description"><s>Its nutrition: one's, and the stack's together in brackets.</s><r>Его питание: одно, а стопка вместе в скобках.</r></e>
+  <e k="D" t="CardBlockDef" key="Nutrition.label"><s>nutrition</s><r>питание</r></e>
+  <e k="D" t="CardBlockDef" key="PawnActivity.description"><s>What the person is doing, its task's icon in its colour, with what they're carrying and what's queued next.</s><r>Что делает человек, цвет его значка задачи, что он несет и что стоит дальше.</r></e>
+  <e k="D" t="CardBlockDef" key="PawnActivity.label"><s>activity</s><r>активность</r></e>
+  <e k="D" t="CardBlockDef" key="PawnAge.description"><s>The person's age, its biological age first and their age in years in brackets, tinted by how far through their life they are. Hover it for their age's card.</s><r>Возраст человека, сначала его биологический возраст, а затем его возраст в годах в скобках с оттенком того, как далеко он прожил свою жизнь. Наведите курсор на карту их возраста.</r></e>
+  <e k="D" t="CardBlockDef" key="PawnAge.label"><s>age</s><r>возраст</r></e>
+  <e k="D" t="CardBlockDef" key="PawnArea.description"><s>Where the person is allowed to go, in the area's colour, shown on the map on hover. Click it to pick another.</s><r>Куда человеку разрешено идти, цветом области показано на карте при наведении курсора. Нажмите на него, чтобы выбрать другой.</r></e>
+  <e k="D" t="CardBlockDef" key="PawnArea.label"><s>allowed area</s><r>разрешенная зона</r></e>
+  <e k="D" t="CardBlockDef" key="PawnFaction.description"><s>The person's faction, its icon and tag in its colour, with the game's words for them (&quot;guest of&quot;, &quot;prisoner of&quot;) on hover. Click it to see the faction.</s><r>Фракция человека, его значок и метка его цвета, а также игровые слова для него («гость», «узник») при наведении курсора. Нажмите на нее, чтобы увидеть фракцию.</r></e>
+  <e k="D" t="CardBlockDef" key="PawnFaction.label"><s>faction</s><r>фракция</r></e>
+  <e k="D" t="CardBlockDef" key="PawnGender.description"><s>The person's gender, its tag in blue or pink. Click it for the Bio tab.</s><r>Пол человека, его метка синего или розового цвета. Нажмите на нее, чтобы перейти на вкладку «Биография».</r></e>
+  <e k="D" t="CardBlockDef" key="PawnGender.label"><s>gender</s><r>пол</r></e>
+  <e k="D" t="CardBlockDef" key="PawnHealth.description"><s>How healthy the person is, naming an illness when they have one, glowing red when it's critical. Hover it for their health; click it for the Health tab.</s><r>Насколько здоров человек, называет болезнь, когда она есть, светится красным, когда она критическая. Наведите курсор на их здоровье; щелкните по нему, чтобы перейти на вкладку «Здоровье».</r></e>
+  <e k="D" t="CardBlockDef" key="PawnHealth.label"><s>health</s><r>здоровье</r></e>
+  <e k="D" t="CardBlockDef" key="PawnHunger.description"><s>How hungry the person is, for a ghoul, which has hunger in place of a mood. Click it for the Needs tab.</s><r>Насколько человек голоден, для гуля, у которого вместо настроения голод. Нажмите на нее, чтобы перейти на вкладку «Потребности».</r></e>
+  <e k="D" t="CardBlockDef" key="PawnHunger.label"><s>hunger</s><r>голод</r></e>
+  <e k="D" t="CardBlockDef" key="PawnIdeoligion.description"><s>The person's ideoligion, with Ideology, its icon and tag in its colour, their certainty and role on hover. Click it to see the ideoligion.</s><r>Идеология человека с Идеологией, ее значком и цветной меткой, их уверенностью и ролью при наведении курсора. Нажмите на нее, чтобы увидеть идеологию.</r></e>
+  <e k="D" t="CardBlockDef" key="PawnIdeoligion.label"><s>ideoligion</s><r>идеология</r></e>
+  <e k="D" t="CardBlockDef" key="PawnInjuries.description"><s>How many injuries it has now, scars counted, and on hover how many wounds are waiting to be tended. Green with none, red while one waits to be tended, yellow while they heal. The game keeps no count of every injury it's had; its records keep the damage taken.</s><r>Сколько у него сейчас травм, подсчитано шрамов, а при наведении, сколько ран ждут, чтобы их обработали. Зеленый, когда его нет, красный, пока человек ждет помощи, желтый, пока он заживает. Игра не ведет учет всех полученных травм; в его записях сохраняется нанесенный ущерб.</r></e>
+  <e k="D" t="CardBlockDef" key="PawnInjuries.label"><s>injuries</s><r>травмы</r></e>
+  <e k="D" t="CardBlockDef" key="PawnKind.description"><s>What kind of person they are, as the game names anyone not of your colony (&quot;pirate gunner&quot;, &quot;ghoul&quot;), tinted by what they are to you. Shows only for them.</s><r>Что это за люди, как игра называет всех, кто не принадлежит к вашей колонии («пиратский стрелок», «гул»), с окраской того, кем они являются для вас. Шоу только для них.</r></e>
+  <e k="D" t="CardBlockDef" key="PawnKind.label"><s>kind</s><r>добрый</r></e>
+  <e k="D" t="CardBlockDef" key="PawnModReadouts.description"><s>The bars other mods add beside the game's on the inspect pane, side by side. Shows only while there are any.</s><r>Полоски, которые другие моды добавляют рядом с игрой на панели проверки, рядом. Показывает только пока они есть.</r></e>
+  <e k="D" t="CardBlockDef" key="PawnModReadouts.label"><s>mods' readouts</s><r>показания модов</r></e>
+  <e k="D" t="CardBlockDef" key="PawnMood.description"><s>The person's mood, yellow past a minor break and red past an extreme one. Click it for the Needs tab.</s><r>Настроение человека: желтое после незначительного перерыва и красное после крайнего. Нажмите на нее, чтобы перейти на вкладку «Потребности».</r></e>
+  <e k="D" t="CardBlockDef" key="PawnMood.label"><s>mood</s><r>настроение</r></e>
+  <e k="D" t="CardBlockDef" key="PawnSchedule.description"><s>What the person's schedule has them doing this hour, in its colour. Click it for the Schedule tab.</s><r>То, что график человека заставляет его делать в этот час, в его цвете. Нажмите на нее, чтобы перейти на вкладку «Расписание».</r></e>
+  <e k="D" t="CardBlockDef" key="PawnSchedule.label"><s>schedule</s><r>расписание</r></e>
+  <e k="D" t="CardBlockDef" key="PawnStatusEffects.description"><s>What's affecting the person (burning, stunned, a mental state, inspired, bleeding) on one bar in their colours, saying when there's nothing. Hover it for them all.</s><r>Что влияет на человека (горит, оглушен, психическое состояние, воодушевлено, истекает кровью) на одной полосе в своих цветах, говоря, когда ничего нет. Наведите курсор на это для них всех.</r></e>
+  <e k="D" t="CardBlockDef" key="PawnStatusEffects.label"><s>status effects</s><r>эффекты статуса</r></e>
+  <e k="D" t="CardBlockDef" key="PawnXenotype.description"><s>The person's xenotype, with Biotech. Click it for their genes.</s><r>Ксенотип человека с помощью Biotech. Нажмите на него, чтобы увидеть их гены.</r></e>
+  <e k="D" t="CardBlockDef" key="PawnXenotype.label"><s>xenotype</s><r>ксенотип</r></e>
+  <e k="D" t="CardBlockDef" key="PlantFertility.description"><s>The soil's fertility, and how much it speeds or slows the plant.</s><r>Плодородие почвы и насколько оно ускоряет или замедляет развитие растения.</r></e>
+  <e k="D" t="CardBlockDef" key="PlantFertility.label"><s>fertility</s><r>рождаемость</r></e>
+  <e k="D" t="CardBlockDef" key="PlantGrowth.description"><s>How far the plant has grown.</s><r>Как далеко выросло растение.</r></e>
+  <e k="D" t="CardBlockDef" key="PlantGrowth.label"><s>growth</s><r>рост</r></e>
+  <e k="D" t="CardBlockDef" key="PlantGrowthRate.description"><s>How fast it grows against its usual rate. Hover for what makes it up.</s><r>Насколько быстро он растет по сравнению с обычными темпами. Наведите указатель мыши на то, что это значит.</r></e>
+  <e k="D" t="CardBlockDef" key="PlantGrowthRate.label"><s>growth rate</s><r>темп роста</r></e>
+  <e k="D" t="CardBlockDef" key="PlantHarvest.description"><s>How long until it's fully grown at the rate it grows now, or that it's ready to harvest.</s><r>Как долго он полностью вырастет с той скоростью, с которой он растет сейчас, или когда он будет готов к сбору урожая.</r></e>
+  <e k="D" t="CardBlockDef" key="PlantHarvest.label"><s>harvest</s><r>урожай</r></e>
+  <e k="D" t="CardBlockDef" key="PlantLifespan.description"><s>How long it has left to live, for a plant that dies of age.</s><r>Как долго ему осталось жить растению, которое умирает от старости.</r></e>
+  <e k="D" t="CardBlockDef" key="PlantLifespan.label"><s>lifespan</s><r>продолжительность жизни</r></e>
+  <e k="D" t="CardBlockDef" key="PlantLight.description"><s>The light where it grows, and how much it speeds or slows the plant.</s><r>Свет, в котором оно растет, и насколько он ускоряет или замедляет растение.</r></e>
+  <e k="D" t="CardBlockDef" key="PlantLight.label"><s>light</s><r>свет</r></e>
+  <e k="D" t="CardBlockDef" key="PlantState.description"><s>What's wrong with it: dying, blighted or leafless. Shows only then. Hover it for why.</s><r>Что с ним не так: умирающий, загнивший или безлистный. Показывает только тогда. Наведите курсор на вопрос, почему.</r></e>
+  <e k="D" t="CardBlockDef" key="PlantState.label"><s>condition</s><r>состояние</r></e>
+  <e k="D" t="CardBlockDef" key="PlantTemperature.description"><s>The temperature where it grows, and how much it speeds or slows the plant.</s><r>Температура, в которой оно растет, и насколько она ускоряет или замедляет развитие растения.</r></e>
+  <e k="D" t="CardBlockDef" key="PlantTemperature.label"><s>temperature</s><r>температура</r></e>
+  <e k="D" t="CardBlockDef" key="PlantYield.description"><s>What it yields if it's harvested now.</s><r>Что он даст, если его собрать сейчас.</r></e>
+  <e k="D" t="CardBlockDef" key="PlantYield.label"><s>yield</s><r>урожай</r></e>
+  <e k="D" t="CardBlockDef" key="Pollution.description"><s>How polluted the tile is. Shows only once it's polluted at all.</s><r>Насколько загрязнена плитка. Появляется только тогда, когда он вообще загрязнен.</r></e>
+  <e k="D" t="CardBlockDef" key="Pollution.label"><s>pollution</s><r>загрязнение</r></e>
+  <e k="D" t="CardBlockDef" key="Power.description"><s>What it draws from the power net, or gives it, and whether it's on.</s><r>Что он черпает из сети или отдает, и включен ли он.</r></e>
+  <e k="D" t="CardBlockDef" key="Power.label"><s>power</s><r>власть</r></e>
+  <e k="D" t="CardBlockDef" key="Quality.description"><s>Its quality, from awful to legendary. Left out while the quality tag is on the card, as it says the same.</s><r>Его качество от ужасного до легендарного. Оставлено без внимания, пока на карте есть метка качества, поскольку там написано то же самое.</r></e>
+  <e k="D" t="CardBlockDef" key="Quality.label"><s>quality</s><r>качество</r></e>
+  <e k="D" t="CardBlockDef" key="Rainfall.description"><s>How much rain the tile has a year.</s><r>Сколько дождя выпадает на плитке в год.</r></e>
+  <e k="D" t="CardBlockDef" key="Rainfall.label"><s>rainfall</s><r>осадки</r></e>
+  <e k="D" t="CardBlockDef" key="ResearchProject.description"><s>The project being researched and how far along it is. Click it for the Research tab.</s><r>Проект, который исследуется, и насколько он продвинулся. Нажмите на нее, чтобы перейти на вкладку «Исследования».</r></e>
+  <e k="D" t="CardBlockDef" key="ResearchProject.label"><s>research project</s><r>исследовательский проект</r></e>
+  <e k="D" t="CardBlockDef" key="ResearchSpeed.description"><s>How fast research goes at the bench, its bar full at full speed. Green at full speed, yellow a little under it, as at a simple research bench, and red well under it. Hover it for the game's whole breakdown.</s><r>Как быстро идут исследования на стенде, его полоса заполнена на полной скорости. Зелёный на полном ходу, чуть-чуть под ним жёлтый, как на простом исследовательском стенде, и хорошо под ним красный. Наведите на него курсор, чтобы увидеть всю разбивку игры.</r></e>
+  <e k="D" t="CardBlockDef" key="ResearchSpeed.label"><s>research speed</s><r>скорость исследования</r></e>
+  <e k="D" t="CardBlockDef" key="ResearchSpeedModifiers.description"><s>What changes the bench's research speed now. Linked facilities such as a multi-analyzer show their picture, and a click selects them. Working outdoors or in a dirty room show in red, a very clean room in green. Shows only while something changes it.</s><r>Что теперь меняет скорость исследования стенда. Связанные объекты, такие как мультианализатор, показывают свое изображение, и их можно выбрать щелчком мыши. Работа на открытом воздухе или в грязном помещении отображается красным цветом, очень чистая комната – зеленым. Показывает только пока что-то меняет.</r></e>
+  <e k="D" t="CardBlockDef" key="ResearchSpeedModifiers.label"><s>research speed changes</s><r>меняется скорость исследования</r></e>
+  <e k="D" t="CardBlockDef" key="Room.description"><s>The room it stands in, and how impressive it is.</s><r>Комната, в которой он стоит, и насколько она впечатляет.</r></e>
+  <e k="D" t="CardBlockDef" key="Room.label"><s>room</s><r>комната</r></e>
+  <e k="D" t="CardBlockDef" key="Skills.description"><s>The pawn's skills, as the glance's skills card, in as many columns as fit.</s><r>Навыки пешки, как и карта навыков взгляда, в любом количестве столбцов.</r></e>
+  <e k="D" t="CardBlockDef" key="Skills.label"><s>skills</s><r>навыки</r></e>
+  <e k="D" t="CardBlockDef" key="StackCount.description"><s>How many are in the stack, against the most that stack together.</s><r>Сколько их в стопке, против большинства, которые складываются вместе.</r></e>
+  <e k="D" t="CardBlockDef" key="StackCount.label"><s>stack</s><r>куча</r></e>
+  <e k="D" t="CardBlockDef" key="StackValue.description"><s>What it's worth: the whole stack together, or one alone.</s><r>Чего стоит: вся стопка вместе или одна по отдельности.</r></e>
+  <e k="D" t="CardBlockDef" key="StackValue.label"><s>value</s><r>ценить</r></e>
+  <e k="D" t="CardBlockDef" key="StorageContents.description"><s>Every kind of thing it holds, the most first, with how many.</s><r>Всякую вещь он держит, самую первую, со скольки.</r></e>
+  <e k="D" t="CardBlockDef" key="StorageContents.label"><s>contents</s><r>содержание</r></e>
+  <e k="D" t="CardBlockDef" key="StoragePriority.description"><s>Its storage priority.</s><r>Его приоритет хранения.</r></e>
+  <e k="D" t="CardBlockDef" key="StoragePriority.label"><s>priority</s><r>приоритет</r></e>
+  <e k="D" t="CardBlockDef" key="StorageSpace.description"><s>How many of its cells, or a shelf's slots, are in use.</s><r>Сколько ячеек или слотов полки используется.</r></e>
+  <e k="D" t="CardBlockDef" key="StorageSpace.label"><s>space</s><r>космос</r></e>
+  <e k="D" t="CardBlockDef" key="Terrain.description"><s>How hilly the tile is.</s><r>Какая холмистая плитка.</r></e>
+  <e k="D" t="CardBlockDef" key="Terrain.label"><s>terrain</s><r>местность</r></e>
+  <e k="D" t="CardBlockDef" key="ThingCategory.description"><s>What kind of thing it is (&quot;Ranged weapons&quot;, &quot;Furniture&quot;), as a tag.</s><r>Что это за штука («Оружие дальнего боя», «Мебель»), как тег.</r></e>
+  <e k="D" t="CardBlockDef" key="ThingCategory.label"><s>category tag</s><r>тег категории</r></e>
+  <e k="D" t="CardBlockDef" key="ThingQuality.description"><s>Its quality, as a tag. Shows only for a thing with a quality.</s><r>Его качество, как бирка. Показывает только вещь качественную.</r></e>
+  <e k="D" t="CardBlockDef" key="ThingQuality.label"><s>quality tag</s><r>бирка качества</r></e>
+  <e k="D" t="CardBlockDef" key="ThingStuff.description"><s>What it's made of, as a tag with that material's icon. Shows only for a thing made of something.</s><r>Из чего он сделан, в виде метки со значком этого материала. Показывается только для вещи, сделанной из чего-либо.</r></e>
+  <e k="D" t="CardBlockDef" key="ThingStuff.label"><s>material tag</s><r>тег материала</r></e>
+  <e k="D" t="CardBlockDef" key="TileFeatures.description"><s>What's special about the tile, with Odyssey: a lone mountain, geysers, less animal life. Shows only on a tile with any.</s><r>Что особенного в тайле с Одиссеей: одинокая гора, гейзеры, поменьше животного мира. Показывает только на плитке с любым.</r></e>
+  <e k="D" t="CardBlockDef" key="TileFeatures.label"><s>features</s><r>функции</r></e>
+  <e k="D" t="CardBlockDef" key="TileGrowingSeason.description"><s>When things grow on the tile through the year.</s><r>Когда что-то растет на плитке в течение года.</r></e>
+  <e k="D" t="CardBlockDef" key="TileGrowingSeason.label"><s>growing season</s><r>вегетационный период</r></e>
+  <e k="D" t="CardBlockDef" key="TileTemperature.description"><s>The tile's average temperature, with its year's lowest and highest on hover.</s><r>Средняя температура плитки с самой низкой и самой высокой температурой за год при наведении курсора.</r></e>
+  <e k="D" t="CardBlockDef" key="TileTemperature.label"><s>temperature</s><r>температура</r></e>
+  <e k="D" t="CardBlockDef" key="VehicleCargo.description"><s>What the vehicle carries against its cargo capacity.</s><r>Что перевозит автомобиль по сравнению с его грузоподъемностью.</r></e>
+  <e k="D" t="CardBlockDef" key="VehicleCargo.label"><s>cargo</s><r>груз</r></e>
+  <e k="D" t="CardBlockDef" key="VehicleCrew.description"><s>Who's aboard against its seats, in red while it hasn't the crew it needs to move.</s><r>Кто на борту, напротив его сидений, в красном, хотя у него нет экипажа, который ему нужен для перемещения.</r></e>
+  <e k="D" t="CardBlockDef" key="VehicleCrew.label"><s>crew</s><r>экипаж</r></e>
+  <e k="D" t="CardBlockDef" key="VehicleCrew.warnText"><s>It hasn't the crew it needs to move.</s><r>У него нет команды, необходимой для перемещения.</r></e>
+  <e k="D" t="CardBlockDef" key="VehicleFuel.description"><s>The vehicle's fuel, or its charge for an electric one, against its tank.</s><r>Топливо автомобиля или его заряд для электрического автомобиля в баке.</r></e>
+  <e k="D" t="CardBlockDef" key="VehicleFuel.label"><s>fuel</s><r>топливо</r></e>
+  <e k="D" t="CardBlockDef" key="VehicleHealth.description"><s>The vehicle's health over all its components.</s><r>Состояние автомобиля по всем его компонентам.</r></e>
+  <e k="D" t="CardBlockDef" key="VehicleHealth.label"><s>health</s><r>здоровье</r></e>
+  <e k="D" t="CardBlockDef" key="VehicleMass.description"><s>The vehicle's own mass.</s><r>Собственная масса автомобиля.</r></e>
+  <e k="D" t="CardBlockDef" key="VehicleMass.label"><s>mass</s><r>масса</r></e>
+  <e k="D" t="CardBlockDef" key="VehicleSpeed.description"><s>The vehicle's move speed, in cells a second.</s><r>Скорость движения машины, в ячейках в секунду.</r></e>
+  <e k="D" t="CardBlockDef" key="VehicleSpeed.label"><s>speed</s><r>скорость</r></e>
+  <e k="D" t="CardBlockDef" key="VehicleStatus.description"><s>Whether the vehicle's engine is running, in red when it can't move.</s><r>Работает ли двигатель автомобиля. Горит красным, когда он не может двигаться.</r></e>
+  <e k="D" t="CardBlockDef" key="VehicleStatus.label"><s>status</s><r>статус</r></e>
+  <e k="D" t="CardBlockDef" key="VehicleStatus.noText"><s>Engine off</s><r>Двигатель выключен</r></e>
+  <e k="D" t="CardBlockDef" key="VehicleStatus.warnText"><s>Can't move</s><r>Не могу двигаться</r></e>
+  <e k="D" t="CardBlockDef" key="VehicleStatus.yesText"><s>Engine on</s><r>Двигатель включен</r></e>
+  <e k="D" t="CardBlockDef" key="WeaponAccuracy.description"><s>The gun's accuracy at touch, short, medium and long range, side by side, each its range's name and percentage. Ranges past the gun's own are greyed.</s><r>Точность оружия при касании, на короткой, средней и большой дистанции, рядом, для каждого указано название и процент дальности. Дальность за пределами орудия отмечена серым цветом.</r></e>
+  <e k="D" t="CardBlockDef" key="WeaponAccuracy.label"><s>accuracy</s><r>точность</r></e>
+  <e k="D" t="CardBlockDef" key="WeaponArmorPen.description"><s>How well the gun's shot gets through armor.</s><r>Насколько хорошо выстрел из пистолета пробивает броню.</r></e>
+  <e k="D" t="CardBlockDef" key="WeaponArmorPen.label"><s>armor penetration</s><r>бронепробитие</r></e>
+  <e k="D" t="CardBlockDef" key="WeaponBurst.description"><s>How many shots the gun fires a burst. Shows only for more than one.</s><r>Сколько выстрелов делает очередь из пистолета. Показывает только для более чем одного.</r></e>
+  <e k="D" t="CardBlockDef" key="WeaponBurst.label"><s>burst</s><r>лопаться</r></e>
+  <e k="D" t="CardBlockDef" key="WeaponDamage.description"><s>The gun's damage a shot, and what kind.</s><r>Повреждения пистолета от выстрела и какие.</r></e>
+  <e k="D" t="CardBlockDef" key="WeaponDamage.label"><s>damage</s><r>повреждать</r></e>
+  <e k="D" t="CardBlockDef" key="WeaponDps.description"><s>The gun's damage a second if every shot hits, from its damage, burst and how long a full cycle takes.</s><r>Урон орудия в секунду, если каждый выстрел попадает, от его урона, разрыва и сколько времени занимает полный цикл.</r></e>
+  <e k="D" t="CardBlockDef" key="WeaponDps.label"><s>damage a second</s><r>повредить секунду</r></e>
+  <e k="D" t="CardBlockDef" key="WeaponRange.description"><s>How far the gun shoots, in cells.</s><r>На какое расстояние стреляет пистолет, в ячейках.</r></e>
+  <e k="D" t="CardBlockDef" key="WeaponRange.label"><s>range</s><r>диапазон</r></e>
+  <e k="D" t="CardBlockDef" key="WeaponTiming.description"><s>How long the gun aims before it fires, then cools down after.</s><r>Сколько времени ружье целится, прежде чем выстрелить, а затем остывает.</r></e>
+  <e k="D" t="CardBlockDef" key="WeaponTiming.label"><s>aim / cooldown</s><r>прицеливание/перезарядка</r></e>
+  <e k="D" t="CardBlockDef" key="WearableBy.description"><s>Who can wear it: adults, children or babies, with the game's picture for the one where only one can. Shows only with Biotech.</s><r>Кто может его носить: взрослые, дети или младенцы, с игровой картинкой для тех, кто может только один. Показывает только с Biotech.</r></e>
+  <e k="D" t="CardBlockDef" key="WearableBy.label"><s>wearable by</s><r>пригодный для ношения</r></e>
+  <e k="D" t="CardBlockDef" key="WorkSpeed.description"><s>How fast work goes at the bench, its bar full at full speed. Green at full speed, yellow a little under it and red well under it, as at a crafting spot. Hover it for the game's whole breakdown.</s><r>Как быстро идет работа на скамье, штанга полная на полной скорости. Зеленый на полной скорости, желтый немного под ним и красный под ним, как на месте крафта. Наведите на него курсор, чтобы увидеть всю разбивку игры.</r></e>
+  <e k="D" t="CardBlockDef" key="WorkSpeed.label"><s>work speed</s><r>скорость работы</r></e>
+  <e k="D" t="CardBlockDef" key="WorkSpeedModifiers.description"><s>What changes the bench's work speed now. Linked facilities such as a tool cabinet show their picture, and a click selects them. No power, a bad temperature or the wrong room show in red. Shows only while something changes it.</s><r>Что теперь меняет скорость работы скамейки. Связанные объекты, такие как шкаф для инструментов, показывают свое изображение, и их можно выбрать щелчком мыши. Отсутствует электричество, плохая температура или неподходящее помещение отображается красным цветом. Показывает только пока что-то меняет.</r></e>
+  <e k="D" t="CardBlockDef" key="WorkSpeedModifiers.label"><s>work speed changes</s><r>меняется скорость работы</r></e>
+  <e k="D" t="CardBlockDef" key="ZoneCrop.description"><s>The crop the zone grows, and whether it's being sown.</s><r>Какой урожай выращивает зона, и засевается ли он.</r></e>
+  <e k="D" t="CardBlockDef" key="ZoneCrop.label"><s>crop</s><r>обрезать</r></e>
+  <e k="D" t="CardBlockDef" key="ZoneFertility.description"><s>The zone's soil's fertility, on average.</s><r>Плодородие почв зоны в среднем.</r></e>
+  <e k="D" t="CardBlockDef" key="ZoneFertility.label"><s>fertility</s><r>рождаемость</r></e>
+  <e k="D" t="CardBlockDef" key="ZoneGrowth.description"><s>How far the zone's crop has grown, on average. Hover it for the plants' average and oldest age.</s><r>Насколько в среднем вырос урожай в зоне. Наведите курсор на средний и самый старый возраст растений.</r></e>
+  <e k="D" t="CardBlockDef" key="ZoneGrowth.label"><s>growth</s><r>рост</r></e>
+  <e k="D" t="CardBlockDef" key="ZoneMature.description"><s>How many of the zone's plants are ready to harvest.</s><r>Сколько растений зоны готовы к сбору.</r></e>
+  <e k="D" t="CardBlockDef" key="ZoneMature.label"><s>ready</s><r>готовый</r></e>
+  <e k="D" t="CardBlockDef" key="ZonePlanted.description"><s>How many of the zone's cells have its crop in them.</s><r>Сколько ячеек зоны содержат урожай.</r></e>
+  <e k="D" t="CardBlockDef" key="ZonePlanted.label"><s>planted</s><r>посаженный</r></e>
+  <e k="D" t="CardBlockDef" key="ZoneSize.description"><s>How many cells the zone has.</s><r>Сколько ячеек имеет зона.</r></e>
+  <e k="D" t="CardBlockDef" key="ZoneSize.label"><s>size</s><r>размер</r></e>
+  <e k="D" t="CardHeaderButtonDef" key="UIRethemedColonistCard_EditLayout.description"><s>Open the settings' &quot;Card layouts&quot; page on this kind of card, to change what it shows.</s><r>Откройте страницу настроек «Макеты карточек» на этом типе карточек, чтобы изменить то, что на ней отображается.</r></e>
+  <e k="D" t="CardHeaderButtonDef" key="UIRethemedColonistCard_EditLayout.label"><s>edit this card's layout</s><r>изменить макет этой карты</r></e>
+  <e k="D" t="CardHeaderButtonDef" key="UIRethemedColonistCard_Settings.description"><s>Open UI Rethemed - Colonist Card's settings.</s><r>Откройте обновленный интерфейс — настройки карты колониста.</r></e>
+  <e k="D" t="CardHeaderButtonDef" key="UIRethemedColonistCard_Settings.label"><s>settings</s><r>настройки</r></e>
+  <e k="D" t="CardKindDef" key="Animal.description"><s>Tame animals, yours or another faction's. Beside the portrait, then the card's width under it: the tags, readouts, activity and status effects are blocks like the rest.</s><r>Приручайте животных, своих или другой фракции. Рядом с портретом, затем ширина карты под ним: теги, показания, эффекты активности и статуса — это блоки, как и все остальные.</r></e>
+  <e k="D" t="CardKindDef" key="Animal.label"><s>animal</s><r>животное</r></e>
+  <e k="D" t="CardKindDef" key="Apparel.description"><s>Clothes, armor and anything else to wear.</s><r>Одежда, доспехи и все, что можно носить.</r></e>
+  <e k="D" t="CardKindDef" key="Apparel.label"><s>apparel</s><r>одежда</r></e>
+  <e k="D" t="CardKindDef" key="Bed.description"><s>A bed or sleeping spot, a person's or an animal's, and the room it's in.</s><r>Кровать или спальное место, человеческое или животное, а также комната, в которой оно находится.</r></e>
+  <e k="D" t="CardKindDef" key="Bed.label"><s>bed</s><r>кровать</r></e>
+  <e k="D" t="CardKindDef" key="Building.description"><s>Any other building: furniture, art, power, walls.</s><r>Любое другое здание: мебель, искусство, электричество, стены.</r></e>
+  <e k="D" t="CardKindDef" key="Building.label"><s>building</s><r>здание</r></e>
+  <e k="D" t="CardKindDef" key="Corpse.description"><s>A person's or an animal's body, with the portrait of who it was. Beside the portrait, then the card's width under it.</s><r>Тело человека или животного с портретом того, кем оно было. Рядом с портретом, затем на ширину карты под ним.</r></e>
+  <e k="D" t="CardKindDef" key="Corpse.label"><s>body</s><r>тело</r></e>
+  <e k="D" t="CardKindDef" key="Crop.description"><s>A plant sown by your colonists, or growing in a growing zone.</s><r>Растение, посаженное вашими колонистами или растущее в зоне выращивания.</r></e>
+  <e k="D" t="CardKindDef" key="Crop.label"><s>crop</s><r>обрезать</r></e>
+  <e k="D" t="CardKindDef" key="Drill.description"><s>A deep drill, what it brings up from below and how far it is to the next portion.</s><r>Глубокий бур, что он поднимает снизу и как далеко до следующего участка.</r></e>
+  <e k="D" t="CardKindDef" key="Drill.label"><s>deep drill</s><r>глубокое сверло</r></e>
+  <e k="D" t="CardKindDef" key="FishingZone.description"><s>A fishing zone, and how much fish is in its water.</s><r>Рыболовная зона и сколько рыбы в ее воде.</r></e>
+  <e k="D" t="CardKindDef" key="FishingZone.label"><s>fishing zone</s><r>рыболовная зона</r></e>
+  <e k="D" t="CardKindDef" key="Food.description"><s>Meals, raw food and anything else that feeds.</s><r>Еда, сырая пища и все остальное, что кормит.</r></e>
+  <e k="D" t="CardKindDef" key="Food.label"><s>food</s><r>еда</r></e>
+  <e k="D" t="CardKindDef" key="GrowingZone.description"><s>A growing zone, and how its crop is doing across it.</s><r>Зона выращивания и состояние урожая в ней.</r></e>
+  <e k="D" t="CardKindDef" key="GrowingZone.label"><s>growing zone</s><r>зона роста</r></e>
+  <e k="D" t="CardKindDef" key="Item.description"><s>Any other item: resources, materials, bodies, artifacts.</s><r>Любой другой предмет: ресурсы, материалы, тела, артефакты.</r></e>
+  <e k="D" t="CardKindDef" key="Item.label"><s>item</s><r>элемент</r></e>
+  <e k="D" t="CardKindDef" key="Medicine.description"><s>Medicine, and drugs from beer to luciferium.</s><r>Медицина и лекарства от пива до люциферия.</r></e>
+  <e k="D" t="CardKindDef" key="Medicine.label"><s>medicine or drug</s><r>лекарство или препарат</r></e>
+  <e k="D" t="CardKindDef" key="MeleeWeapon.description"><s>A blade, club or any other melee weapon lying about.</s><r>Клинок, дубинка или любое другое оружие ближнего боя, лежащее под рукой.</r></e>
+  <e k="D" t="CardKindDef" key="MeleeWeapon.label"><s>melee weapon</s><r>оружие ближнего боя</r></e>
+  <e k="D" t="CardKindDef" key="Person.description"><s>Colonists and anyone else humanlike: prisoners, slaves, visitors, raiders. Beside the portrait, then the card's width under it: the tags, readouts, activity and status effects are blocks like the rest.</s><r>Колонисты и все остальные человекоподобные: пленники, рабы, посетители, налетчики. Рядом с портретом, затем ширина карты под ним: теги, показания, эффекты активности и статуса — это блоки, как и все остальные.</r></e>
+  <e k="D" t="CardKindDef" key="Person.label"><s>person</s><r>человек</r></e>
+  <e k="D" t="CardKindDef" key="Plant.description"><s>Any other plant: grass, bushes, trees.</s><r>Любое другое растение: трава, кусты, деревья.</r></e>
+  <e k="D" t="CardKindDef" key="Plant.label"><s>wild plant or tree</s><r>дикое растение или дерево</r></e>
+  <e k="D" t="CardKindDef" key="RangedWeapon.description"><s>A gun, bow or any other ranged weapon lying about.</s><r>Пистолет, лук или любое другое оружие дальнего боя, валяющееся поблизости.</r></e>
+  <e k="D" t="CardKindDef" key="RangedWeapon.label"><s>ranged weapon</s><r>оружие дальнего боя</r></e>
+  <e k="D" t="CardKindDef" key="ResearchBench.description"><s>A research bench, simple or hi-tech.</s><r>Исследовательский стенд, простой или высокотехнологичный.</r></e>
+  <e k="D" t="CardKindDef" key="ResearchBench.label"><s>research bench</s><r>исследовательский стенд</r></e>
+  <e k="D" t="CardKindDef" key="Settlement.description"><s>A settlement on the world map, yours or another faction's.</s><r>Поселение на карте мира, ваше или другой фракции.</r></e>
+  <e k="D" t="CardKindDef" key="Settlement.label"><s>settlement</s><r>урегулирование</r></e>
+  <e k="D" t="CardKindDef" key="Stockpile.description"><s>A stockpile zone, how full it is and what's in it.</s><r>Зона складирования, насколько она заполнена и что в ней находится.</r></e>
+  <e k="D" t="CardKindDef" key="Stockpile.label"><s>stockpile</s><r>накапливать запасы</r></e>
+  <e k="D" t="CardKindDef" key="Storage.description"><s>A shelf or any other building that stores things, how full it is and what's in it.</s><r>Полка или любое другое здание, в котором хранятся вещи, насколько она заполнена и что в ней находится.</r></e>
+  <e k="D" t="CardKindDef" key="Storage.label"><s>storage building</s><r>складское здание</r></e>
+  <e k="D" t="CardKindDef" key="Turret.description"><s>A turret, and its gun.</s><r>Турель и ее орудие.</r></e>
+  <e k="D" t="CardKindDef" key="Turret.label"><s>turret</s><r>румянец</r></e>
+  <e k="D" t="CardKindDef" key="Vehicle.description"><s>A vehicle from Vehicle Framework, Vanilla Vehicles Expanded or another mod built on it.</s><r>Транспортное средство из Vehicle Framework, Vanilla Vehicles Expanded или другого мода, созданного на его основе.</r></e>
+  <e k="D" t="CardKindDef" key="Vehicle.label"><s>vehicle</s><r>транспортное средство</r></e>
+  <e k="D" t="CardKindDef" key="WildAnimal.description"><s>Animals that belong to no faction, manhunters too. Beside the portrait, then the card's width under it: the tags, readouts, activity and status effects are blocks like the rest.</s><r>Животные, не принадлежащие ни к какой фракции, в том числе и охотники за людьми. Рядом с портретом, затем ширина карты под ним: теги, показания, эффекты активности и статуса — это блоки, как и все остальные.</r></e>
+  <e k="D" t="CardKindDef" key="WildAnimal.label"><s>wild animal</s><r>дикое животное</r></e>
+  <e k="D" t="CardKindDef" key="Workbench.description"><s>A bench that takes bills: crafting spots, stoves, smithies, butcher's tables, drug labs.</s><r>Скамья, принимающая купюры: ремесленные мастерские, печи, кузницы, мясные столы, нарколаборатории.</r></e>
+  <e k="D" t="CardKindDef" key="Workbench.label"><s>workbench</s><r>верстак</r></e>
+  <e k="D" t="CardKindDef" key="WorldObject.description"><s>Any other site on the world map: caravans, camps, quest sites.</s><r>Любой другой объект на карте мира: караваны, лагеря, квест-сайты.</r></e>
+  <e k="D" t="CardKindDef" key="WorldObject.label"><s>world site</s><r>всемирный сайт</r></e>
+  <e k="D" t="CardKindDef" key="WorldTile.description"><s>A tile on the world map with nothing on it selected.</s><r>Плитка на карте мира, на которой ничего не выбрано.</r></e>
+  <e k="D" t="CardKindDef" key="WorldTile.label"><s>world tile</s><r>плитка мира</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedColonistCard_Theme.colors.0.description"><s>What's the colony's own: colonists, slaves, its animals, mechs, buildings and zones.</s><r>Что принадлежит колонии: колонисты, рабы, ее животные, механизмы, здания и зоны.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedColonistCard_Theme.colors.0.group"><s>What it is to you</s><r>Что это для тебя</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedColonistCard_Theme.colors.1.description"><s>An ally's people and things.</s><r>Люди и вещи союзника.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedColonistCard_Theme.colors.1.group"><s>What it is to you</s><r>Что это для тебя</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedColonistCard_Theme.colors.10.description"><s>The gender tag of a female pawn.</s><r>Половая принадлежность пешки-женщины.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedColonistCard_Theme.colors.2.description"><s>Anything hostile to you: raiders, manhunters, an enemy's turrets.</s><r>Все, что вам враждебно: рейдеры, охотники, вражеские турели.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedColonistCard_Theme.colors.2.group"><s>What it is to you</s><r>Что это для тебя</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedColonistCard_Theme.colors.3.description"><s>Anything neutral or no one's: wild animals, items, a neutral faction's people.</s><r>Все нейтральное или ничье: дикие животные, предметы, люди нейтральной фракции.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedColonistCard_Theme.colors.3.group"><s>What it is to you</s><r>Что это для тебя</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedColonistCard_Theme.colors.4.description"><s>A prisoner of the colony: the title bar's cap runs from their faction's colour into this.</s><r>Узник колонии: кепка заголовка переходит от цвета фракции к этому.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedColonistCard_Theme.colors.4.group"><s>What it is to you</s><r>Что это для тебя</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedColonistCard_Theme.colors.5.description"><s>A slave of the colony: the title bar's cap runs from the colony's colour into this.</s><r>Раб колонии: заголовок заголовка переходит от цвета колонии сюда.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedColonistCard_Theme.colors.5.group"><s>What it is to you</s><r>Что это для тебя</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedColonistCard_Theme.colors.6.description"><s>A level that's fine, and what's going well: a need, health, mood, hit points, a crop's growth, a meal's freshness.</s><r>Уровень в порядке, и что идет хорошо: потребность, здоровье, настроение, очки жизни, рост урожая, свежесть еды.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedColonistCard_Theme.colors.7.description"><s>A level getting low, and what needs watching: a need under half, a minor break risk, a rotting meal, an illness being beaten.</s><r>Уровень падает, и за чем стоит следить: потребность ниже половины, небольшой риск перерыва, гниющая еда, побежденная болезнь.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedColonistCard_Theme.colors.8.description"><s>A level in danger, and what's going wrong: a need nearly empty, a major break risk, a dying plant, an illness ahead of its immunity.</s><r>Уровень опасности, и что происходит не так: потребность почти пуста, серьезный риск разрушения, умирающее растение, болезнь, опережающая его иммунитет.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedColonistCard_Theme.colors.9.description"><s>The gender tag of a male pawn.</s><r>Половая принадлежность пешки-мужчины.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedColonistCard_Theme.description"><s>The colonist card in the bottom-left corner, and the tab buttons on it.</s><r>Карта колониста в левом нижнем углу и кнопки вкладок на ней.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedColonistCard_Theme.label"><s>colonist card</s><r>карта колониста</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedColonistCard_Theme.patterns.0.description"><s>The pattern on the card's title bar, fading out from the left, in the title bar's accent.</s><r>Узор в строке заголовка карточки, плавно исчезающий слева, в акценте строки заголовка.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedColonistCard_Theme.patterns.0.label"><s>title bar</s><r>строка заголовка</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedColonistCard_Theme.patterns.1.description"><s>The pattern behind the portrait or icon in the card's slot, in the colour of what's selected to you.</s><r>Узор за портретом или значком в слоте карты, в выбранном вами цвете.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedColonistCard_Theme.patterns.1.label"><s>portrait slot</s><r>портретный слот</r></e>
+  <e k="D" t="PortraitClickDef" key="Assign_ApparelPolicy.label"><s>open their apparel policy</s><r>открыть их политику в отношении одежды</r></e>
+  <e k="D" t="StatusLineDef" key="UIRethemedColonistCard_AggroMentalState.label"><s>violent mental state</s><r>бурное психическое состояние</r></e>
+  <e k="D" t="StatusLineDef" key="UIRethemedColonistCard_BattleState.label"><s>battle state</s><r>боевое состояние</r></e>
+  <e k="D" t="StatusLineDef" key="UIRethemedColonistCard_Bleeding.label"><s>bleeding</s><r>кровотечение</r></e>
+  <e k="D" t="StatusLineDef" key="UIRethemedColonistCard_BrokenDown.label"><s>broken down</s><r>сломанный</r></e>
+  <e k="D" t="StatusLineDef" key="UIRethemedColonistCard_Burning.label"><s>burning</s><r>горящий</r></e>
+  <e k="D" t="StatusLineDef" key="UIRethemedColonistCard_Deteriorating.label"><s>deteriorating</s><r>ухудшающийся</r></e>
+  <e k="D" t="StatusLineDef" key="UIRethemedColonistCard_Emerging.label"><s>emerging</s><r>возникающий</r></e>
+  <e k="D" t="StatusLineDef" key="UIRethemedColonistCard_Guilty.label"><s>guilty</s><r>виновный</r></e>
+  <e k="D" t="StatusLineDef" key="UIRethemedColonistCard_Inspired.label"><s>inspired</s><r>вдохновленный</r></e>
+  <e k="D" t="StatusLineDef" key="UIRethemedColonistCard_MentalState.label"><s>mental state</s><r>психическое состояние</r></e>
+  <e k="D" t="StatusLineDef" key="UIRethemedColonistCard_NoPower.label"><s>no power</s><r>нет силы</r></e>
+  <e k="D" t="StatusLineDef" key="UIRethemedColonistCard_OutOfFuel.label"><s>out of fuel</s><r>закончилось топливо</r></e>
+  <e k="D" t="StatusLineDef" key="UIRethemedColonistCard_Restraints.label"><s>in restraints</s><r>в ограничениях</r></e>
+  <e k="D" t="StatusLineDef" key="UIRethemedColonistCard_Roped.label"><s>roped</s><r>связанный</r></e>
+  <e k="D" t="StatusLineDef" key="UIRethemedColonistCard_Shutdown.label"><s>shut down</s><r>неисправность</r></e>
+  <e k="D" t="StatusLineDef" key="UIRethemedColonistCard_Slowed.label"><s>slowed</s><r>замедлился</r></e>
+  <e k="D" t="StatusLineDef" key="UIRethemedColonistCard_Stunned.label"><s>stunned</s><r>ошеломленный</r></e>
+  <e k="D" t="StatusLineDef" key="UIRethemedColonistCard_StunnedByEMP.label"><s>stunned by EMP</s><r>ошеломлен ЭМИ</r></e>
+  <e k="D" t="StatusLineDef" key="UIRethemedColonistCard_Trance.label"><s>in trance</s><r>в трансе</r></e>
+  <e k="D" t="StatusLineDef" key="UIRethemedColonistCard_Unrecruitable.label"><s>unrecruitable</s><r>непригодный для вербовки</r></e>
+  <e k="K" key="UIRethemedColonistCard_AddCell"><s>Add a block to this row</s><r>Добавить блок в эту строку</r></e>
+  <e k="K" key="UIRethemedColonistCard_AddRow"><s>Row</s><r>Ряд</r></e>
+  <e k="K" key="UIRethemedColonistCard_AddRowTip"><s>Add a row at the foot of the card, starting with a block you pick.</s><r>Добавьте строку внизу карточки, начиная с выбранного вами блока.</r></e>
+  <e k="K" key="UIRethemedColonistCard_AddSplitter"><s>Splitter</s><r>Сплиттер</r></e>
+  <e k="K" key="UIRethemedColonistCard_AddSplitterTip"><s>Add a splitter at the foot of the card: a rule across it, with a title if you type one.</s><r>Добавьте разделитель внизу карточки: правило поперек с заголовком, если вы его напечатаете.</r></e>
+  <e k="K" key="UIRethemedColonistCard_AreaMenu"><s>Allowed area for {0}</s><r>Разрешенная область для {0}</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_BedForColonists"><s>Colonists</s><r>Колонисты</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_BedForPrisoners"><s>Prisoners</s><r>Заключенные</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_BedForSlaves"><s>Slaves</s><r>Рабы</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_Blighted"><s>Blighted</s><r>Заражённый</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_Cells"><s>{0} cells</s><r>{0} ячейки</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_CloseBills"><s>Click to close the Bills tab.</s><r>Нажмите, чтобы закрыть вкладку «Счета».</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_CloseResearch"><s>Click to close the Research tab.</s><r>Нажмите, чтобы закрыть вкладку «Исследования».</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_DeterioratingTip"><s>At this rate it falls apart in {0}.</s><r>С такой скоростью он развалится в {0}.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_DpsTip"><s>{0} damage x {1} shots, every {2}s from aiming to cooling down. Misses aren't counted.</s><r>{0} урон x {1} выстрелов каждые {2}с от прицеливания до охлаждения. Промахи не засчитываются.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_DrillBusy"><s>Being drilled now.</s><r>Сейчас сверлят.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_DrillLeft"><s>{0} {1} left within the drill's reach.</s><r>{0} {1} осталось в пределах досягаемости бура.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_DrillNoPower"><s>It can't be drilled without power.</s><r>Без электричества сверлить невозможно.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_DrillNothing"><s>Nothing</s><r>Ничего</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_DrillPortion"><s>Each portion brings up {0} {1}, times the driller's mining yield.</s><r>Каждая порция приносит {0} {1}, умноженную на добычу полезных ископаемых бурильщика.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_DrillRock"><s>Nothing worth more is left within reach, so it brings up {0} for as long as it's drilled.</s><r>Ничего ценного больше не осталось в пределах досягаемости, поэтому отображается {0}, пока бурят.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_Dying"><s>Dying</s><r>Умирающий</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_Fishing"><s>Fishing</s><r>Рыбалка</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_FishingOff"><s>Not allowed</s><r>Не разрешено</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_Frozen"><s>Frozen</s><r>Замороженный</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_GridStored"><s>{0} Wd stored</s><r>{0} Wd сохранено</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_InfoTextPreview"><s>The game's info text goes here</s><r>Здесь находится информационный текст игры</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_InjuriesTip"><s>{0} wounds, {1} of them waiting to be tended
+{2} scars</s><r>{0} ран, {1} из них ждут лечения
+{2} шрамы</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_Leafless"><s>Leafless</s><r>Безлистный</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_Long"><s>Long ({0} cells)</s><r>Длинный ({0} ячеек)</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_Mature"><s>Mature</s><r>Зрелый</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_MedicalBed"><s>Medical</s><r>Медицинский</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_Medium"><s>Medium ({0} cells)</s><r>Средний ({0} клеток)</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_More"><s>+{0} more</s><r>+{0} ещё</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_NaturalGoodwill"><s>Natural goodwill: {0}</s><r>Естественный гудвил: {0}</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_NoBills"><s>No bills</s><r>Нет счетов</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_NoFish"><s>No fish</s><r>Нет рыбы</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_NoOwner"><s>No one</s><r>Никто</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_NoResearch"><s>Nothing</s><r>Ничего</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_NoResearchTip"><s>Nothing is being researched, so the bench sits idle. Pick a project on the Research tab.</s><r>Ничего не исследуется, поэтому стенд простаивает. Выберите проект на вкладке «Исследования».</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_NotAddictive"><s>Not addictive</s><r>Не вызывает привыкания</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_NotGrowing"><s>Not growing</s><r>Не растет</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_NotSowing"><s>Not sowing</s><r>Не сеять</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_Off"><s>Off</s><r>Выключенный</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_OpenBills"><s>Click to open the Bills tab.</s><r>Нажмите, чтобы открыть вкладку «Счета».</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_OpenResearch"><s>Click to open the Research tab.</s><r>Нажмите, чтобы открыть вкладку «Исследования».</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_Owner"><s>Owner</s><r>Владелец</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_Owners"><s>Owners</s><r>Владельцы</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_Paused"><s>Paused</s><r>Приостановлено</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_RangeLong"><s>Long</s><r>Длинный</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_RangeMedium"><s>Medium</s><r>Середина</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_RangeShort"><s>Short</s><r>Короткий</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_RangeTouch"><s>Touch</s><r>Трогать</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_Ready"><s>Ready</s><r>Готовый</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_ResearchTip"><s>{0} of {1} research points done</s><r>выполнено {0} из {1} очков исследования</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_Rotting"><s>Rotting</s><r>Гниение</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_SelectFacility"><s>Click to select it. Shift-click to add it to what's selected.</s><r>Нажмите, чтобы выбрать его. Удерживая клавишу Shift, щелкните, чтобы добавить его к выделенному.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_Short"><s>Short ({0} cells)</s><r>Короткий ({0} ячеек)</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_Sowing"><s>Sowing</s><r>Посев</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_Suspended"><s>Suspended</s><r>Приостановленный</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_Tainted"><s>tainted</s><r>испорченный</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_TemperatureRange"><s>Through the year: {0} to {1}</s><r>В течение года: от {0} до {1}.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_Tiles"><s>{0} tiles</s><r>{0} плитки</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_TimingTip"><s>Aims for {0}s before firing, then cools down for {1}s.</s><r>Целится на {0}с перед выстрелом, затем остывает в течение {1}с.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_Touch"><s>Touch ({0} cells)</s><r>Коснитесь ({0} ячеек)</r></e>
+  <e k="K" key="UIRethemedColonistCard_Blk_YourFaction"><s>Yours</s><r>Ваш</r></e>
+  <e k="K" key="UIRethemedColonistCard_CellAlignCenter"><s>Contents: centre</s><r>Содержание: центр.</r></e>
+  <e k="K" key="UIRethemedColonistCard_CellAlignLeft"><s>Contents: left</s><r>Содержание: слева</r></e>
+  <e k="K" key="UIRethemedColonistCard_CellAlignRight"><s>Contents: right</s><r>Содержание: правильно</r></e>
+  <e k="K" key="UIRethemedColonistCard_CellBackgroundByRow"><s>Background: set by its row</s><r>Фон: устанавливается по строке</r></e>
+  <e k="K" key="UIRethemedColonistCard_CellBackgroundOff"><s>Turn its background off</s><r>Выключи его фон</r></e>
+  <e k="K" key="UIRethemedColonistCard_CellBackgroundOn"><s>Turn its background on</s><r>Включите его фон</r></e>
+  <e k="K" key="UIRethemedColonistCard_CellTip"><s>Click for its options. Drag to move it.</s><r>Нажмите, чтобы просмотреть его параметры. Перетащите, чтобы переместить его.</r></e>
+  <e k="K" key="UIRethemedColonistCard_CellWidth"><s>Width: {0}x</s><r>Ширина: {0}x</r></e>
+  <e k="K" key="UIRethemedColonistCard_ChangeBlock"><s>Change block...</s><r>Сменить блок...</r></e>
+  <e k="K" key="UIRethemedColonistCard_CloseFaction"><s>Click to close the Factions tab.</s><r>Нажмите, чтобы закрыть вкладку «Фракции».</r></e>
+  <e k="K" key="UIRethemedColonistCard_CloseGenes"><s>Click to close the Genes tab.</s><r>Нажмите, чтобы закрыть вкладку «Гены».</r></e>
+  <e k="K" key="UIRethemedColonistCard_CloseHealth"><s>Click to close the Health tab.</s><r>Нажмите, чтобы закрыть вкладку «Здоровье».</r></e>
+  <e k="K" key="UIRethemedColonistCard_CloseIdeo"><s>Click to close the Ideoligions tab.</s><r>Нажмите, чтобы закрыть вкладку «Идеолигии».</r></e>
+  <e k="K" key="UIRethemedColonistCard_CloseSchedule"><s>Click to close the Schedule.</s><r>Нажмите, чтобы закрыть расписание.</r></e>
+  <e k="K" key="UIRethemedColonistCard_DragRow"><s>Drag to move this row</s><r>Перетащите, чтобы переместить эту строку</r></e>
+  <e k="K" key="UIRethemedColonistCard_Glance_CloseBio"><s>Click to close the Bio tab.</s><r>Нажмите, чтобы закрыть вкладку «Биография».</r></e>
+  <e k="K" key="UIRethemedColonistCard_Glance_CloseNeeds"><s>Click to close the Needs tab.</s><r>Нажмите, чтобы закрыть вкладку «Потребности».</r></e>
+  <e k="K" key="UIRethemedColonistCard_Glance_Level"><s>Level</s><r>Уровень</r></e>
+  <e k="K" key="UIRethemedColonistCard_Glance_OpenBio"><s>Click to open the Bio tab.</s><r>Нажмите, чтобы открыть вкладку «Биография».</r></e>
+  <e k="K" key="UIRethemedColonistCard_Glance_OpenNeeds"><s>Click to open the Needs tab.</s><r>Нажмите, чтобы открыть вкладку «Потребности».</r></e>
+  <e k="K" key="UIRethemedColonistCard_IdeoCertainty"><s>Certainty: {0}</s><r>Уверенность: {0}</r></e>
+  <e k="K" key="UIRethemedColonistCard_IdeoRole"><s>Role: {0}</s><r>Роль: {0}</r></e>
+  <e k="K" key="UIRethemedColonistCard_Idle"><s>Idle</s><r>Праздный</r></e>
+  <e k="K" key="UIRethemedColonistCard_KindCustomized"><s>You've changed this layout. Reset puts the original back.</s><r>Вы изменили этот макет. Сброс возвращает исходное значение.</r></e>
+  <e k="K" key="UIRethemedColonistCard_KindHeight"><s>Card height</s><r>Высота карты</r></e>
+  <e k="K" key="UIRethemedColonistCard_KindHeightFit"><s>Fit</s><r>Соответствовать</r></e>
+  <e k="K" key="UIRethemedColonistCard_KindHeightResetConfirm"><s>Let {0} cards fit what's on them again? The height you set for them will be lost.</s><r>Пусть {0} карты снова поместят то, что на них? Высота, которую вы для них установили, будет потеряна.</r></e>
+  <e k="K" key="UIRethemedColonistCard_KindHeightResetNothing"><s>Nothing to reset: these cards fit what's on them.</s><r>Нечего сбрасывать: эти карты соответствуют тому, что на них есть.</r></e>
+  <e k="K" key="UIRethemedColonistCard_KindHeightResetTip"><s>Fit what's on them again.</s><r>Снова установите то, что на них.</r></e>
+  <e k="K" key="UIRethemedColonistCard_KindHeightTip"><s>How tall {0} cards are, from {1} to {2}, before &quot;Card scale&quot;. Until you move it they fit what's on them, as &quot;Dynamic height sizing&quot; says. Once it's set they keep that height whatever's on them: a list on them scrolls, and rows that still don't fit are cut short. They never take more than most of the screen.</s><r>Высота карт {0}, от {1} до {2}, до «Шкалы карт». Пока вы не переместите их, они соответствуют тому, что на них есть, как сказано в «Динамическом определении размера высоты». Как только он установлен, они сохраняют эту высоту, что бы на них ни было: список на них прокручивается, а строки, которые все еще не помещаются, обрезаются. Они никогда не занимают больше большей части экрана.</r></e>
+  <e k="K" key="UIRethemedColonistCard_KindHide"><s>Show the game's info on {0} cards instead of this layout</s><r>Показывать информацию об игре на картах {0} вместо этого макета.</r></e>
+  <e k="K" key="UIRethemedColonistCard_KindIconsOff"><s>Leave the icons off {0} cards, so each line shows only its words</s><r>Оставьте значки карточек {0}, чтобы в каждой строке отображались только слова.</r></e>
+  <e k="K" key="UIRethemedColonistCard_KindIconsOn"><s>Show the icons beside the words on {0} cards</s><r>Покажите значки рядом со словами на карточках {0}.</r></e>
+  <e k="K" key="UIRethemedColonistCard_KindOff"><s>off</s><r>выключенный</r></e>
+  <e k="K" key="UIRethemedColonistCard_KindPictureOff"><s>Leave the picture off {0} cards, so their rows run the card's full width from the top</s><r>Оставьте изображение карточек {0} выключенным, чтобы их ряды занимали всю ширину карты сверху.</r></e>
+  <e k="K" key="UIRethemedColonistCard_KindPictureOn"><s>Show the picture at the top left of {0} cards, as a creature's card shows its portrait</s><r>Покажите изображение в левом верхнем углу карт {0}, так как на карте существа показан его портрет.</r></e>
+  <e k="K" key="UIRethemedColonistCard_KindShow"><s>Use this layout on {0} cards</s><r>Используйте этот макет на картах {0}.</r></e>
+  <e k="K" key="UIRethemedColonistCard_KindWidth"><s>Card width</s><r>Ширина карты</r></e>
+  <e k="K" key="UIRethemedColonistCard_KindWidthFollows"><s>{0} (follows Card width)</s><r>{0} (следует за шириной карты)</r></e>
+  <e k="K" key="UIRethemedColonistCard_KindWidthResetConfirm"><s>Make {0} cards as wide as the &quot;Card width&quot; setting ({1}) again? The width you set for them will be lost.</s><r>Снова сделать карты {0} такой же ширины, как настройка «Ширина карты» ({1})? Установленная для них ширина будет потеряна.</r></e>
+  <e k="K" key="UIRethemedColonistCard_KindWidthResetNothing"><s>Nothing to reset: these cards follow the &quot;Card width&quot; setting.</s><r>Сбрасывать нечего: эти карты соответствуют настройке «Ширина карты».</r></e>
+  <e k="K" key="UIRethemedColonistCard_KindWidthResetTip"><s>Follow the &quot;Card width&quot; setting again ({0}).</s><r>Снова выполните настройку «Ширина карты» ({0}).</r></e>
+  <e k="K" key="UIRethemedColonistCard_KindWidthTip"><s>How wide {0} cards are, from 70% to 130% of the card's usual width, whatever the &quot;Card width&quot; setting is ({1} now). Until you move it, they follow that setting. &quot;Card scale&quot; still draws them bigger or smaller from there.</s><r>Ширина карты {0}: от 70% до 130% от обычной ширины карты, вне зависимости от настройки «Ширина карты» (сейчас {1}). Пока вы не переместите его, они будут следовать этой настройке. «Шкала карт» по-прежнему делает их больше или меньше.</r></e>
+  <e k="K" key="UIRethemedColonistCard_LayoutEmpty"><s>No rows. Add a row or a splitter above.</s><r>Никаких строк. Добавьте строку или разделитель выше.</r></e>
+  <e k="K" key="UIRethemedColonistCard_LayoutHint"><s>Rows run down the card, beside its picture where they start beside it. Each holds up to six blocks side by side; click a block to change it, its width, or move or remove it, drag it to another place or another row, and + to add one. Drag rows by their handle. Rows with nothing to show are left out. A row's buttons set its background (each block its own, one shared panel, or none) and its widths (fixed, or left aligned).</s><r>Ряды идут вниз по карточке, рядом с ее изображением, где они начинаются рядом с ней. Каждый вмещает до шести блоков, расположенных рядом; щелкните блок, чтобы изменить его, его ширину, переместить или удалить его, перетащите его в другое место или в другую строку и нажмите +, чтобы добавить его. Перетащите строки за их маркер. Строки, в которых ничего не отображается, исключаются. Кнопки строки задают ее фон (каждый блок — свой, одна общая панель или нет) и ее ширину (фиксированную или с выравниванием по левому краю).</r></e>
+  <e k="K" key="UIRethemedColonistCard_Layouts"><s>Card layouts</s><r>Расклады карт</r></e>
+  <e k="K" key="UIRethemedColonistCard_LayoutsTip"><s>Cards for plants, zones, storage, weapons, apparel, food, buildings, items and the world map are drawn in the layouts set here. Untick to show the game's info on them as before.</s><r>Карты растений, зон, хранилищ, оружия, одежды, еды, зданий, предметов и карта мира нарисованы в установленных здесь макетах. Снимите флажок, чтобы отображать на них информацию об игре, как раньше.</r></e>
+  <e k="K" key="UIRethemedColonistCard_LookAt"><s>Click to look at {0}.</s><r>Нажмите, чтобы посмотреть на {0}.</r></e>
+  <e k="K" key="UIRethemedColonistCard_MissingBlock"><s>Missing: {0}</s><r>Отсутствует: {0}</r></e>
+  <e k="K" key="UIRethemedColonistCard_ModName"><s>UI Rethemed - Colonist Card</s><r>Обновлен интерфейс — карта колониста</r></e>
+  <e k="K" key="UIRethemedColonistCard_MoveCellLeft"><s>Move left</s><r>Двигаться влево</r></e>
+  <e k="K" key="UIRethemedColonistCard_MoveCellRight"><s>Move right</s><r>Двигайтесь вправо</r></e>
+  <e k="K" key="UIRethemedColonistCard_MoveRowDown"><s>Move down</s><r>Двигаться вниз</r></e>
+  <e k="K" key="UIRethemedColonistCard_MoveRowUp"><s>Move up</s><r>Вверх</r></e>
+  <e k="K" key="UIRethemedColonistCard_OpenAreas"><s>Click to choose the area this pawn is allowed in.</s><r>Нажмите, чтобы выбрать область, в которой может находиться эта пешка.</r></e>
+  <e k="K" key="UIRethemedColonistCard_OpenFaction"><s>Click to see this faction.</s><r>Нажмите, чтобы увидеть эту фракцию.</r></e>
+  <e k="K" key="UIRethemedColonistCard_OpenGenes"><s>Click to open the Genes tab.</s><r>Нажмите, чтобы открыть вкладку «Гены».</r></e>
+  <e k="K" key="UIRethemedColonistCard_OpenHealth"><s>Click to open the Health tab.</s><r>Нажмите, чтобы открыть вкладку «Здоровье».</r></e>
+  <e k="K" key="UIRethemedColonistCard_OpenIdeo"><s>Click to see this ideoligion.</s><r>Нажмите, чтобы увидеть эту идеологию.</r></e>
+  <e k="K" key="UIRethemedColonistCard_OpenSchedule"><s>Click to open the Schedule.</s><r>Нажмите, чтобы открыть расписание.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Page_Layouts"><s>Card layouts</s><r>Расклады карт</r></e>
+  <e k="K" key="UIRethemedColonistCard_Page_LayoutsTip"><s>What each kind of card shows, row by row.</s><r>Что показывает каждый вид карточек, ряд за рядом.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Page_Tabs"><s>Tabs</s><r>Вкладки</r></e>
+  <e k="K" key="UIRethemedColonistCard_Page_TabsTip"><s>The order of the tab buttons above the card ({0}).</s><r>Порядок кнопок вкладок над карточкой ({0}).</r></e>
+  <e k="K" key="UIRethemedColonistCard_PartCard"><s>The colonist card</s><r>Карта колониста</r></e>
+  <e k="K" key="UIRethemedColonistCard_PartTabs"><s>The colonist card's tab buttons</s><r>Кнопки вкладок карты колониста</r></e>
+  <e k="K" key="UIRethemedColonistCard_PickKindTip"><s>The kind of card being changed. Click to pick another.</s><r>Тип изменяемой карты. Нажмите, чтобы выбрать другой.</r></e>
+  <e k="K" key="UIRethemedColonistCard_PickerAny"><s>For any card</s><r>На любую карту</r></e>
+  <e k="K" key="UIRethemedColonistCard_PickerFor"><s>For {0} cards</s><r>Для карт {0}</r></e>
+  <e k="K" key="UIRethemedColonistCard_PickerRecords"><s>Records (as the Bio tab keeps them)</s><r>Записи (так как они хранятся на вкладке «Биография»)</r></e>
+  <e k="K" key="UIRethemedColonistCard_PickerStats"><s>Stats</s><r>Статистика</r></e>
+  <e k="K" key="UIRethemedColonistCard_PickerStatsOf"><s>Stats ({0} has these)</s><r>Статистика (у {0} есть)</r></e>
+  <e k="K" key="UIRethemedColonistCard_PickerTitle"><s>Choose a block</s><r>Выберите блок</r></e>
+  <e k="K" key="UIRethemedColonistCard_PortraitClick"><s>Right click to {0}.</s><r>Щелкните правой кнопкой мыши на {0}.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Preview"><s>Preview</s><r>Предварительный просмотр</r></e>
+  <e k="K" key="UIRethemedColonistCard_PreviewHead"><s>The card's own tags and readouts go here</s><r>Сюда помещаются собственные теги и показания карты.</r></e>
+  <e k="K" key="UIRethemedColonistCard_PreviewNoGame"><s>Load a game to see a preview here.</s><r>Загрузите игру, чтобы увидеть предварительный просмотр здесь.</r></e>
+  <e k="K" key="UIRethemedColonistCard_PreviewNone"><s>There's no {0} on the current map to preview. Select one in game to see it here.</s><r>На текущей карте нет {0} для предварительного просмотра. Выберите один из них в игре, чтобы увидеть его здесь.</r></e>
+  <e k="K" key="UIRethemedColonistCard_RemoveCell"><s>Remove</s><r>Удалять</r></e>
+  <e k="K" key="UIRethemedColonistCard_RemoveRow"><s>Remove this row</s><r>Удалить эту строку</r></e>
+  <e k="K" key="UIRethemedColonistCard_ResetLayout"><s>Reset</s><r>Перезагрузить</r></e>
+  <e k="K" key="UIRethemedColonistCard_ResetLayoutConfirm"><s>Put the original layout back for {0} cards? Your changes to it will be lost.</s><r>Вернуть исходный макет для {0} карт? Ваши изменения в нем будут потеряны.</r></e>
+  <e k="K" key="UIRethemedColonistCard_ResetLayoutNothing"><s>Nothing to reset: this is the kind's original layout.</s><r>Сбрасывать нечего: это исходный макет вида.</r></e>
+  <e k="K" key="UIRethemedColonistCard_ResetLayoutTip"><s>Put this kind's original layout back.</s><r>Верните исходный макет этого типа обратно.</r></e>
+  <e k="K" key="UIRethemedColonistCard_RowAlignFixed"><s>Widths: fixed</s><r>Ширина: фиксированная</r></e>
+  <e k="K" key="UIRethemedColonistCard_RowAlignLeft"><s>Widths: left aligned</s><r>Ширина: выравнивание по левому краю</r></e>
+  <e k="K" key="UIRethemedColonistCard_RowAlignTip"><s>Click to switch. Fixed: the blocks share the row by their widths (1x, 2x, 3x), so they line up with the rows above and below. Left aligned: each block only as wide as what it shows, from the left, the last taking the rest of the row; where they don't all fit, they share it as fixed.</s><r>Нажмите, чтобы переключиться. Исправлено: блоки делят строку по ширине (1x, 2x, 3x), поэтому они совпадают со строками выше и ниже. Выравнивание по левому краю: ширина каждого блока равна его показанию, слева, последний занимает остальную часть строки; там, где они не все подходят, они делятся как фиксированные.</r></e>
+  <e k="K" key="UIRethemedColonistCard_RowBackgroundNone"><s>Background: none</s><r>Фон: нет</r></e>
+  <e k="K" key="UIRethemedColonistCard_RowBackgroundOwn"><s>Background: each block its own</s><r>Предыстория: каждый блок свой</r></e>
+  <e k="K" key="UIRethemedColonistCard_RowBackgroundShared"><s>Background: one shared panel</s><r>Фон: одна общая панель</r></e>
+  <e k="K" key="UIRethemedColonistCard_RowBackgroundTip"><s>Click to go round them: each block on a background of its own; the row's blocks on one shared panel, shared with the rows next to it that have one; or no background at all, straight on the card. Blocks without a background of their own have a faint line between them.</s><r>Нажмите, чтобы обойти их: каждый блок на своем фоне; блоки строки на одной общей панели, совместно используемые со строками рядом с ней, у которых она есть; или вообще без фона, прямо на карте. Блоки без собственного фона имеют между собой слабую линию.</r></e>
+  <e k="K" key="UIRethemedColonistCard_SelectKind"><s>Click to keep only these selected.</s><r>Нажмите, чтобы оставить выбранными только эти.</r></e>
+  <e k="K" key="UIRethemedColonistCard_SelectOne"><s>Click to select only this one. Shift-click to deselect it.</s><r>Нажмите, чтобы выбрать только этот. Щелкните, удерживая клавишу Shift, чтобы отменить выделение.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_ActivityHeading"><s>Activity</s><r>Активность</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_AnimalActivity"><s>What other animals are doing</s><r>Что делают другие животные</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_AnimalActivityTip"><s>A wild animal's card, or another faction's animal's, shows what it's doing, as yours do. The game keeps that to itself, so untick to leave their activity row empty.</s><r>Карта дикого животного или животного другой фракции показывает, что оно делает, как и ваша. Игра оставляет это себе, поэтому снимите флажок, чтобы оставить строку активности пустой.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_Card"><s>Colonist card</s><r>Карта колониста</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_CardCard"><s>Card size</s><r>Размер карты</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_CardSummary"><s>{0} wide, {1} scale</s><r>{0} ширина, {1} масштаб</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_CardTip"><s>The inspect pane in the bottom-left corner, for colonists and anything else you select, built like the Inspector Tabs windows above it: the name on a dark title bar with the green honeycomb and a settings gear; the pawn's portrait beside tags for gender, age and faction and what the pawn is doing; the bars as readouts with an icon square like the Gear tab's; and the rest of the info as a list. Buttons, bars and info other mods add to it are kept and themed with it.</s><r>Панель проверки в левом нижнем углу для колонистов и всего остального, что вы выбираете, построена как окно вкладок инспектора над ней: имя в темной строке заголовка с зелеными сотами и шестеренкой настроек; портрет пешки рядом с метками пола, возраста, фракции и того, что делает пешка; полосы представляют собой показания с квадратом значка, как на вкладке «Шестеренка»; а остальная информация в виде списка. Кнопки, панели и информация, добавляемая к нему другими модами, сохраняются и оформляются вместе с ним.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_DrugNeeds"><s>Drug needs</s><r>Потребности в лекарствах</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_DrugNeedsTip"><s>A pawn's dependency on a drug (psychite, luciferium, alcohol and any other, a mod's too), or on any drug at all. They share this one row.</s><r>Зависимость пешки от наркотика (психита, люциферия, алкоголя и любого другого, мода тоже), да и вообще от любого наркотика. Они разделяют этот один ряд.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_DynamicHeight"><s>Dynamic height sizing</s><r>Динамическое определение высоты</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_DynamicHeightTip"><s>The card for an item, a building, a zone or an animal is only as tall as what's on it, and grows to fit all of its card layout's rows, up to most of the screen, past which its info scrolls. Off, it's a colonist's card's full height, growing only for a layout that needs more. A colonist's card with its needs and skills always fits what's on it.</s><r>Карточка предмета, здания, зоны или животного имеет высоту, равную тому, что на ней находится, и растет, чтобы соответствовать всем рядам макета карты, вплоть до большей части экрана, за которым прокручивается ее информация. Выключено, это полная высота карты колониста, увеличивающаяся только для макета, который требует большего. Карта колониста с его потребностями и навыками всегда соответствует тому, что на ней.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_FoodButton"><s>Food policy button on the title bar</s><r>Кнопка продовольственной политики в строке заголовка</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_FoodButtonTip"><s>Beside a pawn's medicine button, the food they may eat, as on the Assign tab: a click picks another policy or edits them. Untick to leave it out.</s><r>Рядом с кнопкой лекарства для пешки указана еда, которую он может есть, как на вкладке «Назначить»: щелчок выбирает другую политику или редактирует ее. Снимите флажок, чтобы исключить это.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_LayoutButton"><s>Card layouts button on the title bar</s><r>Кнопка макетов карточек в строке заголовка</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_LayoutButtonTip"><s>A button beside the settings gear, on a card drawn in a layout (an item, a zone, a vehicle...), that opens the settings' &quot;Card layouts&quot; page on that kind of card, to change what it shows. Untick to hide it; the page is still in the settings.</s><r>Кнопка рядом с шестеренкой настроек на карте, нарисованной в макете (предмет, зона, транспортное средство...), которая открывает страницу настроек «Макеты карт» на карте такого типа, чтобы изменить то, что на ней отображается. Снимите флажок, чтобы скрыть его; страница все еще находится в настройках.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_MedicineButton"><s>Medicine button on the title bar</s><r>Кнопка лекарства в строке заголовка</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_MedicineButtonTip"><s>Beside a pawn's defensive behaviour button, the medicine they may be treated with, as on the Health tab: a click picks another or opens the defaults. Untick to leave it out.</s><r>Помимо кнопки защитного поведения пешки, указано лекарство, которым ее можно лечить, как на вкладке «Здоровье»: щелчок выбирает другое или открывает настройки по умолчанию. Снимите флажок, чтобы исключить это.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_ModButtons"><s>Other mods' buttons on the title bar</s><r>Кнопки других модов в строке заголовка</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_ModButtonsTip"><s>Buttons other mods draw beside a selection's name, such as Rimdex's, go on the title bar with the card's own, drawn as they are. Untick to leave them where those mods draw them.</s><r>Кнопки, которые другие моды рисуют рядом с именем выбора, например, Rimdex, переходят в строку заголовка вместе с собственными картами, нарисованными в том виде, в котором они есть. Снимите флажок, чтобы оставить их там, где их рисуют эти моды.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_ModClick"><s>Right click from {0}</s><r>Щелкните правой кнопкой мыши от {0}</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_ModClickTip"><s>Right click the card's portrait to {0}.</s><r>Щелкните правой кнопкой мыши портрет карты на {0}.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_ModMarks"><s>Marks from {0}</s><r>Отметки от {0}</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_ModMarksTip"><s>Show the marks {0} gives a pawn down the sides of the card's portrait, after any guilty mark.</s><r>При показе отметок {0} ставит пешку по бокам портрета карты после любой отметки вины.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_ModPortrait"><s>Portrait from {0}</s><r>Портрет из {0}</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_ModPortraitTip"><s>Show {0}'s portrait in the card's slot in place of the game's, and leave out the one {0} draws beside the card. Pawns it has no portrait for keep the game's.</s><r>Покажите портрет {0} в прорези для карты вместо игрового и оставьте тот, который {0} нарисован рядом с картой. Пешки у него нет портрета для поддержания игры.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_NeedBarHeight"><s>Need bar height</s><r>Нужна высота бара</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_NeedBarHeightTip"><s>How tall each need's bar is, as a share of its row: from a thin 10% line to 100%, the row's full height. 75% is the usual size.</s><r>Высота полосы каждой потребности в процентах от ее строки: от тонкой линии 10% до 100% — полной высоты строки. 75% — это обычный размер.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_NeedNotches"><s>Need bar notches</s><r>Нужны выемки для планок</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_NeedNotchesTip"><s>Each need's bar is ticked at its thresholds, as the Needs tab ticks them. Untick for plain bars.</s><r>Пороговые значения каждой потребности отмечены галочкой, как и на вкладке «Потребности». Снимите флажок для простых полос.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_NeedPercent"><s>Needs as a percentage</s><r>Потребности в процентах</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_NeedPercentTip"><s>Each need shows its level as a percentage alone, centred where its bar was, in place of its bar.</s><r>Каждая потребность показывает свой уровень только в процентах, по центру вместо шкалы.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_NeedsCard"><s>Needs shown</s><r>Показаны потребности</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_NeedsDefaults"><s>Defaults</s><r>По умолчанию</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_NeedsDefaultsConfirm"><s>Put the needs back in the game's order, each shown or hidden as it comes? The order and choices you've set will be lost.</s><r>Верните потребности в игровой порядок, чтобы каждая из них была показана или скрыта по мере поступления? Установленный вами порядок и варианты выбора будут потеряны.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_NeedsDefaultsNothing"><s>Nothing to reset: the needs are in the game's order, each shown or hidden as it comes.</s><r>Нечего сбрасывать: потребности расположены в игровом порядке, каждая отображается или скрывается по мере поступления.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_NeedsDefaultsTip"><s>Put the needs back in the game's order, each shown or hidden as it comes.</s><r>Расположите потребности обратно в игровом порядке, показывая или скрывая каждую по мере ее поступления.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_NeedsHeading"><s>Needs</s><r>Потребности</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_NeedsHint"><s>Which needs a pawn's needs card lists, top to bottom. Drag a need to its place or move it with its arrows, and use its eye to show or hide it. Minor ones such as beauty, comfort and outdoors start hidden, so the card shows what matters. Mood and mech energy aren't here, as the card's readouts show them.</s><r>Для чего нужны списки карточек потребностей пешки, сверху вниз. Перетащите потребность на место или переместите ее с помощью стрелок и используйте глазок, чтобы показать или скрыть ее. Второстепенные аспекты, такие как красота, комфорт и отдых на свежем воздухе, начинаются скрытыми, поэтому карта показывает то, что важно. Настроения и энергии механизмов здесь нет, как показывают показания карты.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_PartsCard"><s>Themed parts</s><r>Тематические части</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_PartsHint"><s>Which parts are themed. Untick one to use the game's own.</s><r>Какие части тематические. Снимите флажок с одного, чтобы использовать собственный вариант игры.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_PartsSummary"><s>{0} of {1}</s><r>{0} из {1}</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_PawnsCard"><s>Pawns</s><r>Пешки</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_PortraitsHeading"><s>Other mods</s><r>Другие моды</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_Scale"><s>Card scale</s><r>Карточная шкала</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_ScaleTip"><s>How big the colonist card is, on the map and the world map, from 70% to 130%. Everything on it grows or shrinks together, so it keeps its look at any size, and its width is the card width above at this scale. The tabs and the tab windows above it move with its top. A kind of card can have a width and height of its own, set in the card layouts editor beside these options.</s><r>Насколько велика карта колониста, на карте и карте мира, от 70% до 130%. Все на нем увеличивается или сжимается вместе, поэтому оно сохраняет свой вид при любом размере, а его ширина равна ширине карты выше в этом масштабе. Вкладки и окна вкладок над ними перемещаются вместе с верхней частью. Тип карты может иметь собственную ширину и высоту, заданную в редакторе макетов карт рядом с этими параметрами.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_SelfTendButton"><s>Self-tend toggle on the title bar</s><r>Самостоятельный переключатель в строке заголовка</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_SelfTendButtonTip"><s>Beside a colonist's defensive behaviour button, whether they may tend their own wounds, lit green while they may, as the Health tab's tick. Untick to leave it out.</s><r>Рядом с кнопкой защитного поведения колониста указано, могут ли они лечить свои раны, горит зеленым, пока они могут, как галочка на вкладке «Здоровье». Снимите флажок, чтобы исключить это.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_SkillBarHeight"><s>Skill bar height</s><r>Высота панели навыков</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_SkillBarHeightTip"><s>How tall each skill's bar is, as a share of its row: from a thin 10% line to 100%, the row's full height. 75% is the usual size.</s><r>Высота полосы каждого навыка в процентах от ее строки: от тонкой линии в 10 % до 100 % — полной высоты строки. 75% — это обычный размер.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_SkillLevelLeft"><s>Skill level on the left</s><r>Уровень навыка слева</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_SkillLevelLeftTip"><s>Each skill's level sits before its bar, just after the skill's name. Untick to put it at the end of the row, after the bar.</s><r>Уровень каждого навыка указан перед его полосой, сразу после названия навыка. Снимите флажок, чтобы поместить его в конец строки после черты.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_SkillNotches"><s>Skill bar notches</s><r>Выемки на панели навыков</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_SkillNotchesTip"><s>Each skill's bar is ticked at each quarter past its fill. Unticked, as it starts, the bars are plain.</s><r>Полоса каждого навыка отмечается через каждую четверть после заполнения. Если флажок не установлен, при запуске полосы будут простыми.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_SkillPercent"><s>Skill progress as a percentage</s><r>Прогресс навыков в процентах</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_SkillPercentTip"><s>Each skill shows how far the pawn is towards its next level as a percentage, in place of its bar. The level stays at the end of the row.</s><r>Каждый навык показывает, насколько далеко пешка приблизилась к следующему уровню в процентах вместо шкалы. Уровень остается в конце ряда.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_SkillProgress"><s>Skill progress</s><r>Прогресс навыков</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_SkillProgressTip"><s>A thin strip along the foot of each skill's bar shows how far the pawn is towards its next level, the bar's whole width for the whole level. Off, the progress rides faintly on the end of the bar's fill instead.</s><r>Тонкая полоска вдоль подножия полосы каждого навыка показывает, насколько далеко пешка находится от следующего уровня, полная ширина полосы для всего уровня. Выключено, вместо этого прогресс слабо приближается к концу заполнения полосы.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_SkillsHeading"><s>Skills</s><r>Навыки</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_Tabs"><s>Tab buttons</s><r>Кнопки вкладок</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_TabsAlign"><s>Tab buttons line up from the card's</s><r>Кнопки вкладок выстраиваются в линию с карточкой.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_TabsAlignTip"><s>Which edge of the card the row of tab buttons starts from. The end of the row that's free of the card's edge has a rounded corner, until a tab's window sits on it.</s><r>С какого края карточки начинается ряд кнопок вкладок. Конец строки, свободный от края карточки, имеет закругленный угол до тех пор, пока на нем не окажется окно вкладки.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_TabsLeft"><s>Left edge</s><r>Левый край</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_TabsRight"><s>Right edge</s><r>Правый край</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_TabsTip"><s>The row of buttons above the card that open the Log, Gear, Social, Bio and other tabs, as the theme's dark tabs with the open one lit green. Includes tabs other mods add.</s><r>Ряд кнопок над карточкой, которые открывают вкладки «Журнал», «Снаряжение», «Социальные сети», «Биография» и другие, поскольку темные вкладки темы, а открытая горят зеленым. Включает вкладки, добавленные другими модами.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_VisitorActivity"><s>What visitors and traders are doing</s><r>Что делают посетители и торговцы</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_VisitorActivityTip"><s>The card of someone from a faction that isn't hostile (a visitor, a trader, an ally come to help) shows what they're doing, as yours do. Raiders keep theirs hidden. Untick to leave their activity row empty, as the game has it.</s><r>Карта представителя невраждебной фракции (посетитель, торговец, союзник, пришедший на помощь) показывает, что он делает, как и ваша. Рейдеры держат свое в тайне. Снимите флажок, чтобы оставить строку активности пустой, как это предусмотрено в игре.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_Width"><s>Card width</s><r>Ширина карты</r></e>
+  <e k="K" key="UIRethemedColonistCard_Settings_WidthTip"><s>How wide the colonist card is, from 70% to 130% of its usual width. More tabs still widen it, and the buttons beside the card move over with it. Narrower than its row of tabs, the tabs narrow to fit it (unless the tab buttons are vanilla's, when the card stops at their width).</s><r>Ширина карты колониста: от 70% до 130% от ее обычной ширины. Дополнительные вкладки по-прежнему расширяют его, и кнопки рядом с карточкой перемещаются вместе с ним. Будучи уже, чем ряд вкладок, вкладки сужаются, чтобы соответствовать ему (если только кнопки вкладок не являются ванильными, когда карта останавливается на их ширине).</r></e>
+  <e k="K" key="UIRethemedColonistCard_SilverEach"><s>{0} silver each, {1} of them.</s><r>{0} серебра каждый, {1} из них.</r></e>
+  <e k="K" key="UIRethemedColonistCard_SplitterNoTitle"><s>no title</s><r>нет названия</r></e>
+  <e k="K" key="UIRethemedColonistCard_SplitterTip"><s>The splitter's title, in the middle of its rule. Leave it empty for a plain rule.</s><r>Титул разделителя в середине его правила. Оставьте это поле пустым для простого правила.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Status_GuiltExpires"><s>expires in {0}</s><r>истекает через {0}</r></e>
+  <e k="K" key="UIRethemedColonistCard_Status_None"><s>No effects</s><r>Нет эффектов</r></e>
+  <e k="K" key="UIRethemedColonistCard_Status_NoneTip"><s>Nothing is affecting {0} right now. Burning, stuns, mental states, inspirations, guilt and other effects show here, in their colours.</s><r>На данный момент ничто не влияет на {0}. Жжение, оглушение, психические состояния, вдохновение, вина и другие эффекты проявляются здесь в своих красках.</r></e>
+  <e k="K" key="UIRethemedColonistCard_Status_Title"><s>Status effects</s><r>Статусные эффекты</r></e>
+  <e k="K" key="UIRethemedColonistCard_TabOrder_Align"><s>Line up</s><r>Расстановка</r></e>
+  <e k="K" key="UIRethemedColonistCard_TabOrder_AlignLeft"><s>Left</s><r>Левый</r></e>
+  <e k="K" key="UIRethemedColonistCard_TabOrder_AlignRight"><s>Right</s><r>Верно</r></e>
+  <e k="K" key="UIRethemedColonistCard_TabOrder_FromMod"><s>From {0}</s><r>С {0}</r></e>
+  <e k="K" key="UIRethemedColonistCard_TabOrder_Games"><s>the game's order</s><r>порядок игры</r></e>
+  <e k="K" key="UIRethemedColonistCard_TabOrder_Hint"><s>Pick what's selected, then drag its tabs along the row to put them in your order. Every selection follows the same order: a tab moved here keeps its place on anything else that has it. The eye on a tab's row hides it from the row above the card.</s><r>Выберите то, что выбрано, затем перетащите его вкладки вдоль строки, чтобы расположить их в нужном порядке. Каждый выбор выполняется в одном и том же порядке: вкладка, перемещенная сюда, сохраняет свое место на всем другом, где она есть. Глаз на строке вкладки скрывает ее от строки над карточкой.</r></e>
+  <e k="K" key="UIRethemedColonistCard_TabOrder_ListHeader"><s>Left to right ({0})</s><r>Слева направо ({0})</r></e>
+  <e k="K" key="UIRethemedColonistCard_TabOrder_PickTip"><s>Which selection's tabs to show and arrange.</s><r>Вкладки какого выбора отображать и упорядочивать.</r></e>
+  <e k="K" key="UIRethemedColonistCard_TabOrder_PreviewCard"><s>The card</s><r>Карта</r></e>
+  <e k="K" key="UIRethemedColonistCard_TabOrder_Reset"><s>Game's order</s><r>Порядок игры</r></e>
+  <e k="K" key="UIRethemedColonistCard_TabOrder_ResetConfirm"><s>Put the tab buttons back in the game's order? The order you've set will be lost.</s><r>Вернуть кнопки вкладок в порядок в игре? Установленный вами порядок будет потерян.</r></e>
+  <e k="K" key="UIRethemedColonistCard_TabOrder_ResetNothing"><s>Nothing to reset: the tabs are in the game's order.</s><r>Сбрасывать нечего: вкладки расположены в порядке игры.</r></e>
+  <e k="K" key="UIRethemedColonistCard_TabOrder_ResetTip"><s>Put the tabs back in the game's order.</s><r>Верните вкладки в порядок игры.</r></e>
+  <e k="K" key="UIRethemedColonistCard_TabOrder_SetMore"><s>{0} (and {1} more)</s><r>{0} (и ещё {1})</r></e>
+  <e k="K" key="UIRethemedColonistCard_TabOrder_Width"><s>Width</s><r>Ширина</r></e>
+  <e k="K" key="UIRethemedColonistCard_TabOrder_WidthFill"><s>Fill the card</s><r>Заполните карту</r></e>
+  <e k="K" key="UIRethemedColonistCard_TabOrder_WidthFillTip"><s>The tabs share the card's whole width between them, end to end.</s><r>Вкладки занимают всю ширину карточки, от начала до конца.</r></e>
+  <e k="K" key="UIRethemedColonistCard_TabOrder_WidthGame"><s>Game's</s><r>Игры</r></e>
+  <e k="K" key="UIRethemedColonistCard_TabOrder_WidthGameTip"><s>Each tab at the game's width, narrowed only where they wouldn't fit the card.</s><r>Каждая вкладка соответствует ширине игры и сужается только там, где не помещается в карту.</r></e>
+  <e k="K" key="UIRethemedColonistCard_TabOrder_Yours"><s>your order</s><r>ваш заказ</r></e>
+</AutoTranslateCache>
