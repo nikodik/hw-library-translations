@@ -1,0 +1,450 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="ruaji.rimtalkpromptenhance" name="RimTalk - Enhanced Prompt and Announcement" language="Russian" version="1">
+  <e k="D" t="MainButtonDef" key="RimTalk_Announcements.description"><s>Colony announcement board for posting tasks and information to AI.</s><r>Доска объявлений колонии для размещения заданий и информации для ИИ.</r></e>
+  <e k="D" t="MainButtonDef" key="RimTalk_Announcements.label"><s>Announcements</s><r>Объявления</r></e>
+  <e k="K" key="RTE_API_ColonyFactions_Desc"><s>Faction relations info on map</s><r>Информация об отношениях фракций на карте</r></e>
+  <e k="K" key="RTE_API_ColonyHistory_Desc"><s>Colony historical snapshot summary</s><r>Сводка исторических снимков колонии</r></e>
+  <e k="K" key="RTE_API_ColonyLayout_Desc"><s>Colony layout info (rooms, areas, directions)</s><r>Информация о планировке колонии (комнаты, площади, направления)</r></e>
+  <e k="K" key="RTE_API_ColonyStatus_Desc"><s>Colony status info (overview, announcements)</s><r>Информация о статусе колонии (обзор, объявления)</r></e>
+  <e k="K" key="RTE_API_LocalSocial_Desc"><s>Social relations of all pawns on local map (excluding world pawns)</s><r>Социальные отношения всех пешек на локальной карте (за исключением мировых пешек)</r></e>
+  <e k="K" key="RTE_Announcement_AllCategories"><s>All</s><r>Все</r></e>
+  <e k="K" key="RTE_Announcement_AssignedTo"><s>Assigned: {0}</s><r>Назначено: {0}</r></e>
+  <e k="K" key="RTE_Announcement_AssignedTo_Display"><s> [Assigned: {0}]</s><r> [Назначено: {0}]</r></e>
+  <e k="K" key="RTE_Announcement_Category_Custom"><s>Custom</s><r>Обычай</r></e>
+  <e k="K" key="RTE_Announcement_Category_Event"><s>Event</s><r>Событие</r></e>
+  <e k="K" key="RTE_Announcement_Category_Personnel"><s>Personnel</s><r>Персонал</r></e>
+  <e k="K" key="RTE_Announcement_Category_Project"><s>Project</s><r>Проект</r></e>
+  <e k="K" key="RTE_Announcement_Category_Quest"><s>Quest</s><r>Квест</r></e>
+  <e k="K" key="RTE_Announcement_Category_Resource"><s>Resource</s><r>Ресурс</r></e>
+  <e k="K" key="RTE_Announcement_Complete"><s>Complete</s><r>Полный</r></e>
+  <e k="K" key="RTE_Announcement_Delete"><s>Delete</s><r>Удалить</r></e>
+  <e k="K" key="RTE_Announcement_Discuss"><s>Discuss</s><r>Обсуждать</r></e>
+  <e k="K" key="RTE_Announcement_Discuss_Failed"><s>Unable to start discussion: RimTalk not properly loaded</s><r>Невозможно начать обсуждение: RimTalk загружен неправильно.</r></e>
+  <e k="K" key="RTE_Announcement_Discuss_NoColonist"><s>No colonist available to discuss this</s><r>Нет колониста, который мог бы это обсудить.</r></e>
+  <e k="K" key="RTE_Announcement_Discuss_PawnMode"><s>Colonists discuss among themselves</s><r>Колонисты обсуждают между собой</r></e>
+  <e k="K" key="RTE_Announcement_Discuss_PawnStarted"><s>{0} starts discussing &quot;{1}&quot;...</s><r>{0} начинает обсуждать «{1}»…</r></e>
+  <e k="K" key="RTE_Announcement_Discuss_PlayerMode"><s>Player initiates discussion</s><r>Игрок инициирует обсуждение</r></e>
+  <e k="K" key="RTE_Announcement_Discuss_Random"><s>Random Colonist</s><r>Случайный колонист</r></e>
+  <e k="K" key="RTE_Announcement_Discuss_SelectPawn"><s>Select Colonist</s><r>Выберите колониста</r></e>
+  <e k="K" key="RTE_Announcement_Discuss_Started"><s>{0} starts thinking about &quot;{1}&quot;...</s><r>{0} начинает думать о «{1}»…</r></e>
+  <e k="K" key="RTE_Announcement_Edit"><s>Edit</s><r>Редактировать</r></e>
+  <e k="K" key="RTE_Announcement_NewTask"><s>+ New Status</s><r>+ Новый статус</r></e>
+  <e k="K" key="RTE_Announcement_Progress"><s>Progress: {0}</s><r>Прогресс: {0}</r></e>
+  <e k="K" key="RTE_Announcement_Progress_Display"><s> [Progress: {0}]</s><r> [Прогресс: {0}]</r></e>
+  <e k="K" key="RTE_Announcement_Reopen"><s>Reopen</s><r>Открыть заново</r></e>
+  <e k="K" key="RTE_Announcement_Resume"><s>Resume</s><r>Резюме</r></e>
+  <e k="K" key="RTE_Announcement_Status_Active"><s>[In Progress]</s><r>[В ходе выполнения]</r></e>
+  <e k="K" key="RTE_AreaDrawing_Desc"><s>Drag mouse to draw or remove area cells</s><r>Перетащите мышь, чтобы нарисовать или удалить ячейки области.</r></e>
+  <e k="K" key="RTE_AreaDrawing_Label"><s>Draw Area</s><r>Область рисования</r></e>
+  <e k="K" key="RTE_AreaDrawing_NoAreaSelected"><s>No area selected</s><r>Область не выбрана</r></e>
+  <e k="K" key="RTE_AreaDrawing_SelectAreaFirst"><s>Please select an area first</s><r>Пожалуйста, сначала выберите регион</r></e>
+  <e k="K" key="RTE_AreaEditor_AreaColor"><s>Area Color:</s><r>Цвет области:</r></e>
+  <e k="K" key="RTE_AreaEditor_AreaName"><s>Area Name:</s><r>Название региона:</r></e>
+  <e k="K" key="RTE_AreaEditor_CellCount"><s>Cell Count: {0}</s><r>Количество ячеек: {0}</r></e>
+  <e k="K" key="RTE_AreaEditor_CellCount_Display"><s>Cell Count: {0}</s><r>Количество ячеек: {0}</r></e>
+  <e k="K" key="RTE_AreaEditor_ClearArea"><s>Clear Area</s><r>Очистить область</r></e>
+  <e k="K" key="RTE_AreaEditor_EnableArea"><s>Enable this area</s><r>Включить эту область</r></e>
+  <e k="K" key="RTE_AreaEditor_SaveAndClose"><s>Save and Close</s><r>Сохранить и закрыть</r></e>
+  <e k="K" key="RTE_AreaEditor_SelectColor"><s>Select Color</s><r>Выберите цвет</r></e>
+  <e k="K" key="RTE_Area_CellCount"><s>Cells: {0}</s><r>Ячейки: {0}</r></e>
+  <e k="K" key="RTE_Area_CellCount_Display"><s>Cells: {0}</s><r>Ячейки: {0}</r></e>
+  <e k="K" key="RTE_Area_ConfirmDelete"><s>Are you sure you want to delete area &quot;{0}&quot;?</s><r>Вы уверены, что хотите удалить область «{0}»?</r></e>
+  <e k="K" key="RTE_Area_Draw"><s>Draw</s><r>Рисовать</r></e>
+  <e k="K" key="RTE_Area_EnterMapFirst"><s>Please enter a map first</s><r>Пожалуйста, сначала введите карту</r></e>
+  <e k="K" key="RTE_Area_NewArea"><s>+ New Area</s><r>+ Новая область</r></e>
+  <e k="K" key="RTE_Area_NewAreaName"><s>New Area</s><r>Новый район</r></e>
+  <e k="K" key="RTE_Area_NoData"><s>No custom areas yet. Click the &quot;New Area&quot; button in the top right to create one.</s><r>Пользовательских областей пока нет. Нажмите кнопку «Новая область» в правом верхнем углу, чтобы создать ее.</r></e>
+  <e k="K" key="RTE_Area_RemoveCells"><s>Remove Cells</s><r>Удалить ячейки</r></e>
+  <e k="K" key="RTE_Area_Status_Active"><s>Active</s><r>Активный</r></e>
+  <e k="K" key="RTE_Area_Status_Inactive"><s>Inactive</s><r>Неактивный</r></e>
+  <e k="K" key="RTE_Area_Status_Label"><s>Status</s><r>Статус</r></e>
+  <e k="K" key="RTE_ColonyCenter_Apply"><s>Apply</s><r>Применять</r></e>
+  <e k="K" key="RTE_ColonyCenter_ApplyClose"><s>Apply and Close</s><r>Применить и закрыть</r></e>
+  <e k="K" key="RTE_ColonyCenter_AutoCenter"><s>Auto Center: ({0}, {1})</s><r>Автоцентр: ({0}, {1})</r></e>
+  <e k="K" key="RTE_ColonyCenter_FinalCenter"><s>Final Center: ({0}, {1})</s><r>Конечный центр: ({0}, {1})</r></e>
+  <e k="K" key="RTE_ColonyCenter_Hint"><s>Hint: The yellow marker on the map will move in real-time as you adjust the offset.
+Even if the home area expands, the offset will automatically apply to the new auto center.</s><r>Подсказка: желтый маркер на карте будет перемещаться в режиме реального времени по мере регулировки смещения.
+Даже если исходная область расширится, смещение автоматически применится к новому автоцентру.</r></e>
+  <e k="K" key="RTE_ColonyCenter_OffsetX"><s>X Offset: {0}</s><r>Смещение по оси X: {0}</r></e>
+  <e k="K" key="RTE_ColonyCenter_OffsetZ"><s>Z Offset: {0}</s><r>Смещение Z: {0}</r></e>
+  <e k="K" key="RTE_ColonyCenter_Reset"><s>Reset Offset</s><r>Сбросить смещение</r></e>
+  <e k="K" key="RTE_ColonyCenter_Title"><s>Colony Center Point Adjustment</s><r>Регулировка центральной точки колонии</r></e>
+  <e k="K" key="RTE_ColonyCenter_Tooltip"><s>Show/Adjust Colony Center Point</s><r>Показать/настроить центральную точку колонии</r></e>
+  <e k="K" key="RTE_ColonyCenter_Updated"><s>Colony center offset updated</s><r>Смещение центра колонии обновлено.</r></e>
+  <e k="K" key="RTE_ColonyOverview_AISummary"><s>AI Summary</s><r>Обзор ИИ</r></e>
+  <e k="K" key="RTE_ColonyOverview_ConfirmSummary"><s>Are you sure you want AI to summarize and condense the current overview?
+This will replace the current text.</s><r>Вы уверены, что хотите, чтобы ИИ обобщил и сократил текущий обзор?
+Это заменит текущий текст.</r></e>
+  <e k="K" key="RTE_ColonyOverview_CustomPrompt"><s>⚙ Prompt</s><r>⚙ Подскажите</r></e>
+  <e k="K" key="RTE_ColonyOverview_EmptyError"><s>Overview is empty, cannot summarize</s><r>Обзор пуст, невозможно суммировать</r></e>
+  <e k="K" key="RTE_ColonyOverview_Save"><s>Save Overview</s><r>Обзор сохранения</r></e>
+  <e k="K" key="RTE_ColonyOverview_SummaryFailed"><s>AI summary failed</s><r>Сводка AI не удалась</r></e>
+  <e k="K" key="RTE_ColonyOverview_SummarySuccess"><s>Overview updated by AI summary</s><r>Обзор обновлен сводкой AI</r></e>
+  <e k="K" key="RTE_ColonyOverview_Tip"><s>Tip: Describe your colony status in natural language, AI will read this information.</s><r>Совет: опишите статус вашей колонии на естественном языке, ИИ прочитает эту информацию.</r></e>
+  <e k="K" key="RTE_ColonyOverview_Title"><s>📝 Colony Overview</s><r>📝 Обзор колонии</r></e>
+  <e k="K" key="RTE_ColonyOverview_Updated"><s>Colony overview updated</s><r>Обзор колонии обновлен.</r></e>
+  <e k="K" key="RTE_ColorPicker_Title"><s>Select Preset Color:</s><r>Выберите предустановленный цвет:</r></e>
+  <e k="K" key="RTE_GroupDiscussion"><s>Group Discussion</s><r>Групповое обсуждение</r></e>
+  <e k="K" key="RTE_GroupDiscussion_Cancel"><s>Cancel</s><r>Отмена</r></e>
+  <e k="K" key="RTE_GroupDiscussion_Confirm"><s>Start Discussion</s><r>Начать обсуждение</r></e>
+  <e k="K" key="RTE_GroupDiscussion_DeselectAll"><s>Deselect All</s><r>Отменить выбор всех</r></e>
+  <e k="K" key="RTE_GroupDiscussion_Leader"><s>Leader (Single Select)</s><r>Лидер (одиночный выбор)</r></e>
+  <e k="K" key="RTE_GroupDiscussion_NoLeader"><s>Please select a leader</s><r>Пожалуйста, выберите лидера</r></e>
+  <e k="K" key="RTE_GroupDiscussion_NoParticipants"><s>Please select at least one participant</s><r>Пожалуйста, выберите хотя бы одного участника</r></e>
+  <e k="K" key="RTE_GroupDiscussion_NoParticipantsNearby"><s>No selectable colonists near the leader.
+You can still start: the announcement will be broadcast to nearby awake colonists, who will join the discussion automatically.</s><r>Рядом с лидером нет доступных для выбора колонистов.
+Вы все равно можете начать: объявление будет транслироваться ближайшим пробудившимся колонистам, которые автоматически присоединятся к обсуждению.</r></e>
+  <e k="K" key="RTE_GroupDiscussion_NotEnough"><s>At least two colonists are required for a group discussion. Please gather them together.</s><r>Для группового обсуждения необходимы как минимум два колониста. Пожалуйста, соберите их вместе.</r></e>
+  <e k="K" key="RTE_GroupDiscussion_Participants"><s>Participants (Multi Select)</s><r>Участники (множественный выбор)</r></e>
+  <e k="K" key="RTE_GroupDiscussion_SelectAll"><s>Select All</s><r>Выбрать все</r></e>
+  <e k="K" key="RTE_GroupDiscussion_Selected"><s>Selected: {0} colonists</s><r>Выбрано: {0} колонисты</r></e>
+  <e k="K" key="RTE_GroupDiscussion_Started"><s>{0} initiated a group discussion about &quot;{1}&quot;</s><r>{0} инициировал групповое обсуждение «{1}»</r></e>
+  <e k="K" key="RTE_GroupDiscussion_Title"><s>Group Discussion - About &quot;{0}&quot;</s><r>Групповое обсуждение — О «{0}»</r></e>
+  <e k="K" key="RTE_GroupDiscussion_Warning"><s>⚠️ Warning: More participants means more tokens consumed. Choose carefully!</s><r>⚠️ Внимание: больше участников означает больше потребляемых токенов. Выбирайте внимательно!</r></e>
+  <e k="K" key="RTE_PromptEditor_Cancel"><s>Cancel</s><r>Отмена</r></e>
+  <e k="K" key="RTE_PromptEditor_CharCount"><s>Character count: {0}</s><r>Количество символов: {0}</r></e>
+  <e k="K" key="RTE_PromptEditor_Close"><s>Close</s><r>Закрывать</r></e>
+  <e k="K" key="RTE_PromptEditor_CustomPrompt"><s>Custom {0} Prompt</s><r>Пользовательская подсказка {0}</r></e>
+  <e k="K" key="RTE_PromptEditor_DailySynthesis"><s>Daily Snapshot</s><r>Ежедневный снимок</r></e>
+  <e k="K" key="RTE_PromptEditor_DefaultPrompt"><s>Default Prompt:
+
+{0}</s><r>Подсказка по умолчанию:
+
+{0}</r></e>
+  <e k="K" key="RTE_PromptEditor_OverviewSummary"><s>Overview Summary</s><r>Обзор Сводка</r></e>
+  <e k="K" key="RTE_PromptEditor_ProjectSummary"><s>Project AI Summary</s><r>Краткое описание проекта ИИ</r></e>
+  <e k="K" key="RTE_PromptEditor_RestoreDefault"><s>Restore Default</s><r>Восстановить настройки по умолчанию</r></e>
+  <e k="K" key="RTE_PromptEditor_Restored"><s>Custom prompt cleared, will use default prompt</s><r>Пользовательское приглашение удалено, будет использоваться приглашение по умолчанию.</r></e>
+  <e k="K" key="RTE_PromptEditor_Save"><s>Save</s><r>Сохранять</r></e>
+  <e k="K" key="RTE_PromptEditor_Saved"><s>Prompt saved</s><r>Подсказка сохранена.</r></e>
+  <e k="K" key="RTE_PromptEditor_Tip"><s>Tip: Leave empty to use default prompt. Supports multi-line text.
+Available variables: {overview}, {diffReport}, {actions}, {events}</s><r>Совет: оставьте пустым, чтобы использовать подсказку по умолчанию. Поддерживает многострочный текст.
+Доступные переменные: {overview}, {diffReport}, {actions}, {events}</r></e>
+  <e k="K" key="RTE_PromptEditor_UseDefault"><s>Using default prompt</s><r>Использование приглашения по умолчанию</r></e>
+  <e k="K" key="RTE_PromptEditor_ViewDefault"><s>View Default</s><r>Посмотреть настройки по умолчанию</r></e>
+  <e k="K" key="RTE_Settings_AI_APIConfig"><s>API Configuration</s><r>Конфигурация API</r></e>
+  <e k="K" key="RTE_Settings_AI_APIKey"><s>API Key:</s><r>API-ключ:</r></e>
+  <e k="K" key="RTE_Settings_AI_APIURL"><s>API URL (optional, default {0}):</s><r>URL-адрес API (необязательно, по умолчанию {0}):</r></e>
+  <e k="K" key="RTE_Settings_AI_ContextInjection"><s>Context Injection Settings</s><r>Настройки внедрения контекста</r></e>
+  <e k="K" key="RTE_Settings_AI_DefaultURL"><s>Default: {0}</s><r>По умолчанию: {0}</r></e>
+  <e k="K" key="RTE_Settings_AI_Enable"><s>Enable AI daily summary</s><r>Включить ежедневную сводку AI</r></e>
+  <e k="K" key="RTE_Settings_AI_Enable_Desc"><s>Automatically generate colony development snapshots and summaries at midnight</s><r>Автоматически создавать снимки и сводные данные о развитии колонии в полночь.</r></e>
+  <e k="K" key="RTE_Settings_AI_IncludePower"><s>Include power status</s><r>Включить статус питания</r></e>
+  <e k="K" key="RTE_Settings_AI_IncludePower_Desc"><s>Send colony's power supply and demand status to historian</s><r>Отправьте статус электроснабжения и спроса колонии историку</r></e>
+  <e k="K" key="RTE_Settings_AI_IncludeProjects"><s>Include status board project info</s><r>Включить информацию о проекте в статусной доске</r></e>
+  <e k="K" key="RTE_Settings_AI_IncludeProjects_Desc"><s>Send in-progress and completed projects from status board to historian</s><r>Отправляйте незавершенные и завершенные проекты из таблицы состояния в архив.</r></e>
+  <e k="K" key="RTE_Settings_AI_IncludeResearch"><s>Include research status</s><r>Включить статус исследования</r></e>
+  <e k="K" key="RTE_Settings_AI_IncludeResearch_Desc"><s>Send all research completion status to historian (within ~1000 chars)</s><r>Отправить статус завершения всех исследований историку (в пределах ~ 1000 символов)</r></e>
+  <e k="K" key="RTE_Settings_AI_IncludeUnfinished"><s>  └─ Include unfinished research list</s><r>  └─ Включить список незавершенных исследований</r></e>
+  <e k="K" key="RTE_Settings_AI_IncludeUnfinished_Desc"><s>Also send unfinished research list (increases token consumption)</s><r>Также отправьте список незавершенных исследований (увеличивает потребление токенов)</r></e>
+  <e k="K" key="RTE_Settings_AI_InjectDays"><s>  └─ Injection days: {0} days</s><r>  └─ Дни инъекции: {0} дней</r></e>
+  <e k="K" key="RTE_Settings_AI_InjectDays_Desc"><s>      Currently will inject snapshot summaries from last {0} days</s><r>      В настоящее время будут добавлены сводные снимки за последние {0} дней.</r></e>
+  <e k="K" key="RTE_Settings_AI_InjectSnapshot"><s>Auto-inject snapshots into AI dialogue</s><r>Автоматическое добавление снимков в диалог ИИ</r></e>
+  <e k="K" key="RTE_Settings_AI_InjectSnapshot_Desc"><s>When enabled, AI will automatically see recent historical snapshot summaries during dialogue</s><r>Если эта функция включена, ИИ будет автоматически видеть сводку последних исторических снимков во время диалога.</r></e>
+  <e k="K" key="RTE_Settings_AI_InjectionMode"><s>  └─ Injection Mode</s><r>  └─ Режим инъекции</r></e>
+  <e k="K" key="RTE_Settings_AI_InjectionMode_Context"><s>Context (System Context)</s><r>Контекст (системный контекст)</r></e>
+  <e k="K" key="RTE_Settings_AI_InjectionMode_Context_Desc"><s>      Context Mode: Snapshots are injected into system context, visible to all pawns. Suitable for pawns discussing colony history.</s><r>      Контекстный режим: снимки вводятся в системный контекст, видимые всем пешкам. Подходит для пешек, обсуждающих историю колонии.</r></e>
+  <e k="K" key="RTE_Settings_AI_InjectionMode_Prompt"><s>Prompt (Dialogue Prompt)</s><r>Подсказка (диалоговая подсказка)</r></e>
+  <e k="K" key="RTE_Settings_AI_InjectionMode_Prompt_Desc"><s>      Prompt Mode: Snapshots are injected into dialogue prompt, only affecting current conversation. Suitable for giving AI background info without pawns discussing it directly.</s><r>      Режим подсказки: снимки вводятся в диалоговое окно и влияют только на текущий разговор. Подходит для предоставления справочной информации ИИ без участия пешек, обсуждающих ее напрямую.</r></e>
+  <e k="K" key="RTE_Settings_AI_ModelName"><s>Model Name:</s><r>Название модели:</r></e>
+  <e k="K" key="RTE_Settings_AI_Note"><s>Note:
+1. System automatically takes colony snapshots at midnight (buildings, rooms, blueprints).
+2. AI compares with yesterday's snapshot, combines player action logs, project progress, research status, and events to generate brief summary.
+3. Summary results display in 'History Snapshots' tab, won't directly modify overview.
+4. If 'Auto-inject' is enabled, AI will automatically see recent history (with dates) during dialogue.
+5. Project info: Reads in-progress and completed projects from status board.
+6. Research status: Includes current research, completed research, optionally includes unfinished research (default off to save tokens).</s><r>Примечание:
+1. Система автоматически делает снимки колонии в полночь (здания, комнаты, чертежи).
+2. ИИ сравнивает со вчерашним снимком, объединяет журналы действий игрока, прогресс проекта, статус исследований и события для создания краткого отчета.
+3. Сводные результаты отображаются на вкладке «Снимки истории» и не изменяют обзор напрямую.
+4. Если «Автоматическое внедрение» включено, ИИ автоматически будет видеть недавнюю историю (с датами) во время диалога.
+5. Информация о проекте: считывает незавершенные и завершенные проекты с панели состояния.
+6. Статус исследования: включает текущие исследования, завершенные исследования, опционально включает незаконченные исследования (по умолчанию отключено для сохранения жетонов).</r></e>
+  <e k="K" key="RTE_Settings_AI_Provider"><s>AI Provider:</s><r>Поставщик ИИ:</r></e>
+  <e k="K" key="RTE_Settings_AI_SnapshotContent"><s>Snapshot Content Settings</s><r>Настройки содержимого моментального снимка</r></e>
+  <e k="K" key="RTE_Settings_AI_TestConnection"><s>Test Connection</s><r>Тестовое соединение</r></e>
+  <e k="K" key="RTE_Settings_AI_TestFailed"><s>Connection failed, please check logs.</s><r>Не удалось подключиться, проверьте журналы.</r></e>
+  <e k="K" key="RTE_Settings_AI_TestSuccess"><s>Connection successful! AI response: {0}</s><r>Подключение успешно! Ответ ИИ: {0}</r></e>
+  <e k="K" key="RTE_Settings_AI_Title"><s>AI Historian Settings</s><r>Настройки архиватора AI</r></e>
+  <e k="K" key="RTE_Settings_Announcement_CompletedDays"><s>    └─ Completed retention time: {0} days</s><r>    └─ Полное время хранения: {0} дней.</r></e>
+  <e k="K" key="RTE_Settings_Announcement_Enable"><s>Enable announcement system</s><r>Включить систему объявлений</r></e>
+  <e k="K" key="RTE_Settings_Announcement_Enable_Desc"><s>Allow AI to read colony announcement board content</s><r>Разрешить ИИ читать содержимое доски объявлений колонии</r></e>
+  <e k="K" key="RTE_Settings_Announcement_OnlyActive"><s>  └─ Only show active tasks</s><r>  └─ Показывать только активные задачи</r></e>
+  <e k="K" key="RTE_Settings_Announcement_OnlyActive_Desc"><s>Ignore completed or paused tasks</s><r>Игнорировать завершенные или приостановленные задачи</r></e>
+  <e k="K" key="RTE_Settings_Announcement_OverviewMaxLength"><s>Overview max length: {0} chars</s><r>Максимальная длина обзора: {0} символов.</r></e>
+  <e k="K" key="RTE_Settings_Announcement_ShowOverview"><s>Show colony overview</s><r>Показать обзор колонии</r></e>
+  <e k="K" key="RTE_Settings_Announcement_ShowOverview_Desc"><s>Include player-written free text overview</s><r>Включить обзор произвольного текста, написанного игроком.</r></e>
+  <e k="K" key="RTE_Settings_Announcement_ShowTasks"><s>Show structured tasks</s><r>Показать структурированные задачи</r></e>
+  <e k="K" key="RTE_Settings_Announcement_ShowTasks_Desc"><s>Include tasks from task list</s><r>Включить задачи из списка задач</r></e>
+  <e k="K" key="RTE_Settings_Announcement_Tip"><s>Tip: Announcement board can be opened via the 'Announcement' tab at bottom of game.
+Here you can communicate any colony information to AI.</s><r>Совет: доску объявлений можно открыть через вкладку «Объявления» в нижней части игры.
+Здесь вы можете сообщить ИИ любую информацию о колонии.</r></e>
+  <e k="K" key="RTE_Settings_Announcement_Title"><s>Announcement System Settings</s><r>Настройки системы объявлений</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_AutoArchive"><s>Auto-archive manually created completed items</s><r>Автоматическое архивирование завершенных элементов, созданных вручную.</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_AutoArchive_Desc"><s>Periodically clean up manually created completed entries (after 1 day)</s><r>Периодически очищайте созданные вручную заполненные записи (через 1 день).</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_AutoCompleteCaravan"><s>Auto-complete caravan events</s><r>Автозаполнение событий каравана</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_AutoCompleteCaravan_Desc"><s>Automatically mark caravan events as completed when the caravan leaves the map</s><r>Автоматически отмечать события каравана как завершенные, когда караван покидает карту.</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_AutoCompleteRaid"><s>Auto-complete raid events</s><r>Автозавершение рейдовых событий</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_AutoCompleteRaid_Desc"><s>Automatically mark raid events as completed when all hostiles are eliminated</s><r>Автоматически отмечать рейдовые события как завершенные, когда все враги уничтожены.</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_ConditionExpire"><s>Condition event expire: {0} hours</s><r>Срок действия условия истекает: {0} часов.</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_ConditionExpire_Desc"><s>    Permanent conditions use this expire time, temporary conditions auto-complete when ended</s><r>    Постоянные условия используют это время истечения срока действия, временные условия автоматически заполняются после завершения.</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_DeleteDays"><s>Auto-captured event delete after completion: {0} days</s><r>Удаление автоматически записанного события после завершения: {0} дней.</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_DeleteDays_Desc"><s>    Auto-captured events will be deleted {0} days after completion</s><r>    Автоматически записанные события будут удалены через {0} дней после завершения.</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_DeleteDays_Zero"><s>    Setting to 0 days means immediately delete completed auto-captured events</s><r>    Установка значения 0 дней означает немедленное удаление завершенных автоматически фиксируемых событий.</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_DiscoveredTypes"><s>Discovered Event Types ({0})</s><r>Обнаруженные типы событий ({0})</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_Enable"><s>Enable auto event capture</s><r>Включить автоматический захват событий</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_Enable_Desc"><s>Automatically add game events to status board</s><r>Автоматически добавлять игровые события в таблицу состояния</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_EnvironmentTitle"><s>━━ Environment Events ━━</s><r>━━ Экологические события ━━</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_EventExpire"><s>Event expire: {0} days</s><r>Срок действия события: {0} дней.</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_Events"><s>Capture events</s><r>Захват событий</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_ForceReset"><s>Force Reset Event Deadlines</s><r>Сроки принудительного сброса событий</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_ForceReset_Desc"><s>If auto-captured events are not expiring or deleting properly, click this button to recalculate all event deadlines based on current settings and immediately clean up expired events. Must be used in-game.</s><r>Если автоматически записанные события не истекают или не удаляются должным образом, нажмите эту кнопку, чтобы пересчитать сроки всех событий на основе текущих настроек и немедленно очистить события с истекшим сроком действия. Необходимо использовать в игре.</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_ForceReset_NoGame"><s>Cannot execute: Please load a save first</s><r>Невозможно выполнить: сначала загрузите сохранение.</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_ForceReset_NoManager"><s>Cannot execute: Event manager not loaded</s><r>Невозможно выполнить: менеджер событий не загружен.</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_ForceReset_Result"><s>Reset complete: {0}</s><r>Сброс завершен: {0}</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_GameConditions"><s>Capture Game Conditions</s><r>Захват игровых условий</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_GameConditions_Desc"><s>Auto capture game condition events (heat wave, cold snap, toxic fallout, eclipse, etc.)</s><r>Автоматический захват событий условий игры (волна жары, резкое похолодание, токсичные осадки, затмение и т. д.)</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_GeneralOptions"><s>General Options</s><r>Общие параметры</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_MaintenanceTitle"><s>━━ Maintenance Tools ━━</s><r>━━ Инструменты для обслуживания ━━</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_MergeDuplicates"><s>Merge duplicate events</s><r>Объединить повторяющиеся события</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_MergeDuplicates_Desc"><s>If titles match, merge into one entry and increase count</s><r>Если заголовки совпадают, объединить их в одну запись и увеличить количество.</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_NoTypes"><s>No event types discovered. Please enter game and load a save, then refresh.</s><r>Типы событий не обнаружены. Пожалуйста, войдите в игру и загрузите сохранение, затем обновите.</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_QuestExpire"><s>Quest auto-expire: {0} days</s><r>Автоматический срок действия квеста: {0} дней.</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_Quests"><s>Capture quests</s><r>Захват квестов</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_RaidDelay"><s>  └─ Check delay: {0} seconds</s><r>  └─ Задержка проверки: {0} секунд.</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_ResetDefaults"><s>Reset to Defaults</s><r>Сброс к настройкам по умолчанию</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_Resources"><s>Capture resource discoveries</s><r>Фиксируйте открытия ресурсов</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_Title"><s>Auto Event Capture Settings</s><r>Настройки автоматического захвата событий</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_TypeFilterTip"><s>This filter is independent of RimTalk's broadcast settings: disabling RimTalk broadcasts does not affect event recording here.
+Parents are event mechanism types, children are specific events (defName). Message types are disabled by default to avoid spam.</s><r>Этот фильтр не зависит от настроек трансляции RimTalk: отключение трансляции RimTalk не влияет здесь на запись событий.
+Родители — это типы механизмов событий, дочерние элементы — это конкретные события (defName). Типы сообщений по умолчанию отключены во избежание спама.</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_TypeFilterTitle"><s>━━ Event Type Filter ━━</s><r>━━ Фильтр типов событий ━━</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_Weather"><s>Capture Weather Changes</s><r>Захват изменений погоды</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_WeatherExpire"><s>Weather event expire: {0} hours</s><r>Срок действия погодного события: {0} часов.</r></e>
+  <e k="K" key="RTE_Settings_AutoCapture_Weather_Desc"><s>Auto capture weather change events (clear, rain, blizzard, etc.)</s><r>Автоматический захват событий изменения погоды (ясно, дождь, метель и т. д.)</r></e>
+  <e k="K" key="RTE_Settings_ColonyStatus_PageTitle"><s>Colony Status Settings</s><r>Настройки статуса колонии</r></e>
+  <e k="K" key="RTE_Settings_ContextEnhancement_PageTitle"><s>Context Enhancement Settings</s><r>Настройки улучшения контекста</r></e>
+  <e k="K" key="RTE_Settings_Factions_CacheInterval"><s>Cache update interval: {0} seconds</s><r>Интервал обновления кэша: {0} секунд.</r></e>
+  <e k="K" key="RTE_Settings_Factions_CacheInterval_Desc"><s>    Faction info updates at specified intervals (avoid thread conflicts)</s><r>    Информация о фракции обновляется через определенные промежутки времени (избегайте конфликтов потоков)</r></e>
+  <e k="K" key="RTE_Settings_Factions_Enable"><s>Enable faction relations display</s><r>Включить отображение отношений фракций</r></e>
+  <e k="K" key="RTE_Settings_Factions_Enable_Desc"><s>Show other factions present on current map and their relations with player</s><r>Показать другие фракции, присутствующие на текущей карте, и их отношения с игроком.</r></e>
+  <e k="K" key="RTE_Settings_Factions_FilterByGoodwill"><s>Filter by goodwill</s><r>Фильтровать по доброжелательности</r></e>
+  <e k="K" key="RTE_Settings_Factions_FilterByGoodwill_Desc"><s>Only show factions with goodwill above specified threshold</s><r>Показывать только фракции, доброжелательность которых превышает указанный порог.</r></e>
+  <e k="K" key="RTE_Settings_Factions_MinGoodwill"><s>  └─ Minimum goodwill: {0}</s><r>  └─ Минимальный гудвилл: {0}</r></e>
+  <e k="K" key="RTE_Settings_Factions_MinGoodwill_Desc"><s>      Only show factions with goodwill ≥ {0}</s><r>      Показывать только фракции с доброжелательностью ≥ {0}</r></e>
+  <e k="K" key="RTE_Settings_Factions_Note"><s>Note:
+1. This feature only shows factions actually present on current map (with members present).
+2. Uses game's native relation status
+3. Info is automatically injected into AI context, letting AI understand current diplomatic situation.
+4. When no other factions are on map, no info is displayed.</s><r>Примечание:
+1. Эта функция показывает только те фракции, которые действительно присутствуют на текущей карте (с присутствующими членами).
+2. Использует собственный статус отношений игры
+3. Информация автоматически вводится в контекст ИИ, позволяя ИИ понять текущую дипломатическую ситуацию.
+4. Если на карте нет других фракций, информация не отображается.</r></e>
+  <e k="K" key="RTE_Settings_Factions_ShowGoodwill"><s>Show goodwill values</s><r>Показать значения гудвила</r></e>
+  <e k="K" key="RTE_Settings_Factions_ShowGoodwill_Desc"><s>Display each faction's goodwill toward player (-100 to 100)</s><r>Отображение доброжелательности каждой фракции к игроку (от -100 до 100).</r></e>
+  <e k="K" key="RTE_Settings_Factions_ShowIdentity"><s>Show identity breakdown</s><r>Показать разбивку личности</r></e>
+  <e k="K" key="RTE_Settings_Factions_ShowIdentity_Desc"><s>Distinguish between prisoners, hostiles, visitors, and caravans</s><r>Различать пленных, врагов, посетителей и караваны.</r></e>
+  <e k="K" key="RTE_Settings_Factions_ShowMemberCount"><s>Show faction member count</s><r>Показать количество членов фракции</r></e>
+  <e k="K" key="RTE_Settings_Factions_ShowMemberCount_Desc"><s>Display how many members this faction has on current map</s><r>Отображение количества членов этой фракции на текущей карте.</r></e>
+  <e k="K" key="RTE_Settings_Factions_ShowNeutral"><s>Show neutral factions</s><r>Показать нейтральные фракции</r></e>
+  <e k="K" key="RTE_Settings_Factions_ShowNeutral_Desc"><s>Include neutral factions (goodwill between -75 and 75)</s><r>Включить нейтральные фракции (доброжелательность от -75 до 75).</r></e>
+  <e k="K" key="RTE_Settings_Factions_ShowSummary"><s>Show global identity summary</s><r>Показать глобальную сводку идентификационных данных</r></e>
+  <e k="K" key="RTE_Settings_Factions_ShowSummary_Desc"><s>Display overall situation summary before faction list (threats/prisoners/visitors stats)</s><r>Отображать общую сводку ситуации перед списком фракций (статистика угроз/заключенных/посетителей)</r></e>
+  <e k="K" key="RTE_Settings_Factions_Title"><s>Faction Relations Settings</s><r>Настройки отношений между фракциями</r></e>
+  <e k="K" key="RTE_Settings_Health_ConsolidationSection"><s>━━ Smart Consolidation ━━</s><r>━━ Умная консолидация ━━</r></e>
+  <e k="K" key="RTE_Settings_Health_EnableBionicSummary"><s>Enable Bionic Summary</s><r>Включить бионическую сводку</r></e>
+  <e k="K" key="RTE_Settings_Health_EnableBionicSummary_Desc"><s>When 3+ bionics present, show summary instead of listing each</s><r>Если присутствует 3+ бионики, покажите сводку, а не перечисляйте каждую.</r></e>
+  <e k="K" key="RTE_Settings_Health_EnableInjuryConsolidation"><s>Enable Injury Consolidation</s><r>Включить консолидацию травм</r></e>
+  <e k="K" key="RTE_Settings_Health_EnableInjuryConsolidation_Desc"><s>Merge multiple minor injuries on same body part (e.g., Left hand: 3 minor wounds)</s><r>Объедините несколько мелких травм на одной части тела (например, левая рука: 3 незначительные раны)</r></e>
+  <e k="K" key="RTE_Settings_Health_FilterSection"><s>━━ Category Filtering ━━</s><r>━━ Фильтрация категорий ━━</r></e>
+  <e k="K" key="RTE_Settings_Health_LethalThreshold"><s>Lethal marker threshold: {0}</s><r>Порог летального маркера: {0}</r></e>
+  <e k="K" key="RTE_Settings_Health_MaxDescLength"><s>Max description length: {0} chars</s><r>Максимальная длина описания: {0} символов.</r></e>
+  <e k="K" key="RTE_Settings_Health_MaxToShow"><s>Max to show: {0}</s><r>Максимум для отображения: {0}</r></e>
+  <e k="K" key="RTE_Settings_Health_MinPainThreshold"><s>Minimum pain threshold: {0}</s><r>Минимальный болевой порог: {0}</r></e>
+  <e k="K" key="RTE_Settings_Health_MinorInjuryThreshold"><s>Minor injury threshold: {0}</s><r>Порог незначительной травмы: {0}</r></e>
+  <e k="K" key="RTE_Settings_Health_MinorInjuryThreshold_Desc"><s>Injuries below this severity will be consolidated</s><r>Травмы ниже этой степени тяжести будут объединены</r></e>
+  <e k="K" key="RTE_Settings_Health_Note1"><s>Note: You need to enable health info in RimTalk settings.</s><r>Примечание. Вам необходимо включить информацию о состоянии здоровья в настройках RimTalk.</r></e>
+  <e k="K" key="RTE_Settings_Health_Note2"><s>This mod enhances the health context sent to AI by RimTalk.</s><r>Этот мод улучшает контекст здоровья, отправляемый ИИ RimTalk.</r></e>
+  <e k="K" key="RTE_Settings_Health_Note3"><s>Tip: Set to 0 for unlimited.</s><r>Совет: установите значение 0 для неограниченного доступа.</r></e>
+  <e k="K" key="RTE_Settings_Health_ShowBionics"><s>Show Bionics/Prosthetics</s><r>Показать бионику/протезирование</r></e>
+  <e k="K" key="RTE_Settings_Health_ShowBionics_Desc"><s>Show bionics and prosthetics that replace body parts</s><r>Покажите бионику и протезирование, заменяющее части тела</r></e>
+  <e k="K" key="RTE_Settings_Health_ShowConditions"><s>Show Conditions/Diseases</s><r>Показать состояния/болезни</r></e>
+  <e k="K" key="RTE_Settings_Health_ShowConditions_Desc"><s>Show diseases, toxicity, buffs, and other conditions</s><r>Показать болезни, токсичность, положительные эффекты и другие состояния.</r></e>
+  <e k="K" key="RTE_Settings_Health_ShowDescription"><s>Show detailed description (full mode only)</s><r>Показать подробное описание (только в полном режиме)</r></e>
+  <e k="K" key="RTE_Settings_Health_ShowDescription_Desc"><s>Include detailed descriptions at full information level</s><r>Включите подробные описания на уровне полной информации.</r></e>
+  <e k="K" key="RTE_Settings_Health_ShowImplants"><s>Show Other Implants</s><r>Показать другие имплантаты</r></e>
+  <e k="K" key="RTE_Settings_Health_ShowImplants_Desc"><s>Show implants that don't replace parts (e.g., psychic amplifier)</s><r>Покажите имплантаты, которые не заменяют детали (например, психический усилитель).</r></e>
+  <e k="K" key="RTE_Settings_Health_ShowInjuries"><s>Show Injuries</s><r>Показать травмы</r></e>
+  <e k="K" key="RTE_Settings_Health_ShowInjuries_Desc"><s>Show various injuries (gunshot wounds, cuts, etc.)</s><r>Показаны различные травмы (огнестрельные ранения, порезы и т.п.)</r></e>
+  <e k="K" key="RTE_Settings_Health_ShowLethalMarker"><s>Show lethal marker</s><r>Показать смертельный маркер</r></e>
+  <e k="K" key="RTE_Settings_Health_ShowLethalMarker_Desc"><s>Mark potentially lethal health conditions</s><r>Отметьте потенциально смертельные состояния здоровья</r></e>
+  <e k="K" key="RTE_Settings_Health_ShowMissingParts"><s>Show Missing Parts</s><r>Показать недостающие детали</r></e>
+  <e k="K" key="RTE_Settings_Health_ShowMissingParts_Desc"><s>Show missing body parts</s><r>Показать недостающие части тела</r></e>
+  <e k="K" key="RTE_Settings_Health_ShowPainLevel"><s>Show pain level</s><r>Показать уровень боли</r></e>
+  <e k="K" key="RTE_Settings_Health_ShowPainLevel_Desc"><s>Display pain intensity (Mild/Moderate/Severe/Extreme)</s><r>Отображение интенсивности боли (легкая/умеренная/сильная/экстремальная)</r></e>
+  <e k="K" key="RTE_Settings_Health_ShowSeverity"><s>Show severity percentage</s><r>Показать процент серьезности</r></e>
+  <e k="K" key="RTE_Settings_Health_ShowSeverity_Desc"><s>Display severity percentage for each health condition</s><r>Отображение процента серьезности для каждого состояния здоровья</r></e>
+  <e k="K" key="RTE_Settings_Health_Title"><s>RimTalk Enhanced Health Info Settings</s><r>Расширенные настройки информации о состоянии здоровья RimTalk</r></e>
+  <e k="K" key="RTE_Settings_Items_InteractionMaxLength"><s>Interaction description max length: {0} chars</s><r>Максимальная длина описания взаимодействия: {0} символов.</r></e>
+  <e k="K" key="RTE_Settings_Items_InteractionTitle"><s>Interaction Item Settings</s><r>Настройки элемента взаимодействия</r></e>
+  <e k="K" key="RTE_Settings_Items_MaxDescLength"><s>Item description max length: {0} chars</s><r>Максимальная длина описания предмета: {0} символов.</r></e>
+  <e k="K" key="RTE_Settings_Items_MaxInventoryItems"><s>Max inventory items to show: {0}</s><r>Максимальное количество отображаемых предметов инвентаря: {0}</r></e>
+  <e k="K" key="RTE_Settings_Items_MaxItemsWithDesc"><s>Max items with descriptions: {0}</s><r>Максимальное количество предметов с описаниями: {0}</r></e>
+  <e k="K" key="RTE_Settings_Items_MinQuality"><s>Minimum quality for descriptions:</s><r>Минимальное качество описаний:</r></e>
+  <e k="K" key="RTE_Settings_Items_OnlyImportantBuildings"><s>  └─ Only show important buildings</s><r>  └─ Показывать только важные здания</r></e>
+  <e k="K" key="RTE_Settings_Items_OnlyImportantBuildings_Desc"><s>Only show workbenches, research benches, etc., ignore regular furniture</s><r>Показывайте только верстаки, исследовательские столы и т. д., игнорируйте обычную мебель.</r></e>
+  <e k="K" key="RTE_Settings_Items_QualityTip"><s>Tip: Quality levels from low to high: Awful &lt; Poor &lt; Normal &lt; Good &lt; Excellent &lt; Masterwork &lt; Legendary
+Recommend setting to Normal or Good to balance information and token consumption</s><r>Совет: Уровни качества от низкого до высокого: Ужасно &lt; Плохо &lt; Нормально &lt; Хорошо &lt; Отлично &lt; Шедевр &lt; Легендарный
+Рекомендуется установить значение «Нормальный» или «Хороший», чтобы сбалансировать информацию и потребление жетонов.</r></e>
+  <e k="K" key="RTE_Settings_Items_ShowCarriedDesc"><s>Show carried item descriptions</s><r>Показать описания переносимых предметов</r></e>
+  <e k="K" key="RTE_Settings_Items_ShowCarriedDesc_Desc"><s>Display descriptions for items being hauled or carried</s><r>Отображать описания предметов, которые перевозят или перевозят.</r></e>
+  <e k="K" key="RTE_Settings_Items_ShowEquipmentDesc"><s>Show equipment descriptions (weapons + apparel)</s><r>Показать описания снаряжения (оружие + одежда)</r></e>
+  <e k="K" key="RTE_Settings_Items_ShowEquipmentDesc_Desc"><s>Include detailed descriptions in equipment list</s><r>Включить подробные описания в список оборудования</r></e>
+  <e k="K" key="RTE_Settings_Items_ShowInteraction"><s>Show interacting item/building descriptions</s><r>Показать взаимодействующие описания предметов/зданий</r></e>
+  <e k="K" key="RTE_Settings_Items_ShowInteraction_Desc"><s>E.g.: research bench, workbench, bed being used</s><r>Например: исследовательский стенд, верстак, используемая кровать.</r></e>
+  <e k="K" key="RTE_Settings_Items_ShowInventory"><s>Show inventory item list</s><r>Показать список предметов инвентаря</r></e>
+  <e k="K" key="RTE_Settings_Items_ShowInventoryDesc"><s>  └─ Show inventory item descriptions</s><r>  └─ Показать описания предметов инвентаря</r></e>
+  <e k="K" key="RTE_Settings_Items_ShowInventoryDesc_Desc"><s>Add detailed descriptions for inventory items (consumes more tokens)</s><r>Добавить подробные описания предметов инвентаря (требуется больше жетонов)</r></e>
+  <e k="K" key="RTE_Settings_Items_ShowInventory_Desc"><s>List items in inventory (consumes tokens)</s><r>Список предметов в инвентаре (потребляет жетоны)</r></e>
+  <e k="K" key="RTE_Settings_Items_SkipArt"><s>Skip art descriptions (avoid Tananese)</s><r>Пропускать описания произведений искусства (избегать Тананезе)</r></e>
+  <e k="K" key="RTE_Settings_Items_SkipArt_Desc"><s>Art descriptions on high-quality items are usually meaningless stories, check this to only show functional descriptions</s><r>Художественные описания высококачественных предметов обычно не имеют смысла. Установите этот флажок, чтобы отображались только функциональные описания.</r></e>
+  <e k="K" key="RTE_Settings_Items_SkipCommon"><s>Skip common items</s><r>Пропустить общие элементы</r></e>
+  <e k="K" key="RTE_Settings_Items_SkipCommon_Desc"><s>Skip descriptions for raw materials, food, corpses, etc.</s><r>Пропускать описания сырья, еды, трупов и т. д.</r></e>
+  <e k="K" key="RTE_Settings_Items_Title"><s>Item Description Enhancement Settings</s><r>Элемент Описание Настройки улучшения</r></e>
+  <e k="K" key="RTE_Settings_Location_CenterRadius"><s>    └─ Center radius: {0} cells</s><r>    └─ Радиус центра: {0} ячеек.</r></e>
+  <e k="K" key="RTE_Settings_Location_CenterRadius_Desc"><s>      Within {0} cells of colony center is considered center area</s><r>      В пределах {0} ячеек центра колонии считается центральная зона.</r></e>
+  <e k="K" key="RTE_Settings_Location_Enable"><s>Enable relative location display</s><r>Включить отображение относительного местоположения</r></e>
+  <e k="K" key="RTE_Settings_Location_EnableGlobalLayout"><s>Enable Global Layout Info</s><r>Включить глобальную информацию о макете</r></e>
+  <e k="K" key="RTE_Settings_Location_EnableGlobalLayout_Desc"><s>Generate spatial layout description for the entire colony (rooms, areas, directions)</s><r>Создать описание пространственной планировки для всей колонии (комнаты, зоны, направления)</r></e>
+  <e k="K" key="RTE_Settings_Location_Enable_Desc"><s>Show pawn's position and direction relative to colony center</s><r>Показывать положение и направление пешки относительно центра колонии.</r></e>
+  <e k="K" key="RTE_Settings_Location_ExampleTitle"><s>Output Examples</s><r>Примеры вывода</r></e>
+  <e k="K" key="RTE_Settings_Location_GlobalLayout_Warning"><s>⚠️ Warning: Enabling this feature will significantly increase Token consumption (~500-1500 chars). Enable as needed.</s><r>⚠️ Внимание: включение этой функции значительно увеличит потребление токенов (~ 500-1500 символов). Включайте по мере необходимости.</r></e>
+  <e k="K" key="RTE_Settings_Location_GroupByDirection"><s>  └─ Group By Direction</s><r>  └─ Группировать по направлению</r></e>
+  <e k="K" key="RTE_Settings_Location_GroupByDirection_Desc"><s>      Group by North/South/East/West (otherwise group by room/area type)</s><r>      Группировать по северу/югу/востоку/западу (в противном случае группировать по типу помещения/зоны)</r></e>
+  <e k="K" key="RTE_Settings_Location_IncludeCustomAreas"><s>  └─ Include Custom Areas</s><r>  └─ Включить пользовательские области</r></e>
+  <e k="K" key="RTE_Settings_Location_IncludeCustomAreas_Desc"><s>      Include custom drawn areas in the layout</s><r>      Включение в макет пользовательских нарисованных областей</r></e>
+  <e k="K" key="RTE_Settings_Location_MaxDistance"><s>  └─ Max Distance: {0} cells</s><r>  └─ Максимальное расстояние: {0} ячеек.</r></e>
+  <e k="K" key="RTE_Settings_Location_MinRoomSize"><s>  └─ Min Room Size: {0} cells</s><r>  └─ Минимальный размер комнаты: {0} ячеек.</r></e>
+  <e k="K" key="RTE_Settings_Location_Note"><s>Note:
+1. System automatically calculates colony center (based on home area).
+2. Provides 8-direction judgment (E, S, W, N and four diagonals).
+3. Area types: Town Center, Town, Town Edge, Wilderness.
+4. Automatically detects growing zones, storage zones, and other native game areas.
+5. Info is automatically injected into AI context, letting AI know pawn's location.</s><r>Примечание:
+1. Система автоматически рассчитывает центр колонии (на основе домашней площади).
+2. Обеспечивает оценку в 8 направлениях (E, S, W, N и четыре диагонали).
+3. Типы территорий: Центр города, Город, Край города, Дикая местность.
+4. Автоматически определяет зоны выращивания, зоны хранения и другие игровые зоны.
+5. Информация автоматически вводится в контекст ИИ, позволяя ИИ узнать местоположение пешки.</r></e>
+  <e k="K" key="RTE_Settings_Location_OnlyNamedRooms"><s>  └─ Only Show Named Rooms</s><r>  └─ Показывать только именованные комнаты</r></e>
+  <e k="K" key="RTE_Settings_Location_OnlyNamedRooms_Desc"><s>      Ignore unnamed rooms (like &quot;Room&quot;)</s><r>      Игнорировать безымянные комнаты (например, «Комната»)</r></e>
+  <e k="K" key="RTE_Settings_Location_ShowArea"><s>  └─ Show area info</s><r>  └─ Показать информацию о районе</r></e>
+  <e k="K" key="RTE_Settings_Location_ShowArea_Desc"><s>Display area info like growing zones, storage zones, etc.</s><r>Отображение информации о зоне, такой как зоны выращивания, зоны хранения и т. д.</r></e>
+  <e k="K" key="RTE_Settings_Location_Title"><s>Map Location Info Settings</s><r>Настройки информации о местоположении карты</r></e>
+  <e k="K" key="RTE_Settings_Location_TownCenter"><s>  └─ Enable town center detection</s><r>  └─ Включить обнаружение центра города</r></e>
+  <e k="K" key="RTE_Settings_Location_TownCenter_Desc"><s>Distinguish between town center and regular town areas (optional feature)</s><r>Различать центр города и обычные городские районы (дополнительная функция)</r></e>
+  <e k="K" key="RTE_Settings_Misc_DebugMode"><s>Debug Mode</s><r>Режим отладки</r></e>
+  <e k="K" key="RTE_Settings_Misc_DebugMode_Desc"><s>Output verbose debug logs (event capture, context collection content, discussion pipeline, etc.) to Player.log. Keep it off during normal play for a clean log.</s><r>Вывод подробных журналов отладки (захват событий, содержимое сбора контекста, конвейер обсуждений и т. д.) в Player.log. Не отключайте его во время обычной игры, чтобы журнал был чистым.</r></e>
+  <e k="K" key="RTE_Settings_Misc_Note"><s>Note:
+1. Unlimited Relations: Show all relations, ignoring MaxPawnContextCount limit in RimTalk settings.
+2. Unlimited Traits: Show all traits in Short mode, ignoring the limit of 3.
+Warning: Enabling these options may increase token consumption.</s><r>Примечание:
+1. Неограниченные отношения: показывать все отношения, игнорируя ограничение MaxPawnContextCount в настройках RimTalk.
+2. Неограниченное количество черт: показывать все черты в коротком режиме, игнорируя ограничение в 3.
+Внимание: включение этих опций может увеличить потребление токенов.</r></e>
+  <e k="K" key="RTE_Settings_Misc_Title"><s>Misc Settings</s><r>Разные настройки</r></e>
+  <e k="K" key="RTE_Settings_Misc_UnlimitedRelations"><s>Unlimited Relations</s><r>Неограниченные отношения</r></e>
+  <e k="K" key="RTE_Settings_Misc_UnlimitedRelations_Desc"><s>Show all relations, ignoring MaxPawnContextCount limit in RimTalk settings</s><r>Показать все связи, игнорируя ограничение MaxPawnContextCount в настройках RimTalk.</r></e>
+  <e k="K" key="RTE_Settings_Misc_UnlimitedTraits"><s>Unlimited Traits</s><r>Неограниченные черты</r></e>
+  <e k="K" key="RTE_Settings_Misc_UnlimitedTraits_Desc"><s>Show all traits in Short mode, ignoring the limit of 3</s><r>Показать все черты в коротком режиме, игнорируя ограничение в 3.</r></e>
+  <e k="K" key="RTE_Settings_Tab_AIHistorian"><s>AI Historian</s><r>Историк ИИ</r></e>
+  <e k="K" key="RTE_Settings_Tab_Announcement"><s>Announcement System</s><r>Система объявлений</r></e>
+  <e k="K" key="RTE_Settings_Tab_AutoCapture"><s>Auto Capture</s><r>Автоматический захват</r></e>
+  <e k="K" key="RTE_Settings_Tab_ColonyStatus"><s>Colony Status</s><r>Статус колонии</r></e>
+  <e k="K" key="RTE_Settings_Tab_ContextEnhancement"><s>Context Enhancement</s><r>Улучшение контекста</r></e>
+  <e k="K" key="RTE_Settings_Tab_Factions"><s>Faction Relations</s><r>Отношения с фракциями</r></e>
+  <e k="K" key="RTE_Settings_Tab_Health"><s>Health Info</s><r>Информация о здоровье</r></e>
+  <e k="K" key="RTE_Settings_Tab_Items"><s>Item Descriptions</s><r>Описание предметов</r></e>
+  <e k="K" key="RTE_Settings_Tab_Location"><s>Map Location</s><r>Расположение на карте</r></e>
+  <e k="K" key="RTE_Snapshot_AISummary"><s>【AI Summary】</s><r>【Сводка по ИИ】</r></e>
+  <e k="K" key="RTE_Snapshot_ConfirmRegenerate"><s>Are you sure you want to regenerate the AI summary for this snapshot?</s><r>Вы уверены, что хотите восстановить сводку AI для этого снимка?</r></e>
+  <e k="K" key="RTE_Snapshot_ConfirmResetAll"><s>Are you sure you want to reset the AI Historian?
+
+This will:
+• Clear all historical snapshots
+• Reset date offset
+• Take a new baseline snapshot
+
+This action cannot be undone!</s><r>Вы уверены, что хотите сбросить архиватор AI?
+
+Это позволит:
+• Очистить все исторические снимки
+• Сбросить смещение даты
+• Сделать новый базовый снимок
+
+Это действие нельзя отменить!</r></e>
+  <e k="K" key="RTE_Snapshot_CopiedWithDate"><s>Appended to overview (with date)</s><r>Добавлено в обзор (с датой)</r></e>
+  <e k="K" key="RTE_Snapshot_CopyToOverview"><s>Copy to Overview</s><r>Копировать в обзор</r></e>
+  <e k="K" key="RTE_Snapshot_DateAdjusted"><s>Snapshot date adjusted</s><r>Дата снимка изменена</r></e>
+  <e k="K" key="RTE_Snapshot_DateBack"><s>-1 Day</s><r>-1 день</r></e>
+  <e k="K" key="RTE_Snapshot_DateForward"><s>+1 Day</s><r>+1 день</r></e>
+  <e k="K" key="RTE_Snapshot_DetailedChanges"><s>📊 Detailed Changes</s><r>📊 Подробные изменения</r></e>
+  <e k="K" key="RTE_Snapshot_Events"><s>【Event Records】</s><r>【Записи событий】</r></e>
+  <e k="K" key="RTE_Snapshot_NextDay"><s>Next Day →</s><r>Следующий день →</r></e>
+  <e k="K" key="RTE_Snapshot_NoData"><s>No snapshot records yet. Snapshots will be generated automatically at midnight.</s><r>Записей снимков пока нет. Снимки будут созданы автоматически в полночь.</r></e>
+  <e k="K" key="RTE_Snapshot_OffsetReset"><s>Date offset has been reset</s><r>Смещение даты сброшено.</r></e>
+  <e k="K" key="RTE_Snapshot_PlayerActions"><s>【Player Actions】</s><r>【Действия игрока】</r></e>
+  <e k="K" key="RTE_Snapshot_PrevDay"><s>← Previous Day</s><r>← Предыдущий день</r></e>
+  <e k="K" key="RTE_Snapshot_Regenerate"><s>Regenerate</s><r>Регенерировать</r></e>
+  <e k="K" key="RTE_Snapshot_RegenerateFailed"><s>AI summary generation failed</s><r>Не удалось создать сводку AI.</r></e>
+  <e k="K" key="RTE_Snapshot_RegenerateSuccess"><s>AI summary updated</s><r>Сводка по ИИ обновлена</r></e>
+  <e k="K" key="RTE_Snapshot_ResetAll"><s>Reset AI Historian</s><r>Сбросить архиватор AI</r></e>
+  <e k="K" key="RTE_Snapshot_ResetComplete"><s>AI Historian has been reset, new baseline snapshot taken</s><r>AI Historian был сброшен, сделан новый базовый снимок</r></e>
+  <e k="K" key="RTE_Snapshot_ResetOffset"><s>Reset Date</s><r>Сбросить дату</r></e>
+  <e k="K" key="RTE_Snapshot_SaveSummary"><s>Save</s><r>Сохранять</r></e>
+  <e k="K" key="RTE_Snapshot_SummarySaved"><s>AI summary saved</s><r>Сводка по ИИ сохранена.</r></e>
+  <e k="K" key="RTE_Tab_CurrentStatus"><s>Current Status</s><r>Текущий статус</r></e>
+  <e k="K" key="RTE_Tab_CustomAreas"><s>Custom Areas</s><r>Пользовательские области</r></e>
+  <e k="K" key="RTE_Tab_HistorySnapshots"><s>Daily Report</s><r>Ежедневный отчет</r></e>
+  <e k="K" key="RTE_TaskEditor_AICallFailed"><s>AI call failed, please check API configuration</s><r>Не удалось выполнить вызов AI. Проверьте конфигурацию API.</r></e>
+  <e k="K" key="RTE_TaskEditor_AIResponseError"><s>AI response format error, using raw text</s><r>Ошибка формата ответа AI при использовании необработанного текста</r></e>
+  <e k="K" key="RTE_TaskEditor_AIResponseFormatError"><s>AI response format error: {0}</s><r>Ошибка формата ответа AI: {0}</r></e>
+  <e k="K" key="RTE_TaskEditor_AISummary"><s>AI Summarize Project</s><r>Подведение итогов проекта искусственного интеллекта</r></e>
+  <e k="K" key="RTE_TaskEditor_AISummaryComplete"><s>AI summary complete</s><r>Сводка по ИИ завершена</r></e>
+  <e k="K" key="RTE_TaskEditor_AreaDeleted"><s>Construction Area: (deleted)</s><r>Строительная площадка: (удалено)</r></e>
+  <e k="K" key="RTE_TaskEditor_AreaNotExist"><s>Construction area does not exist</s><r>Строительная площадка не существует</r></e>
+  <e k="K" key="RTE_TaskEditor_AreaRemoved"><s>Construction area removed</s><r>Строительная площадка удалена</r></e>
+  <e k="K" key="RTE_TaskEditor_AssignedPawn"><s>Assigned:</s><r>Назначенный:</r></e>
+  <e k="K" key="RTE_TaskEditor_Cancel"><s>Cancel (Esc)</s><r>Отмена (Esc)</r></e>
+  <e k="K" key="RTE_TaskEditor_Category"><s>Category:</s><r>Категория:</r></e>
+  <e k="K" key="RTE_TaskEditor_ConstructionArea"><s>Construction Area: {0} ({1} blueprints)</s><r>Зона строительства: {0} ({1} чертежи)</r></e>
+  <e k="K" key="RTE_TaskEditor_ConstructionArea_DefaultName"><s>Construction Zone</s><r>Строительная зона</r></e>
+  <e k="K" key="RTE_TaskEditor_ConstructionArea_Deleted"><s>Construction Area: (deleted)</s><r>Строительная площадка: (удалено)</r></e>
+  <e k="K" key="RTE_TaskEditor_ConstructionArea_Display"><s>Construction Area: {0} ({1} blueprints)</s><r>Зона строительства: {0} ({1} чертежи)</r></e>
+  <e k="K" key="RTE_TaskEditor_ConstructionArea_Name"><s>{0} Construction Zone</s><r>{0} Строительная зона</r></e>
+  <e k="K" key="RTE_TaskEditor_CustomPromptButton"><s>Custom Prompt</s><r>Пользовательская подсказка</r></e>
+  <e k="K" key="RTE_TaskEditor_Description"><s>Description:</s><r>Описание:</r></e>
+  <e k="K" key="RTE_TaskEditor_EditTask"><s>Edit Status</s><r>Изменить статус</r></e>
+  <e k="K" key="RTE_TaskEditor_Generating"><s>Generating...</s><r>Создание...</r></e>
+  <e k="K" key="RTE_TaskEditor_IsGlobal"><s>Global Effect</s><r>Глобальный эффект</r></e>
+  <e k="K" key="RTE_TaskEditor_IsGlobal_Tip"><s>When enabled, this announcement will take effect on all maps (including when attacking other factions)</s><r>При включении это объявление вступит в силу на всех картах (в том числе при атаке на другие фракции).</r></e>
+  <e k="K" key="RTE_TaskEditor_NewTask"><s>New Status</s><r>Новый статус</r></e>
+  <e k="K" key="RTE_TaskEditor_NoBlueprintsInArea"><s>No blueprints in construction area</s><r>Никаких чертежей на строительной площадке</r></e>
+  <e k="K" key="RTE_TaskEditor_None"><s>None</s><r>Никто</r></e>
+  <e k="K" key="RTE_TaskEditor_Priority"><s>Priority:</s><r>Приоритет:</r></e>
+  <e k="K" key="RTE_TaskEditor_Progress_Auto"><s>Progress: {0} (Auto)</s><r>Прогресс: {0} (Авто)</r></e>
+  <e k="K" key="RTE_TaskEditor_Progress_AutoCalc"><s>Progress: {0} (Auto)</s><r>Прогресс: {0} (Авто)</r></e>
+  <e k="K" key="RTE_TaskEditor_Progress_Manual"><s>Progress: {0}</s><r>Прогресс: {0}</r></e>
+  <e k="K" key="RTE_TaskEditor_Progress_Manual_Display"><s>Progress: {0}</s><r>Прогресс: {0}</r></e>
+  <e k="K" key="RTE_TaskEditor_RelatedPerson"><s>Related Person:</s><r>Связанное лицо:</r></e>
+  <e k="K" key="RTE_TaskEditor_RemoveArea"><s>Remove Area</s><r>Удалить область</r></e>
+  <e k="K" key="RTE_TaskEditor_Save"><s>Save (Enter)</s><r>Сохранить (Ввести)</r></e>
+  <e k="K" key="RTE_TaskEditor_SelectArea"><s>Select Construction Area</s><r>Выберите район строительства</r></e>
+  <e k="K" key="RTE_TaskEditor_SelectAreaFirst"><s>Please select construction area first</s><r>Пожалуйста, сначала выберите район строительства</r></e>
+  <e k="K" key="RTE_TaskEditor_SelectAreaTip"><s>Drag mouse to select construction area. Blueprint count will be scanned automatically after completion.</s><r>Перетащите мышь, чтобы выбрать область строительства. Количество чертежей будет сканироваться автоматически после завершения.</r></e>
+  <e k="K" key="RTE_TaskEditor_Status"><s>Status:</s><r>Статус:</r></e>
+  <e k="K" key="RTE_TaskEditor_Title"><s>Title:</s><r>Заголовок:</r></e>
+  <e k="K" key="RTE_TaskEditor_UnnamedProject"><s>Unnamed Project</s><r>Безымянный проект</r></e>
+  <e k="K" key="RimTalkEnhance.TravelingPattern"><s>Walking to → {0}</s><r>Идем к → {0}</r></e>
+</AutoTranslateCache>
