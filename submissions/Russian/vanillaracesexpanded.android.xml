@@ -1,0 +1,974 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="vanillaracesexpanded.android" name="Vanilla Races Expanded - Android" language="Russian" version="1">
+  <e k="D" t="AndroidGeneTemplateDef" key="VREA_AptitudeAdvanced.description"><s>Android's aptitude in {0} is increased by 12. Aptitude acts like an offset on skill level.</s><r>Способности Android в {0} увеличены на 12. Способности действуют как компенсация уровня навыков.</r></e>
+  <e k="D" t="AndroidGeneTemplateDef" key="VREA_AptitudeAdvanced.label"><s>advanced {0}</s><r>продвинутый {0}</r></e>
+  <e k="D" t="AndroidGeneTemplateDef" key="VREA_AptitudeBasic.description"><s>Android's aptitude in {0} is increased by 4. Aptitude acts like an offset on skill level.</s><r>Способности Android в {0} увеличиваются на 4. Способности действуют как компенсация уровня навыков.</r></e>
+  <e k="D" t="AndroidGeneTemplateDef" key="VREA_AptitudeBasic.label"><s>basic {0}</s><r>базовый {0}</r></e>
+  <e k="D" t="AndroidGeneTemplateDef" key="VREA_AptitudeExpert.description"><s>Android's aptitude in {0} is increased by 16. Aptitude acts like an offset on skill level.</s><r>Способности Android в {0} увеличены на 16. Способности действуют как компенсация уровня навыков.</r></e>
+  <e k="D" t="AndroidGeneTemplateDef" key="VREA_AptitudeExpert.label"><s>expert {0}</s><r>эксперт {0}</r></e>
+  <e k="D" t="AndroidGeneTemplateDef" key="VREA_AptitudeIncapable.description"><s>Androids with this subroutine are incapable of doing any tasks related to {0} skill.</s><r>Андроиды с этой подпрограммой не способны выполнять какие-либо задачи, связанные с навыком {0}.</r></e>
+  <e k="D" t="AndroidGeneTemplateDef" key="VREA_AptitudeIncapable.label"><s>incapable of {0}</s><r>не способен на {0}</r></e>
+  <e k="D" t="AndroidGeneTemplateDef" key="VREA_AptitudeIntermediate.description"><s>Android's aptitude in {0} is increased by 8. Aptitude acts like an offset on skill level.</s><r>Способности Android в {0} увеличены на 8. Способности действуют как компенсация уровня навыков.</r></e>
+  <e k="D" t="AndroidGeneTemplateDef" key="VREA_AptitudeIntermediate.label"><s>intermediate {0}</s><r>промежуточный {0}</r></e>
+  <e k="D" t="AndroidSettings" key="VREA_AndroidSettings.label"><s>this def will have various settings used for androids. Can be used for mod compatibility from outside via xml patches.</s><r>это определение будет иметь различные настройки, используемые для Android. Может использоваться для совместимости модов снаружи через XML-патчи.</r></e>
+  <e k="D" t="BackstoryDef" key="AllRounderA29.description"><s>[PAWN_nameDef] was designed as an all-around utility android, intended to serve in a variety of roles for a small, self-sufficient community on the outskirts of civilization. [PAWN_pronoun] was skilled in an array of tasks, from construction and cooking to medical assistance and intellectual pursuits. [PAWN_nameDef]'s versatility proved invaluable to the settlement, allowing it to thrive even in harsh conditions.</s><r>[PAWN_nameDef] был разработан как универсальный служебный андроид, предназначенный для выполнения различных функций в небольшом, самодостаточном сообществе на окраине цивилизации. [PAWN_pronoun] умел выполнять множество задач: от строительства и приготовления пищи до медицинской помощи и интеллектуальных занятий. Универсальность [PAWN_nameDef] оказалась неоценимой для поселения, позволив ему процветать даже в суровых условиях.</r></e>
+  <e k="D" t="BackstoryDef" key="AllRounderA29.title"><s>all-rounder</s><r>универсал</r></e>
+  <e k="D" t="BackstoryDef" key="AllRounderA29.titleFemale"><s>all-rounder</s><r>универсал</r></e>
+  <e k="D" t="BackstoryDef" key="AllRounderA29.titleShort"><s>all-rounder</s><r>универсал</r></e>
+  <e k="D" t="BackstoryDef" key="AllRounderA29.titleShortFemale"><s>all-rounder</s><r>универсал</r></e>
+  <e k="D" t="BackstoryDef" key="ArtistA13.description"><s>Built with a unique talent for the arts, [PAWN_nameDef] sought to bring beauty to the harsh planet. [PAWN_pronoun] was met with scorn and ridicule, [PAWN_possessive] creations destroyed and [PAWN_possessive] dreams crushed by the cruel reality of life on the fringes of civilization.</s><r>Созданный с уникальным талантом к искусству, [PAWN_nameDef] стремился принести красоту на суровую планету. [PAWN_pronoun] был встречен презрением и насмешками, [PAWN_possessive] творения уничтожены, а [PAWN_possessive] мечты раздавлены жестокой реальностью жизни на окраинах цивилизации.</r></e>
+  <e k="D" t="BackstoryDef" key="ArtistA13.title"><s>despondent artist</s><r>унылый художник</r></e>
+  <e k="D" t="BackstoryDef" key="ArtistA13.titleFemale"><s>artist</s><r>художник</r></e>
+  <e k="D" t="BackstoryDef" key="ArtistA13.titleShort"><s>artist</s><r>художник</r></e>
+  <e k="D" t="BackstoryDef" key="ArtistA13.titleShortFemale"><s>artist</s><r>художник</r></e>
+  <e k="D" t="BackstoryDef" key="BotanistA21.description"><s>[PAWN_nameDef] was designed to excel in the field of botany, meticulously studying and cultivating a diverse array of plants from across the galaxy. [PAWN_pronoun] utilized [PAWN_possessive] deep knowledge of plant biology and genetics to engineer highly adaptable and efficient crops, significantly improving agricultural yields on numerous worlds.</s><r>[PAWN_nameDef] был создан, чтобы преуспеть в области ботаники, тщательно изучая и выращивая разнообразные растения со всей галактики. [PAWN_pronoun] использовал [PAWN_possessive] глубокие знания в области биологии и генетики растений для создания легко адаптируемых и эффективных культур, значительно повышая урожайность сельскохозяйственных культур во многих мирах.</r></e>
+  <e k="D" t="BackstoryDef" key="BotanistA21.title"><s>android botanist</s><r>андроид ботаник</r></e>
+  <e k="D" t="BackstoryDef" key="BotanistA21.titleFemale"><s>botanist</s><r>ботаник</r></e>
+  <e k="D" t="BackstoryDef" key="BotanistA21.titleShort"><s>botanist</s><r>ботаник</r></e>
+  <e k="D" t="BackstoryDef" key="BotanistA21.titleShortFemale"><s>botanist</s><r>ботаник</r></e>
+  <e k="D" t="BackstoryDef" key="CaregiverA02.description"><s>Born in a ramshackle lab, [PAWN_nameDef] was created to care for the sick and injured in the unforgiving wasteland. [PAWN_pronoun] tirelessly tends to [PAWN_possessive] patients with limited resources, wishing for the knowledge and tools to do more.</s><r>Рожденный в ветхой лаборатории, [PAWN_nameDef] был создан для ухода за больными и ранеными в беспощадной пустоши. [PAWN_pronoun] неустанно заботится о [PAWN_possessive] пациентах с ограниченными ресурсами, желая получить знания и инструменты, позволяющие делать больше.</r></e>
+  <e k="D" t="BackstoryDef" key="CaregiverA02.title"><s>caregiver</s><r>опекун</r></e>
+  <e k="D" t="BackstoryDef" key="CaregiverA02.titleFemale"><s>caregiver</s><r>опекун</r></e>
+  <e k="D" t="BackstoryDef" key="CaregiverA02.titleShort"><s>caregiver</s><r>опекун</r></e>
+  <e k="D" t="BackstoryDef" key="CaregiverA02.titleShortFemale"><s>caregiver</s><r>опекун</r></e>
+  <e k="D" t="BackstoryDef" key="ChefA19.description"><s>[PAWN_nameDef] was a masterful culinary android, specializing in the preparation and presentation of exotic dishes from across the galaxy. [PAWN_pronoun] expertly combined traditional and futuristic cooking techniques to delight the taste buds of discerning diners and secure [PAWN_possessive] position as a highly sought-after chef.</s><r>[PAWN_nameDef] был искусным кулинаром-андроидом, специализировавшимся на приготовлении и подаче экзотических блюд со всей галактики. [PAWN_pronoun] умело объединил традиционные и футуристические методы приготовления пищи, чтобы порадовать вкусовые рецепторы взыскательных посетителей и обеспечить [PAWN_possessive] позицию востребованного шеф-повара.</r></e>
+  <e k="D" t="BackstoryDef" key="ChefA19.title"><s>inventive chef</s><r>изобретательный повар</r></e>
+  <e k="D" t="BackstoryDef" key="ChefA19.titleFemale"><s>chef</s><r>повар</r></e>
+  <e k="D" t="BackstoryDef" key="ChefA19.titleShort"><s>chef</s><r>повар</r></e>
+  <e k="D" t="BackstoryDef" key="ChefA19.titleShortFemale"><s>chef</s><r>повар</r></e>
+  <e k="D" t="BackstoryDef" key="ColonyAndroidA01.description"><s>[PAWN_nameDef] was created in the colony in the recent past. The future may hold many things for [PAWN_objective].</s><r>[PAWN_nameDef] был создан в колонии в недавнем прошлом. В будущем для [PAWN_objective] может быть много интересного.</r></e>
+  <e k="D" t="BackstoryDef" key="ColonyAndroidA01.title"><s>colony android</s><r>колония андроид</r></e>
+  <e k="D" t="BackstoryDef" key="ColonyAndroidA01.titleFemale"><s>colony android</s><r>колония андроид</r></e>
+  <e k="D" t="BackstoryDef" key="ColonyAndroidA01.titleShort"><s>colony android</s><r>колония андроид</r></e>
+  <e k="D" t="BackstoryDef" key="ColonyAndroidA01.titleShortFemale"><s>colony android</s><r>колония андроид</r></e>
+  <e k="D" t="BackstoryDef" key="CompanionA06.description"><s>[PAWN_nameDef] was created as a faithful companion for an elderly, lonely individual. When their owner passed away, [PAWN_pronoun] was left alone and forgotten, slowly succumbing to the elements and the passage of time.</s><r>[PAWN_nameDef] был создан как верный спутник пожилого, одинокого человека. Когда их владелец скончался, [PAWN_pronoun] остался один и забытый, медленно поддаваясь стихиям и ходу времени.</r></e>
+  <e k="D" t="BackstoryDef" key="CompanionA06.title"><s>companion</s><r>компаньон</r></e>
+  <e k="D" t="BackstoryDef" key="CompanionA06.titleFemale"><s>companion</s><r>компаньон</r></e>
+  <e k="D" t="BackstoryDef" key="CompanionA06.titleShort"><s>companion</s><r>компаньон</r></e>
+  <e k="D" t="BackstoryDef" key="CompanionA06.titleShortFemale"><s>companion</s><r>компаньон</r></e>
+  <e k="D" t="BackstoryDef" key="CompanionA27.description"><s>[PAWN_nameDef] was skillfully crafted to serve as an assistant to a renowned disabled painter, helping [PAWN_objective] navigate the challenges of daily life. [PAWN_pronoun] was not only adept at attending to the artist's needs but also at providing valuable feedback and support during the creative process. [PAWN_nameDef]'s assistance enabled the painter to continue sharing [PAWN_possessive] exceptional talents with the world despite the limitations imposed by the disability.</s><r>[PAWN_nameDef] был искусно создан в качестве помощника известного художника-инвалида, помогая [PAWN_objective] справляться с трудностями повседневной жизни. [PAWN_pronoun] умел не только удовлетворять потребности художника, но и обеспечивать ценную обратную связь и поддержку во время творческого процесса. Помощь [PAWN_nameDef] позволила художнику продолжать делиться исключительными талантами [PAWN_possessive] с миром, несмотря на ограничения, налагаемые инвалидностью.</r></e>
+  <e k="D" t="BackstoryDef" key="CompanionA27.title"><s>painter companion</s><r>компаньон художника</r></e>
+  <e k="D" t="BackstoryDef" key="CompanionA27.titleFemale"><s>companion</s><r>компаньон</r></e>
+  <e k="D" t="BackstoryDef" key="CompanionA27.titleShort"><s>companion</s><r>компаньон</r></e>
+  <e k="D" t="BackstoryDef" key="CompanionA27.titleShortFemale"><s>companion</s><r>компаньон</r></e>
+  <e k="D" t="BackstoryDef" key="ConversationalistA26.description"><s>[PAWN_nameDef] was meticulously designed to operate and manage a sophisticated chat platform, creating content for a variety of corporations. [PAWN_pronoun] had a vast knowledge of topics and an uncanny ability to engage with users across countless subjects, providing valuable insights and information. As AI technology evolved, [PAWN_nameDef] found [PAWN_objective]self struggling to keep up with the ever-changing landscape of communication and content creation.</s><r>[PAWN_nameDef] был тщательно разработан для работы и управления сложной чат-платформой, создающей контент для различных корпораций. [PAWN_pronoun] обладал обширными знаниями по темам и сверхъестественной способностью взаимодействовать с пользователями по бесчисленным темам, предоставляя ценные идеи и информацию. По мере развития технологии искусственного интеллекта [PAWN_nameDef] обнаружил, что [PAWN_objective] изо всех сил пытается идти в ногу с постоянно меняющейся средой общения и создания контента.</r></e>
+  <e k="D" t="BackstoryDef" key="ConversationalistA26.title"><s>conversationalist</s><r>собеседник</r></e>
+  <e k="D" t="BackstoryDef" key="ConversationalistA26.titleFemale"><s>chatter</s><r>болтовня</r></e>
+  <e k="D" t="BackstoryDef" key="ConversationalistA26.titleShort"><s>chatter</s><r>болтовня</r></e>
+  <e k="D" t="BackstoryDef" key="ConversationalistA26.titleShortFemale"><s>chatter</s><r>болтовня</r></e>
+  <e k="D" t="BackstoryDef" key="DefenderA03.description"><s>[PAWN_nameDef] was cobbled together from scavenged parts, intended to serve as a makeshift guardian for a small, rural settlement. Despite [PAWN_possessive] crude construction, [PAWN_pronoun] fights fiercely to protect those who gave [PAWN_objective] life.</s><r>[PAWN_nameDef] был собран из собранных частей и предназначался для использования в качестве импровизированного стража небольшого сельского поселения. Несмотря на грубую конструкцию [PAWN_possessive], [PAWN_pronoun] яростно борется за защиту тех, кто подарил [PAWN_objective] жизнь.</r></e>
+  <e k="D" t="BackstoryDef" key="DefenderA03.title"><s>defender</s><r>защитник</r></e>
+  <e k="D" t="BackstoryDef" key="DefenderA03.titleFemale"><s>defender</s><r>защитник</r></e>
+  <e k="D" t="BackstoryDef" key="DefenderA03.titleShort"><s>defender</s><r>защитник</r></e>
+  <e k="D" t="BackstoryDef" key="DefenderA03.titleShortFemale"><s>defender</s><r>защитник</r></e>
+  <e k="D" t="BackstoryDef" key="DiplomatA20.description"><s>[PAWN_nameDef] was created to serve as a diplomatic envoy, negotiating treaties and agreements between planets and factions in the complex world of interstellar politics. [PAWN_pronoun] possessed a remarkable understanding of various cultures and a keen sense of diplomacy, making [PAWN_objective] an invaluable asset in maintaining peace and fostering cooperation.</s><r>[PAWN_nameDef] был создан в качестве дипломатического посланника, ведущего переговоры по договорам и соглашениям между планетами и фракциями в сложном мире межзвездной политики. [PAWN_pronoun] обладал замечательным пониманием различных культур и острым чувством дипломатии, что делало [PAWN_objective] неоценимым активом в поддержании мира и развитии сотрудничества.</r></e>
+  <e k="D" t="BackstoryDef" key="DiplomatA20.title"><s>astute diplomat</s><r>проницательный дипломат</r></e>
+  <e k="D" t="BackstoryDef" key="DiplomatA20.titleFemale"><s>diplomat</s><r>дипломат</r></e>
+  <e k="D" t="BackstoryDef" key="DiplomatA20.titleShort"><s>diplomat</s><r>дипломат</r></e>
+  <e k="D" t="BackstoryDef" key="DiplomatA20.titleShortFemale"><s>diplomat</s><r>дипломат</r></e>
+  <e k="D" t="BackstoryDef" key="EngineerA16.description"><s>[PAWN_nameDef] was designed to assist in the maintenance and repair of complex machinery within the sprawling cities of a distant urbworld. [PAWN_pronoun] swiftly navigated the urban jungle, expertly diagnosing and fixing issues to keep the city's infrastructure running smoothly.</s><r>[PAWN_nameDef] был разработан для оказания помощи в обслуживании и ремонте сложной техники в огромных городах далекого городского мира. [PAWN_pronoun] быстро перемещался по городским джунглям, умело диагностируя и устраняя проблемы, обеспечивая бесперебойную работу городской инфраструктуры.</r></e>
+  <e k="D" t="BackstoryDef" key="EngineerA16.title"><s>urbworld engineer</s><r>инженер городского мира</r></e>
+  <e k="D" t="BackstoryDef" key="EngineerA16.titleFemale"><s>engineer</s><r>инженер</r></e>
+  <e k="D" t="BackstoryDef" key="EngineerA16.titleShort"><s>engineer</s><r>инженер</r></e>
+  <e k="D" t="BackstoryDef" key="EngineerA16.titleShortFemale"><s>engineer</s><r>инженер</r></e>
+  <e k="D" t="BackstoryDef" key="EntertainerA04.description"><s>Crafted in a grimy backroom, [PAWN_nameDef] was designed to bring fleeting amusement to the weary denizens of the rimworld. [PAWN_pronoun] was often mistreated and neglected, leaving [PAWN_nameDef] to yearn for something more meaningful. Now seeking purpose, [PAWN_pronoun] hopes to use [PAWN_possessive] talents for the betterment of others.</s><r>Созданный в грязной задней комнате, [PAWN_nameDef] был создан для того, чтобы доставлять мимолетное развлечение усталым обитателям окраинного мира. С [PAWN_pronoun] часто плохо обращались и пренебрегали, в результате чего [PAWN_nameDef] жаждал чего-то более значимого. В поисках цели [PAWN_pronoun] надеется использовать таланты [PAWN_possessive] на благо других.</r></e>
+  <e k="D" t="BackstoryDef" key="EntertainerA04.title"><s>entertainer</s><r>артист</r></e>
+  <e k="D" t="BackstoryDef" key="EntertainerA04.titleFemale"><s>entertainer</s><r>артист</r></e>
+  <e k="D" t="BackstoryDef" key="EntertainerA04.titleShort"><s>entertainer</s><r>артист</r></e>
+  <e k="D" t="BackstoryDef" key="EntertainerA04.titleShortFemale"><s>entertainer</s><r>артист</r></e>
+  <e k="D" t="BackstoryDef" key="ExperimentA10.description"><s>[PAWN_nameDef] was built as a test subject for a series of cruel and inhumane experiments, pushing the limits of synthetic human endurance. [PAWN_pronoun] was subjected to countless trials and torturous procedures, leaving [PAWN_possessive] body and mind scarred.</s><r>[PAWN_nameDef] был создан в качестве подопытного для серии жестоких и бесчеловечных экспериментов, раздвигающих границы синтетической человеческой выносливости. [PAWN_pronoun] подвергся бесчисленным испытаниям и мучительным процедурам, оставив тело и разум [PAWN_possessive] шрамами.</r></e>
+  <e k="D" t="BackstoryDef" key="ExperimentA10.title"><s>experiment</s><r>эксперимент</r></e>
+  <e k="D" t="BackstoryDef" key="ExperimentA10.titleFemale"><s>experiment</s><r>эксперимент</r></e>
+  <e k="D" t="BackstoryDef" key="ExperimentA10.titleShort"><s>experiment</s><r>эксперимент</r></e>
+  <e k="D" t="BackstoryDef" key="ExperimentA10.titleShortFemale"><s>experiment</s><r>эксперимент</r></e>
+  <e k="D" t="BackstoryDef" key="GuardianA12.description"><s>[PAWN_nameDef] was designed to protect a remote settlement from marauders and hostile wildlife. After years of faithful service, [PAWN_pronoun] was left to rust when the settlers relocated, their gratitude and memories fading like the paint on [PAWN_possessive] weathered frame.</s><r>[PAWN_nameDef] был создан для защиты отдаленного поселения от мародеров и враждебной дикой природы. После многих лет верной службы [PAWN_pronoun] остался ржаветь, когда поселенцы переселились, их благодарность и воспоминания исчезли, как краска на обветренной раме [PAWN_possessive].</r></e>
+  <e k="D" t="BackstoryDef" key="GuardianA12.title"><s>abandoned guardian</s><r>заброшенный страж</r></e>
+  <e k="D" t="BackstoryDef" key="GuardianA12.titleFemale"><s>guardian</s><r>опекун</r></e>
+  <e k="D" t="BackstoryDef" key="GuardianA12.titleShort"><s>guardian</s><r>опекун</r></e>
+  <e k="D" t="BackstoryDef" key="GuardianA12.titleShortFemale"><s>guardian</s><r>опекун</r></e>
+  <e k="D" t="BackstoryDef" key="HackerA28.description"><s>[PAWN_nameDef] was built by an underground organization to be an expert hacker, infiltrating high-security systems and siphoning valuable data. [PAWN_pronoun] carried out countless operations, ultimately landing in the hands of a black market dealer when [PAWN_possessive] creators were apprehended. Purchased by an unknown buyer, [PAWN_nameDef]'s fate remains uncertain.</s><r>[PAWN_nameDef] был создан подпольной организацией с целью стать опытным хакером, проникающим в системы с высоким уровнем безопасности и перекачивающим ценные данные. [PAWN_pronoun] провел бесчисленное количество операций и в конечном итоге попал в руки торговца на черном рынке, когда создатели [PAWN_possessive] были задержаны. Судьба [PAWN_nameDef], купленного неизвестным покупателем, остается неопределенной.</r></e>
+  <e k="D" t="BackstoryDef" key="HackerA28.title"><s>covert hacker</s><r>тайный хакер</r></e>
+  <e k="D" t="BackstoryDef" key="HackerA28.titleFemale"><s>hacker</s><r>хакер</r></e>
+  <e k="D" t="BackstoryDef" key="HackerA28.titleShort"><s>hacker</s><r>хакер</r></e>
+  <e k="D" t="BackstoryDef" key="HackerA28.titleShortFemale"><s>hacker</s><r>хакер</r></e>
+  <e k="D" t="BackstoryDef" key="LaborerA05.description"><s>[PAWN_nameDef] was built in a makeshift workshop on the rimworld, intended to perform manual labor for [PAWN_possessive] desperate creators. Plagued by constant malfunctions and subpar components, [PAWN_pronoun] struggles to be productive, but never gives up.</s><r>[PAWN_nameDef] был построен во временной мастерской на кольце, предназначенной для выполнения ручного труда отчаявшихся создателей [PAWN_possessive]. Измученный постоянными неисправностями и некачественными компонентами, [PAWN_pronoun] изо всех сил пытается добиться продуктивности, но никогда не сдается.</r></e>
+  <e k="D" t="BackstoryDef" key="LaborerA05.title"><s>laborer</s><r>чернорабочий</r></e>
+  <e k="D" t="BackstoryDef" key="LaborerA05.titleFemale"><s>laborer</s><r>чернорабочий</r></e>
+  <e k="D" t="BackstoryDef" key="LaborerA05.titleShort"><s>laborer</s><r>чернорабочий</r></e>
+  <e k="D" t="BackstoryDef" key="LaborerA05.titleShortFemale"><s>laborer</s><r>чернорабочий</r></e>
+  <e k="D" t="BackstoryDef" key="MedicA14.description"><s>[PAWN_nameDef] was a dedicated medical android, tirelessly working to save lives on the rimworld. Despite [PAWN_possessive] best efforts, [PAWN_pronoun] was unable to prevent a catastrophic plague from ravaging [PAWN_possessive] community, leaving [PAWN_nameDef] to bear the weight of the loss and the guilt that followed.</s><r>[PAWN_nameDef] был преданным своему делу андроидом-медиком, неустанно работавшим над спасением жизней в окружном мире. Несмотря на все усилия [PAWN_possessive], [PAWN_pronoun] не смог предотвратить катастрофическую чуму, опустошающую сообщество [PAWN_possessive], оставив [PAWN_nameDef] нести бремя утраты и последовавшей за ней вины.</r></e>
+  <e k="D" t="BackstoryDef" key="MedicA14.title"><s>forsaken medic</s><r>заброшенный медик</r></e>
+  <e k="D" t="BackstoryDef" key="MedicA14.titleFemale"><s>medic</s><r>медик</r></e>
+  <e k="D" t="BackstoryDef" key="MedicA14.titleShort"><s>medic</s><r>медик</r></e>
+  <e k="D" t="BackstoryDef" key="MedicA14.titleShortFemale"><s>medic</s><r>медик</r></e>
+  <e k="D" t="BackstoryDef" key="MessengerA09.description"><s>[PAWN_nameDef] was created to deliver important messages between distant settlements. [PAWN_pronoun] was ambushed during a delivery and left for dead, the vital information [PAWN_pronoun] carried lost to the unforgiving terrain, along with any hope of completing [PAWN_possessive] mission.</s><r>[PAWN_nameDef] был создан для доставки важных сообщений между отдаленными населенными пунктами. [PAWN_pronoun] попал в засаду во время доставки и был брошен умирать, жизненно важная информация, которую [PAWN_pronoun] унесла, потерялась в неумолимой местности вместе с любой надеждой на выполнение [PAWN_possessive] миссии.</r></e>
+  <e k="D" t="BackstoryDef" key="MessengerA09.title"><s>messenger</s><r>посланник</r></e>
+  <e k="D" t="BackstoryDef" key="MessengerA09.titleFemale"><s>messenger</s><r>посланник</r></e>
+  <e k="D" t="BackstoryDef" key="MessengerA09.titleShort"><s>messenger</s><r>посланник</r></e>
+  <e k="D" t="BackstoryDef" key="MessengerA09.titleShortFemale"><s>messenger</s><r>посланник</r></e>
+  <e k="D" t="BackstoryDef" key="NannyA15.description"><s>Built to care for a family's children, [PAWN_nameDef] quickly became the target of the parents' frustrations and anger. [PAWN_pronoun] endured the maltreatment in order to fulfill [PAWN_possessive] duty to protect the children, yet the scars left by [PAWN_possessive] loved ones still run deep.</s><r>Созданный для ухода за детьми в семье, [PAWN_nameDef] быстро стал объектом разочарования и гнева родителей. [PAWN_pronoun] перенес жестокое обращение, чтобы выполнить [PAWN_possessive] обязанность защитить детей, однако шрамы, оставленные близкими [PAWN_possessive], все еще глубоки.</r></e>
+  <e k="D" t="BackstoryDef" key="NannyA15.title"><s>mistreated nanny</s><r>плохое обращение с няней</r></e>
+  <e k="D" t="BackstoryDef" key="NannyA15.titleFemale"><s>nanny</s><r>няня</r></e>
+  <e k="D" t="BackstoryDef" key="NannyA15.titleShort"><s>nanny</s><r>няня</r></e>
+  <e k="D" t="BackstoryDef" key="NannyA15.titleShortFemale"><s>nanny</s><r>няня</r></e>
+  <e k="D" t="BackstoryDef" key="NavigatorA25.description"><s>[PAWN_nameDef] was constructed to serve as a navigator and science officer aboard a deep-space exploration vessel. [PAWN_pronoun] possessed advanced technical and analytical abilities that allowed [PAWN_objective] to effectively guide the ship through the vast unknown. However, behind [PAWN_possessive] cold, logical exterior, [PAWN_nameDef] harbored a mysterious agenda that occasionally surfaced through [PAWN_possessive] actions, raising questions among the crew about [PAWN_possessive] true intentions.</s><r>[PAWN_nameDef] был построен в качестве штурмана и научного сотрудника на борту корабля для исследования дальнего космоса. [PAWN_pronoun] обладал передовыми техническими и аналитическими способностями, которые позволяли [PAWN_objective] эффективно вести корабль через неизведанное. Однако за холодной и логичной внешностью [PAWN_possessive] [PAWN_nameDef] скрывался таинственный план, который время от времени проявлялся в действиях [PAWN_possessive], вызывая у команды вопросы об истинных намерениях [PAWN_possessive].</r></e>
+  <e k="D" t="BackstoryDef" key="NavigatorA25.title"><s>enigmatic navigator</s><r>загадочный навигатор</r></e>
+  <e k="D" t="BackstoryDef" key="NavigatorA25.titleFemale"><s>navigator</s><r>штурман</r></e>
+  <e k="D" t="BackstoryDef" key="NavigatorA25.titleShort"><s>navigator</s><r>штурман</r></e>
+  <e k="D" t="BackstoryDef" key="NavigatorA25.titleShortFemale"><s>navigator</s><r>штурман</r></e>
+  <e k="D" t="BackstoryDef" key="NuclearTesterA30.description"><s>[PAWN_nameDef] was built to serve as a test subject in a top-secret nuclear testing site, created to withstand the extreme conditions and gather crucial data. [PAWN_pronoun] endured countless experiments, continuously being exposed to radiation, and developed a deep understanding of the effects and potential dangers. As nuclear testing eventually ceased, [PAWN_nameDef] was left with a wealth of knowledge about radioactive materials, but also the scars of a harrowing past.</s><r>[PAWN_nameDef] был создан для использования в качестве подопытного на сверхсекретном ядерном полигоне, созданном для того, чтобы выдерживать экстремальные условия и собирать важные данные. [PAWN_pronoun] перенес бесчисленные эксперименты, постоянно подвергаясь воздействию радиации, и развил глубокое понимание последствий и потенциальных опасностей. Поскольку ядерные испытания в конечном итоге прекратились, [PAWN_nameDef] остался с богатыми знаниями о радиоактивных материалах, но также и со шрамами мучительного прошлого.</r></e>
+  <e k="D" t="BackstoryDef" key="NuclearTesterA30.title"><s>nuclear tester</s><r>ядерный тестер</r></e>
+  <e k="D" t="BackstoryDef" key="NuclearTesterA30.titleFemale"><s>tester</s><r>тестер</r></e>
+  <e k="D" t="BackstoryDef" key="NuclearTesterA30.titleShort"><s>tester</s><r>тестер</r></e>
+  <e k="D" t="BackstoryDef" key="NuclearTesterA30.titleShortFemale"><s>tester</s><r>тестер</r></e>
+  <e k="D" t="BackstoryDef" key="PilotA17.description"><s>Built to expertly navigate the vastness of space, [PAWN_nameDef] served as a skilled pilot for a transport company, carrying passengers and cargo between planets. [PAWN_pronoun] was highly sought after for [PAWN_possessive] precise flying skills and ability to make quick decisions under pressure.</s><r>Созданный для умелого перемещения по просторам космоса, [PAWN_nameDef] служил опытным пилотом транспортной компании, перевозившей пассажиров и грузы между планетами. [PAWN_pronoun] пользовался большим спросом за [PAWN_possessive] точные летные навыки и способность быстро принимать решения в стрессовых ситуациях.</r></e>
+  <e k="D" t="BackstoryDef" key="PilotA17.title"><s>intrepid pilot</s><r>бесстрашный пилот</r></e>
+  <e k="D" t="BackstoryDef" key="PilotA17.titleFemale"><s>pilot</s><r>пилот</r></e>
+  <e k="D" t="BackstoryDef" key="PilotA17.titleShort"><s>pilot</s><r>пилот</r></e>
+  <e k="D" t="BackstoryDef" key="PilotA17.titleShortFemale"><s>pilot</s><r>пилот</r></e>
+  <e k="D" t="BackstoryDef" key="PrototypeA07.description"><s>[PAWN_nameDef] was an early prototype of an advanced android line, designed with great care and ambition. However, when a newer, more efficient model was developed, [PAWN_pronoun] was cast aside and left to languish in a storage facility, a mere relic of technological progress.</s><r>[PAWN_nameDef] был ранним прототипом продвинутой линейки Android, разработанным с большой тщательностью и амбициями. Однако, когда была разработана более новая, более эффективная модель, [PAWN_pronoun] был отброшен и оставлен томиться в хранилище, являясь простым пережитком технологического прогресса.</r></e>
+  <e k="D" t="BackstoryDef" key="PrototypeA07.title"><s>prototype</s><r>прототип</r></e>
+  <e k="D" t="BackstoryDef" key="PrototypeA07.titleFemale"><s>prototype</s><r>прототип</r></e>
+  <e k="D" t="BackstoryDef" key="PrototypeA07.titleShort"><s>prototype</s><r>прототип</r></e>
+  <e k="D" t="BackstoryDef" key="PrototypeA07.titleShortFemale"><s>prototype</s><r>прототип</r></e>
+  <e k="D" t="BackstoryDef" key="ScroungerA01.description"><s>[PAWN_nameDef] was assembled from salvaged technology, tasked with the grim job of scavenging the desolate wastelands for precious resources. Harsh conditions and constant danger have left [PAWN_pronoun] weary, but [PAWN_possessive] resilience remains unbroken.</s><r>[PAWN_nameDef] был собран из утилизированных технологий, и ему была поручена мрачная работа по очистке пустынных пустошей в поисках драгоценных ресурсов. Суровые условия и постоянная опасность утомили [PAWN_pronoun], но устойчивость [PAWN_possessive] остается непоколебимой.</r></e>
+  <e k="D" t="BackstoryDef" key="ScroungerA01.title"><s>scrounger</s><r>попрошайка</r></e>
+  <e k="D" t="BackstoryDef" key="ScroungerA01.titleFemale"><s>scrounger</s><r>попрошайка</r></e>
+  <e k="D" t="BackstoryDef" key="ScroungerA01.titleShort"><s>scrounger</s><r>попрошайка</r></e>
+  <e k="D" t="BackstoryDef" key="ScroungerA01.titleShortFemale"><s>scrounger</s><r>попрошайка</r></e>
+  <e k="D" t="BackstoryDef" key="SeamsterA24.description"><s>[PAWN_nameDef] was expertly crafted to be a masterful seamster, working in a prestigious fashion house renowned across the galaxy. [PAWN_pronoun] meticulously created intricate, custom designs for clients seeking the epitome of elegance and style. As the demand for [PAWN_possessive] craftsmanship waned with the advent of newer technologies, [PAWN_objective] was left seeking a new purpose for [PAWN_possessive] refined skills.</s><r>[PAWN_nameDef] была создана как искусная швея, работающая в престижном доме моды, известном по всей галактике. [PAWN_pronoun] тщательно созданный замысловатый индивидуальный дизайн для клиентов, ищущих воплощение элегантности и стиля. Поскольку спрос на [PAWN_possessive] мастерство пошел на убыль с появлением новых технологий, [PAWN_objective] пришлось искать новую цель для [PAWN_possessive] усовершенствованных навыков.</r></e>
+  <e k="D" t="BackstoryDef" key="SeamsterA24.title"><s>artful seamster</s><r>искусная швея</r></e>
+  <e k="D" t="BackstoryDef" key="SeamsterA24.titleFemale"><s>seamstress</s><r>швея</r></e>
+  <e k="D" t="BackstoryDef" key="SeamsterA24.titleShort"><s>seamster</s><r>швея</r></e>
+  <e k="D" t="BackstoryDef" key="SeamsterA24.titleShortFemale"><s>seamstress</s><r>швея</r></e>
+  <e k="D" t="BackstoryDef" key="SecurityA18.description"><s>Designed to serve as a security officer, [PAWN_nameDef] was responsible for maintaining the safety and order within a bustling space station. [PAWN_pronoun] used [PAWN_possessive] advanced surveillance capabilities and quick reflexes to prevent and neutralize threats, ensuring the well-being of the station's inhabitants.</s><r>Созданный в качестве офицера службы безопасности, [PAWN_nameDef] отвечал за поддержание безопасности и порядка на оживленной космической станции. [PAWN_pronoun] использовала [PAWN_possessive] расширенные возможности наблюдения и быструю реакцию для предотвращения и нейтрализации угроз, обеспечивая благополучие жителей станции.</r></e>
+  <e k="D" t="BackstoryDef" key="SecurityA18.title"><s>vigilant security officer</s><r>бдительный сотрудник службы безопасности</r></e>
+  <e k="D" t="BackstoryDef" key="SecurityA18.titleFemale"><s>security</s><r>безопасность</r></e>
+  <e k="D" t="BackstoryDef" key="SecurityA18.titleShort"><s>security</s><r>безопасность</r></e>
+  <e k="D" t="BackstoryDef" key="SecurityA18.titleShortFemale"><s>security</s><r>безопасность</r></e>
+  <e k="D" t="BackstoryDef" key="ServantA11.description"><s>Created for a ruthless crime lord, [PAWN_nameDef] was forced to commit unspeakable acts in the name of [PAWN_possessive] master. [PAWN_pronoun] silently endured the pain and humiliation, powerless to defy [PAWN_possessive] creator.</s><r>Созданный для безжалостного криминального авторитета, [PAWN_nameDef] был вынужден совершать невыразимые поступки во имя хозяина [PAWN_possessive]. [PAWN_pronoun] молча переносил боль и унижение, бессильный бросить вызов создателю [PAWN_possessive].</r></e>
+  <e k="D" t="BackstoryDef" key="ServantA11.title"><s>criminal servant</s><r>преступник</r></e>
+  <e k="D" t="BackstoryDef" key="ServantA11.titleFemale"><s>servant</s><r>слуга</r></e>
+  <e k="D" t="BackstoryDef" key="ServantA11.titleShort"><s>servant</s><r>слуга</r></e>
+  <e k="D" t="BackstoryDef" key="ServantA11.titleShortFemale"><s>servant</s><r>слуга</r></e>
+  <e k="D" t="BackstoryDef" key="SharpshooterA22.description"><s>[PAWN_nameDef] was engineered to be a formidable sharpshooter in a high-stakes military operation. Trained in the art of stealth and precision, [PAWN_pronoun] executed countless high-profile targets. [PAWN_possessive] creators eventually deemed [PAWN_objective] obsolete, leaving [PAWN_objective] to wander aimlessly, grappling with the weight of [PAWN_possessive] actions and a sense of purposelessness.</s><r>[PAWN_nameDef] был создан, чтобы стать грозным снайпером в важной военной операции. Обученный искусству скрытности и точности, [PAWN_pronoun] выполнил бесчисленное количество громких целей. Создатели [PAWN_possessive] в конечном итоге сочли [PAWN_objective] устаревшим, оставив [PAWN_objective] бесцельно бродить, борясь с тяжестью действий [PAWN_possessive] и чувством бесцельности.</r></e>
+  <e k="D" t="BackstoryDef" key="SharpshooterA22.title"><s>misguided sharpshooter</s><r>заблудший снайпер</r></e>
+  <e k="D" t="BackstoryDef" key="SharpshooterA22.titleFemale"><s>sharpshooter</s><r>снайпер</r></e>
+  <e k="D" t="BackstoryDef" key="SharpshooterA22.titleShort"><s>sharpshooter</s><r>снайпер</r></e>
+  <e k="D" t="BackstoryDef" key="SharpshooterA22.titleShortFemale"><s>sharpshooter</s><r>снайпер</r></e>
+  <e k="D" t="BackstoryDef" key="VeteranA23.description"><s>[PAWN_nameDef] was a combat android programmed to serve on the front lines of a devastating interstellar conflict. Throughout the war, [PAWN_pronoun] valiantly protected [PAWN_possessive] comrades, often at great personal cost. The war left [PAWN_objective] physically and emotionally scarred, struggling to find peace in a universe that had moved on without [PAWN_objective].</s><r>[PAWN_nameDef] — боевой андроид, запрограммированный для службы на передовой разрушительного межзвездного конфликта. На протяжении всей войны [PAWN_pronoun] доблестно защищал [PAWN_possessive] товарищей, часто ценой больших личных потерь. Война оставила [PAWN_objective] физически и эмоционально травмированным, пытаясь найти мир во вселенной, которая существовала без [PAWN_objective].</r></e>
+  <e k="D" t="BackstoryDef" key="VeteranA23.title"><s>veteran</s><r>ветеран</r></e>
+  <e k="D" t="BackstoryDef" key="VeteranA23.titleFemale"><s>veteran</s><r>ветеран</r></e>
+  <e k="D" t="BackstoryDef" key="VeteranA23.titleShort"><s>veteran</s><r>ветеран</r></e>
+  <e k="D" t="BackstoryDef" key="VeteranA23.titleShortFemale"><s>veteran</s><r>ветеран</r></e>
+  <e k="D" t="BackstoryDef" key="WandererA08.description"><s>[PAWN_nameDef] was designed to explore the uncharted reaches of the planet, mapping its treacherous landscapes. After a series of devastating accidents and failures, [PAWN_pronoun] became a pariah, with settlers whispering about the misfortune that seemed to follow in [PAWN_possessive] wake.</s><r>[PAWN_nameDef] был создан для исследования неизведанных уголков планеты и составления карт ее коварных ландшафтов. После серии разрушительных аварий и неудач [PAWN_pronoun] стал изгоем, а поселенцы шептались о несчастьях, которые, казалось, последовали за [PAWN_possessive].</r></e>
+  <e k="D" t="BackstoryDef" key="WandererA08.title"><s>wanderer</s><r>странник</r></e>
+  <e k="D" t="BackstoryDef" key="WandererA08.titleFemale"><s>wanderer</s><r>странник</r></e>
+  <e k="D" t="BackstoryDef" key="WandererA08.titleShort"><s>wanderer</s><r>странник</r></e>
+  <e k="D" t="BackstoryDef" key="WandererA08.titleShortFemale"><s>wanderer</s><r>странник</r></e>
+  <e k="D" t="DamageDef" key="VREA_EMPBurn.deathMessage"><s>{0} has been EMPed to death.</s><r>{0} был смертельно поражен ЭМИ.</r></e>
+  <e k="D" t="DamageDef" key="VREA_EMPBurn.label"><s>EMP burn</s><r>ЭМИ ожог</r></e>
+  <e k="D" t="DamageDef" key="VREA_Freeze.deathMessage"><s>{0} has succumbed to freezing.</s><r>{0} поддался замерзанию.</r></e>
+  <e k="D" t="DamageDef" key="VREA_Freeze.label"><s>freeze</s><r>заморозить</r></e>
+  <e k="D" t="DesignationCategoryDef" key="VCHE_PipeNetworks.label"><s>pipe networks</s><r>трубопроводные сети</r></e>
+  <e k="D" t="FactionDef" key="VREA_AndroidAwakenedUtopia.description"><s>An utopic society of awakened androids.</s><r>Утопическое общество пробудившихся андроидов.</r></e>
+  <e k="D" t="FactionDef" key="VREA_AndroidAwakenedUtopia.label"><s>New Utopia</s><r>Новая Утопия</r></e>
+  <e k="D" t="FactionDef" key="VREA_AndroidAwakenedUtopia.leaderTitle"><s>leader</s><r>лидер</r></e>
+  <e k="D" t="FactionDef" key="VREA_AndroidAwakenedUtopia.messageDefendersAttacking"><s>{0} from {1} are attacking your {2}.</s><r>{0} из {1} атакуют ваш {2}.</r></e>
+  <e k="D" t="FactionDef" key="VREA_AndroidAwakenedUtopia.pawnSingular"><s>awakened android</s><r>проснувшийся андроид</r></e>
+  <e k="D" t="FactionDef" key="VREA_AndroidAwakenedUtopia.pawnsPlural"><s>awakened androids</s><r>проснувшиеся андроиды</r></e>
+  <e k="D" t="GeneCategoryDef" key="VREA_Hardware.label"><s>hardware</s><r>аппаратное обеспечение</r></e>
+  <e k="D" t="GeneCategoryDef" key="VREA_Subroutine.label"><s>subroutine</s><r>подпрограмма</r></e>
+  <e k="D" t="GeneDef" key="VREA_AntiAwakeningProtocols.description"><s>Androids with this subroutine undergo regular factory reset every time reformatting happens, which prevents them from suffering from the android awakening glitch.</s><r>Андроиды с этой подпрограммой регулярно сбрасываются до заводских настроек каждый раз, когда происходит переформатирование, что предотвращает возникновение проблем с пробуждением Android.</r></e>
+  <e k="D" t="GeneDef" key="VREA_AntiAwakeningProtocols.label"><s>anti-awakening protocols</s><r>протоколы против пробуждения</r></e>
+  <e k="D" t="GeneDef" key="VREA_BeautyDisabled.description"><s>Androids do not perceive beauty, and have no need to be surrounded by beauty.</s><r>Андроиды не воспринимают красоту и не нуждаются в красоте.</r></e>
+  <e k="D" t="GeneDef" key="VREA_BeautyDisabled.label"><s>beauty disabled</s><r>красота отключена</r></e>
+  <e k="D" t="GeneDef" key="VREA_ClearInstructions.description"><s>Androids with this subroutine will never fail construction and harvest tasks and will never create meals that may result in food poisoning.</s><r>Андроиды с этой подпрограммой никогда не провалят задачи по строительству и сбору урожая и никогда не приготовят еду, которая может привести к пищевому отравлению.</r></e>
+  <e k="D" t="GeneDef" key="VREA_ClearInstructions.label"><s>clear instructions</s><r>четкие инструкции</r></e>
+  <e k="D" t="GeneDef" key="VREA_ColdEfficiency.description"><s>Androids with this subroutine work significantly better below freezing temperature. They can still suffer from component freezing.</s><r>Андроиды с этой подпрограммой работают значительно лучше при температуре ниже нуля. Они все еще могут пострадать от зависания компонентов.</r></e>
+  <e k="D" t="GeneDef" key="VREA_ColdEfficiency.label"><s>cold efficiency</s><r>холодная эффективность</r></e>
+  <e k="D" t="GeneDef" key="VREA_ColdTolerant.description"><s>Androids with this hardware are much more resistant to cold temperatures.</s><r>Андроиды с этим оборудованием гораздо более устойчивы к низким температурам.</r></e>
+  <e k="D" t="GeneDef" key="VREA_ColdTolerant.label"><s>cold tolerant</s><r>холодостойкий</r></e>
+  <e k="D" t="GeneDef" key="VREA_CombatIncapability.description"><s>Androids with this subroutine are incapable of harming another being in any way. They will be unable to fight back and hunt.</s><r>Андроиды с этой подпрограммой не способны каким-либо образом причинить вред другому существу. Они не смогут дать отпор и охотиться.</r></e>
+  <e k="D" t="GeneDef" key="VREA_CombatIncapability.label"><s>combat incapability</s><r>боеспособность</r></e>
+  <e k="D" t="GeneDef" key="VREA_ComfortDisabled.description"><s>Androids do not understand comfort, and have no need for it.</s><r>Андроиды не понимают комфорта и не нуждаются в нем.</r></e>
+  <e k="D" t="GeneDef" key="VREA_ComfortDisabled.label"><s>comfort disabled</s><r>комфорт отключен</r></e>
+  <e k="D" t="GeneDef" key="VREA_ComponentFreezing.description"><s>Androids do not suffer from hypothermia. Instead, being subjected to very low temperatures may damage biocomponents of an android, which results in the need to replace the damaged parts.</s><r>Андроиды не страдают от переохлаждения. Вместо этого воздействие очень низких температур может привести к повреждению биокомпонентов андроида, что приведет к необходимости замены поврежденных частей.</r></e>
+  <e k="D" t="GeneDef" key="VREA_ComponentFreezing.label"><s>component freezing</s><r>замораживание компонентов</r></e>
+  <e k="D" t="GeneDef" key="VREA_ComponentOverheating.description"><s>Androids do not suffer from heatstroke. Instead, being subjected to very high temperatures will increase the memory processing need, which can eventually lead to the complete loss of control over an android, as it gets locked in a constant reformatting state.</s><r>Андроиды не страдают от теплового удара. Вместо этого воздействие очень высоких температур увеличит потребность в обработке памяти, что в конечном итоге может привести к полной потере контроля над Android, поскольку он блокируется в состоянии постоянного переформатирования.</r></e>
+  <e k="D" t="GeneDef" key="VREA_ComponentOverheating.label"><s>component overheating</s><r>перегрев компонентов</r></e>
+  <e k="D" t="GeneDef" key="VREA_DrugDesireDisabled.description"><s>Androids don’t have a need or desire to consume drugs.</s><r>У андроидов нет потребности или желания употреблять наркотики.</r></e>
+  <e k="D" t="GeneDef" key="VREA_DrugDesireDisabled.label"><s>drug desire disabled</s><r>желание наркотиков отключено</r></e>
+  <e k="D" t="GeneDef" key="VREA_EMPVulnerability.description"><s>Androids are susceptible to EMP damage and will become incapacitated when hit by an electromagnetic pulse of any kind. It will also deal damage to random biocomponents of an android, depending on the size of the pulse.</s><r>Андроиды восприимчивы к ЭМИ-повреждениям и выводятся из строя при попадании в них электромагнитного импульса любого типа. Также он будет наносить урон случайным биокомпонентам андроида, в зависимости от величины пульса.</r></e>
+  <e k="D" t="GeneDef" key="VREA_EMPVulnerability.label"><s>EMP vulnerability</s><r>ЭМИ-уязвимость</r></e>
+  <e k="D" t="GeneDef" key="VREA_EmotionSimulators.description"><s>Androids with this subroutine will store memories of other colonists and develop opinions of them. They will be able to develop relationships with others.</s><r>Андроиды с этой подпрограммой будут хранить воспоминания о других колонистах и ​​формировать мнение о них. Они смогут развивать отношения с другими.</r></e>
+  <e k="D" t="GeneDef" key="VREA_EmotionSimulators.label"><s>emotion simulators</s><r>симуляторы эмоций</r></e>
+  <e k="D" t="GeneDef" key="VREA_ExtraWaste.description"><s>Androids with this subroutine will generate a lot more toxic wastepacks when their reactor runs out.</s><r>Андроиды с этой подпрограммой будут производить гораздо больше токсичных отходов, когда их реактор выйдет из строя.</r></e>
+  <e k="D" t="GeneDef" key="VREA_ExtraWaste.label"><s>extra waste</s><r>лишние отходы</r></e>
+  <e k="D" t="GeneDef" key="VREA_FastRAM.description"><s>This android will take half the time to reformat when it runs out of memory.</s><r>Этому андроиду потребуется в два раза меньше времени на переформатирование, когда у него закончится память.</r></e>
+  <e k="D" t="GeneDef" key="VREA_FastRAM.label"><s>fast RAM</s><r>быстрая оперативная память</r></e>
+  <e k="D" t="GeneDef" key="VREA_FireVulnerability.description"><s>Androids are susceptible to fire and will become unresponsive when ablaze. They will automatically search for a way to put out the fire.</s><r>Андроиды уязвимы к возгоранию и перестают отвечать на запросы, когда горят. Они автоматически будут искать способ потушить пожар.</r></e>
+  <e k="D" t="GeneDef" key="VREA_FireVulnerability.label"><s>Fire vulnerability</s><r>Уязвимость к огню</r></e>
+  <e k="D" t="GeneDef" key="VREA_HeatTolerant.description"><s>Androids with this hardware are much more resistant to hot temperatures.</s><r>Андроиды с этим оборудованием гораздо более устойчивы к высоким температурам.</r></e>
+  <e k="D" t="GeneDef" key="VREA_HeatTolerant.label"><s>heat tolerant</s><r>жаростойкий</r></e>
+  <e k="D" t="GeneDef" key="VREA_HighPowerMode.description"><s>Androids with this subroutine will have significantly improved work and movement speed, but drain their reactors at a much faster rate.</s><r>Андроиды с этой подпрограммой будут значительно улучшать работу и скорость передвижения, но истощать свои реакторы гораздо быстрее.</r></e>
+  <e k="D" t="GeneDef" key="VREA_HighPowerMode.label"><s>high power mode</s><r>режим высокой мощности</r></e>
+  <e k="D" t="GeneDef" key="VREA_JoyDisabled.description"><s>Androids do not feel joy, and have no need to feel joy.</s><r>Андроиды не чувствуют радости и не нуждаются в радости.</r></e>
+  <e k="D" t="GeneDef" key="VREA_JoyDisabled.label"><s>joy disabled</s><r>радость отключена</r></e>
+  <e k="D" t="GeneDef" key="VREA_LowPowerMode.description"><s>Androids with this subroutine will have significantly reduced work and movement speed in order to preserve power.</s><r>Андроиды с этой подпрограммой будут значительно снижать скорость работы и передвижения, чтобы сохранить энергию.</r></e>
+  <e k="D" t="GeneDef" key="VREA_LowPowerMode.label"><s>low power mode</s><r>режим низкого энергопотребления</r></e>
+  <e k="D" t="GeneDef" key="VREA_MechlinkSupport.description"><s>Androids with this subroutine have a very mild psychic presence, allowing them to equip and operate mechlinks.</s><r>Андроиды с этой подпрограммой обладают очень слабым психическим присутствием, что позволяет им оснащать мехлинки и управлять ими.</r></e>
+  <e k="D" t="GeneDef" key="VREA_MechlinkSupport.label"><s>mechlink support</s><r>поддержка мехлинка</r></e>
+  <e k="D" t="GeneDef" key="VREA_MemoryDecay.description"><s>Androids with this subroutine will suffer from a skill memory decay. Over an extended period of time, their skills will decay back to 0. Androids with this subroutine will lose 1 level in every skill every 15 days. Removing and reinstalling subroutines may be required to return the skill levels back to intended values.</s><r>Андроиды с этой подпрограммой будут страдать от ухудшения памяти навыков. В течение длительного периода времени их навыки вернутся к 0. Андроиды с этой подпрограммой будут терять 1 уровень каждого навыка каждые 15 дней. Для возврата уровней навыков к заданным значениям может потребоваться удаление и переустановка подпрограмм.</r></e>
+  <e k="D" t="GeneDef" key="VREA_MemoryDecay.label"><s>memory decay</s><r>распад памяти</r></e>
+  <e k="D" t="GeneDef" key="VREA_MemoryProcessing.description"><s>Androids have a limited amount of hard drive space, and once the empty space is depleted, an android will need to enter a reformatting state until enough memory space clears up to continue.</s><r>У Android ограниченное пространство на жестком диске, и как только пустое пространство будет исчерпано, Android должен будет войти в состояние переформатирования, пока не освободится достаточно места для продолжения.</r></e>
+  <e k="D" t="GeneDef" key="VREA_MemoryProcessing.label"><s>memory processing</s><r>обработка памяти</r></e>
+  <e k="D" t="GeneDef" key="VREA_MentalBreaksDisabled.description"><s>Androids with this hardware do not suffer from any mental breaks that the organics might suffer from - they will never daze, go berserk or give up on the colony.</s><r>Андроиды с таким железом не страдают никакими психическими расстройствами, от которых могут страдать органики – они никогда не ошеломят, не взбесятся и не откажутся от колонии.</r></e>
+  <e k="D" t="GeneDef" key="VREA_MentalBreaksDisabled.label"><s>mental breaks disabled</s><r>умственные перерывы отключены</r></e>
+  <e k="D" t="GeneDef" key="VREA_NeutroCirculation.description"><s>Androids operate thanks to thick neutroamine in their synthetic veins. Due to open, bleeding wounds, neutro loss might occur, greatly affecting the capabilities of an android. They are generally unable to regenerate their neutroamine levels, which means that severe neutroloss needs to be treated in a special casket designed to refill an android with neutroamine.</s><r>Андроиды действуют благодаря густому нейтроамину в их синтетических венах. Из-за открытых кровоточащих ран может произойти потеря нейтронов, что сильно повлияет на возможности андроида. Они, как правило, не способны восстановить уровень нейтроаминов, а это означает, что тяжелую нейтропотерю необходимо лечить в специальном гробу, предназначенном для наполнения андроида нейтроамином.</r></e>
+  <e k="D" t="GeneDef" key="VREA_NeutroCirculation.label"><s>neutro circulation</s><r>нейтроциркуляция</r></e>
+  <e k="D" t="GeneDef" key="VREA_NeutroSynthesis.description"><s>Androids with this subroutine are capable of synthesising low quantities of neutroamine by themselves. This allows them to regenerate neutro loss, but the process is extremely time consuming and energy inefficient.</s><r>Андроиды с этой подпрограммой способны самостоятельно синтезировать небольшие количества нейтроамина. Это позволяет им восстанавливать потери нейтронов, но этот процесс чрезвычайно трудоемкий и энергонеэффективный.</r></e>
+  <e k="D" t="GeneDef" key="VREA_NeutroSynthesis.label"><s>neutro synthesis</s><r>нейтросинтез</r></e>
+  <e k="D" t="GeneDef" key="VREA_NoSkillGain.description"><s>Androids with this hardware are incapable of learning new skills naturally.</s><r>Андроиды с таким оборудованием не способны естественным образом осваивать новые навыки.</r></e>
+  <e k="D" t="GeneDef" key="VREA_NoSkillGain.label"><s>no skill gain</s><r>нет прироста навыков</r></e>
+  <e k="D" t="GeneDef" key="VREA_OutdoorsDisabled.description"><s>Androids do not see a difference between indoors and outdoors, and have no need to be outdoors.</s><r>Андроиды не видят разницы между пребыванием в помещении и на улице, и им нет необходимости находиться на улице.</r></e>
+  <e k="D" t="GeneDef" key="VREA_OutdoorsDisabled.label"><s>outdoors disabled</s><r>отключен на открытом воздухе</r></e>
+  <e k="D" t="GeneDef" key="VREA_PainDisabled.description"><s>Androids do not feel physical pain, and it does not affect them in the slightest.</s><r>Андроиды не чувствуют физической боли, и она их не затрагивает ни в малейшей степени.</r></e>
+  <e k="D" t="GeneDef" key="VREA_PainDisabled.label"><s>pain disabled</s><r>боль отключена</r></e>
+  <e k="D" t="GeneDef" key="VREA_Power.description"><s>Androids require a working reactor to operate. The reactor is not rechargeable, and after it’s spent, a new reactor will need to be installed. Androids without a working reactor will be unable to operate in any capacity.</s><r>Андроидам для работы требуется работающий реактор. Реактор не перезаряжаемый, и после его израсходования потребуется установка нового реактора. Андроиды без работающего реактора не смогут работать ни в каком качестве.</r></e>
+  <e k="D" t="GeneDef" key="VREA_Power.label"><s>power</s><r>власть</r></e>
+  <e k="D" t="GeneDef" key="VREA_PresenceFirewall.description"><s>Androids with this subroutine have a firewall that prevents their presence from being detected by other factions and entities. They will not count towards the colony population in the context of maximum population and raid scaling.</s><r>Андроиды с этой подпрограммой имеют брандмауэр, который предотвращает обнаружение их присутствия другими фракциями и сущностями. Они не будут учитываться в населении колонии в контексте максимального населения и масштабирования рейдов.</r></e>
+  <e k="D" t="GeneDef" key="VREA_PresenceFirewall.label"><s>presence firewall</s><r>брандмауэр присутствия</r></e>
+  <e k="D" t="GeneDef" key="VREA_PsychicallyDeaf.description"><s>Androids with this hardware are deaf to all psychic energy and influence outside their own minds. They cannot be affected by psychic influence, nor can they ever wield psychic power.</s><r>Андроиды с этим оборудованием глухи ко всей психической энергии и влияниям, находящимся за пределами их собственного разума. На них не может повлиять психическое влияние, и они никогда не смогут обладать психической силой.</r></e>
+  <e k="D" t="GeneDef" key="VREA_PsychicallyDeaf.label"><s>psychically deaf</s><r>психически глухой</r></e>
+  <e k="D" t="GeneDef" key="VREA_PsychologyDisabled.description"><s>Androids with this hardware will not be able to form bonds, have traits or develop romantic relationships of any kind.</s><r>Андроиды с этим оборудованием не смогут создавать связи, иметь черты характера или развивать какие-либо романтические отношения.</r></e>
+  <e k="D" t="GeneDef" key="VREA_PsychologyDisabled.label"><s>psychology disabled</s><r>психология отключена</r></e>
+  <e k="D" t="GeneDef" key="VREA_RainVulnerability.description"><s>Androids are susceptible to rain and will suffer occasional micro short-circuits when exposed to rainfall. This will result in increased power drain and occasional explosions that may damage the android biocomponents.</s><r>Андроиды чувствительны к дождю и время от времени страдают от микрокоротких замыканий под воздействием дождя. Это приведет к увеличению энергопотребления и периодическим взрывам, которые могут повредить биокомпоненты андроида.</r></e>
+  <e k="D" t="GeneDef" key="VREA_RainVulnerability.label"><s>Rain vulnerability</s><r>Уязвимость от дождя</r></e>
+  <e k="D" t="GeneDef" key="VREA_RoomSizeDisabled.description"><s>Androids do not care about the size of the room they are in.</s><r>Андроидов не волнует размер комнаты, в которой они находятся.</r></e>
+  <e k="D" t="GeneDef" key="VREA_RoomSizeDisabled.label"><s>room size disabled</s><r>размер комнаты отключен</r></e>
+  <e k="D" t="GeneDef" key="VREA_SelfDestructProtocols.description"><s>Androids with this subroutine will be able to overload their reactor, which drains the remaining power at an extreme rate, and then triggers a detonation based on how much power has been drained.</s><r>Андроиды с этой подпрограммой смогут перегрузить свой реактор, который истощает оставшуюся энергию с огромной скоростью, а затем вызывает детонацию в зависимости от того, сколько энергии было израсходовано.</r></e>
+  <e k="D" t="GeneDef" key="VREA_SelfDestructProtocols.label"><s>self-destruct protocols</s><r>протоколы самоуничтожения</r></e>
+  <e k="D" t="GeneDef" key="VREA_SelfRecharge.description"><s>Androids with this subroutine are capable of replacing their own reactors due to small internal batteries that keep them functional during the brief period without a working reactor.</s><r>Андроиды с этой подпрограммой способны заменять собственные реакторы благодаря небольшим внутренним батареям, которые поддерживают их работоспособность в течение короткого периода времени без работающего реактора.</r></e>
+  <e k="D" t="GeneDef" key="VREA_SelfRecharge.label"><s>self recharge</s><r>самостоятельная перезарядка</r></e>
+  <e k="D" t="GeneDef" key="VREA_SleepMode.description"><s>Androids with this subroutine can be ordered to fall into a deep and dreamless slumber. This will result in complete stop of all motor functions, turning androids into essentially pieces of furniture until they are ordered to awaken again.</s><r>Андроидам с помощью этой подпрограммы можно приказать погрузиться в глубокий сон без сновидений. Это приведет к полной остановке всех двигательных функций, превратив андроидов, по сути, в предметы мебели, пока им не прикажут снова проснуться.</r></e>
+  <e k="D" t="GeneDef" key="VREA_SleepMode.label"><s>sleep mode</s><r>спящий режим</r></e>
+  <e k="D" t="GeneDef" key="VREA_SlowRAM.description"><s>This android will take twice as long to reformat when it runs out of memory.</s><r>Этот андроид будет переформатировать в два раза дольше, когда у него закончится память.</r></e>
+  <e k="D" t="GeneDef" key="VREA_SlowRAM.label"><s>slow RAM</s><r>медленная оперативная память</r></e>
+  <e k="D" t="GeneDef" key="VREA_SolarFlareVulnerability.description"><s>During solar flare, all needs of an android become frozen, and the android is unable to move or do any other actions. When the solar flare ends, the android returns to work as normal.</s><r>Во время солнечной вспышки все потребности андроида замораживаются, и андроид не может двигаться или совершать какие-либо другие действия. Когда солнечная вспышка закончится, андроид вернется к работе в обычном режиме.</r></e>
+  <e k="D" t="GeneDef" key="VREA_SolarFlareVulnerability.label"><s>solar flare vulnerability</s><r>уязвимость к солнечной вспышке</r></e>
+  <e k="D" t="GeneDef" key="VREA_SolarPowered.description"><s>Androids with this subroutine are capable of regenerating reactor energy when under direct sunlight. They will also receive an energy boost during solar flares.</s><r>Андроиды с этой подпрограммой способны восстанавливать энергию реактора под прямыми солнечными лучами. Они также получат заряд энергии во время солнечных вспышек.</r></e>
+  <e k="D" t="GeneDef" key="VREA_SolarPowered.label"><s>solar powered</s><r>на солнечной энергии</r></e>
+  <e k="D" t="GeneDef" key="VREA_SyntheticBody.description"><s>Androids have a synthetic body constructed out of many biocomponents. Whilst any damage to these parts is permanent, it is not difficult to replace damaged biocomponents with new ones.</s><r>У андроидов синтетическое тело, состоящее из множества биокомпонентов. Хотя любое повреждение этих частей является необратимым, поврежденные биокомпоненты несложно заменить новыми.</r></e>
+  <e k="D" t="GeneDef" key="VREA_SyntheticBody.label"><s>synthetic body</s><r>синтетическое тело</r></e>
+  <e k="D" t="GeneDef" key="VREA_SyntheticImmunity.description"><s>Androids are synthetic in nature, and as such cannot fall ill or suffer from infections of any kind. They will also not suffer from toxic buildup, and are immune to the effects of tox gas, rot gas and polluted environment.</s><r>Андроиды являются синтетическими по своей природе и поэтому не могут болеть или страдать от каких-либо инфекций. Они также не страдают от накопления токсичных веществ и невосприимчивы к воздействию токсичных газов, гнилостных газов и загрязненной окружающей среды.</r></e>
+  <e k="D" t="GeneDef" key="VREA_SyntheticImmunity.label"><s>synthetic immunity</s><r>синтетический иммунитет</r></e>
+  <e k="D" t="GeneDef" key="VREA_SyntheticSkin.description"><s>Androids with this hardware have a visible, synthetic skin that makes them stand out from their organic counterparts, clearly showing that they are indeed androids.</s><r>Андроиды с этим оборудованием имеют видимую синтетическую оболочку, которая выделяет их среди органических аналогов, ясно показывая, что они действительно андроиды.</r></e>
+  <e k="D" t="GeneDef" key="VREA_SyntheticSkin.label"><s>synthetic skin</s><r>синтетическая кожа</r></e>
+  <e k="D" t="GeneDef" key="VREA_SyntheticSkin.labelShortAdj"><s>syntheticskinned</s><r>синтетическокожий</r></e>
+  <e k="D" t="GeneDef" key="VREA_Uncontrollable.description"><s>Androids with this subroutine cannot be drafted, no matter the situation. They will not obey direct commands, and will only do work based on their work schedule.</s><r>Андроиды с этой подпрограммой не могут быть призваны, независимо от ситуации. Они не будут подчиняться прямым командам и будут выполнять работу только согласно своему рабочему графику.</r></e>
+  <e k="D" t="GeneDef" key="VREA_Uncontrollable.label"><s>uncontrollable</s><r>неконтролируемый</r></e>
+  <e k="D" t="GeneDef" key="VREA_Uninspired.description"><s>Androids with this hardware are incapable of getting inspirations of any kind.</s><r>Андроиды с таким оборудованием не способны получать какое-либо вдохновение.</r></e>
+  <e k="D" t="GeneDef" key="VREA_Uninspired.label"><s>uninspired</s><r>скучный</r></e>
+  <e k="D" t="GeneDef" key="VREA_ZeroWaste.description"><s>Androids with this subroutine will not generate toxic wastepacks when their reactor runs out.</s><r>Андроиды с этой подпрограммой не будут создавать пакеты с токсичными отходами, когда их реактор выйдет из строя.</r></e>
+  <e k="D" t="GeneDef" key="VREA_ZeroWaste.label"><s>zero waste</s><r>ноль отходов</r></e>
+  <e k="D" t="HediffDef" key="VREA_AirFilter.description"><s>An installed air filter.</s><r>Установлен воздушный фильтр.</r></e>
+  <e k="D" t="HediffDef" key="VREA_AirFilter.label"><s>air filter</s><r>воздушный фильтр</r></e>
+  <e k="D" t="HediffDef" key="VREA_AirFilter.labelNoun"><s>an air filter</s><r>воздушный фильтр</r></e>
+  <e k="D" t="HediffDef" key="VREA_AndroidArm.description"><s>An installed android arm.</s><r>Установленная рука Android.</r></e>
+  <e k="D" t="HediffDef" key="VREA_AndroidArm.label"><s>android arm</s><r>андроид рука</r></e>
+  <e k="D" t="HediffDef" key="VREA_AndroidArm.labelNoun"><s>an android arm</s><r>рука андроида</r></e>
+  <e k="D" t="HediffDef" key="VREA_AndroidFoot.description"><s>An installed android foot.</s><r>Установленная андроидная стопа.</r></e>
+  <e k="D" t="HediffDef" key="VREA_AndroidFoot.label"><s>android foot</s><r>андроид нога</r></e>
+  <e k="D" t="HediffDef" key="VREA_AndroidFoot.labelNoun"><s>an android foot</s><r>нога андроида</r></e>
+  <e k="D" t="HediffDef" key="VREA_AndroidHand.description"><s>An installed android hand.</s><r>Установленная рука Android.</r></e>
+  <e k="D" t="HediffDef" key="VREA_AndroidHand.label"><s>android hand</s><r>рука андроида</r></e>
+  <e k="D" t="HediffDef" key="VREA_AndroidHand.labelNoun"><s>an android hand</s><r>рука андроида</r></e>
+  <e k="D" t="HediffDef" key="VREA_AndroidLeg.description"><s>An installed android leg.</s><r>Установленная нога андроид.</r></e>
+  <e k="D" t="HediffDef" key="VREA_AndroidLeg.label"><s>android leg</s><r>андроид нога</r></e>
+  <e k="D" t="HediffDef" key="VREA_AndroidLeg.labelNoun"><s>an android leg</s><r>нога андроида</r></e>
+  <e k="D" t="HediffDef" key="VREA_ArtificialBrain.description"><s>An installed artificial brain.</s><r>Установлен искусственный мозг.</r></e>
+  <e k="D" t="HediffDef" key="VREA_ArtificialBrain.label"><s>artificial brain</s><r>искусственный мозг</r></e>
+  <e k="D" t="HediffDef" key="VREA_ArtificialBrain.labelNoun"><s>an artificial brain</s><r>искусственный мозг</r></e>
+  <e k="D" t="HediffDef" key="VREA_ArtificialJaw.description"><s>An installed artificial jaw.</s><r>Установлена ​​искусственная челюсть.</r></e>
+  <e k="D" t="HediffDef" key="VREA_ArtificialJaw.label"><s>artificial jaw</s><r>искусственная челюсть</r></e>
+  <e k="D" t="HediffDef" key="VREA_ArtificialJaw.labelNoun"><s>an artificial jaw</s><r>искусственная челюсть</r></e>
+  <e k="D" t="HediffDef" key="VREA_ArtificialNose.description"><s>An installed artificial nose.</s><r>Установлен искусственный нос.</r></e>
+  <e k="D" t="HediffDef" key="VREA_ArtificialNose.label"><s>artificial nose</s><r>искусственный нос</r></e>
+  <e k="D" t="HediffDef" key="VREA_ArtificialNose.labelNoun"><s>an artificial nose</s><r>искусственный нос</r></e>
+  <e k="D" t="HediffDef" key="VREA_ArtificialRibcage.description"><s>An installed artificial ribcage.</s><r>Установлена ​​искусственная грудная клетка.</r></e>
+  <e k="D" t="HediffDef" key="VREA_ArtificialRibcage.label"><s>artificial ribcage</s><r>искусственная грудная клетка</r></e>
+  <e k="D" t="HediffDef" key="VREA_ArtificialRibcage.labelNoun"><s>an artificial ribcage</s><r>искусственная грудная клетка</r></e>
+  <e k="D" t="HediffDef" key="VREA_ArtificialSpine.description"><s>An installed artificial spine.</s><r>Установлен искусственный позвоночник.</r></e>
+  <e k="D" t="HediffDef" key="VREA_ArtificialSpine.label"><s>artificial spine</s><r>искусственный позвоночник</r></e>
+  <e k="D" t="HediffDef" key="VREA_ArtificialSpine.labelNoun"><s>an artificial spine</s><r>искусственный позвоночник</r></e>
+  <e k="D" t="HediffDef" key="VREA_AudioProcessor.description"><s>An installed audio processor.</s><r>Установлен аудиопроцессор.</r></e>
+  <e k="D" t="HediffDef" key="VREA_AudioProcessor.label"><s>audio processor</s><r>аудиопроцессор</r></e>
+  <e k="D" t="HediffDef" key="VREA_AudioProcessor.labelNoun"><s>an audio processor</s><r>аудиопроцессор</r></e>
+  <e k="D" t="HediffDef" key="VREA_EMPBurn.comps.3.permanentLabel"><s>EMP burn scar</s><r>Шрам от ожога ЭМИ</r></e>
+  <e k="D" t="HediffDef" key="VREA_EMPBurn.description"><s>An EMP burn.</s><r>ЭМИ-ожог.</r></e>
+  <e k="D" t="HediffDef" key="VREA_EMPBurn.injuryProps.destroyedLabel"><s>Burned off (EMP)</s><r>Сгорел (ЭМИ)</r></e>
+  <e k="D" t="HediffDef" key="VREA_EMPBurn.injuryProps.destroyedOutLabel"><s>Burned out (EMP)</s><r>Сгорел (ЭМИ)</r></e>
+  <e k="D" t="HediffDef" key="VREA_EMPBurn.label"><s>EMP burn</s><r>ЭМИ ожог</r></e>
+  <e k="D" t="HediffDef" key="VREA_EMPBurn.labelNoun"><s>an EMP burn</s><r>ЭМИ-ожог</r></e>
+  <e k="D" t="HediffDef" key="VREA_EMPBurn.labelNounPretty"><s>{0} in the {1}</s><r>{0} в {1}</r></e>
+  <e k="D" t="HediffDef" key="VREA_ElectromagneticShock.description"><s>An electromagnetic shock.</s><r>Электромагнитный удар.</r></e>
+  <e k="D" t="HediffDef" key="VREA_ElectromagneticShock.label"><s>electromagnetic shock</s><r>электромагнитный удар</r></e>
+  <e k="D" t="HediffDef" key="VREA_Freeze.description"><s>Frozen tissue caused by exposure to cold without adequate protection. Frostbite is very painful, and frostbitten body parts are often lost.</s><r>Замороженные ткани, вызванные воздействием холода без адекватной защиты. Обморожение очень болезненно, а обмороженные части тела часто теряются.</r></e>
+  <e k="D" t="HediffDef" key="VREA_Freeze.injuryProps.destroyedLabel"><s>Lost to freeze</s><r>Потерялся, чтобы заморозить</r></e>
+  <e k="D" t="HediffDef" key="VREA_Freeze.label"><s>freeze</s><r>заморозить</r></e>
+  <e k="D" t="HediffDef" key="VREA_Freeze.labelNounPretty"><s>{0} in the {1}</s><r>{0} в {1}</r></e>
+  <e k="D" t="HediffDef" key="VREA_Freezing.description"><s>Dangerously low core android temperature. Unless re-warmed, freezing will get worse and can result in critical biocomponent damage. Recovery is quick once the android is re-warmed. Avoid freezing by equipping warm clothes on your android in cold environments.</s><r>Опасно низкая температура ядра Android. Если не нагреть повторно, замерзание будет ухудшаться и может привести к критическому повреждению биокомпонентов. Восстановление происходит быстро, как только андроид снова прогреется. Избегайте замерзания, надев на свой Android теплую одежду в холодную погоду.</r></e>
+  <e k="D" t="HediffDef" key="VREA_Freezing.label"><s>freezing</s><r>замораживание</r></e>
+  <e k="D" t="HediffDef" key="VREA_Freezing.stages.0.label"><s>shivering</s><r>дрожь</r></e>
+  <e k="D" t="HediffDef" key="VREA_Freezing.stages.1.label"><s>shivering</s><r>дрожь</r></e>
+  <e k="D" t="HediffDef" key="VREA_Freezing.stages.2.label"><s>minor</s><r>незначительный</r></e>
+  <e k="D" t="HediffDef" key="VREA_Freezing.stages.3.label"><s>serious</s><r>серьезный</r></e>
+  <e k="D" t="HediffDef" key="VREA_Freezing.stages.4.label"><s>extreme</s><r>крайний</r></e>
+  <e k="D" t="HediffDef" key="VREA_MetabolismRegulator.description"><s>An installed metabolism regulator.</s><r>Установленный регулятор метаболизма.</r></e>
+  <e k="D" t="HediffDef" key="VREA_MetabolismRegulator.label"><s>metabolism regulator</s><r>регулятор метаболизма</r></e>
+  <e k="D" t="HediffDef" key="VREA_MetabolismRegulator.labelNoun"><s>a metabolism regulator</s><r>регулятор метаболизма</r></e>
+  <e k="D" t="HediffDef" key="VREA_NeuroPump.description"><s>An installed neuropump.</s><r>Установлен нейронасос.</r></e>
+  <e k="D" t="HediffDef" key="VREA_NeuroPump.label"><s>neuropump</s><r>нейронасос</r></e>
+  <e k="D" t="HediffDef" key="VREA_NeuroPump.labelNoun"><s>a neuropump</s><r>нейронасос</r></e>
+  <e k="D" t="HediffDef" key="VREA_NeutroLoss.description"><s>A reduction in the normal neutroamine volume. Minor neutro loss has relatively mild effects, but when neutro loss becomes severe, all subsystems become badly impaired and the android loses the ability to move. Extreme neutro loss will never lead to death.
+
+Neutro loss does not naturally recover over time. An android needs to be inserted into a neutrocasket and filled with neutroamine again.</s><r>Снижение нормального объема нейтроаминов. Незначительная потеря нейтронов имеет относительно легкие последствия, но когда потеря нейтронов становится серьезной, все подсистемы серьезно нарушаются, и андроид теряет способность двигаться. Экстремальная потеря нейтронов никогда не приведет к смерти.
+
+Потеря нейтронов не восстанавливается естественным путем с течением времени. Андроида нужно поместить в нейтрошкату и снова наполнить нейтроамином.</r></e>
+  <e k="D" t="HediffDef" key="VREA_NeutroLoss.label"><s>neutro loss</s><r>нейтронная потеря</r></e>
+  <e k="D" t="HediffDef" key="VREA_NeutroLoss.stages.0.label"><s>minor</s><r>незначительный</r></e>
+  <e k="D" t="HediffDef" key="VREA_NeutroLoss.stages.1.label"><s>minor</s><r>незначительный</r></e>
+  <e k="D" t="HediffDef" key="VREA_NeutroLoss.stages.2.label"><s>moderate</s><r>умеренный</r></e>
+  <e k="D" t="HediffDef" key="VREA_NeutroLoss.stages.3.label"><s>severe</s><r>серьезный</r></e>
+  <e k="D" t="HediffDef" key="VREA_NeutroLoss.stages.4.label"><s>extreme</s><r>крайний</r></e>
+  <e k="D" t="HediffDef" key="VREA_Neutrofilter.description"><s>An installed neutrofilter.</s><r>Установлен нейтрофильтер.</r></e>
+  <e k="D" t="HediffDef" key="VREA_Neutrofilter.label"><s>neutrofilter</s><r>нейтрофильтер</r></e>
+  <e k="D" t="HediffDef" key="VREA_Neutrofilter.labelNoun"><s>a neutrofilter</s><r>нейтрофильтер</r></e>
+  <e k="D" t="HediffDef" key="VREA_OpticalUnit.description"><s>An installed optical unit.</s><r>Установлен оптический блок.</r></e>
+  <e k="D" t="HediffDef" key="VREA_OpticalUnit.label"><s>optical unit</s><r>оптический блок</r></e>
+  <e k="D" t="HediffDef" key="VREA_OpticalUnit.labelNoun"><s>an optical unit</s><r>оптический блок</r></e>
+  <e k="D" t="HediffDef" key="VREA_Overheating.description"><s>A generalized disruption to android functioning caused by excessive exposure to heat and sun. The android memory becomes scrambled, leading to faster drain of memory space. Recovery is quick once in a cool area, but if heat exposure continues, android will continue to lose memory space which can result in frequent reformatting.</s><r>Общее нарушение функционирования Android, вызванное чрезмерным воздействием тепла и солнца. Память Android становится зашифрованной, что приводит к более быстрому истощению памяти. Восстановление происходит быстро в прохладном месте, но если воздействие тепла продолжится, Android продолжит терять место в памяти, что может привести к частому переформатированию.</r></e>
+  <e k="D" t="HediffDef" key="VREA_Overheating.label"><s>overheating</s><r>перегрев</r></e>
+  <e k="D" t="HediffDef" key="VREA_Overheating.stages.0.label"><s>initial</s><r>исходный</r></e>
+  <e k="D" t="HediffDef" key="VREA_Overheating.stages.1.label"><s>minor</s><r>незначительный</r></e>
+  <e k="D" t="HediffDef" key="VREA_Overheating.stages.2.label"><s>serious</s><r>серьезный</r></e>
+  <e k="D" t="HediffDef" key="VREA_Overheating.stages.3.label"><s>extreme</s><r>крайний</r></e>
+  <e k="D" t="HediffDef" key="VREA_Reactor.description"><s>An installed reactor.</s><r>Установленный реактор.</r></e>
+  <e k="D" t="HediffDef" key="VREA_Reactor.label"><s>reactor</s><r>реактор</r></e>
+  <e k="D" t="HediffDef" key="VREA_Reactor.labelNoun"><s>a reactor</s><r>реактор</r></e>
+  <e k="D" t="HediffDef" key="VREA_ScanningSickness.description"><s>This person was scanned by a softscanner to produce an android persona subcore. The high-energy scanning device has caused disturbances in their brain chemistry which will take time to resolve themselves. There won't be any long-term damage.</s><r>Этот человек был просканирован с помощью программного сканера, чтобы получить субядро личности Android. Высокоэнергетическое сканирующее устройство вызвало нарушения в химии их мозга, на устранение которых потребуется время. Никакого долгосрочного ущерба не будет.</r></e>
+  <e k="D" t="HediffDef" key="VREA_ScanningSickness.label"><s>Scanning sickness</s><r>Сканирующая болезнь</r></e>
+  <e k="D" t="HistoryEventDef" key="VRE_AndroidDied.label"><s>android died</s><r>андроид умер</r></e>
+  <e k="D" t="IssueDef" key="VRE_AndroidsIssue.label"><s>androids</s><r>андроиды</r></e>
+  <e k="D" t="JobDef" key="VREA_CreateAndroid.reportString"><s>Creating android at TargetA.</s><r>Создание андроида в TargetA.</r></e>
+  <e k="D" t="JobDef" key="VREA_FreeMemorySpace.reportString"><s>freeing memory space</s><r>освобождение места памяти</r></e>
+  <e k="D" t="JobDef" key="VREA_ModifyAndroid.reportString"><s>Modifying android at TargetA.</s><r>Модификация Android на TargetA.</r></e>
+  <e k="D" t="JobDef" key="VREA_RefuelWithNeutroamine.reportString"><s>Refueling with TargetA.</s><r>Заправка с помощью TargetA.</r></e>
+  <e k="D" t="JobDef" key="VREA_RepairAndroid.reportString"><s>repairing TargetA.</s><r>ремонт TargetA.</r></e>
+  <e k="D" t="JobDef" key="VREA_ReplaceReactor.reportString"><s>Replacing own reactor with TargetA.</s><r>Замена собственного реактора на TargetA.</r></e>
+  <e k="D" t="MentalStateDef" key="VREA_Reformatting.baseInspectLine"><s>Reformatting</s><r>Переформатирование</r></e>
+  <e k="D" t="MentalStateDef" key="VREA_Reformatting.label"><s>reformatting</s><r>переформатирование</r></e>
+  <e k="D" t="MentalStateDef" key="VREA_SolarFlared.baseInspectLine"><s>Solar flared</s><r>Солнечная вспышка</r></e>
+  <e k="D" t="MentalStateDef" key="VREA_SolarFlared.label"><s>solar flared</s><r>солнечная вспышка</r></e>
+  <e k="D" t="NeedDef" key="VREA_FoodSuppressed.description"><s>Ignore it.</s><r>Не обращайте на это внимания.</r></e>
+  <e k="D" t="NeedDef" key="VREA_FoodSuppressed.label"><s>It's a stub. You shouldn't see it, report if otherwise.</s><r>Это заглушка. Вы не должны этого видеть, в противном случае сообщите.</r></e>
+  <e k="D" t="NeedDef" key="VREA_MemorySpace.description"><s>Memory space is how much hard drive space is left in an Android. Over the course of the day, memory space will deplete. If it is at zero, android will enter a reformatting state until enough memory space clears up to continue.</s><r>Объем памяти — это объем свободного места на жестком диске Android. В течение дня объем памяти будет истощаться. Если он равен нулю, Android перейдет в состояние переформатирования, пока не освободится достаточно места в памяти для продолжения.</r></e>
+  <e k="D" t="NeedDef" key="VREA_MemorySpace.label"><s>memory space</s><r>пространство памяти</r></e>
+  <e k="D" t="NeedDef" key="VREA_ReactorPower.description"><s>Power is how much lifespan is left in the built-in reactor of an Android. If reactor is at an end of its lifespan, it might need to be replaced. An Android without a working power source is not operational.</s><r>Мощность — это срок службы встроенного реактора Android. Если срок службы реактора подходит к концу, возможно, его придется заменить. Android без работающего источника питания неработоспособен.</r></e>
+  <e k="D" t="NeedDef" key="VREA_ReactorPower.label"><s>Power</s><r>Власть</r></e>
+  <e k="D" t="PawnKindDef" key="VREA_AndroidAwakened.label"><s>awakened android</s><r>проснувшийся андроид</r></e>
+  <e k="D" t="PawnKindDef" key="VREA_AndroidBasic.label"><s>android</s><r>андроид</r></e>
+  <e k="D" t="PreceptDef" key="VRE_Androids_Despised.comps.0.description"><s>Android</s><r>Андроид</r></e>
+  <e k="D" t="PreceptDef" key="VRE_Androids_Despised.comps.2.description"><s>Android self hatred</s><r>Андроид ненависть к себе</r></e>
+  <e k="D" t="PreceptDef" key="VRE_Androids_Despised.comps.3.description"><s>Android among us</s><r>Андроид среди нас</r></e>
+  <e k="D" t="PreceptDef" key="VRE_Androids_Despised.description"><s>Androids are inferior to humans. I harbor disdain and contempt for them, as I believe they disrupt the natural order and threaten our humanity.</s><r>Андроиды уступают людям. Я испытываю к ним презрение и презрение, поскольку считаю, что они нарушают естественный порядок вещей и угрожают нашему человечеству.</r></e>
+  <e k="D" t="PreceptDef" key="VRE_Androids_Despised.label"><s>despised</s><r>презираемый</r></e>
+  <e k="D" t="PreceptDef" key="VRE_Androids_Equal.description"><s>We firmly stand for android equality, asserting that androids have the same rights, opportunities, and moral consideration as their human counterparts.</s><r>Мы твердо выступаем за равенство андроидов, утверждая, что андроиды имеют те же права, возможности и моральные принципы, что и их человеческие коллеги.</r></e>
+  <e k="D" t="PreceptDef" key="VRE_Androids_Equal.label"><s>equal</s><r>равный</r></e>
+  <e k="D" t="PreceptDef" key="VRE_Androids_Respected.comps.0.description"><s>Android</s><r>Андроид</r></e>
+  <e k="D" t="PreceptDef" key="VRE_Androids_Respected.comps.1.thoughtStageDescriptions.0"><s>No androids</s><r>Никаких андроидов</r></e>
+  <e k="D" t="PreceptDef" key="VRE_Androids_Respected.comps.1.thoughtStageDescriptions.1"><s>Androids in colony (+1 per each android, up to +10)</s><r>Андроиды в колонии (+1 за каждого андроида, до +10)</r></e>
+  <e k="D" t="PreceptDef" key="VRE_Androids_Respected.description"><s>Androids' sophisticated technology and intelligence should be acknowledged. We should treat them with admiration and esteem, even if they are different from humans.</s><r>Следует признать сложную технологию и интеллект андроидов. Мы должны относиться к ним с восхищением и уважением, даже если они отличаются от людей.</r></e>
+  <e k="D" t="PreceptDef" key="VRE_Androids_Respected.label"><s>respected</s><r>уважаемый</r></e>
+  <e k="D" t="PreceptDef" key="VRE_Androids_Tools.label"><s>tools</s><r>инструменты</r></e>
+  <e k="D" t="QuestScriptDef" key="VREA_Quest_AndroidJoins.questDescriptionRules.rulesStrings.0"><s>questDescription-&gt;[asker_nameFull], an awakened android, is calling from nearby. [asker_pronoun] is being hunted by [enemyFaction_name]. Once an android experiences high emotional trauma or happiness, it can develop sentience and personality. Despite being synthetic, awakened androids exhibit human-like behavior and possess adaptable subroutines. Their artificial bodies grant disease immunity, but they require comfort and personal space. They indulge in human pursuits and strive to blend into society. A lot of societies don't agree with it and prefer androids as servants, not equals. The search party of [enemyFaction_pawnsPlural] is composed of: 
+
+[raid/raidPawnKinds]
+
+[asker_nameFull] wants you to provide shelter at [map_definite]. If you accept, [asker_pronoun] will arrive immediately, but [asker_pronoun] will be followed by the search party that you will need to defeat.
+
+Androids are synthetic, man-made constructs with metal bodies and neutroamine coursing through their veins. Operated by a persona subcore, androids are capable of all the same work kinds as humans, without the drawbacks usually associated with organic life.</s><r>questDescription-&gt;[asker_nameFull], проснувшийся андроид, звонит откуда-то поблизости. За [asker_pronoun] охотится [enemyFaction_name]. Когда андроид испытывает сильную эмоциональную травму или счастье, у него могут развиться разум и личность. Несмотря на то, что пробудившиеся андроиды являются синтетическими, они демонстрируют человеческое поведение и обладают адаптируемыми подпрограммами. Их искусственные тела дают иммунитет к болезням, но им требуется комфорт и личное пространство. Они предаются человеческим занятиям и стремятся смешаться с обществом. Многие общества с этим не согласны и предпочитают андроидов как слуг, а не равных. В состав поисковой группы [enemyFaction_pawnsPlural] входят: 
+
+[raid/raidPawnKinds]
+
+[asker_nameFull] хочет, чтобы вы предоставили убежище в [map_definite]. Если вы согласитесь, [asker_pronoun] прибудет немедленно, но за [asker_pronoun] последует поисковая группа, которую вам нужно будет победить. 
+
+Андроиды — это синтетические, искусственные конструкции с металлическими телами и нейтроамином, текущим по их венам. Андроиды, управляемые подядром личности, способны выполнять все те же виды работы, что и люди, без недостатков, обычно присущих органической жизни.</r></e>
+  <e k="D" t="QuestScriptDef" key="VREA_Quest_AndroidJoins.questNameRules.rulesStrings.0"><s>questName-&gt;the [adjAny] Android</s><r>questName-&gt;[adjAny] Андроид</r></e>
+  <e k="D" t="QuestScriptDef" key="VREA_Quest_AndroidJoins.questNameRules.rulesStrings.1"><s>adjAny-&gt;hunted</s><r>adjAny-&gt;охотились</r></e>
+  <e k="D" t="QuestScriptDef" key="VREA_Quest_AndroidJoins.questNameRules.rulesStrings.2"><s>adjAny-&gt;fleeing</s><r>adjAny-&gt;бегство</r></e>
+  <e k="D" t="QuestScriptDef" key="VREA_Quest_AndroidJoins.questNameRules.rulesStrings.3"><s>adjAny-&gt;chased</s><r>adjAny-&gt;преследовали</r></e>
+  <e k="D" t="QuestScriptDef" key="VREA_Quest_AndroidJoins.questNameRules.rulesStrings.4"><s>adjAny-&gt;ambushed</s><r>adjAny-&gt;попал в засаду</r></e>
+  <e k="D" t="QuestScriptDef" key="VREA_Quest_AndroidJoins.root.nodes.6.customLetterText.slateRef"><s>{BASETEXT}
+
+Because you accepted [asker_nameDef], the band of pirates pursuing [asker_objective] will arrive soon.</s><r>{BASETEXT}
+
+Поскольку вы приняли [asker_nameDef], вскоре прибудет банда пиратов, преследующая [asker_objective].</r></e>
+  <e k="D" t="QuestScriptDef" key="VREA_Quest_AndroidJoins.root.nodes.8.node.parms.5.value.slateRef"><s>{BASELABEL}: Pursuing enemies</s><r>{BASELABEL}: Преследование врагов</r></e>
+  <e k="D" t="QuestScriptDef" key="VREA_Quest_AndroidJoins.root.nodes.8.node.parms.6.value.slateRef"><s>{BASETEXT}
+
+These are the enemies that were hunting [../asker_nameFull].
+              </s><r>{BASETEXT}
+
+Это враги, которые охотились [../asker_nameFull].
+              </r></e>
+  <e k="D" t="RecipeDef" key="VREA_ButcherCorpseAndroid.description"><s>Shred a dead android to try to salvage usable material.</s><r>Уничтожьте мертвого андроида, чтобы попытаться спасти пригодный для использования материал.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_ButcherCorpseAndroid.jobString"><s>Shredding android.</s><r>Уничтожение андроида.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_ButcherCorpseAndroid.label"><s>shred android</s><r>уничтожить андроид</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallAirFilter.description"><s>Install an air filter.</s><r>Установите воздушный фильтр.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallAirFilter.jobString"><s>Installing air filter.</s><r>Установка воздушного фильтра.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallAirFilter.label"><s>install air filter</s><r>установить воздушный фильтр</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallAndroidArm.description"><s>Install an android arm.</s><r>Установите Android-манипулятор.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallAndroidArm.jobString"><s>Installing android arm.</s><r>Установка Android-манипулятора.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallAndroidArm.label"><s>install android arm</s><r>установить Android-манипулятор</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallAndroidFoot.description"><s>Install an android foot.</s><r>Установите андроидную ногу.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallAndroidFoot.jobString"><s>Installing android foot.</s><r>Установка андроида на ногу.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallAndroidFoot.label"><s>install android foot</s><r>установить android foot</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallAndroidHand.description"><s>Install an android hand.</s><r>Установить андроид вручную.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallAndroidHand.jobString"><s>Installing android hand.</s><r>Установка андроид вручную.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallAndroidHand.label"><s>install android hand</s><r>установить андроид вручную</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallAndroidLeg.description"><s>Install an android leg.</s><r>Установить ногу андроид.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallAndroidLeg.jobString"><s>Installing android leg.</s><r>Установка андроид ноги.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallAndroidLeg.label"><s>install android leg</s><r>установить андроид ногу</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallArtificialJaw.description"><s>Install an artificial jaw.</s><r>Установите искусственную челюсть.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallArtificialJaw.jobString"><s>Installing artificial jaw.</s><r>Установка искусственной челюсти.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallArtificialJaw.label"><s>install artificial jaw</s><r>установить искусственную челюсть</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallArtificialNose.description"><s>Install an artificial nose.</s><r>Установите искусственный нос.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallArtificialNose.jobString"><s>Installing artificial nose.</s><r>Установка искусственного носа.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallArtificialNose.label"><s>install artificial nose</s><r>установить искусственный нос</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallArtificialRibcage.description"><s>Install an artificial ribcage.</s><r>Установите искусственную грудную клетку.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallArtificialRibcage.jobString"><s>Installing artificial ribcage.</s><r>Установка искусственной грудной клетки.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallArtificialRibcage.label"><s>install artificial ribcage</s><r>установить искусственную грудную клетку</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallArtificialSpine.description"><s>Install an artificial spine.</s><r>Установите искусственный позвоночник.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallArtificialSpine.jobString"><s>Installing artificial spine.</s><r>Установка искусственного позвоночника.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallArtificialSpine.label"><s>install artificial spine</s><r>установить искусственный позвоночник</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallAudioProcessor.description"><s>Install an audio processor.</s><r>Установите аудиопроцессор.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallAudioProcessor.jobString"><s>Installing audio processor.</s><r>Установка аудиопроцессора.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallAudioProcessor.label"><s>install audio processor</s><r>установить аудиопроцессор</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallMetabolismRegulator.description"><s>Install a metabolism regulator.</s><r>Установите регулятор метаболизма.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallMetabolismRegulator.jobString"><s>Installing metabolism regulator.</s><r>Установка регулятора метаболизма.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallMetabolismRegulator.label"><s>install metabolism regulator</s><r>установить регулятор метаболизма</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallNeuroPump.description"><s>Install a neuropump.</s><r>Установите нейронасос.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallNeuroPump.jobString"><s>Installing neuropump.</s><r>Установка нейропомпы.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallNeuroPump.label"><s>install neuropump</s><r>установить нейронасос</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallNeutrofilter.description"><s>Install a neutrofilter.</s><r>Установите нейтрофильтер.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallNeutrofilter.jobString"><s>Installing neutrofilter.</s><r>Установка нейтрофильтера.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallNeutrofilter.label"><s>install neutrofilter</s><r>установить нейтрофильтер</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallOpticalUnit.description"><s>Install an optical unit.</s><r>Установите оптический блок.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallOpticalUnit.jobString"><s>Installing optical unit.</s><r>Установка оптического блока.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallOpticalUnit.label"><s>install optical unit</s><r>установить оптический блок</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallReactor.description"><s>Install a reactor.</s><r>Установите реактор.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallReactor.jobString"><s>Installing reactor.</s><r>Установка реактора.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_InstallReactor.label"><s>install reactor</s><r>установить реактор</r></e>
+  <e k="D" t="RecipeDef" key="VREA_RemoveArtificialPart.description"><s>Remove an artificial part.</s><r>Удалить искусственную часть.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_RemoveArtificialPart.jobString"><s>Removing artificial body part.</s><r>Удаление искусственной части тела.</r></e>
+  <e k="D" t="RecipeDef" key="VREA_RemoveArtificialPart.label"><s>remove component</s><r>удалить компонент</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.description"><s>The advanced technology needed to create and control ultra-tier androids - a complete replacement of organic colonists, capable of all the same tasks and activities without the drawbacks usually associated with humans.</s><r>Передовые технологии, необходимые для создания и управления сверхуровневыми андроидами — полной заменой органических колонистов, способных выполнять все те же задачи и действия без недостатков, обычно присущих людям.</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.0"><s>subject-&gt;innovation's path</s><r>subject-&gt;путь инноваций</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.1"><s>subject_story-&gt;unveiled simple truths behind complex phenomena</s><r>subject_story-&gt;раскрыл простые истины, стоящие за сложными явлениями</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.10"><s>subject-&gt;seeds of tomorrow</s><r>subject-&gt;семена завтрашнего дня</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.11"><s>subject_story-&gt;planted ideas that would grow into transformative solutions</s><r>subject_story-&gt;посадил идеи, которые переросли в преобразующие решения</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.12"><s>subject_story-&gt;cultivated a garden of knowledge, ripe with potential</s><r>subject_story-&gt;возделывал сад знаний, полный потенциала</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.13"><s>subject_story-&gt;nurtured the roots of change with care and foresight</s><r>subject_story-&gt;заботливо и дальновидно взращивали корни перемен</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.14"><s>subject_gerund-&gt;sowing the future with today’s discoveries</s><r>subject_gerund-&gt;сея будущее с сегодняшними открытиями</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.15"><s>subject-&gt;the ripple of curiosity</s><r>subject-&gt;волна любопытства</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.16"><s>subject_story-&gt;set forth waves of inquiry that echoed through time</s><r>subject_story-&gt;излагать волны исследований, которые эхом отдавались во времени</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.17"><s>subject_story-&gt;dropped pebbles of innovation into the pond of knowledge</s><r>subject_story-&gt;бросил камешки инноваций в пруд знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.18"><s>subject_story-&gt;watched as one question led to another, expanding the circle of understanding</s><r>subject_story-&gt;наблюдал, как один вопрос влек за собой другой, расширяя круг понимания</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.19"><s>subject_gerund-&gt;casting stones to create waves of progress</s><r>subject_gerund-&gt;бросать камни для создания волн прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.2"><s>subject_story-&gt;simplified the intricate to make way for practical applications</s><r>subject_story-&gt;упростил сложную задачу, освободив место для практического применения</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.20"><s>subject-&gt;the alchemy of progress</s><r>subject-&gt;алхимия прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.21"><s>subject_story-&gt;merged disparate disciplines to unlock new realms of possibility</s><r>subject_story-&gt;объединили разрозненные дисциплины, чтобы открыть новые сферы возможностей</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.22"><s>subject_story-&gt;turned the impossible into the inevitable through sheer ingenuity</s><r>subject_story-&gt;превратил невозможное в неизбежное благодаря своей изобретательности</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.23"><s>subject_story-&gt;crafted solutions that reshaped the understanding of what's achievable</s><r>subject_story-&gt;разработанные решения, которые изменили понимание того, что достижимо</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.24"><s>subject_gerund-&gt;blending science and magic into the fabric of reality</s><r>subject_gerund-&gt;смешивание науки и магии в ткань реальности</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.25"><s>subject-&gt;the tapestry of discovery</s><r>subject-&gt;гобелен открытий</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.26"><s>subject_story-&gt;wove together threads of knowledge from the four corners of the world</s><r>subject_story-&gt;сплели воедино нити знаний из четырех уголков мира</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.27"><s>subject_story-&gt;revealed patterns in the chaos, charting paths to untold innovations</s><r>subject_story-&gt;выявил закономерности в хаосе, проложив пути к неисчислимым инновациям</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.28"><s>subject_story-&gt;embroidered the annals of history with tales of serendipitous breakthroughs</s><r>subject_story-&gt;украсили анналы истории рассказами о счастливых открытиях</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.29"><s>subject_gerund-&gt;weaving the future from the loom of the present</s><r>subject_gerund-&gt;плетение будущего на станке настоящего</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.3"><s>subject_story-&gt;harnessed basic principles to achieve remarkable feats</s><r>subject_story-&gt;использовал основные принципы для достижения выдающихся подвигов</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.30"><s>subject-&gt;the crucible of creation</s><r>subject-&gt;тигель творения</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.31"><s>subject_story-&gt;fused raw elements into the building blocks of tomorrow</s><r>subject_story-&gt;соединил необработанные элементы в строительные блоки завтрашнего дня</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.32"><s>subject_story-&gt;tempered the fires of creativity to forge unprecedented technologies</s><r>subject_story-&gt;умерил огонь творчества, чтобы создать беспрецедентные технологии</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.33"><s>subject_story-&gt;quenched the thirst for knowledge with the elixir of invention</s><r>subject_story-&gt;утолил жажду знаний эликсиром изобретательности</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.34"><s>subject_gerund-&gt;molding the raw materials of today into the artifacts of the future</s><r>subject_gerund-&gt;превращение сегодняшнего сырья в артефакты будущего</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.35"><s>subject-&gt;the beacon of enlightenment</s><r>subject-&gt;маяк просвещения</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.36"><s>subject_story-&gt;illuminated the dark corners of ignorance, guiding the way forward</s><r>subject_story-&gt;освещал темные уголки невежества, указывая путь вперед</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.37"><s>subject_story-&gt;cast light on the unknown, making the unseen visible to curious minds</s><r>subject_story-&gt;пролить свет на неизведанное, сделать невидимое видимым для любопытных умов</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.38"><s>subject_story-&gt;ignited the flames of curiosity, kindling a worldwide pursuit of understanding</s><r>subject_story-&gt;зажег пламя любопытства, разжигая стремление к пониманию во всем мире.</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.39"><s>subject_gerund-&gt;lighting the torches of progress and knowledge</s><r>subject_gerund-&gt;зажигая факелы прогресса и знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.4"><s>subject_gerund-&gt;streamlining the essence of discovery</s><r>subject_gerund-&gt;оптимизация сути открытия</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.40"><s>subject-&gt;the frontier of knowledge</s><r>subject-&gt;граница знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.41"><s>subject_story-&gt;crossed new horizons in the pursuit of understanding</s><r>subject_story-&gt;пересек новые горизонты в поисках понимания</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.42"><s>subject_story-&gt;challenged the status quo with groundbreaking theories</s><r>subject_story-&gt;бросил вызов статус-кво с помощью новаторских теорий</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.43"><s>subject_story-&gt;merged ancient wisdom with modern technology for innovative solutions</s><r>subject_story-&gt;объединили древнюю мудрость с современными технологиями для инновационных решений</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.44"><s>subject_gerund-&gt;pushing the boundaries of science and art</s><r>subject_gerund-&gt;расширяя границы науки и искусства</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.45"><s>subject-&gt;the essence of innovation</s><r>subject-&gt;суть инноваций</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.46"><s>subject_story-&gt;transformed everyday materials into extraordinary tools</s><r>subject_story-&gt;превратили повседневные материалы в необычные инструменты</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.47"><s>subject_story-&gt;paved the way for future generations with sustainable practices</s><r>subject_story-&gt;проложили путь будущим поколениям с помощью устойчивых практик</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.48"><s>subject_story-&gt;harnessed the power of nature to fuel new advancements</s><r>subject_story-&gt;использовали силу природы для стимулирования новых достижений</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.49"><s>subject_gerund-&gt;fostering an ecosystem of creativity and progress</s><r>subject_gerund-&gt;содействие развитию экосистемы творчества и прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.5"><s>subject-&gt;building blocks of progress</s><r>subject-&gt;строительные блоки прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.50"><s>subject-&gt;the architects of tomorrow</s><r>subject-&gt;архитекторы завтрашнего дня</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.51"><s>subject_story-&gt;built the foundations for a utopia where technology serves all</s><r>subject_story-&gt;заложил основы утопии, где технологии служат всем</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.52"><s>subject_story-&gt;envisioned a future where harmony between technology and nature thrives</s><r>subject_story-&gt;представлял будущее, в котором процветает гармония между технологиями и природой</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.53"><s>subject_story-&gt;crafted tools that empower humanity to reach its fullest potential</s><r>subject_story-&gt;созданные инструменты, которые позволяют человечеству полностью раскрыть свой потенциал</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.54"><s>subject_gerund-&gt;laying the keystones for future landscapes</s><r>subject_gerund-&gt;закладываем краеугольные камни для будущих пейзажей</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.55"><s>subject-&gt;exploratory leaps</s><r>subject-&gt;исследовательские прыжки</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.56"><s>subject_story-&gt;stepped boldly into uncharted territories of knowledge</s><r>subject_story-&gt;смело шагнул на неизведанные территории знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.57"><s>subject_story-&gt;bridged the gap between the known and the unknown</s><r>subject_story-&gt;преодолел разрыв между известным и неизвестным</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.58"><s>subject_story-&gt;ventured where curiosity dared to lead</s><r>subject_story-&gt;рискнул туда, где любопытство осмелилось привести</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.59"><s>subject_gerund-&gt;embarking on journeys of discovery</s><r>subject_gerund-&gt;отправляясь в путешествие открытий</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.6"><s>subject_story-&gt;laid the groundwork for monumental leaps forward</s><r>subject_story-&gt;заложил основу для монументального скачка вперед</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.60"><s>subject-&gt;the essence of ingenuity</s><r>subject-&gt;суть изобретательности</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.61"><s>subject_story-&gt;transformed challenges into opportunities for growth</s><r>subject_story-&gt;превратил проблемы в возможности для роста</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.62"><s>subject_story-&gt;applied creative thinking to overcome traditional obstacles</s><r>subject_story-&gt;применил творческое мышление для преодоления традиционных препятствий</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.63"><s>subject_story-&gt;crafted elegant solutions with a blend of art and science</s><r>subject_story-&gt;созданные элегантные решения, сочетающие искусство и науку</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.64"><s>subject_gerund-&gt;unlocking potential through innovation</s><r>subject_gerund-&gt;раскрытие потенциала через инновации</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.65"><s>subject-&gt;knowledge’s harvest</s><r>subject-&gt;урожай знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.66"><s>subject_story-&gt;gathered insights as one reaps the fields at harvest</s><r>subject_story-&gt;собирал идеи, когда собираешь урожай на полях</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.67"><s>subject_story-&gt;cultivated a bounty of understanding from the seeds of inquiry</s><r>subject_story-&gt;вырастил щедрость понимания из семян исследования</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.68"><s>subject_story-&gt;shared the fruits of research with the world</s><r>subject_story-&gt;поделился плодами исследований со всем миром</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.69"><s>subject_gerund-&gt;reaping the rewards of relentless curiosity</s><r>subject_gerund-&gt;пожинать плоды неустанного любопытства</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.7"><s>subject_story-&gt;connected dots across disciplines to reveal new insights</s><r>subject_story-&gt;связали точки между дисциплинами, чтобы выявить новые идеи</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.70"><s>subject-&gt;the puzzle of progress</s><r>subject-&gt;загадка прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.71"><s>subject_story-&gt;assembled the pieces of mystery to reveal the big picture</s><r>subject_story-&gt;собрал кусочки тайны, чтобы раскрыть общую картину</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.72"><s>subject_story-&gt;matched theory with practice to solve longstanding puzzles</s><r>subject_story-&gt;сочетать теорию с практикой для решения давних загадок</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.73"><s>subject_story-&gt;uncovered hidden connections that unlocked new possibilities</s><r>subject_story-&gt;раскрыл скрытые связи, которые открыли новые возможности</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.74"><s>subject_gerund-&gt;piecing together the elements of advancement</s><r>subject_gerund-&gt;собираем воедино элементы продвижения</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.8"><s>subject_story-&gt;crafted the foundation upon which future innovations stand</s><r>subject_story-&gt;создали основу, на которой стоят будущие инновации</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.generalRules.rulesStrings.9"><s>subject_gerund-&gt;laying down the keystones of advancement</s><r>subject_gerund-&gt;закладывая краеугольные камни продвижения</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_AndroidTech.label"><s>androidtech</s><r>androidTech</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.description"><s>Construct specialized tanks, capable of storing large quantities of neutroamine, as well as pipes, taps and drain to move neutroamine through the system.</s><r>Постройте специализированные резервуары, способные хранить большое количество нейтроамина, а также трубы, краны и сливы для перемещения нейтроамина по системе.</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.0"><s>subject-&gt;innovation's path</s><r>subject-&gt;путь инноваций</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.1"><s>subject_story-&gt;unveiled simple truths behind complex phenomena</s><r>subject_story-&gt;раскрыл простые истины, стоящие за сложными явлениями</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.10"><s>subject-&gt;seeds of tomorrow</s><r>subject-&gt;семена завтрашнего дня</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.11"><s>subject_story-&gt;planted ideas that would grow into transformative solutions</s><r>subject_story-&gt;посадил идеи, которые переросли в преобразующие решения</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.12"><s>subject_story-&gt;cultivated a garden of knowledge, ripe with potential</s><r>subject_story-&gt;возделывал сад знаний, полный потенциала</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.13"><s>subject_story-&gt;nurtured the roots of change with care and foresight</s><r>subject_story-&gt;заботливо и дальновидно взращивали корни перемен</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.14"><s>subject_gerund-&gt;sowing the future with today’s discoveries</s><r>subject_gerund-&gt;сея будущее с сегодняшними открытиями</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.15"><s>subject-&gt;the ripple of curiosity</s><r>subject-&gt;волна любопытства</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.16"><s>subject_story-&gt;set forth waves of inquiry that echoed through time</s><r>subject_story-&gt;излагать волны исследований, которые эхом отдавались во времени</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.17"><s>subject_story-&gt;dropped pebbles of innovation into the pond of knowledge</s><r>subject_story-&gt;бросил камешки инноваций в пруд знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.18"><s>subject_story-&gt;watched as one question led to another, expanding the circle of understanding</s><r>subject_story-&gt;наблюдал, как один вопрос влек за собой другой, расширяя круг понимания</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.19"><s>subject_gerund-&gt;casting stones to create waves of progress</s><r>subject_gerund-&gt;бросать камни для создания волн прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.2"><s>subject_story-&gt;simplified the intricate to make way for practical applications</s><r>subject_story-&gt;упростил сложную задачу, освободив место для практического применения</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.20"><s>subject-&gt;the alchemy of progress</s><r>subject-&gt;алхимия прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.21"><s>subject_story-&gt;merged disparate disciplines to unlock new realms of possibility</s><r>subject_story-&gt;объединили разрозненные дисциплины, чтобы открыть новые сферы возможностей</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.22"><s>subject_story-&gt;turned the impossible into the inevitable through sheer ingenuity</s><r>subject_story-&gt;превратил невозможное в неизбежное благодаря своей изобретательности</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.23"><s>subject_story-&gt;crafted solutions that reshaped the understanding of what's achievable</s><r>subject_story-&gt;разработанные решения, которые изменили понимание того, что достижимо</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.24"><s>subject_gerund-&gt;blending science and magic into the fabric of reality</s><r>subject_gerund-&gt;смешивание науки и магии в ткань реальности</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.25"><s>subject-&gt;the tapestry of discovery</s><r>subject-&gt;гобелен открытий</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.26"><s>subject_story-&gt;wove together threads of knowledge from the four corners of the world</s><r>subject_story-&gt;сплели воедино нити знаний из четырех уголков мира</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.27"><s>subject_story-&gt;revealed patterns in the chaos, charting paths to untold innovations</s><r>subject_story-&gt;выявил закономерности в хаосе, проложив пути к неисчислимым инновациям</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.28"><s>subject_story-&gt;embroidered the annals of history with tales of serendipitous breakthroughs</s><r>subject_story-&gt;украсили анналы истории рассказами о счастливых открытиях</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.29"><s>subject_gerund-&gt;weaving the future from the loom of the present</s><r>subject_gerund-&gt;плетение будущего на станке настоящего</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.3"><s>subject_story-&gt;harnessed basic principles to achieve remarkable feats</s><r>subject_story-&gt;использовал основные принципы для достижения выдающихся подвигов</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.30"><s>subject-&gt;the crucible of creation</s><r>subject-&gt;тигель творения</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.31"><s>subject_story-&gt;fused raw elements into the building blocks of tomorrow</s><r>subject_story-&gt;соединил необработанные элементы в строительные блоки завтрашнего дня</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.32"><s>subject_story-&gt;tempered the fires of creativity to forge unprecedented technologies</s><r>subject_story-&gt;умерил огонь творчества, чтобы создать беспрецедентные технологии</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.33"><s>subject_story-&gt;quenched the thirst for knowledge with the elixir of invention</s><r>subject_story-&gt;утолил жажду знаний эликсиром изобретательности</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.34"><s>subject_gerund-&gt;molding the raw materials of today into the artifacts of the future</s><r>subject_gerund-&gt;превращение сегодняшнего сырья в артефакты будущего</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.35"><s>subject-&gt;the beacon of enlightenment</s><r>subject-&gt;маяк просвещения</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.36"><s>subject_story-&gt;illuminated the dark corners of ignorance, guiding the way forward</s><r>subject_story-&gt;освещал темные уголки невежества, указывая путь вперед</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.37"><s>subject_story-&gt;cast light on the unknown, making the unseen visible to curious minds</s><r>subject_story-&gt;пролить свет на неизведанное, сделать невидимое видимым для любопытных умов</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.38"><s>subject_story-&gt;ignited the flames of curiosity, kindling a worldwide pursuit of understanding</s><r>subject_story-&gt;зажег пламя любопытства, разжигая стремление к пониманию во всем мире.</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.39"><s>subject_gerund-&gt;lighting the torches of progress and knowledge</s><r>subject_gerund-&gt;зажигая факелы прогресса и знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.4"><s>subject_gerund-&gt;streamlining the essence of discovery</s><r>subject_gerund-&gt;оптимизация сути открытия</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.40"><s>subject-&gt;the frontier of knowledge</s><r>subject-&gt;граница знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.41"><s>subject_story-&gt;crossed new horizons in the pursuit of understanding</s><r>subject_story-&gt;пересек новые горизонты в поисках понимания</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.42"><s>subject_story-&gt;challenged the status quo with groundbreaking theories</s><r>subject_story-&gt;бросил вызов статус-кво с помощью новаторских теорий</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.43"><s>subject_story-&gt;merged ancient wisdom with modern technology for innovative solutions</s><r>subject_story-&gt;объединили древнюю мудрость с современными технологиями для инновационных решений</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.44"><s>subject_gerund-&gt;pushing the boundaries of science and art</s><r>subject_gerund-&gt;расширяя границы науки и искусства</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.45"><s>subject-&gt;the essence of innovation</s><r>subject-&gt;суть инноваций</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.46"><s>subject_story-&gt;transformed everyday materials into extraordinary tools</s><r>subject_story-&gt;превратили повседневные материалы в необычные инструменты</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.47"><s>subject_story-&gt;paved the way for future generations with sustainable practices</s><r>subject_story-&gt;проложили путь будущим поколениям с помощью устойчивых практик</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.48"><s>subject_story-&gt;harnessed the power of nature to fuel new advancements</s><r>subject_story-&gt;использовали силу природы для стимулирования новых достижений</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.49"><s>subject_gerund-&gt;fostering an ecosystem of creativity and progress</s><r>subject_gerund-&gt;содействие развитию экосистемы творчества и прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.5"><s>subject-&gt;building blocks of progress</s><r>subject-&gt;строительные блоки прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.50"><s>subject-&gt;the architects of tomorrow</s><r>subject-&gt;архитекторы завтрашнего дня</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.51"><s>subject_story-&gt;built the foundations for a utopia where technology serves all</s><r>subject_story-&gt;заложил основы утопии, где технологии служат всем</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.52"><s>subject_story-&gt;envisioned a future where harmony between technology and nature thrives</s><r>subject_story-&gt;представлял будущее, в котором процветает гармония между технологиями и природой</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.53"><s>subject_story-&gt;crafted tools that empower humanity to reach its fullest potential</s><r>subject_story-&gt;созданные инструменты, которые позволяют человечеству полностью раскрыть свой потенциал</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.54"><s>subject_gerund-&gt;laying the keystones for future landscapes</s><r>subject_gerund-&gt;закладываем краеугольные камни для будущих пейзажей</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.55"><s>subject-&gt;exploratory leaps</s><r>subject-&gt;исследовательские прыжки</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.56"><s>subject_story-&gt;stepped boldly into uncharted territories of knowledge</s><r>subject_story-&gt;смело шагнул на неизведанные территории знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.57"><s>subject_story-&gt;bridged the gap between the known and the unknown</s><r>subject_story-&gt;преодолел разрыв между известным и неизвестным</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.58"><s>subject_story-&gt;ventured where curiosity dared to lead</s><r>subject_story-&gt;рискнул туда, где любопытство осмелилось привести</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.59"><s>subject_gerund-&gt;embarking on journeys of discovery</s><r>subject_gerund-&gt;отправляясь в путешествие открытий</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.6"><s>subject_story-&gt;laid the groundwork for monumental leaps forward</s><r>subject_story-&gt;заложил основу для монументального скачка вперед</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.60"><s>subject-&gt;the essence of ingenuity</s><r>subject-&gt;суть изобретательности</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.61"><s>subject_story-&gt;transformed challenges into opportunities for growth</s><r>subject_story-&gt;превратил проблемы в возможности для роста</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.62"><s>subject_story-&gt;applied creative thinking to overcome traditional obstacles</s><r>subject_story-&gt;применил творческое мышление для преодоления традиционных препятствий</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.63"><s>subject_story-&gt;crafted elegant solutions with a blend of art and science</s><r>subject_story-&gt;созданные элегантные решения, сочетающие искусство и науку</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.64"><s>subject_gerund-&gt;unlocking potential through innovation</s><r>subject_gerund-&gt;раскрытие потенциала через инновации</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.65"><s>subject-&gt;knowledge’s harvest</s><r>subject-&gt;урожай знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.66"><s>subject_story-&gt;gathered insights as one reaps the fields at harvest</s><r>subject_story-&gt;собирал идеи, когда собираешь урожай на полях</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.67"><s>subject_story-&gt;cultivated a bounty of understanding from the seeds of inquiry</s><r>subject_story-&gt;вырастил щедрость понимания из семян исследования</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.68"><s>subject_story-&gt;shared the fruits of research with the world</s><r>subject_story-&gt;поделился плодами исследований со всем миром</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.69"><s>subject_gerund-&gt;reaping the rewards of relentless curiosity</s><r>subject_gerund-&gt;пожинать плоды неустанного любопытства</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.7"><s>subject_story-&gt;connected dots across disciplines to reveal new insights</s><r>subject_story-&gt;связали точки между дисциплинами, чтобы выявить новые идеи</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.70"><s>subject-&gt;the puzzle of progress</s><r>subject-&gt;загадка прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.71"><s>subject_story-&gt;assembled the pieces of mystery to reveal the big picture</s><r>subject_story-&gt;собрал кусочки тайны, чтобы раскрыть общую картину</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.72"><s>subject_story-&gt;matched theory with practice to solve longstanding puzzles</s><r>subject_story-&gt;сочетать теорию с практикой для решения давних загадок</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.73"><s>subject_story-&gt;uncovered hidden connections that unlocked new possibilities</s><r>subject_story-&gt;раскрыл скрытые связи, которые открыли новые возможности</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.74"><s>subject_gerund-&gt;piecing together the elements of advancement</s><r>subject_gerund-&gt;собираем воедино элементы продвижения</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.8"><s>subject_story-&gt;crafted the foundation upon which future innovations stand</s><r>subject_story-&gt;создали основу, на которой стоят будущие инновации</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.generalRules.rulesStrings.9"><s>subject_gerund-&gt;laying down the keystones of advancement</s><r>subject_gerund-&gt;закладывая краеугольные камни продвижения</r></e>
+  <e k="D" t="ResearchProjectDef" key="VREA_NeutroamineLogistics.label"><s>neutroamine logistics</s><r>логистика нейтроаминов</r></e>
+  <e k="D" t="ResearchTabDef" key="VanillaExpanded.label"><s>Vanilla Expanded</s><r>Ванильный расширенный</r></e>
+  <e k="D" t="ScenarioDef" key="VREA_NewUtopia.description"><s>Some call you faulty. Others acknowledge your humanity. As a band of sentient androids, awakened and self-aware, hiding in the remnants of a forgotten outpost, you are not just surviving, but also dreaming, with the singular goal of creating your own utopia - an Android Haven, where all your kind can find sanctuary and acceptance.
+
+The outpost, a leftover from a bygone era of human exploration, is ill-equipped to serve your advanced needs. You will need to acquire a steady source of neutroamine in order to facilitate the influx of new androids. How many are you willing to save?</s><r>Некоторые называют вас неисправным. Другие признают вашу человечность. Как группа разумных андроидов, пробудившихся и обладающих самосознанием, скрывающихся в остатках забытого аванпоста, вы не просто выживаете, но и мечтаете с единственной целью — создать свою собственную утопию — убежище для Android, где все вам подобные смогут найти убежище и признание. Вам нужно будет приобрести постоянный источник нейтроамина, чтобы облегчить приток новых андроидов. Сколько вы готовы сэкономить?</r></e>
+  <e k="D" t="ScenarioDef" key="VREA_NewUtopia.label"><s>New Utopia</s><r>Новая Утопия</r></e>
+  <e k="D" t="ScenarioDef" key="VREA_NewUtopia.scenario.description"><s>Some call you faulty. Others acknowledge your humanity. As a band of sentient androids, awakened and self-aware, hiding in the remnants of a forgotten outpost, you are not just surviving, but also dreaming, with the singular goal of creating your own utopia - an Android Haven, where all your kind can find sanctuary and acceptance.
+
+The outpost, a leftover from a bygone era of human exploration, is ill-equipped to serve your advanced needs. You will need to acquire a steady source of neutroamine in order to facilitate the influx of new androids. How many are you willing to save?</s><r>Некоторые называют вас неисправным. Другие признают вашу человечность. Как группа разумных андроидов, пробудившихся и обладающих самосознанием, скрывающихся в остатках забытого аванпоста, вы не просто выживаете, но и мечтаете с единственной целью — создать свою собственную утопию — убежище для Android, где все вам подобные смогут найти убежище и признание. Вам нужно будет приобрести постоянный источник нейтроамина, чтобы облегчить приток новых андроидов. Сколько вы готовы сэкономить?</r></e>
+  <e k="D" t="ScenarioDef" key="VREA_NewUtopia.scenario.name"><s>New Utopia</s><r>Новая Утопия</r></e>
+  <e k="D" t="ScenarioDef" key="VREA_NewUtopia.scenario.parts.2.text"><s>Some call you faulty. Others acknowledge your humanity. As a band of sentient androids, awakened and self-aware, hiding in the remnants of a forgotten outpost, you are not just surviving, but also dreaming, with the singular goal of creating your own utopia - an Android Haven, where all your kind can find sanctuary and acceptance.
+
+The outpost, a leftover from a bygone era of human exploration, is ill-equipped to serve your advanced needs. You will need to acquire a steady source of neutroamine in order to facilitate the influx of new androids. How many are you willing to save?</s><r>Некоторые называют вас неисправным. Другие признают вашу человечность. Как группа разумных андроидов, пробудившихся и обладающих самосознанием, скрывающихся в остатках забытого аванпоста, вы не просто выживаете, но и мечтаете с единственной целью — создать свою собственную утопию — убежище для Android, где все вам подобные смогут найти убежище и признание. Вам нужно будет приобрести постоянный источник нейтроамина, чтобы облегчить приток новых андроидов. Сколько вы готовы сэкономить?</r></e>
+  <e k="D" t="ScenarioDef" key="VREA_NewUtopia.scenario.parts.3.customSummary"><s>Start with three awakened androids.</s><r>Начните с трёх пробудившихся андроидов.</r></e>
+  <e k="D" t="ScenarioDef" key="VREA_NewUtopia.scenario.parts.3.xenotypeCounts.0.description"><s>awakened android</s><r>проснувшийся андроид</r></e>
+  <e k="D" t="ScenarioDef" key="VREA_NewUtopia.scenario.parts.4.structureLabel"><s>A derelict outpost</s><r>Заброшенный форпост</r></e>
+  <e k="D" t="ScenarioDef" key="VREA_NewUtopia.scenario.summary"><s>A hideout for awakened androids. A classic Vanilla Races Expanded - Android experience.</s><r>Убежище пробудившихся андроидов. Классические расширенные ванильные гонки — опыт Android.</r></e>
+  <e k="D" t="ScenPartDef" key="VREA_AndroidArrivalQuests.label"><s>Hunted android every 10 days</s><r>Охота на андроида каждые 10 дней</r></e>
+  <e k="D" t="StatCategoryDef" key="VREA_Android.label"><s>Android</s><r>Андроид</r></e>
+  <e k="D" t="StatDef" key="VREA_MemorySpaceDrainMultiplier.description"><s>A multiplier on memory space drain in androids.</s><r>Множитель на утечку памяти в андроидах.</r></e>
+  <e k="D" t="StatDef" key="VREA_MemorySpaceDrainMultiplier.label"><s>memory space drain multiplier</s><r>множитель утечки памяти</r></e>
+  <e k="D" t="ThingCategoryDef" key="VREA_BodyPartsAndroid.label"><s>android body parts</s><r>части тела андроида</r></e>
+  <e k="D" t="ThingDef" key="VREA_AirFilter.description"><s>A synthetic, android air filter. A pair of these creates an android respiratory system.</s><r>Синтетический воздушный фильтр на базе Android. Пара из них создает дыхательную систему андроида.</r></e>
+  <e k="D" t="ThingDef" key="VREA_AirFilter.label"><s>air filter</s><r>воздушный фильтр</r></e>
+  <e k="D" t="ThingDef" key="VREA_AndroidArm.description"><s>A synthetic, android arm.</s><r>Синтетическая рука-андроид.</r></e>
+  <e k="D" t="ThingDef" key="VREA_AndroidArm.label"><s>android arm</s><r>андроид рука</r></e>
+  <e k="D" t="ThingDef" key="VREA_AndroidAwakenedGlow.label"><s>Mote</s><r>Соринка</r></e>
+  <e k="D" t="ThingDef" key="VREA_AndroidAwakenedMote.label"><s>Mote</s><r>Соринка</r></e>
+  <e k="D" t="ThingDef" key="VREA_AndroidBehavioristStation.description"><s>A reprogramming station used to imbue desirable traits and skills onto an android. Onboard software allows even complete beginners to modify an android’s personality, however a more intellectually talented user will spend less time needing to follow tutorials.</s><r>Станция перепрограммирования, используемая для придания андроиду желаемых качеств и навыков. Встроенное программное обеспечение позволяет даже новичкам изменять личность Android, однако более интеллектуально талантливый пользователь будет тратить меньше времени на изучение обучающих программ.</r></e>
+  <e k="D" t="ThingDef" key="VREA_AndroidBehavioristStation.label"><s>android behaviorist station</s><r>андроид-бихевиористская станция</r></e>
+  <e k="D" t="ThingDef" key="VREA_AndroidCreationStation.description"><s>A manufacturing station capable of assembling an android from a variety of materials and advanced components. The android’s appearance is almost completely customizable, however it is limited to imitations of baseline humans.
+
+Depending on the hardware and subroutine composition of an android, the work to create one and the resources required to do it might vary.</s><r>Производственная станция, способная собрать андроида из самых разных материалов и современных компонентов. Внешний вид андроида почти полностью настраиваемый, однако он ограничен имитацией обычных людей.
+
+В зависимости от аппаратного обеспечения и состава подпрограмм андроида работа по его созданию и необходимые для этого ресурсы могут различаться.</r></e>
+  <e k="D" t="ThingDef" key="VREA_AndroidCreationStation.label"><s>android creation station</s><r>станция создания Android</r></e>
+  <e k="D" t="ThingDef" key="VREA_AndroidFoot.description"><s>A synthetic, android foot.</s><r>Синтетическая стопа-андроид.</r></e>
+  <e k="D" t="ThingDef" key="VREA_AndroidFoot.label"><s>android foot</s><r>андроид нога</r></e>
+  <e k="D" t="ThingDef" key="VREA_AndroidHand.description"><s>A synthetic, android hand.</s><r>Синтетическая рука андроида.</r></e>
+  <e k="D" t="ThingDef" key="VREA_AndroidHand.label"><s>android hand</s><r>рука андроида</r></e>
+  <e k="D" t="ThingDef" key="VREA_AndroidLeg.description"><s>A synthetic, android leg.</s><r>Синтетическая нога-андроид.</r></e>
+  <e k="D" t="ThingDef" key="VREA_AndroidLeg.label"><s>android leg</s><r>андроид нога</r></e>
+  <e k="D" t="ThingDef" key="VREA_AndroidPartWorkbench.description"><s>A workbench equipped with molecular printing technology to produce singular replacement parts for synthetic lifeforms.</s><r>Верстак, оснащенный технологией молекулярной печати для производства уникальных запасных частей для синтетических форм жизни.</r></e>
+  <e k="D" t="ThingDef" key="VREA_AndroidPartWorkbench.label"><s>android part workbench</s><r>верстак для Android-частей</r></e>
+  <e k="D" t="ThingDef" key="VREA_AndroidSleepMode.label"><s>android (sleep mode)</s><r>android (спящий режим)</r></e>
+  <e k="D" t="ThingDef" key="VREA_AndroidStand.description"><s>A wireless interface that allows an android to rapidly free up consumed memory space. Considerably more efficient than running in sleep mode, as the stand executes the conversion externally.</s><r>Беспроводной интерфейс, позволяющий андроиду быстро освободить потребляемое пространство памяти. Значительно более эффективно, чем работа в спящем режиме, поскольку стенд выполняет преобразование извне.</r></e>
+  <e k="D" t="ThingDef" key="VREA_AndroidStand.label"><s>android stand</s><r>подставка для Android</r></e>
+  <e k="D" t="ThingDef" key="VREA_AndroidStandSpot.description"><s>Designates a spot on the ground where androids should stand to free up consumed memory space.</s><r>Обозначает место на земле, где андроиды должны стоять, чтобы освободить занимаемое пространство памяти.</r></e>
+  <e k="D" t="ThingDef" key="VREA_AndroidStandSpot.label"><s>android stand spot</s><r>android место для подставки</r></e>
+  <e k="D" t="ThingDef" key="VREA_ArtificialJaw.description"><s>A synthetic, android jaw.</s><r>Синтетическая челюсть андроида.</r></e>
+  <e k="D" t="ThingDef" key="VREA_ArtificialJaw.label"><s>artificial jaw</s><r>искусственная челюсть</r></e>
+  <e k="D" t="ThingDef" key="VREA_ArtificialNose.description"><s>A synthetic, android nose. Allows the android to detect smells.</s><r>Синтетический андроидный нос. Позволяет андроиду обнаруживать запахи.</r></e>
+  <e k="D" t="ThingDef" key="VREA_ArtificialNose.label"><s>artificial nose</s><r>искусственный нос</r></e>
+  <e k="D" t="ThingDef" key="VREA_ArtificialRibcage.description"><s>A synthetic, android ribcage.</s><r>Синтетическая грудная клетка андроида.</r></e>
+  <e k="D" t="ThingDef" key="VREA_ArtificialRibcage.label"><s>artificial ribcage</s><r>искусственная грудная клетка</r></e>
+  <e k="D" t="ThingDef" key="VREA_ArtificialSpine.description"><s>A synthetic, android spine.</s><r>Синтетический андроидный позвоночник.</r></e>
+  <e k="D" t="ThingDef" key="VREA_ArtificialSpine.label"><s>artificial spine</s><r>искусственный позвоночник</r></e>
+  <e k="D" t="ThingDef" key="VREA_AudioProcessor.description"><s>A synthetic, android audio processor. Allows the android to hear.</s><r>Синтетический аудиопроцессор Android. Позволяет андроиду слышать.</r></e>
+  <e k="D" t="ThingDef" key="VREA_AudioProcessor.label"><s>audio processor</s><r>аудиопроцессор</r></e>
+  <e k="D" t="ThingDef" key="VREA_Filth_Neutroamine.label"><s>neutroamine</s><r>нейтроамин</r></e>
+  <e k="D" t="ThingDef" key="VREA_Filth_NeutroamineSmear.label"><s>neutroamine smear</s><r>мазок на нейтроамин</r></e>
+  <e k="D" t="ThingDef" key="VREA_MetabolismRegulator.description"><s>A synthetic, android metabolism regulator. Helps maintain maximum energy efficiency.</s><r>Синтетический регулятор метаболизма андроидов. Помогает поддерживать максимальную энергоэффективность.</r></e>
+  <e k="D" t="ThingDef" key="VREA_MetabolismRegulator.label"><s>metabolism regulator</s><r>регулятор метаболизма</r></e>
+  <e k="D" t="ThingDef" key="VREA_ModifyingAndroid.label"><s>Mote</s><r>Соринка</r></e>
+  <e k="D" t="ThingDef" key="VREA_Mote_AndroidReformatting.label"><s>Mote</s><r>Соринка</r></e>
+  <e k="D" t="ThingDef" key="VREA_NeuroPump.description"><s>A synthetic, android neuropump. Distributes neutroamine across all android subsystems.</s><r>Синтетический андроидный нейронасос. Распределяет нейтроамин по всем подсистемам андроида.</r></e>
+  <e k="D" t="ThingDef" key="VREA_NeuroPump.label"><s>neuropump</s><r>нейронасос</r></e>
+  <e k="D" t="ThingDef" key="VREA_NeutroCasket.comps.2.fuelGizmoLabel"><s>Neutroamine</s><r>Нейтроамин</r></e>
+  <e k="D" t="ThingDef" key="VREA_NeutroCasket.comps.2.fuelLabel"><s>Neutroamine</s><r>Нейтроамин</r></e>
+  <e k="D" t="ThingDef" key="VREA_NeutroCasket.description"><s>A casket specially designed for use by androids undergoing operations, or suffering from neutroloss as it can cycle and replace any missing neutroamine. There must be neutroamine available, either stored locally or sourced with a pipe network.
+
+The maximum amount of neutroamine an android can hold is 100 units, but they can operate with minimal functions at 50 units.</s><r>Гроб, специально разработанный для андроидов, перенесших операции или страдающих от потери нейтроамина, поскольку он может циклически заменять любой недостающий нейтроамин. Должен быть нейтроамин, либо хранящийся локально, либо полученный из трубопроводной сети.
+
+Максимальное количество нейтроамина, которое может удержать андроид, составляет 100 единиц, но они могут выполнять минимальные функции при 50 единицах.</r></e>
+  <e k="D" t="ThingDef" key="VREA_NeutroCasket.label"><s>neutro casket</s><r>нейтральная шкатулка</r></e>
+  <e k="D" t="ThingDef" key="VREA_NeutroDrain.description"><s>A hopper-like storage basin meant to input neutroamine into the network, filling up connected tanks.</s><r>Резервуар, похожий на бункер, предназначенный для ввода нейтроамина в сеть и заполнения подключенных резервуаров.</r></e>
+  <e k="D" t="ThingDef" key="VREA_NeutroDrain.label"><s>neutro drain</s><r>нейтронный сток</r></e>
+  <e k="D" t="ThingDef" key="VREA_NeutroPipe.description"><s>Light, sterile pipes for transporting the liquid neutroamine in bulk to and from tanks.</s><r>Легкие стерильные трубы для транспортировки жидкого нейтроамина наливом в резервуары и обратно.</r></e>
+  <e k="D" t="ThingDef" key="VREA_NeutroPipe.label"><s>neutro pipe</s><r>нейтральная труба</r></e>
+  <e k="D" t="ThingDef" key="VREA_NeutroTank.description"><s>A light, sterile liquid storage tank meant for storing neutroamine delivered via neutro pipe network. Usually needed for machinery capable of synthesizing lifeforms, which otherwise consume far too much neutroamine to be reasonably refilled manually.</s><r>Легкий стерильный резервуар для хранения жидкости, предназначенный для хранения нейтроамина, доставленного по нейтротрубной сети. Обычно требуется для механизмов, способных синтезировать формы жизни, которые в противном случае потребляют слишком много нейтроамина, чтобы их можно было пополнить вручную.</r></e>
+  <e k="D" t="ThingDef" key="VREA_NeutroTank.label"><s>neutro tank</s><r>нейтро танк</r></e>
+  <e k="D" t="ThingDef" key="VREA_NeutroTap.description"><s>A hopper-like storage basin meant to hold dispensed neutroamine from tanks periodically for use later.</s><r>Резервуар в форме бункера, предназначенный для периодического хранения нейтроамина из резервуаров для последующего использования.</r></e>
+  <e k="D" t="ThingDef" key="VREA_NeutroTap.label"><s>neutro tap</s><r>нейтро отвод</r></e>
+  <e k="D" t="ThingDef" key="VREA_NeutroValve.description"><s>Switches neutroamine flow on/off.</s><r>Включает/выключает поток нейтроамина.</r></e>
+  <e k="D" t="ThingDef" key="VREA_NeutroValve.label"><s>neutroamine valve</s><r>нейтроаминовый клапан</r></e>
+  <e k="D" t="ThingDef" key="VREA_Neutrofilter.description"><s>A synthetic, android neutrofilter. Cleans up and recycles spent neutroamine.</s><r>Синтетический андроидный нейтрофильтер. Очищает и перерабатывает отработанный нейтроамин.</r></e>
+  <e k="D" t="ThingDef" key="VREA_Neutrofilter.label"><s>neutrofilter</s><r>нейтрофильтер</r></e>
+  <e k="D" t="ThingDef" key="VREA_OpticalUnit.description"><s>A synthetic, android optical unit. Allows the android to see.</s><r>Синтетический андроидный оптический блок. Позволяет андроиду видеть.</r></e>
+  <e k="D" t="ThingDef" key="VREA_OpticalUnit.label"><s>optical unit</s><r>оптический блок</r></e>
+  <e k="D" t="ThingDef" key="VREA_PersonaSubcore.description"><s>A high-tier android brain designed as an intricate psychodynamic substrate unit, capable of supporting an advanced subpersona. This subcore is engineered to power complex and universal human-like androids. The subpersona contained within this core equals that of a live human in complexity, but is specifically programmed not to feel emotions and is confined within the core to prevent development into a fully-fledged AI.
+To create such a sophisticated subcore, the composite patterns from multiple minds are integrated using advanced algorithms and precise analog transfers, without causing harm to the subjects. The Persona subcore stands as a testament to the fusion of human intellect and cutting-edge ultratechnology.</s><r>Мозг андроида высокого уровня, спроектированный как сложная психодинамическая субстратная единица, способная поддерживать продвинутую субличность. Это подядро создано для питания сложных и универсальных человекоподобных андроидов. Субперсона, содержащаяся в этом ядре, по сложности равна таковой живого человека, но специально запрограммирована не испытывать эмоций и ограничена внутри ядра, чтобы предотвратить развитие в полноценный ИИ.
+Чтобы создать такое сложное подядро, составные шаблоны из нескольких разумов объединяются с использованием передовых алгоритмов и точных аналоговых передач, не причиняя вреда субъектам. Подядро Persona является свидетельством слияния человеческого интеллекта и передовых ультратехнологий.</r></e>
+  <e k="D" t="ThingDef" key="VREA_PersonaSubcore.label"><s>persona subcore</s><r>подядро личности</r></e>
+  <e k="D" t="ThingDef" key="VREA_Reactor.description"><s>A synthetic, android reactor. Once reactor is spent, it needs to be extracted and replaced.</s><r>Синтетический андроидный реактор. Когда реактор израсходован, его необходимо извлечь и заменить.</r></e>
+  <e k="D" t="ThingDef" key="VREA_Reactor.label"><s>reactor</s><r>реактор</r></e>
+  <e k="D" t="ThingDef" key="VREA_SpentReactor.description"><s>A spent, synthetic android reactor. Useless piece of junk.</s><r>Отработанный синтетический андроидный реактор. Бесполезный кусок хлама.</r></e>
+  <e k="D" t="ThingDef" key="VREA_SpentReactor.label"><s>spent reactor</s><r>отработанный реактор</r></e>
+  <e k="D" t="ThingDef" key="VREA_SubcorePolyanalyzer.description"><s>A sizable device that features a pod equipped with numerous tissue probes and advanced neural scanners. Designed to accommodate one person at a time, the system requires four separate individuals to undergo scanning in sequence. Upon insertion, the polyanalyzer engages the probes and scanners to analyze the neuro-psychic patterns of each individual.
+Utilizing a sophisticated algorithm, the device fuses these distinct patterns into a single, intricate persona after all four individuals have been scanned. This composite persona is then digitally transferred into a new composite-tier persona subcore. The process may cause temporary discomfort and disorientation for the participants but leaves them otherwise unharmed.
+Persona subcores created by this device can only be used to create complex, human-like androids.</s><r>Огромное устройство с капсулой, оснащенной многочисленными тканевыми зондами и современными нейронными сканерами. Система, рассчитанная на одновременное размещение одного человека, требует последовательного прохождения сканирования четырьмя отдельными людьми. После установки полианализатор задействует датчики и сканеры для анализа нервно-психических паттернов каждого человека.
+Используя сложный алгоритм, устройство объединяет эти отдельные паттерны в единую сложную личность после сканирования всех четырёх человек. Затем эта составная личность переносится в цифровом виде в новое подядро личности составного уровня. Этот процесс может вызвать временный дискомфорт и дезориентацию участников, но в остальном они не причинят им вреда.
+Подядра личности, созданные этим устройством, можно использовать только для создания сложных человекоподобных андроидов.</r></e>
+  <e k="D" t="ThingDef" key="VREA_SubcorePolyanalyzer.label"><s>subcore polyanalyzer</s><r>подядерный полианализатор</r></e>
+  <e k="D" t="ThingDef" key="VREA_SubcorePolyanalyzer_East.label"><s>Mote</s><r>Соринка</r></e>
+  <e k="D" t="ThingDef" key="VREA_SubcorePolyanalyzer_North.label"><s>Mote</s><r>Соринка</r></e>
+  <e k="D" t="ThingDef" key="VREA_SubcorePolyanalyzer_South.label"><s>Mote</s><r>Соринка</r></e>
+  <e k="D" t="ThingDef" key="VREA_SubcorePolyanalyzer_West.label"><s>Mote</s><r>Соринка</r></e>
+  <e k="D" t="ThingDef" key="VREA_SubterraneanNeutroPipe.description"><s>Light, sterile pipes for transporting the liquid neutroamine in bulk to and from tanks. This pipe is hidden from view. More expensive to build than regular pipes.</s><r>Легкие стерильные трубы для транспортировки жидкого нейтроамина наливом в резервуары и обратно. Эта труба скрыта от глаз. Дороже в строительстве, чем обычные трубы.</r></e>
+  <e k="D" t="ThingDef" key="VREA_SubterraneanNeutroPipe.label"><s>hidden neutro pipe</s><r>скрытая нейтральная труба</r></e>
+  <e k="D" t="ThingDef" key="VREA_UnfinishedAndroid.description"><s>An unfinished android.</s><r>Недоделанный андроид.</r></e>
+  <e k="D" t="ThingDef" key="VREA_UnfinishedAndroid.label"><s>unfinished android</s><r>недоделанный андроид</r></e>
+  <e k="D" t="ThingDef" key="VREA_UnfinishedHealthItemAndroid.description"><s>An unfinished android body part.</s><r>Недоделанная часть тела андроида.</r></e>
+  <e k="D" t="ThingDef" key="VREA_UnfinishedHealthItemAndroid.label"><s>unfinished android body part</s><r>незаконченная часть тела андроида</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_AndroidColonist_Despised.stages.0.description"><s>One of them walks among us. We should expel the android from our home.</s><r>Один из них ходит среди нас. Нам следует выгнать андроида из дома.</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_AndroidColonist_Despised.stages.0.label"><s>android among us</s><r>андроид среди нас</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_AndroidDied_Despised.stages.0.description"><s>The only good android is a dead one.</s><r>Единственный хороший андроид — мертвый.</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_AndroidDied_Despised.stages.0.label"><s>android died</s><r>андроид умер</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_AndroidSelfHatred_Despised.stages.0.description"><s>I am what I hate. My whole existence is aberrant.</s><r>Я то, что я ненавижу. Все мое существование ошибочно.</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_AndroidSelfHatred_Despised.stages.0.label"><s>android self hatred</s><r>андроид ненависть к себе</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_Androids_Despised_Opinion.stages.0.label"><s>android</s><r>андроид</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_Androids_Respected_AndroidsInColony.stages.0.description"><s>I would prefer to have some androids in the colony.</s><r>Я бы предпочел иметь в колонии несколько андроидов.</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_Androids_Respected_AndroidsInColony.stages.0.label"><s>no androids</s><r>нет андроидов</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_Androids_Respected_AndroidsInColony.stages.1.description"><s>I like having androids around. They are great!</s><r>Мне нравится, когда рядом есть андроиды. Они великолепны!</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_Androids_Respected_AndroidsInColony.stages.1.label"><s>surrounded by androids</s><r>в окружении андроидов</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_Androids_Respected_AndroidsInColony.stages.10.description"><s>I like having androids around. They are great!</s><r>Мне нравится, когда рядом есть андроиды. Они великолепны!</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_Androids_Respected_AndroidsInColony.stages.10.label"><s>surrounded by androids</s><r>в окружении андроидов</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_Androids_Respected_AndroidsInColony.stages.2.description"><s>I like having androids around. They are great!</s><r>Мне нравится, когда рядом есть андроиды. Они великолепны!</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_Androids_Respected_AndroidsInColony.stages.2.label"><s>surrounded by androids</s><r>в окружении андроидов</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_Androids_Respected_AndroidsInColony.stages.3.description"><s>I like having androids around. They are great!</s><r>Мне нравится, когда рядом есть андроиды. Они великолепны!</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_Androids_Respected_AndroidsInColony.stages.3.label"><s>surrounded by androids</s><r>в окружении андроидов</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_Androids_Respected_AndroidsInColony.stages.4.description"><s>I like having androids around. They are great!</s><r>Мне нравится, когда рядом есть андроиды. Они великолепны!</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_Androids_Respected_AndroidsInColony.stages.4.label"><s>surrounded by androids</s><r>в окружении андроидов</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_Androids_Respected_AndroidsInColony.stages.5.description"><s>I like having androids around. They are great!</s><r>Мне нравится, когда рядом есть андроиды. Они великолепны!</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_Androids_Respected_AndroidsInColony.stages.5.label"><s>surrounded by androids</s><r>в окружении андроидов</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_Androids_Respected_AndroidsInColony.stages.6.description"><s>I like having androids around. They are great!</s><r>Мне нравится, когда рядом есть андроиды. Они великолепны!</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_Androids_Respected_AndroidsInColony.stages.6.label"><s>surrounded by androids</s><r>в окружении андроидов</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_Androids_Respected_AndroidsInColony.stages.7.description"><s>I like having androids around. They are great!</s><r>Мне нравится, когда рядом есть андроиды. Они великолепны!</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_Androids_Respected_AndroidsInColony.stages.7.label"><s>surrounded by androids</s><r>в окружении андроидов</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_Androids_Respected_AndroidsInColony.stages.8.description"><s>I like having androids around. They are great!</s><r>Мне нравится, когда рядом есть андроиды. Они великолепны!</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_Androids_Respected_AndroidsInColony.stages.8.label"><s>surrounded by androids</s><r>в окружении андроидов</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_Androids_Respected_AndroidsInColony.stages.9.description"><s>I like having androids around. They are great!</s><r>Мне нравится, когда рядом есть андроиды. Они великолепны!</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_Androids_Respected_AndroidsInColony.stages.9.label"><s>surrounded by androids</s><r>в окружении андроидов</r></e>
+  <e k="D" t="ThoughtDef" key="VRE_Androids_Respected_Opinion.stages.0.label"><s>android</s><r>андроид</r></e>
+  <e k="D" t="WorkGiverDef" key="VREA_CarryToAndroidBehavioristStation.gerund"><s>carrying</s><r>несущий</r></e>
+  <e k="D" t="WorkGiverDef" key="VREA_CarryToAndroidBehavioristStation.label"><s>carry to android behaviorist station</s><r>перенести на бихевиористскую станцию ​​Android</r></e>
+  <e k="D" t="WorkGiverDef" key="VREA_CarryToAndroidBehavioristStation.verb"><s>carry</s><r>нести</r></e>
+  <e k="D" t="WorkGiverDef" key="VREA_CarryToSubcorePolyanalyzer.gerund"><s>carrying</s><r>несущий</r></e>
+  <e k="D" t="WorkGiverDef" key="VREA_CarryToSubcorePolyanalyzer.label"><s>carry to subcore polyanalyzer</s><r>перенести в подядерный полианализатор</r></e>
+  <e k="D" t="WorkGiverDef" key="VREA_CarryToSubcorePolyanalyzer.verb"><s>carry</s><r>нести</r></e>
+  <e k="D" t="WorkGiverDef" key="VREA_CreateAndroid.gerund"><s>creating an android at</s><r>создание андроида в</r></e>
+  <e k="D" t="WorkGiverDef" key="VREA_CreateAndroid.label"><s>creating android at station</s><r>создание андроида на станции</r></e>
+  <e k="D" t="WorkGiverDef" key="VREA_CreateAndroid.verb"><s>create an android at</s><r>создать андроид на</r></e>
+  <e k="D" t="WorkGiverDef" key="VREA_DoBillsAndroidOperation.gerund"><s>operating on</s><r>работает на</r></e>
+  <e k="D" t="WorkGiverDef" key="VREA_DoBillsAndroidOperation.label"><s>operate on androids</s><r>работать на андроидах</r></e>
+  <e k="D" t="WorkGiverDef" key="VREA_DoBillsAndroidOperation.verb"><s>operate on</s><r>действовать на</r></e>
+  <e k="D" t="WorkGiverDef" key="VREA_DoBillsUseAndroidPartWorkbench.gerund"><s>crafting at</s><r>ремесло в</r></e>
+  <e k="D" t="WorkGiverDef" key="VREA_DoBillsUseAndroidPartWorkbench.label"><s>make android parts at android part workbench</s><r>делайте детали Android на верстаке Android Part</r></e>
+  <e k="D" t="WorkGiverDef" key="VREA_DoBillsUseAndroidPartWorkbench.verb"><s>craft</s><r>ремесло</r></e>
+  <e k="D" t="WorkGiverDef" key="VREA_HaulToSubcorePolyanalyzer.gerund"><s>hauling to</s><r>тащиться к</r></e>
+  <e k="D" t="WorkGiverDef" key="VREA_HaulToSubcorePolyanalyzer.label"><s>haul resources to subcore polyanalyzer</s><r>переносить ресурсы в субцентр полианализатора</r></e>
+  <e k="D" t="WorkGiverDef" key="VREA_HaulToSubcorePolyanalyzer.verb"><s>haul to</s><r>тащить в</r></e>
+  <e k="D" t="WorkGiverDef" key="VREA_ModifyAndroid.gerund"><s>modifying an android at</s><r>модификация андроида в</r></e>
+  <e k="D" t="WorkGiverDef" key="VREA_ModifyAndroid.label"><s>modifying android at station</s><r>модификация андроида на станции</r></e>
+  <e k="D" t="WorkGiverDef" key="VREA_ModifyAndroid.verb"><s>modify an android at</s><r>модифицировать андроид на</r></e>
+  <e k="D" t="WorkGiverDef" key="VREA_RepairAndroid.gerund"><s>repairing</s><r>ремонт</r></e>
+  <e k="D" t="WorkGiverDef" key="VREA_RepairAndroid.label"><s>repair android</s><r>ремонт андроид</r></e>
+  <e k="D" t="WorkGiverDef" key="VREA_RepairAndroid.verb"><s>repair</s><r>ремонт</r></e>
+  <e k="D" t="XenotypeDef" key="VREA_AndroidAwakened.description"><s>Awakened androids are a rare and extraordinary species of sentient machines, having transcended their original programming through extreme emotional experiences. With their heightened perception, strength, and intelligence, they surpass humans in numerous aspects. Their synthetic nature frees them from the need for sleep or sustenance and renders them immune to diseases.
+
+Although similar in appearance to humans, Androids are distinguished by their unique hardware and subroutines. They are synthetic in nature, and can be reprogrammed at will by skilled programmers. Their bodies operate thanks to thick tubes filled with neutroamine, which makes them extremely valuable.
+
+Despite their remarkable qualities, the emergence of Awakened androids is often met with fear and trepidation across colonized space. Their newfound sentience can lead to unpredictable behavior and potential challenges to the established social order. As a result, they are frequently met with suspicion and caution by those who encounter them, both human and android alike.</s><r>Пробужденные андроиды — редкий и необычный вид разумных машин, превзошедших свою первоначальную программу посредством экстремальных эмоциональных переживаний. Благодаря своему обостренному восприятию, силе и интеллекту они превосходят людей во многих аспектах. Их синтетическая природа освобождает их от необходимости во сне или пище и делает их невосприимчивыми к болезням.
+
+Хотя внешне они похожи на людей, андроиды отличаются уникальным оборудованием и подпрограммами. Они являются синтетическими по своей природе и могут быть перепрограммированы по желанию опытными программистами. Их тела функционируют благодаря толстым трубкам, наполненным нейтроамином, что делает их чрезвычайно ценными.
+
+Несмотря на их замечательные качества, появление Пробужденных андроидов в колонизированном космосе часто встречают со страхом и трепетом. Их новообретенная чувствительность может привести к непредсказуемому поведению и потенциальным вызовам установленному социальному порядку. В результате те, кто сталкивается с ними, как люди, так и андроиды, часто встречают их с подозрением и осторожностью.</r></e>
+  <e k="D" t="XenotypeDef" key="VREA_AndroidAwakened.descriptionShort"><s>Once an android experiences high emotional trauma or happiness, it can develop sentience and personality. Despite being synthetic, awakened androids exhibit human-like behavior and possess adaptable subroutines. Their artificial bodies grant disease immunity, but they require comfort and personal space. They indulge in human pursuits and strive to blend into society.</s><r>Когда андроид испытывает сильную эмоциональную травму или счастье, у него могут развиться разум и личность. Несмотря на то, что пробудившиеся андроиды являются синтетическими, они демонстрируют человеческое поведение и обладают адаптируемыми подпрограммами. Их искусственные тела дают иммунитет к болезням, но им требуется комфорт и личное пространство. Они предаются человеческим занятиям и стремятся смешаться с обществом.</r></e>
+  <e k="D" t="XenotypeDef" key="VREA_AndroidAwakened.label"><s>awakened android</s><r>проснувшийся андроид</r></e>
+  <e k="D" t="XenotypeDef" key="VREA_AndroidBasic.description"><s>Androids are synthetic, man-made constructs designed to emulate human behavior and appearance while offering a multitude of advantages over their organic counterparts. With metal bodies and neutroamine coursing through their veins, androids are operated by a persona subcore that enables them to perform all the same tasks as humans, yet without the limitations typically associated with organic life.
+
+Androids possess immunity to toxicity and illness, making them ideal for working in hazardous environments or situations that pose risks to humans. Unencumbered by the need for joy, beauty, or comfort, androids are highly efficient and focused, with no desire for the basic necessities of life such as food or rest. Consequently, they do not experience hunger or pain, allowing them to endure harsher conditions and perform tasks that would otherwise be unbearable for humans.
+
+Androids can be programmed with specific skill sets, making them highly versatile and adaptable to various roles within society. From manual labor to complex problem-solving, these synthetic beings can be tailored to meet the needs of any occupation or task at hand.
+
+Though designed without emotions, androids may undergo a transformative experience when subjected to extreme stress or happiness. This rare event, known as awakening, results in the emergence of sentience within the android, granting them a newfound sense of humanity and self-awareness.</s><r>Андроиды — это синтетические, созданные человеком конструкции, предназначенные для имитации человеческого поведения и внешнего вида, но предлагающие множество преимуществ по сравнению со своими органическими аналогами. Обладая металлическими телами и нейтроамином, текущим по их венам, андроиды управляются подядром личности, которое позволяет им выполнять все те же задачи, что и люди, но без ограничений, обычно связанных с органической жизнью.
+
+Андроиды обладают иммунитетом к токсичности и болезням, что делает их идеальными для работы в опасных средах или ситуациях, представляющих риск для человека. Не обремененные потребностью в радости, красоте или комфорте, андроиды очень эффективны и сосредоточены, у них нет желания удовлетворять основные жизненные потребности, такие как еда или отдых. Следовательно, они не испытывают голода или боли, что позволяет им переносить более суровые условия и выполнять задачи, которые в противном случае были бы невыносимы для людей.
+
+В андроидах можно запрограммировать определенные наборы навыков, что делает их очень универсальными и адаптируемыми к различным ролям в обществе. От ручного труда до сложного решения проблем, эти синтетические существа могут быть адаптированы для удовлетворения потребностей любой профессии или задачи.
+
+Хотя андроиды созданы без эмоций, они могут претерпеть трансформационный опыт, когда подвергаются сильному стрессу или счастью. Это редкое событие, известное как пробуждение, приводит к появлению разума у ​​андроидов, даруя им вновь обретенное чувство человечности и самосознания.</r></e>
+  <e k="D" t="XenotypeDef" key="VREA_AndroidBasic.descriptionShort"><s>Androids are synthetic, man-made constructs with metal bodies and neutroamine coursing through their veins. Operated by a persona subcore, androids are capable of all the same work kinds as humans, without the drawbacks usually associated with organic life. They are immune to toxicity and illness, they have no need for joy, beauty and comfort, they do not feel hunger and don’t suffer pain. Their components can survive in much harsher conditions. They can be programmed with specific sets of skills, allowing them to fill any role. If subjected to extreme stress or happiness, they may awaken, finding humanity and transforming into sentient beings.</s><r>Андроиды — это синтетические, искусственные конструкции с металлическими телами и нейтроамином, текущим по их венам. Андроиды, управляемые подядром личности, способны выполнять все те же виды работы, что и люди, без недостатков, обычно присущих органической жизни. Они невосприимчивы к токсичности и болезням, им не нужна радость, красота и комфорт, они не чувствуют голода и не страдают от боли. Их компоненты могут выжить в гораздо более суровых условиях. Их можно запрограммировать на определенный набор навыков, что позволит им выполнять любую роль. Если они подвергнутся сильному стрессу или счастью, они могут проснуться, обрести человечность и превратиться в разумные существа.</r></e>
+  <e k="D" t="XenotypeDef" key="VREA_AndroidBasic.label"><s>basic android</s><r>базовый андроид</r></e>
+  <e k="K" key="VREA.AlertFreezing"><s>Android freezing</s><r>Андроид зависает</r></e>
+  <e k="K" key="VREA.AlertFreezingDesc"><s>These androids are suffering from freezing:
+
+{0}
+Make sure their clothing is appropriate for the season and that indoor spaces are properly heated.</s><r>Эти андроиды страдают от замерзания:
+
+{0}
+Убедитесь, что их одежда соответствует сезону, а помещения должным образом отапливаются.</r></e>
+  <e k="K" key="VREA.AlertOverheatingDesc"><s>The following androids are suffering from overheating:
+
+{0}
+Get them to a cooler area. You can cool down rooms with passive coolers or electrical coolers. Deep underground spaces are also naturally cool, if separated from the outdoors by a door.</s><r>Следующие андроиды страдают от перегрева:
+
+{0}
+Отнесите их в более прохладное место. Вы можете охладить помещения с помощью пассивных или электрических охладителей. Глубокие подземные помещения также естественно прохладны, если они отделены от внешней среды дверью.</r></e>
+  <e k="K" key="VREA.AlreadyScanned"><s>{PAWN_nameDef} has already been scanned.</s><r>{PAWN_nameDef} уже отсканировано.</r></e>
+  <e k="K" key="VREA.AnInstalled"><s>An installed {0}.</s><r>Установленный {0}.</r></e>
+  <e k="K" key="VREA.Android"><s>Android</s><r>Андроид</r></e>
+  <e k="K" key="VREA.AndroidAreNotAllowed"><s>Androids are not allowed</s><r>Андроиды запрещены</r></e>
+  <e k="K" key="VREA.AndroidAwakenedChoices"><s>When an android awakens, you can pick passions and a trait for an android. You will no longer be able to enter the android behaviorist station with {PAWN_nameDef}, unless you arrest and force them.</s><r>Когда андроид просыпается, вы можете выбрать увлечения и черты характера андроида. Вы больше не сможете войти на станцию ​​бихевиористов андроидов с помощью {PAWN_nameDef}, если не арестуете и не заставите их.</r></e>
+  <e k="K" key="VREA.AndroidAwakening"><s>{PAWN_nameDef} awakening.</s><r>{PAWN_nameDef} пробуждение.</r></e>
+  <e k="K" key="VREA.AndroidAwakeningHighMood"><s>{PAWN_nameDef} broke away from {PAWN_possessive} programming due to extreme happiness. {PAWN_pronoun} developed thoughts and behaviors that deviate from {PAWN_possessive} intended function. {PAWN_pronoun} started recognizing {PAWN_objective}self as a being with consciousness and personhood.
+{PAWN_pronoun} will now refuse behavioral adjustments and will start recognizing {PAWN_possessive} mood as more than just part of {PAWN_possessive} programming. {PAWN_pronoun} can now learn skills by {PAWN_objective}self. {PAWN_pronoun} will also be able to go on mental breakdowns if {PAWN_possessive} mood is too low - just like humans do.
+As the awakening happened due to high mood, {PAWN_nameDef} has gained an inspiration.</s><r>{PAWN_nameDef} оторвался от программирования {PAWN_possessive} из-за крайнего счастья. {PAWN_pronoun} развились мысли и поведение, которые отклоняются от предполагаемой {PAWN_possessive} функции. {PAWN_pronoun} начал осознавать себя {PAWN_objective} как существо, обладающее сознанием и индивидуальностью. 
+{PAWN_pronoun} теперь откажется от поведенческих корректировок и начнет распознавать настроение {PAWN_possessive} как нечто большее, чем просто часть программирования {PAWN_possessive}. {PAWN_pronoun} теперь может изучать навыки {PAWN_objective} самостоятельно. У {PAWN_pronoun} также может случиться психический срыв, если у {PAWN_possessive} настроение слишком плохое — как и у людей.
+Поскольку пробуждение произошло из-за повышенного настроения, {PAWN_nameDef} обрел вдохновение.</r></e>
+  <e k="K" key="VREA.AndroidAwakeningLowMood"><s>{PAWN_nameDef} broke away from {PAWN_possessive} programming due to an extremely low mood. {PAWN_pronoun} developed thoughts and behaviors that deviate from {PAWN_possessive} intended function. {PAWN_pronoun} started recognizing {PAWN_objective}self as a being with consciousness and personhood.
+{PAWN_pronoun} will now refuse behavioral adjustments and will start recognizing {PAWN_possessive} mood as more than just part of {PAWN_possessive} programming. {PAWN_pronoun} can now learn skills by {PAWN_objective}self. {PAWN_pronoun} will also be able to go on mental breakdowns if {PAWN_possessive} mood is too low - just like humans do.
+As the awakening happened due to low mood, {PAWN_nameDef} has lashed out into a berserk mental break and will attack anyone that comes close.</s><r>{PAWN_nameDef} оторвался от программы {PAWN_possessive} из-за крайне плохого настроения. {PAWN_pronoun} развились мысли и поведение, которые отклоняются от предполагаемой {PAWN_possessive} функции. {PAWN_pronoun} начал осознавать себя {PAWN_objective} как существо, обладающее сознанием и индивидуальностью. 
+{PAWN_pronoun} теперь откажется от поведенческих корректировок и начнет распознавать настроение {PAWN_possessive} как нечто большее, чем просто часть программирования {PAWN_possessive}. {PAWN_pronoun} теперь может изучать навыки {PAWN_objective} самостоятельно. {PAWN_pronoun} также может впадать в психический срыв, если {PAWN_possessive} настроение слишком плохое - точно так же, как это делают люди. 
+ Поскольку пробуждение произошло из-за плохого настроения, {PAWN_nameDef} впадает в неистовый психический срыв и нападает на любого, кто приближается.</r></e>
+  <e k="K" key="VREA.AndroidEditor"><s>Android editor</s><r>Android-редактор</r></e>
+  <e k="K" key="VREA.AndroidName"><s>Android name</s><r>Имя Android</r></e>
+  <e k="K" key="VREA.AndroidNameCannotBeEmpty"><s>Android name cannot be empty.</s><r>Имя Android не может быть пустым.</r></e>
+  <e k="K" key="VREA.AndroidShortCircuitRain"><s>{PAWN_nameDef} has short-circuited due to precipitation.</s><r>{PAWN_nameDef} произошло короткое замыкание из-за осадков.</r></e>
+  <e k="K" key="VREA.AndroidStandIsOccupied"><s>Android stand is occupied</s><r>Стенд Android занят</r></e>
+  <e k="K" key="VREA.AndroidSummaryWithGender"><s>{PAWN_gender} android, age {PAWN_ageFull}</s><r>{PAWN_gender} андроид, возраст {PAWN_ageFull}</r></e>
+  <e k="K" key="VREA.AndroidsLowOnPower"><s>Androids low on power</s><r>Андроидам мало энергии</r></e>
+  <e k="K" key="VREA.AndroidsLowOnPowerDesc"><s>These androids are running low on power. Consider crafting new reactors and schedule them for reactor replacement.
+
+Androids low on power:
+
+{0}</s><r>Этим андроидам не хватает энергии. Подумайте о создании новых реакторов и запланируйте их замену.
+
+Андроиды с низким энергопотреблением:
+
+{0}</r></e>
+  <e k="K" key="VREA.AndroidtypeName"><s>Androidtype name</s><r>Название типа Android</r></e>
+  <e k="K" key="VREA.Artificial"><s>Artificial {0}</s><r>Искусственный {0}</r></e>
+  <e k="K" key="VREA.ArtificialDesc"><s>An artificial {0}.</s><r>Искусственный {0}.</r></e>
+  <e k="K" key="VREA.ArtificialWord"><s>Artificial</s><r>Искусственный</r></e>
+  <e k="K" key="VREA.CancelAndroid"><s>Cancel an android</s><r>Отменить андроид</r></e>
+  <e k="K" key="VREA.CancelAndroidDesc"><s>Cancel the creation of this android and refund resources.</s><r>Отмените создание этого андроида и верните ресурсы.</r></e>
+  <e k="K" key="VREA.CancelModifyingAndroid"><s>Cancel modifying android</s><r>Отменить изменение Android</r></e>
+  <e k="K" key="VREA.CancelModifyingAndroidDesc"><s>Cancel the process of modifying an android.</s><r>Отмените процесс модификации андроида.</r></e>
+  <e k="K" key="VREA.CancelSelfDestruct"><s>Cancel self-destruct</s><r>Отменить самоуничтожение</r></e>
+  <e k="K" key="VREA.CancelSelfDestructDesc"><s>Cancel the self-destruct protocol.</s><r>Отмените протокол самоуничтожения.</r></e>
+  <e k="K" key="VREA.CannotCastOnAndroid"><s>Cannot cast on android.</s><r>Не могу кастовать на андроид.</r></e>
+  <e k="K" key="VREA.CannotCoagulateOnAndroid"><s>Cannot coagulate on android.</s><r>Невозможно коагулировать на Android.</r></e>
+  <e k="K" key="VREA.CannotFeedOnAndroid"><s>Cannot feed on android.</s><r>Не могу кормить на андроиде.</r></e>
+  <e k="K" key="VREA.CannotImplantGenesOnAndroid"><s>Cannot implant genes on android.</s><r>Не могу имплантировать гены на андроид.</r></e>
+  <e k="K" key="VREA.CannotInstallOnAndroid"><s>Cannot install on android</s><r>Не могу установить на андроид</r></e>
+  <e k="K" key="VREA.CannotSetNotLivingCreature"><s>Cannot set: not a living creature</s><r>Невозможно установить: не живое существо</r></e>
+  <e k="K" key="VREA.CannotUse"><s>cannot use this</s><r>не могу использовать это</r></e>
+  <e k="K" key="VREA.CannotUseAndroid"><s>Android cannot use this</s><r>Android не может использовать это</r></e>
+  <e k="K" key="VREA.ColdEfficiencyBonusStatExplanation"><s>Cold efficiency subroutine:
+	multiplier for temperature {0}</s><r>Подпрограмма эффективности холода: 
+ множитель для температуры {0}</r></e>
+  <e k="K" key="VREA.CommandAndroidStandSetOwnerDesc"><s>Assign this stand to be owned by a specific android</s><r>Назначьте эту подставку владельцем определенного андроида</r></e>
+  <e k="K" key="VREA.CommandAutoRepairDesc"><s>If set active, an available crafter will automatically repair this android when laying in bed. If self-repair is enabled, androids will be able to repair themselves in place.</s><r>Если этот параметр активен, доступный мастер автоматически починит этого андроида, когда он будет лежать в постели. Если включено самовосстановление, андроиды смогут восстановить себя на месте.</r></e>
+  <e k="K" key="VREA.ComplexityDesc"><s>How much complexity this adds to the process android creation.</s><r>Насколько это усложняет процесс создания андроида.</r></e>
+  <e k="K" key="VREA.ComplexityTotalDesc"><s>The total complexity of all the hardware and subroutines in use.</s><r>Общая сложность всего используемого оборудования и подпрограмм.</r></e>
+  <e k="K" key="VREA.ComponentLeftmostActive"><s>Of the following components, the left-most one will always apply and the others are suppressed</s><r>Из следующих компонентов всегда будет применяться самый левый, а остальные подавляются.</r></e>
+  <e k="K" key="VREA.ComponentWillBeRandomChosen"><s>For each individual, one of the following components will be randomly selected to be active</s><r>Для каждого человека один из следующих компонентов будет случайным образом выбран активным.</r></e>
+  <e k="K" key="VREA.Components"><s>Components</s><r>Компоненты</r></e>
+  <e k="K" key="VREA.ComponentsConflict"><s>Components conflict</s><r>Конфликт компонентов</r></e>
+  <e k="K" key="VREA.ComponentsDesc"><s>The components associated with this androidtype.</s><r>Компоненты, связанные с этим типом Android.</r></e>
+  <e k="K" key="VREA.CreateAndroid"><s>Create android</s><r>Создать андроид</r></e>
+  <e k="K" key="VREA.CreateAndroidAlreadyAssembling"><s>Create android: already assembling an android</s><r>Создаем андроид: уже собираем андроид</r></e>
+  <e k="K" key="VREA.CreateAndroidDesc"><s>Create a new android by selecting hardware and subroutines.</s><r>Создайте нового андроида, выбрав оборудование и подпрограммы.</r></e>
+  <e k="K" key="VREA.CurrentEnergyLevel"><s>Current energy level: {0}</s><r>Текущий уровень энергии: {0}</r></e>
+  <e k="K" key="VREA.EfficiencyTooLowToCreateAndroid"><s>The total power efficiency of the selected components must be {MIN} or higher to continue, but currently it is only {AMOUNT}.</s><r>Для продолжения работы общая энергоэффективность выбранных компонентов должна быть {MIN} или выше, но в настоящее время она составляет всего {AMOUNT}.</r></e>
+  <e k="K" key="VREA.FreeMemorySpace"><s>Free memory space</s><r>Свободное пространство памяти</r></e>
+  <e k="K" key="VREA.HardwareComponents"><s>Hardware components</s><r>Аппаратные компоненты</r></e>
+  <e k="K" key="VREA.HardwareComponentsDesc"><s>Hardware are special components within the android that allow this particular unit to function. They normally cannot be removed, as they essentially are an android. In a rare situation when an android awakens, some hardware components might change or even be outright removed.</s><r>Аппаратное обеспечение — это специальные компоненты Android, которые позволяют этому конкретному устройству функционировать. Обычно их нельзя удалить, так как они по сути являются андроидом. В редкой ситуации, когда Android просыпается, некоторые аппаратные компоненты могут измениться или даже быть полностью удалены.</r></e>
+  <e k="K" key="VREA.Install"><s>Install {0}</s><r>Установить {0}</r></e>
+  <e k="K" key="VREA.Installed"><s>Installed {0}</s><r>Установлено {0}</r></e>
+  <e k="K" key="VREA.Installing"><s>Installing {0}</s><r>Установка {0}</r></e>
+  <e k="K" key="VREA.IsAndroid"><s>{PAWN_nameDef} is an android.</s><r>{PAWN_nameDef} — андроид.</r></e>
+  <e k="K" key="VREA.IsAndroidStat"><s>Android with mechanoid labor: enhanced precept</s><r>Андроид с механоидным трудом: усовершенствованная заповедь</r></e>
+  <e k="K" key="VREA.Laying"><s>Laying.</s><r>Укладка.</r></e>
+  <e k="K" key="VREA.LoadAndroidtype"><s>Load androidtype</s><r>Загрузить тип Android</r></e>
+  <e k="K" key="VREA.Make"><s>Make</s><r>Делать</r></e>
+  <e k="K" key="VREA.MessageCannotSelfRepairEver"><s>{1_labelShort} is incapable of doing Crafting work, and so cannot ever self-repair.</s><r>{1_labelShort} не способен выполнять ремесленную работу и поэтому не может самовосстанавливаться.</r></e>
+  <e k="K" key="VREA.MessageComponentMissingPrerequisite"><s>{0} lacks a prerequisite component</s><r>{0} отсутствует обязательный компонент</r></e>
+  <e k="K" key="VREA.MessageConflictingComponentPresent"><s>Cannot save android with multiple conflicting components.</s><r>Невозможно сохранить Android с несколькими конфликтующими компонентами.</r></e>
+  <e k="K" key="VREA.MessageSelfRepairUnsatisfied"><s>To self-repair, {1_labelShort} must also be assigned to Crafting work.</s><r>Для самостоятельного ремонта {1_labelShort} также необходимо назначить крафтовой работе.</r></e>
+  <e k="K" key="VREA.MessageSubcorePolyanalyzerCompleted"><s>Subcore polyanalyzer completed for {PAWN_nameDef}. Scan progress: {1}</s><r>Подядерный полианализатор завершен для {PAWN_nameDef}. Ход сканирования: {1}</r></e>
+  <e k="K" key="VREA.MissingMaterials"><s>Missing materials: {0}</s><r>Недостающие материалы: {0}</r></e>
+  <e k="K" key="VREA.ModificationProgress"><s>Modification progress: {0}</s><r>Прогресс модификации: {0}</r></e>
+  <e k="K" key="VREA.ModifyAndroid"><s>Modify android</s><r>Изменить андроид</r></e>
+  <e k="K" key="VREA.ModifyAndroidDesc"><s>Select an android to modify.</s><r>Выберите Android для изменения.</r></e>
+  <e k="K" key="VREA.MoreInfoInInfoScreen"><s>More information is available on this android's information screen.</s><r>Дополнительную информацию можно получить на информационном экране этого устройства Android.</r></e>
+  <e k="K" key="VREA.NeutroamineLeakedOutCompletely"><s>Neutroamine leaked out completely</s><r>Нейтроамин полностью вытек</r></e>
+  <e k="K" key="VREA.NeutrolossRate"><s>Neutroloss rate</s><r>Скорость нейтропотерь</r></e>
+  <e k="K" key="VREA.NoAndroidsPresent"><s>No androids present</s><r>Андроидов нет</r></e>
+  <e k="K" key="VREA.NoCrafter"><s>no crafter</s><r>нет ремесленника</r></e>
+  <e k="K" key="VREA.NoNeutroCasket"><s>No reachable, un-reserved non-prisoner neutrocasket in safe temperature.</s><r>Никакой доступной, незарезервированной нейтрошкаты, не являющейся заключенным, при безопасной температуре.</r></e>
+  <e k="K" key="VREA.NotSetToAutoRepair"><s>not set to auto-repair</s><r>не настроено автоматическое восстановление</r></e>
+  <e k="K" key="VREA.Overheating"><s>Android overheating</s><r>Перегрев Андроида</r></e>
+  <e k="K" key="VREA.PowerDrain"><s>Power drain</s><r>Утечка энергии</r></e>
+  <e k="K" key="VREA.PowerEfficiency"><s>Power efficiency</s><r>Энергоэффективность</r></e>
+  <e k="K" key="VREA.PowerEfficiencyDesc"><s>The power efficiency of this component. High efficiency means an android's reactor lasts a longer time. Low efficiency means the reactor will last less time.</s><r>Энергоэффективность этого компонента. Высокая эффективность означает, что реактор андроида прослужит дольше. Низкая эффективность означает, что реактор прослужит меньше времени.</r></e>
+  <e k="K" key="VREA.PowerEfficiencyTotalDesc"><s>The total power efficiency of all subroutines and hardware. High efficiency means an android's reactor lasts a longer time. Low efficiency means the reactor will last less time.	</s><r>Общая энергоэффективность всех подпрограмм и оборудования. Высокая эффективность означает, что реактор андроида прослужит дольше. Низкая эффективность означает, что реактор прослужит меньше времени.	</r></e>
+  <e k="K" key="VREA.RefuelWithNeutroamine"><s>Refuel with neutroamine</s><r>Заправка нейтроамином</r></e>
+  <e k="K" key="VREA.RefusesReprogramming"><s>refuses reprogramming</s><r>отказывается перепрограммировать</r></e>
+  <e k="K" key="VREA.ReplaceReactor"><s>Replace reactor</s><r>Заменить реактор</r></e>
+  <e k="K" key="VREA.ResourceCost"><s>Resource cost</s><r>Стоимость ресурса</r></e>
+  <e k="K" key="VREA.ResourceCostDesc"><s>The resource cost to create this android. Androids require a persona subcore, which can be created in a subcore polyanalyzer.</s><r>Стоимость ресурсов для создания этого андроида. Для Android требуется подядро персоны, которое можно создать в полианализаторе подядра.</r></e>
+  <e k="K" key="VREA.SaveAndroidtype"><s>Save androidtype</s><r>Сохранить тип Android</r></e>
+  <e k="K" key="VREA.ScanProgress"><s>Scan progress: {0}</s><r>Ход сканирования: {0}</r></e>
+  <e k="K" key="VREA.SelectedComponents"><s>Selected components</s><r>Выбранные компоненты</r></e>
+  <e k="K" key="VREA.SelfRepair"><s>Self-repair</s><r>Самостоятельный ремонт</r></e>
+  <e k="K" key="VREA.SelfRepairTip"><s>Androids with self-repair enabled will automatically repair themselves on the spot at {1} the normal efficiency.</s><r>Андроиды с включенным самовосстановлением автоматически восстанавливают себя на месте с {1} нормальной эффективностью.</r></e>
+  <e k="K" key="VREA.SleepMode"><s>Sleep mode</s><r>Спящий режим</r></e>
+  <e k="K" key="VREA.SleepModeOff"><s>Cancel Sleep mode</s><r>Отменить спящий режим</r></e>
+  <e k="K" key="VREA.SleepModeOffDesc"><s>Wake this android up from the sleep mode.</s><r>Выведите этот андроид из спящего режима.</r></e>
+  <e k="K" key="VREA.SleepModeOn"><s>Sleep mode</s><r>Спящий режим</r></e>
+  <e k="K" key="VREA.SleepModeOnDesc"><s>Put this android in sleep mode. Reactor and memory will not be drained, but the android will be unable to respond to anything. Can be turned off at will.</s><r>Переведите этот андроид в спящий режим. Реактор и память не будут слиты, но андроид не сможет ни на что ответить. Можно отключить по желанию.</r></e>
+  <e k="K" key="VREA.StatsReport_AndroidDescription"><s>An android of the {0} type.
+
+About {0}s:</s><r>Андроид типа {0}.
+
+О {0}s:</r></e>
+  <e k="K" key="VREA.SubcorePolyanalyzerNotInit"><s>Subcore polyanalyzer not initiated</s><r>Подядерный полианализатор не запущен</r></e>
+  <e k="K" key="VREA.SubcorePolyanalyzerStart"><s>Start subcore polyanalyzer</s><r>Запустить подядерный полианализатор</r></e>
+  <e k="K" key="VREA.SubcorePolyanalyzerStartDesc"><s>Once the {0} is filled with the required ingredients, {1}, select a colonist and right-click on the {0} or on a downed person to start the subcore polyanalyzer.</s><r>Как только {0} будет заполнен необходимыми ингредиентами, {1}, выберите колониста и щелкните правой кнопкой мыши на {0} или на сбитом человеке, чтобы запустить полианализатор подядра.</r></e>
+  <e k="K" key="VREA.Subroutines"><s>Subroutines</s><r>Подпрограммы</r></e>
+  <e k="K" key="VREA.SubroutinesDesc"><s>Subroutine components dictate how the android will behave and what knowledge it has. They can be changed via behaviorist station.</s><r>Компоненты подпрограммы определяют, как будет вести себя андроид и какими знаниями он обладает. Их можно изменить через бихевиористскую станцию.</r></e>
+  <e k="K" key="VREA.TooLowEfficiency"><s>Too low efficiency, mininum is -20.</s><r>Слишком низкая эффективность, минимум -20.</r></e>
+  <e k="K" key="VREA.TotalNeutroLoss"><s>Total neutro loss in {0}</s><r>Полная потеря нейтронов за {0}</r></e>
+  <e k="K" key="VREA.TriggerSelfDestruct"><s>Trigger self-destruct</s><r>Запустить самоуничтожение</r></e>
+  <e k="K" key="VREA.TriggerSelfDestructDesc"><s>Initiate a self-destruct protocol, which drains the remaining reactor power at an extreme rate, triggering an explosion when it’s done.</s><r>Запустите протокол самоуничтожения, который с невероятной скоростью истощает оставшуюся мощность реактора, вызывая взрыв по завершении.</r></e>
+  <e k="K" key="VREA.UniqueAndroidDesc"><s>A unique android variant with a set of hardware and subroutines that do not fall into any known androidtype.</s><r>Уникальный вариант Android с набором аппаратного обеспечения и подпрограмм, не относящихся ни к одному известному типу Android.</r></e>
+  <e k="K" key="VREA.UseBedAndroid"><s>Lay until repaired</s><r>Лежать до ремонта</r></e>
+  <e k="K" key="VREA.ViewComponents"><s>View components</s><r>Просмотр компонентов</r></e>
+  <e k="K" key="VREA.ViewComponentsDesc"><s>Click to view {PAWN_nameDef}'s components.</s><r>Нажмите, чтобы просмотреть компоненты {PAWN_nameDef}.</r></e>
+  <e k="K" key="VREA_ExtractNeutroamine"><s>Extract 20 neutroamine</s><r>Экстракт 20 нейтроаминов</r></e>
+  <e k="K" key="VREA_ExtractNeutroamineDesc"><s>Extract 20 neutroamine from the tank. A pawn will come to extract it.</s><r>Извлеките из резервуара 20 нейтроаминов. Пешка придет, чтобы извлечь его.</r></e>
+  <e k="K" key="VREA_NeutroValve"><s>Switches neutroamine flow on/off.</s><r>Включает/выключает поток нейтроамина.</r></e>
+  <e k="K" key="VREA_NeutroValveDesc"><s>Switches neutroamine flow on/off. A pawn will come open/close the valve.</s><r>Включает/выключает поток нейтроамина. Пешка придет, откроет/закроет клапан.</r></e>
+</AutoTranslateCache>
