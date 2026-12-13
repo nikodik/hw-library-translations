@@ -1,0 +1,487 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="rimlayers.core" name="rimlayers.core" language="Russian" version="1">
+  <e k="D" t="DesignatorDropdownGroupDef" key="RL_CargoAdjacentGroup.label"><s>item hoists</s><r>подъемники для предметов</r></e>
+  <e k="D" t="DesignatorDropdownGroupDef" key="RL_CargoShaftGroup.label"><s>cargo shafts</s><r>грузовые шахты</r></e>
+  <e k="D" t="DesignatorDropdownGroupDef" key="RL_StructuralFloorGroup.label"><s>structural floors</s><r>структурные полы</r></e>
+  <e k="D" t="JobDef" key="RL_CallCargo.reportString"><s>calling the item hoist.</s><r>вызов подъемника предмета.</r></e>
+  <e k="D" t="JobDef" key="RL_ExcavateVehicleShaft.reportString"><s>excavating a vehicle lift shaft.</s><r>раскопки шахты подъемника автомобиля.</r></e>
+  <e k="D" t="JobDef" key="RL_MineVertical.reportString"><s>excavating a vertical passage.</s><r>прокладывание вертикального прохода.</r></e>
+  <e k="D" t="KeyBindingDef" key="RL_LayerDown.label"><s>RimLayers: floor down</s><r>RimLayers: этажом вниз</r></e>
+  <e k="D" t="KeyBindingDef" key="RL_LayerUp.label"><s>RimLayers: floor up</s><r>RimLayers: этаж вверх</r></e>
+  <e k="D" t="TerrainAffordanceDef" key="RL_FloorSupport.label"><s>upper structural floor</s><r>верхний несущий этаж</r></e>
+  <e k="D" t="TerrainDef" key="RL_CooledLava.description"><s>A solid cooling bank around a deep magma pocket.</s><r>Твердый охлаждающий вал вокруг глубокого магматического кармана.</r></e>
+  <e k="D" t="TerrainDef" key="RL_CooledLava.label"><s>cooled magma rock</s><r>охлажденная магматическая порода</r></e>
+  <e k="D" t="TerrainDef" key="RL_Isolation.description"><s>Reserved storage space between logical layers. It has no physical location.</s><r>Зарезервированное пространство для хранения между логическими уровнями. У него нет физического местоположения.</r></e>
+  <e k="D" t="TerrainDef" key="RL_Isolation.label"><s>layer isolation</s><r>изоляция слоев</r></e>
+  <e k="D" t="TerrainDef" key="RL_LavaDeep.description"><s>A persistent underground magma pocket. Its heat spreads through the actual cavern and connected openings.</s><r>Устойчивый подземный магматический карман. Его тепло распространяется по самой пещере и связанным с ней отверстиям.</r></e>
+  <e k="D" t="TerrainDef" key="RL_LavaDeep.label"><s>deep magma</s><r>глубокая магма</r></e>
+  <e k="D" t="TerrainDef" key="RL_LavaShallow.description"><s>A dangerously hot margin of an underground magma pocket. Contact causes burns.</s><r>Опасно горячая окраина подземного магматического кармана. Контакт вызывает ожоги.</r></e>
+  <e k="D" t="TerrainDef" key="RL_LavaShallow.label"><s>shallow magma</s><r>неглубокая магма</r></e>
+  <e k="D" t="TerrainDef" key="RL_OpenAir.description"><s>Empty space on an upper layer. It is not a walkable floor.</s><r>Пустое место на верхнем слое. Это не проходимой пол.</r></e>
+  <e k="D" t="TerrainDef" key="RL_OpenAir.label"><s>open air</s><r>под открытым небом</r></e>
+  <e k="D" t="TerrainDef" key="RL_ShipStructuralFloor.description"><s>A roof-supported upper gravship deck. Counts towards the engine's shared substructure capacity. Decorative flooring can be laid on top.</s><r>Верхняя палуба грави-корабля, поддерживаемая крышей. Учитывается общая мощность подконструкции двигателя. Сверху можно уложить декоративное напольное покрытие.</r></e>
+  <e k="D" t="TerrainDef" key="RL_ShipStructuralFloor.label"><s>ship structural floor</s><r>конструкционный пол корабля</r></e>
+  <e k="D" t="TerrainDef" key="RL_SpaceAir.description"><s>Empty space on an upper layer of a ship in orbit. It is not a walkable floor.</s><r>Пустое пространство на верхнем слое корабля на орбите. Это не проходимой пол.</r></e>
+  <e k="D" t="TerrainDef" key="RL_SpaceAir.label"><s>space</s><r>космос</r></e>
+  <e k="D" t="TerrainDef" key="RL_StructuralFloor.description"><s>A load-bearing upper floor built over a completed roof directly below. The roof must remain in place. Wooden floors are quick and cheap, but they burn.</s><r>Несущий верхний этаж построен над готовой крышей прямо под ним. Крыша должна остаться на месте. Деревянные полы — это быстро и дешево, но они горят.</r></e>
+  <e k="D" t="TerrainDef" key="RL_StructuralFloor.label"><s>structural floor</s><r>структурный пол</r></e>
+  <e k="D" t="TerrainDef" key="RL_VehicleDeck.description"><s>The station's retractable load-bearing platform. Removing the station exposes the original shaft opening.</s><r>Выдвижная несущая платформа станции. При снятии станции обнажается исходное отверстие вала.</r></e>
+  <e k="D" t="TerrainDef" key="RL_VehicleDeck.label"><s>vehicle lift deck</s><r>платформа подъемника автомобиля</r></e>
+  <e k="D" t="ThingDef" key="RL_CargoElectricDown.description"><s>A three-stack storage basket shared by connected floors. Pawns haul items into the basket and call it before taking items out. Only actual basket contents can be retrieved remotely. Does not carry people or create floors.</s><r>Трехъярусная корзина для хранения вещей, общая для всех смежных этажей. Пешки затаскивают предметы в корзину и вызывают ее, прежде чем вынимать. Удаленно можно получить только фактическое содержимое корзины. Не перевозит людей и не создает полы.</r></e>
+  <e k="D" t="ThingDef" key="RL_CargoElectricDown.label"><s>electric item hoist (down)</s><r>электрический подъемник для предметов (вниз)</r></e>
+  <e k="D" t="ThingDef" key="RL_CargoElectricShaft.description"><s>A three-stack storage basket shared by connected floors. Pawns haul items into the basket and call it before taking items out. Only actual basket contents can be retrieved remotely. Does not carry people or create floors.</s><r>Трехъярусная корзина для хранения вещей, общая для всех смежных этажей. Пешки затаскивают предметы в корзину и вызывают ее, прежде чем вынимать. Удаленно можно получить только фактическое содержимое корзины. Не перевозит людей и не создает полы.</r></e>
+  <e k="D" t="ThingDef" key="RL_CargoElectricShaft.label"><s>electric cargo shaft</s><r>электрический грузовой вал</r></e>
+  <e k="D" t="ThingDef" key="RL_CargoElectricUp.description"><s>A three-stack storage basket shared by connected floors. Pawns haul items into the basket and call it before taking items out. Only actual basket contents can be retrieved remotely. Does not carry people or create floors.</s><r>Трехъярусная корзина для хранения вещей, общая для всех смежных этажей. Пешки затаскивают предметы в корзину и вызывают ее, прежде чем вынимать. Удаленно можно получить только фактическое содержимое корзины. Не перевозит людей и не создает полы.</r></e>
+  <e k="D" t="ThingDef" key="RL_CargoElectricUp.label"><s>electric item hoist (up)</s><r>электрический подъемник для предметов (вверх)</r></e>
+  <e k="D" t="ThingDef" key="RL_CargoManualDown.description"><s>A three-stack storage basket shared by connected floors. Pawns haul items into the basket and call it before taking items out. Only actual basket contents can be retrieved remotely. Does not carry people or create floors.</s><r>Трехъярусная корзина для хранения вещей, общая для всех смежных этажей. Пешки затаскивают предметы в корзину и вызывают ее, прежде чем вынимать. Удаленно можно получить только фактическое содержимое корзины. Не перевозит людей и не создает полы.</r></e>
+  <e k="D" t="ThingDef" key="RL_CargoManualDown.label"><s>manual item hoist (down)</s><r>ручной подъем предметов (вниз)</r></e>
+  <e k="D" t="ThingDef" key="RL_CargoManualShaft.description"><s>A three-stack storage basket shared by connected floors. Pawns haul items into the basket and call it before taking items out. Only actual basket contents can be retrieved remotely. Does not carry people or create floors.</s><r>Трехъярусная корзина для хранения вещей, общая для всех смежных этажей. Пешки затаскивают предметы в корзину и вызывают ее, прежде чем вынимать. Удаленно можно получить только фактическое содержимое корзины. Не перевозит людей и не создает полы.</r></e>
+  <e k="D" t="ThingDef" key="RL_CargoManualShaft.label"><s>manual cargo shaft</s><r>ручной грузовой вал</r></e>
+  <e k="D" t="ThingDef" key="RL_CargoManualUp.description"><s>A three-stack storage basket shared by connected floors. Pawns haul items into the basket and call it before taking items out. Only actual basket contents can be retrieved remotely. Does not carry people or create floors.</s><r>Трехъярусная корзина для хранения вещей, общая для всех смежных этажей. Пешки затаскивают предметы в корзину и вызывают ее, прежде чем вынимать. Удаленно можно получить только фактическое содержимое корзины. Не перевозит людей и не создает полы.</r></e>
+  <e k="D" t="ThingDef" key="RL_CargoManualUp.label"><s>manual item hoist (up)</s><r>ручной подъемник предметов (вверх)</r></e>
+  <e k="D" t="ThingDef" key="RL_CargoPort.description"><s>The other end of an adjacent-floor item hoist.</s><r>Другой конец подъемника для предметов на соседнем этаже.</r></e>
+  <e k="D" t="ThingDef" key="RL_CargoPort.label"><s>hoist access port</s><r>порт доступа к подъемнику</r></e>
+  <e k="D" t="ThingDef" key="RL_CargoShaftStation.description"><s>An access station for one existing adjacent cargo shaft. Adds a stop, not storage capacity.</s><r>Станция доступа к одной существующей соседней грузовой шахте. Добавляет остановку, а не емкость хранилища.</r></e>
+  <e k="D" t="ThingDef" key="RL_CargoShaftStation.label"><s>cargo shaft station</s><r>грузовая шахтная станция</r></e>
+  <e k="D" t="ThingDef" key="RL_LayerJumpFlyer.label"><s>layer jump</s><r>переход на слой</r></e>
+  <e k="D" t="ThingDef" key="RL_LiftSingle.description"><s>A fast powered connector to the floor above. Slow emergency access remains available without power.</s><r>Быстродействующий разъем для подключения этажом выше. Медленный аварийный доступ остается доступным без питания.</r></e>
+  <e k="D" t="ThingDef" key="RL_LiftSingle.label"><s>single-floor lift</s><r>одноэтажный лифт</r></e>
+  <e k="D" t="ThingDef" key="RL_LiftSingleDown.description"><s>A powered passage to the level below, with slow emergency access. Excavation rules and depth limits are the same as stairs down.</s><r>Механизированный проход на уровень ниже, с медленным аварийным доступом. Правила раскопок и ограничения глубины такие же, как и при спуске по лестнице.</r></e>
+  <e k="D" t="ThingDef" key="RL_LiftSingleDown.label"><s>single-floor lift down</s><r>одноэтажный лифт вниз</r></e>
+  <e k="D" t="ThingDef" key="RL_LiftVertical.description"><s>Aligned stations form a continuous shaft. Use Extend shaft upward or Excavate shaft downward to open one adjacent floor and place a normally costed station blueprint. Miners clear the exit and a construction position; slow access is available during construction. Disable a middle stop to use that station as a through-shaft. No shared cabin scheduling. Slow emergency access remains available without power.</s><r>Выровненные станции образуют непрерывный вал. Используйте «Продлить шахту вверх» или «Выкопать шахту вниз», чтобы открыть один соседний этаж и разместить чертеж станции с обычной стоимостью. Шахтеры расчищают выход и строительную позицию; во время строительства возможен медленный доступ. Отключите средний упор, чтобы использовать эту станцию ​​в качестве сквозного вала. Никакого общего расписания каюты. Медленный аварийный доступ остается доступным без питания.</r></e>
+  <e k="D" t="ThingDef" key="RL_LiftVertical.label"><s>vertical lift station</s><r>вертикальная подъемная станция</r></e>
+  <e k="D" t="ThingDef" key="RL_PowerRiser.description"><s>A switchable electrical terminal. Active terminals at the same local position on adjacent layers join their power networks. Build a terminal on each layer; stairs do not carry electricity. Every terminal needs a valid supported floor.
+
+True Levels: кабель, находящийся прямо над или под другим кабелем на следующем уровне, соединяется с ним через перекрытие.</s><r>A switchable electrical terminal. Active terminals at the same local position on adjacent layers join their power networks. Build a terminal on each layer; stairs do not carry electricity. Every terminal needs a valid supported floor.
+
+True Levels: кабель, находящийся прямо над или под другим кабелем на следующем уровне, соединяется с ним через перекрытие.</r></e>
+  <e k="D" t="ThingDef" key="RL_PowerRiser.label"><s>vertical power terminal</s><r>вертикальный силовой терминал</r></e>
+  <e k="D" t="ThingDef" key="RL_Stairs.description"><s>A stair connecting this layer to the next. Completing this stair creates only the next floor if it does not yet exist (up to three floors). Build a completed roof below the destination first. The landing is structural floor; additional floors can be built from it. Its open channel carries air, heat, noise and flames between floors; a closed landing door seals the channel. Forbidding pawn use does not close it. Stairs do not carry electricity. Unroped pen animals cannot use the stairs by themselves.</s><r>Лестница, соединяющая этот слой со следующим. Завершение этой лестницы создает только следующий этаж, если он еще не существует (до трех этажей). Сначала постройте готовую крышу под местом назначения. Лестничная площадка – структурный пол; из него можно надстроить дополнительные этажи. Его открытый канал переносит воздух, тепло, шум и пламя между этажами; закрытая лестничная дверь перекрывает канал. Запрет на использование залога не закрывает его. Лестницы не проводят электричество. Животные, не привязанные к загону, не могут самостоятельно подниматься по лестнице.</r></e>
+  <e k="D" t="ThingDef" key="RL_Stairs.label"><s>stairs up</s><r>лестница вверх</r></e>
+  <e k="D" t="ThingDef" key="RL_StairsDown.description"><s>Excavate a passage to the level below. Ice sheets and sea ice cannot be excavated. A miner must clear real rock at the exit before construction can finish. Maximum depth: B2.</s><r>Раскопайте проход на уровень ниже. Ледяные щиты и морской лед невозможно раскопать. Шахтер должен расчистить настоящую породу на выходе, прежде чем строительство сможет завершиться. Максимальная глубина: B2.</r></e>
+  <e k="D" t="ThingDef" key="RL_StairsDown.label"><s>stairs down</s><r>лестница вниз</r></e>
+  <e k="D" t="ThingDef" key="RL_StructuralFloorFrame.description"><s>Terrain building in progress.</s><r>Идет строительство ландшафта.</r></e>
+  <e k="D" t="ThingDef" key="RL_StructuralFloorFrame.label"><s>structural floor frame</s><r>структурный каркас пола</r></e>
+  <e k="D" t="ThingDef" key="RL_VehicleLift.description"><s>A powered 9x9 vehicle cabin. A lift needs a station on both the upper and lower floor: aligned stations form one shaft, and with a single station there is no &quot;choose floor&quot; command. Transports one fully boarded vehicle at a time; power loss pauses the cabin. The open-shaft order only cuts the floor and consumes the covering slab or roof; it never builds a station, so add the matching one on the opposite floor. A recovery command retrieves held vehicles if a station fails.</s><r>Кабина автомобиля 9x9 с электроприводом. Лифту нужна станция как на верхнем, так и на нижнем этаже: выровненные станции образуют одну шахту, а на одной станции нет команды «выбрать этаж». Перевозит по одному полностью загруженному транспортному средству за раз; потеря мощности останавливает работу кабины. При открытой шахте разрезается только пол и съедается плита перекрытия или крыша; он никогда не строит станции, поэтому добавьте соответствующую станцию ​​на противоположном этаже. Команда восстановления извлекает удерживаемые транспортные средства в случае сбоя станции.</r></e>
+  <e k="D" t="ThingDef" key="RL_VehicleLift.label"><s>vehicle lift station</s><r>станция подъема автомобиля</r></e>
+  <e k="D" t="ThingDef" key="RL_VehicleRamp.description"><s>A one-cell-wide, six-cell-long ramp to the floor above. Build identical modules side by side to fit the entire vehicle. Clear the overhead opening and build a supported landing first. Vehicles cannot turn on the slope.</s><r>Пандус шириной в одну ячейку и длиной в шесть ячеек, ведущий на этаж выше. Собирайте одинаковые модули рядом, чтобы они подходили ко всему автомобилю. Освободите верхний проем и сначала постройте опорную площадку. Транспортные средства не могут поворачивать на склоне.</r></e>
+  <e k="D" t="ThingDef" key="RL_VehicleRamp.label"><s>vehicle ramp module</s><r>модуль рампы автомобиля</r></e>
+  <e k="D" t="WorkGiverDef" key="RL_ExcavateVehicleShaft.gerund"><s>excavating</s><r>раскопки</r></e>
+  <e k="D" t="WorkGiverDef" key="RL_ExcavateVehicleShaft.label"><s>excavate vehicle lift shaft</s><r>выкопать шахту подъемника автомобиля</r></e>
+  <e k="D" t="WorkGiverDef" key="RL_ExcavateVehicleShaft.verb"><s>excavate</s><r>раскопать</r></e>
+  <e k="D" t="WorkGiverDef" key="RL_MineVertical.gerund"><s>excavating</s><r>раскопки</r></e>
+  <e k="D" t="WorkGiverDef" key="RL_MineVertical.label"><s>excavate vertical passage</s><r>выкопать вертикальный проход</r></e>
+  <e k="D" t="WorkGiverDef" key="RL_MineVertical.verb"><s>excavate</s><r>раскопать</r></e>
+  <e k="K" key="RL_AreaOffLayer"><s>Only cells on the layer you are viewing can be marked.</s><r>Пометить можно только ячейки просматриваемого слоя.</r></e>
+  <e k="K" key="RL_BlockedLanding"><s>The landing is blocked.</s><r>Посадка заблокирована.</r></e>
+  <e k="K" key="RL_CancelShaftDown"><s>Cancel downward excavation</s><r>Отменить раскопки вниз</r></e>
+  <e k="K" key="RL_CancelShaftUp"><s>Cancel upward extension</s><r>Отменить расширение вверх</r></e>
+  <e k="K" key="RL_CargoAccess"><s>Allow access here</s><r>Разрешить доступ здесь</r></e>
+  <e k="K" key="RL_CargoAccessDesc"><s>Allow pawns to load and retrieve goods at this station.</s><r>Разрешите пешкам загружать и забирать товары на этой станции.</r></e>
+  <e k="K" key="RL_CargoBlocked"><s>Operating position blocked</s><r>Рабочее положение заблокировано</r></e>
+  <e k="K" key="RL_CargoCall"><s>Call basket here</s><r>Вызов корзины здесь</r></e>
+  <e k="K" key="RL_CargoCallDesc"><s>Choose a pawn to operate this station and wait for the basket.</s><r>Выберите пешку, которая будет управлять этой станцией, и дождитесь корзины.</r></e>
+  <e k="K" key="RL_CargoContents"><s>Contents</s><r>Содержание</r></e>
+  <e k="K" key="RL_CargoContentsCount"><s>Stored stacks: {0}/{1}</s><r>Сохраненные стопки: {0}/{1}</r></e>
+  <e k="K" key="RL_CargoDisconnected"><s>Shaft not connected: this station is not attached to a hoist body, or it sits outside the floors that hoist serves. Build the hoist body in the same shaft first, then a station on each floor that should stop here.</s><r>Вал не подключен: эта станция не прикреплена к корпусу подъемника или находится за пределами этажей, которые обслуживает подъемник. Сначала постройте корпус подъемника в той же шахте, затем по станции на каждом этаже, которая должна остановиться здесь.</r></e>
+  <e k="K" key="RL_CargoEat"><s>Consume {0} from basket</s><r>Поглотите {0} из корзины.</r></e>
+  <e k="K" key="RL_CargoEmpty"><s>Empty. Pawns fill the basket through hauling work.</s><r>Пустой. Пешки наполняют корзину, занимаясь перевозкой грузов.</r></e>
+  <e k="K" key="RL_CargoEquip"><s>Equip {0} from basket</s><r>Экипируйте {0} из корзины.</r></e>
+  <e k="K" key="RL_CargoMoving"><s>Destination: {0} | Remaining: {1} ticks</s><r>Пункт назначения: {0} | Осталось: {1} тиков</r></e>
+  <e k="K" key="RL_CargoNeedsFloor"><s>Both floors must already exist and have supported surfaces.</s><r>Оба этажа должны уже существовать и иметь опорные поверхности.</r></e>
+  <e k="K" key="RL_CargoNeedsShaft"><s>Build next to exactly one existing shaft, vertically aligned.</s><r>Постройте рядом ровно одну существующую шахту, выровненную вертикально.</r></e>
+  <e k="K" key="RL_CargoNoDestination"><s>No suitable storage destination. Set another storage area to accept this item.</s><r>Нет подходящего места для хранения. Установите другое место хранения, чтобы принять этот предмет.</r></e>
+  <e k="K" key="RL_CargoNoOperator"><s>No available operator.</s><r>Нет доступного оператора.</r></e>
+  <e k="K" key="RL_CargoNoPower"><s>No power</s><r>Нет мощности</r></e>
+  <e k="K" key="RL_CargoOtherBlocked"><s>Other access port is obstructed.</s><r>Другой порт доступа заблокирован.</r></e>
+  <e k="K" key="RL_CargoStatus"><s>Basket: {0}
+Stacks: {1}/{2} | Queued: {3}</s><r>Корзина: {0}
+Стеки: {1}/{2} | В очереди: {3}</r></e>
+  <e k="K" key="RL_CargoTake"><s>Haul {0} out</s><r>Вытащить {0} наружу</r></e>
+  <e k="K" key="RL_CargoTwoMasters"><s>Two hoist motors cannot share a shaft.</s><r>Два подъемных двигателя не могут иметь общий вал.</r></e>
+  <e k="K" key="RL_CargoUnloadFirst"><s>Unload the basket before dismantling its motor.</s><r>Разгрузите корзину перед демонтажем ее двигателя.</r></e>
+  <e k="K" key="RL_CargoWear"><s>Wear {0} from basket</s><r>Наденьте {0} из корзины.</r></e>
+  <e k="K" key="RL_CombatArc"><s>Curved trajectory</s><r>Изогнутая траектория</r></e>
+  <e k="K" key="RL_CombatBlocked"><s>Line of fire blocked</s><r>Линия огня заблокирована</r></e>
+  <e k="K" key="RL_CombatClear"><s>Firing path available</s><r>Путь стрельбы доступен</r></e>
+  <e k="K" key="RL_CombatExposure"><s>Target exposure: {0}</s><r>Target экспозиция: {0}</r></e>
+  <e k="K" key="RL_CombatFloor"><s>floor slab</s><r>плита перекрытия</r></e>
+  <e k="K" key="RL_CombatIntercepted"><s>Shell will strike an obstruction</s><r>Снаряд наткнется на препятствие</r></e>
+  <e k="K" key="RL_CombatLaunchBlocked"><s>Firing space obstructed</s><r>Пространство для стрельбы закрыто</r></e>
+  <e k="K" key="RL_CombatObstacle"><s>First obstruction: {0} ({1}, {2},{3})</s><r>Первое препятствие: {0} ({1}, {2}, {3})</r></e>
+  <e k="K" key="RL_CombatOutOfRange"><s>Outside effective range</s><r>За пределами эффективного диапазона</r></e>
+  <e k="K" key="RL_CombatRange"><s>Target: {0} | Range {1} ({2})</s><r>Target: {0} | Диапазон {1} ({2})</r></e>
+  <e k="K" key="RL_CombatRoof"><s>roof</s><r>крыша</r></e>
+  <e k="K" key="RL_CombatWall"><s>wall / cover</s><r>стена/крышка</r></e>
+  <e k="K" key="RL_DeepResourceGroundOnly"><s>Deep resources exist only on the ground layer and in dug underground layers.</s><r>Глубинные ресурсы существуют только в наземном слое и в вырытых подземных слоях.</r></e>
+  <e k="K" key="RL_Development"><s>Build an artificial roof below, then stairs and structural floors. Alt + ↑ / ↓ switches layers.</s><r>Постройте искусственную крышу внизу, затем лестницу и структурные перекрытия. Alt + ↑/↓ переключает слои.</r></e>
+  <e k="K" key="RL_DigBadExit"><s>The underground exit terrain is unsuitable. Choose another entrance position.</s><r>Местность подземного выхода непригодна. Выберите другую позицию входа.</r></e>
+  <e k="K" key="RL_DigBadTerrain"><s>No excavatable land substrate. Water, ice, lava, bridges and foundations cannot be excavated.</s><r>Нет выкапываемого земельного субстрата. Воду, лед, лаву, мосты и фундаменты нельзя выкапывать.</r></e>
+  <e k="K" key="RL_DigBottom"><s>Maximum underground depth reached (B2).</s><r>Достигнута максимальная глубина подземелья (B2).</r></e>
+  <e k="K" key="RL_DigFromGround"><s>Excavate down from the surface or an underground level.</s><r>Выкапывайте землю или подземный уровень.</r></e>
+  <e k="K" key="RL_DigIceBiome"><s>Downward excavation is unavailable on ice sheets and sea ice.</s><r>На ледниковых щитах и ​​морском льду нисходящая раскопка невозможна.</r></e>
+  <e k="K" key="RL_DigMapUnsupported"><s>This map does not support downward excavation.</s><r>Эта карта не поддерживает раскопки вниз.</r></e>
+  <e k="K" key="RL_DigShipUnsupported"><s>Underground levels cannot host gravship construction or landing.</s><r>Подземные уровни не могут быть местом строительства или высадки грави-кораблей.</r></e>
+  <e k="K" key="RL_EnvironmentAdvanced"><s>Advanced</s><r>Передовой</r></e>
+  <e k="K" key="RL_EnvironmentAirExchange"><s>Air exchange</s><r>Воздухообмен</r></e>
+  <e k="K" key="RL_EnvironmentAltitudeLapse"><s>Upper-floor lapse rate</s><r>Скорость падения на верхнем этаже</r></e>
+  <e k="K" key="RL_EnvironmentClusterBudgetOnly"><s>cluster budget only; yield per cell is unchanged</s><r>только бюджет кластера; выход на ячейку не изменяется</r></e>
+  <e k="K" key="RL_EnvironmentDefault"><s>default</s><r>по умолчанию</r></e>
+  <e k="K" key="RL_EnvironmentDisasters"><s>Weather &amp; disasters</s><r>Погода и катастрофы</r></e>
+  <e k="K" key="RL_EnvironmentEcology"><s>Ecology</s><r>Экология</r></e>
+  <e k="K" key="RL_EnvironmentEcologyEnabled"><s>Seed gravel soil, steam geysers and cave flora in newly generated layers</s><r>Семенной гравий, паровые гейзеры и пещерная флора в новых слоях.</r></e>
+  <e k="K" key="RL_EnvironmentEcologyGeysers"><s>Steam geysers per 10k cells</s><r>Паровые гейзеры на 10 тысяч ячеек</r></e>
+  <e k="K" key="RL_EnvironmentEcologyPlants"><s>Underground flora density</s><r>Плотность подземной флоры</r></e>
+  <e k="K" key="RL_EnvironmentEcologySoil"><s>Plantable gravel coverage (cave floor only)</s><r>Посадочное гравийное покрытие (только пол пещеры)</r></e>
+  <e k="K" key="RL_EnvironmentEnabledForSave"><s>Enable layered environment for this save</s><r>Включить многоуровневую среду для этого сохранения</r></e>
+  <e k="K" key="RL_EnvironmentFloodDown"><s>Allow flooding down open liquid channels</s><r>Разрешить затопление открытых каналов для жидкости</r></e>
+  <e k="K" key="RL_EnvironmentGeothermalEnrichment"><s>Geothermal redistribution</s><r>Геотермальное перераспределение</r></e>
+  <e k="K" key="RL_EnvironmentGeothermalGradient"><s>Geothermal gradient</s><r>Геотермический градиент</r></e>
+  <e k="K" key="RL_EnvironmentGlobalHelp"><s>Parameters are global. Colony activation is saved separately.</s><r>Параметры глобальные. Активация колонии сохраняется отдельно.</r></e>
+  <e k="K" key="RL_EnvironmentHiveReproductionSpeed"><s>Continuous-hive reproduction speed</s><r>Скорость воспроизводства непрерывного улья</r></e>
+  <e k="K" key="RL_EnvironmentInfestationWeight"><s>Eligible underground infestation weight</s><r>Допустимый подземный вес заражения</r></e>
+  <e k="K" key="RL_EnvironmentInitialHiveDensity"><s>Finite exploration-hive density</s><r>Конечная плотность исследовательского улья</r></e>
+  <e k="K" key="RL_EnvironmentInitialHiveEnabled"><s>Generate finite exploration hives (existing cave-hive setting)</s><r>Создание ограниченных исследовательских ульев (существующая настройка пещерного улья)</r></e>
+  <e k="K" key="RL_EnvironmentInsectCold"><s>Ordinary infestation: lower temperature</s><r>Обычное заражение: более низкая температура</r></e>
+  <e k="K" key="RL_EnvironmentInsectHot"><s>Ordinary infestation: upper temperature</s><r>Обычное заражение: верхняя температура</r></e>
+  <e k="K" key="RL_EnvironmentInsectSpawnSpeed"><s>Continuous-hive insect spawning speed</s><r>Скорость нереста насекомых в непрерывном улье</r></e>
+  <e k="K" key="RL_EnvironmentInsects"><s>Insect ecology</s><r>Экология насекомых</r></e>
+  <e k="K" key="RL_EnvironmentLava"><s>Magma</s><r>Магма</r></e>
+  <e k="K" key="RL_EnvironmentLavaCap"><s>Coverage ceiling</s><r>Потолок покрытия</r></e>
+  <e k="K" key="RL_EnvironmentLavaCoverage"><s>Initial coverage</s><r>Первоначальное покрытие</r></e>
+  <e k="K" key="RL_EnvironmentLavaDown"><s>Allow lava flows down open liquid channels</s><r>Позвольте лаве течь по открытым каналам для жидкости.</r></e>
+  <e k="K" key="RL_EnvironmentLavaEnabled"><s>Generate natural magma in future deep layers</s><r>Генерировать естественную магму в будущих глубоких слоях</r></e>
+  <e k="K" key="RL_EnvironmentLavaGrowth"><s>Coverage growth per depth</s><r>Рост охвата на глубину</r></e>
+  <e k="K" key="RL_EnvironmentLavaHeat"><s>Magma heating (contact burns unchanged)</s><r>Нагрев магмы (контакт горит без изменений)</r></e>
+  <e k="K" key="RL_EnvironmentLavaMaxSize"><s>Maximum magma core</s><r>Максимальное магматическое ядро</r></e>
+  <e k="K" key="RL_EnvironmentLavaMinSize"><s>Minimum magma core</s><r>Минимальное магматическое ядро</r></e>
+  <e k="K" key="RL_EnvironmentLavaStart"><s>Normal region: first magma depth</s><r>Нормальный регион: первая глубина магмы</r></e>
+  <e k="K" key="RL_EnvironmentLightSuppression"><s>Light suppression of infestation scores</s><r>Легкое подавление показателей заражения</r></e>
+  <e k="K" key="RL_EnvironmentLoadSave"><s>Load a colony to enable the new rules for an older save.</s><r>Загрузите колонию, чтобы активировать новые правила для старого сохранения.</r></e>
+  <e k="K" key="RL_EnvironmentLumpSize"><s>Cluster size (not yield per cell)</s><r>Размер кластера (не выход на ячейку)</r></e>
+  <e k="K" key="RL_EnvironmentMineralCap"><s>Depth budget ceiling</s><r>Потолок бюджета глубины</r></e>
+  <e k="K" key="RL_EnvironmentMineralDepth"><s>Depth-dependent ore weights</s><r>Вес руды в зависимости от глубины</r></e>
+  <e k="K" key="RL_EnvironmentMineralGrowth"><s>Cluster budget growth per depth</s><r>Рост бюджета кластера на глубину</r></e>
+  <e k="K" key="RL_EnvironmentMineralQuantity"><s>Mineral cluster quantity</s><r>Количество минеральных кластеров</r></e>
+  <e k="K" key="RL_EnvironmentMinerals"><s>Minerals</s><r>Минералы</r></e>
+  <e k="K" key="RL_EnvironmentNewLayers"><s>new layers</s><r>новые слои</r></e>
+  <e k="K" key="RL_EnvironmentNextUpdate"><s>next update</s><r>следующее обновление</r></e>
+  <e k="K" key="RL_EnvironmentOpeningHeat"><s>Opening heat exchange</s><r>Открытие теплообмена</r></e>
+  <e k="K" key="RL_EnvironmentPerformanceHelp"><s>Off stops ventilation, gas spreading and temperature settling for this save; heat, sun and weather keep their own rules. Turning it off is the cheapest option on a large multi-floor colony.</s><r>Выключение останавливает вентиляцию, распространение газа и стабилизацию температуры для этого сохранения; жара, солнце и погода держат свои правила. Отключить его — самый дешевый вариант в большой многоэтажной колонии.</r></e>
+  <e k="K" key="RL_EnvironmentPollutionHalfLife"><s>Indoor particle half-life</s><r>Период полураспада частиц в помещении</r></e>
+  <e k="K" key="RL_EnvironmentResetConfirm"><s>Restore this group's global parameters? Colony activation and existing layers are unchanged.</s><r>Восстановить глобальные параметры этой группы? Активация колонии и существующие слои не изменяются.</r></e>
+  <e k="K" key="RL_EnvironmentResetGroup"><s>Restore this group's defaults</s><r>Восстановить настройки по умолчанию для этой группы</r></e>
+  <e k="K" key="RL_EnvironmentRockOffset"><s>Rock temperature offset</s><r>Смещение температуры породы</r></e>
+  <e k="K" key="RL_EnvironmentRockResponseDays"><s>Rock response time (multiplied by depth²)</s><r>Время отклика камня (умноженное на глубину²)</r></e>
+  <e k="K" key="RL_EnvironmentSlabHeat"><s>Slab conduction</s><r>Плитная проводимость</r></e>
+  <e k="K" key="RL_EnvironmentSolarShield"><s>Shield isolated power grids under natural thick rock from solar flares</s><r>Защитите электросети под естественной толстой скалой от солнечных вспышек</r></e>
+  <e k="K" key="RL_EnvironmentTemperature"><s>Temperature &amp; ventilation</s><r>Температура и вентиляция</r></e>
+  <e k="K" key="RL_EnvironmentTimingHelp"><s>Running systems update without resetting rooms. Generation settings affect future layers only.</s><r>Запуск обновления системы без сброса комнат. Настройки генерации влияют только на будущие слои.</r></e>
+  <e k="K" key="RL_EnvironmentTornadoDamage"><s>Tornado damage</s><r>Урон торнадо</r></e>
+  <e k="K" key="RL_EnvironmentVolcanicLavaStart"><s>Volcanic region: first magma depth</s><r>Вулканический регион: первая глубина магмы</r></e>
+  <e k="K" key="RL_EnvironmentWeatherPenalty"><s>Weather movement &amp; accuracy penalties</s><r>Штрафы за движение погоды и точность</r></e>
+  <e k="K" key="RL_EnvironmentWindStrength"><s>Upper-floor wind enhancement</s><r>Усиление ветра на верхних этажах</r></e>
+  <e k="K" key="RL_ExpandShaftDown"><s>Excavate shaft downward</s><r>Выкопать вал вниз</r></e>
+  <e k="K" key="RL_ExpandShaftHelp"><s>Open the next floor at this shaft. Miners clear real rock at the exit and an adjacent construction position, then a station blueprint is placed at the exit. Supply and build it normally. Until completion, enabled source stops provide slow construction access. Canceling stops mining and cancels the unfinished station; mined rock and floors remain.</s><r>Откройте следующий этаж в этой шахте. Шахтеры расчищают настоящую скалу на выходе и прилегающую строительную позицию, затем на выходе размещают чертеж станции. Поставьте и постройте его нормально. До завершения работы включенные остановки источника обеспечивают медленный доступ к строительству. Отмена останавливает майнинг и отменяет незавершенную станцию; добытая порода и полы остались.</r></e>
+  <e k="K" key="RL_ExpandShaftUp"><s>Extend shaft upward</s><r>Выдвинуть вал вверх</r></e>
+  <e k="K" key="RL_GravThrusterNeedsFuel"><s>Out of astrofuel</s><r>Закончилось астротопливо</r></e>
+  <e k="K" key="RL_HiveSpawnSkipped"><s>Spawning a cave hive failed; it was skipped and the floor was still created.</s><r>Нерест пещерного улья не удался; он был пропущен, а пол все равно был создан.</r></e>
+  <e k="K" key="RL_JumpBlocked"><s>Cannot jump: a floor, roof or obstacle blocks the flight path.</s><r>Невозможно прыгнуть: пол, крыша или препятствие блокируют траекторию полета.</r></e>
+  <e k="K" key="RL_JumpClear"><s>Clear jump path. Height difference counts toward jump range.</s><r>Очистить путь для прыжка. Разница в высоте учитывается при определении дальности прыжка.</r></e>
+  <e k="K" key="RL_JumpNoLanding"><s>Cannot jump: the destination needs a clear, revealed, solid landing surface.</s><r>Невозможно прыгнуть: пункту назначения нужна чистая, открытая и твердая посадочная поверхность.</r></e>
+  <e k="K" key="RL_JumpOutOfRange"><s>Cannot jump: the destination is beyond jump range, including height difference.</s><r>Невозможно прыгнуть: пункт назначения находится за пределами диапазона прыжка, включая разницу в высоте.</r></e>
+  <e k="K" key="RL_JumpRetry"><s>Retry safe landing</s><r>Повторите безопасную посадку.</r></e>
+  <e k="K" key="RL_JumpWaiting"><s>Jump interrupted. No clear landing is available on this side of the obstruction. The pawn and carried contents are retained; clear the landing area to resume.</s><r>Прыжок прерван. С этой стороны препятствия свободная посадка невозможна. Залог и перенесенное содержимое сохраняются; очистите зону приземления, чтобы возобновить полет.</r></e>
+  <e k="K" key="RL_KeyHints"><s>Down: {0}    Up: {1}</s><r>Вниз: {0} Вверх: {1}</r></e>
+  <e k="K" key="RL_Layer"><s>Layer {0}/{1}</s><r>Слой {0}/{1}</r></e>
+  <e k="K" key="RL_LiftEmergency"><s>Slow emergency access</s><r>Медленный экстренный доступ</r></e>
+  <e k="K" key="RL_LiftPowered"><s>Powered travel</s><r>Электрическое путешествие</r></e>
+  <e k="K" key="RL_LiftShaftOnly"><s>Through-shaft only</s><r>Только сквозной вал</r></e>
+  <e k="K" key="RL_LiftStop"><s>Stop on this floor</s><r>Остановись на этом этаже</r></e>
+  <e k="K" key="RL_LiftStopHelp"><s>Disable this stop to retain a through-shaft without allowing entry or exit.</s><r>Отключите этот упор, чтобы сохранить проходной вал, не допуская входа или выхода.</r></e>
+  <e k="K" key="RL_MountainMigrated"><s>Restored {0} mountain cells.</s><r>Восстановлены {0} горные клетки.</r></e>
+  <e k="K" key="RL_MountainMigration"><s>Restore upper mountain…</s><r>Восстановить верхнюю часть горы…</r></e>
+  <e k="K" key="RL_MountainMigrationApply"><s>Restore empty cells</s><r>Восстановить пустые ячейки</r></e>
+  <e k="K" key="RL_MountainMigrationFailed"><s>Mountain restoration failed and was rolled back. See the log.</s><r>Восстановление горы не удалось и было отменено. Смотрите журнал.</r></e>
+  <e k="K" key="RL_MountainMigrationHelp"><s>Floor {0}: {1} empty cells can be restored; {2} occupied or reserved cells will be skipped.
+Green: eligible. Yellow: skipped.
+Adds natural floors, rock and mineral veins. Existing work is preserved. Save to a new slot first; this operation does not save automatically.</s><r>Этаж {0}: {1} пустые ячейки можно восстановить; {2} занятые или зарезервированные ячейки будут пропущены.
+Зеленый: разрешено. Желтый: пропущен.
+Добавляет естественные полы, камни и минеральные жилы. Существующие работы сохраняются. Сначала сохранитесь в новый слот; эта операция не сохраняется автоматически.</r></e>
+  <e k="K" key="RL_NaturalFloorImmutable"><s>Natural rock floor (cannot be removed)</s><r>Пол из натурального камня (не снимается)</r></e>
+  <e k="K" key="RL_NeedsPlatform"><s>Build outward from an existing platform.</s><r>Создавайте новые возможности на основе существующей платформы.</r></e>
+  <e k="K" key="RL_NeedsRoof"><s>A completed artificial roof is required directly below every occupied cell.</s><r>Готовая искусственная крыша необходима непосредственно под каждой занятой камерой.</r></e>
+  <e k="K" key="RL_NoSurface"><s>No valid floor at this location.</s><r>В этом месте нет действующего этажа.</r></e>
+  <e k="K" key="RL_PairBlocked"><s>That spot cannot take the matching end: {0}</s><r>Эта точка не может иметь совпадающий конец: {0}</r></e>
+  <e k="K" key="RL_PairBlueprintExists"><s>The matching end already has a blueprint here.</s><r>Соответствующий конец уже имеет здесь чертеж.</r></e>
+  <e k="K" key="RL_PairBottomLayer"><s>There is no layer below the deepest one.</s><r>Ниже самого глубокого слоя нет слоя.</r></e>
+  <e k="K" key="RL_PairBuildDown"><s>Build the matching end below</s><r>Постройте соответствующий конец ниже</r></e>
+  <e k="K" key="RL_PairBuildHelp"><s>Places a normal blueprint for {0} on {1}, at this building's position. It costs, hauls and completes like any other construction. Nothing changes if that spot cannot take it.</s><r>Размещает обычный чертеж {0} на {1}, на месте этого здания. Он стоит, перевозится и завершается, как и любое другое строительство. Ничего не изменится, если это место не сможет его занять.</r></e>
+  <e k="K" key="RL_PairBuildUp"><s>Build the matching end above</s><r>Постройте соответствующий конец выше</r></e>
+  <e k="K" key="RL_PairBuilt"><s>The matching end is already built here.</s><r>Соответствующий конец здесь уже построен.</r></e>
+  <e k="K" key="RL_PairLayerMissing"><s>{0} does not exist yet. Build the stairs or shaft that reach it first.</s><r>{0} пока не существует. Постройте лестницу или шахту, которые доберутся до него первыми.</r></e>
+  <e k="K" key="RL_PairNeedsFloor"><s>{0} has open air here, with no floor to build on.</s><r>{0} здесь открытый воздух, без пола, на котором можно было бы строить.</r></e>
+  <e k="K" key="RL_PairNeedsHeatFloor"><s>{0} has no floor to stand this riser on. Heat risers have to line up deck by deck, so this deck needs its own plating and its own riser.</s><r>У {0} нет пола, на котором можно было бы поставить этот стояк. Тепловые стояки должны располагаться в ряд, ярус за ярусом, поэтому для этого этажа нужна собственная обшивка и собственный стояк.</r></e>
+  <e k="K" key="RL_PairNeedsWorker"><s>No free colonist can complete this construction.</s><r>Ни один свободный колонист не сможет завершить это строительство.</r></e>
+  <e k="K" key="RL_PairNotPaired"><s>This building has no matching end.</s><r>У этого здания нет подходящего конца.</r></e>
+  <e k="K" key="RL_PairPlaceFailed"><s>The matching end could not be placed.</s><r>Не удалось разместить соответствующий конец.</r></e>
+  <e k="K" key="RL_PairPortBlocked"><s>The access port has no room here: it needs a clear cell beside it for the operator.</s><r>Порту доступа здесь не место: рядом нужна свободная ячейка для оператора.</r></e>
+  <e k="K" key="RL_PanelDragHelp"><s>Drag this strip to move the floor panel. Double-click it to snap the panel back to the corner.</s><r>Перетащите эту полоску, чтобы переместить панель пола. Дважды щелкните по нему, чтобы прикрепить панель обратно в угол.</r></e>
+  <e k="K" key="RL_PipeNoPeer"><s>No matching riser on the adjacent layer at this position, so this deck's network is not joined to it. Build one on each layer; a riser spans a single deck, so a three-layer shaft needs one on every layer.</s><r>В этой позиции на соседнем слое нет подходящего стояка, поэтому сеть этого этажа к нему не присоединена. Постройте по одному на каждом слое; стояк охватывает одну палубу, поэтому для трехъярусной шахты требуется по одному на каждом ярусе.</r></e>
+  <e k="K" key="RL_PipePeers"><s>Connected layers: {0}</s><r>Связанные слои: {0}</r></e>
+  <e k="K" key="RL_PlacementCrossesDecks"><s>This part would span two decks. Move it so the whole footprint sits on one deck.</s><r>Эта часть будет охватывать две палубы. Переместите его так, чтобы весь след находился на одной палубе.</r></e>
+  <e k="K" key="RL_PowerNoPeer"><s>No active terminal on the adjacent layer at this position, so this deck's grid is not joined to it. Build one on each layer and switch both on.</s><r>В этой позиции на соседнем слое нет активного терминала, поэтому сетка этой колоды не присоединена к нему. Создайте по одному на каждом слое и включите оба.</r></e>
+  <e k="K" key="RL_PowerPeers"><s>Connected layers: {0}</s><r>Связанные слои: {0}</r></e>
+  <e k="K" key="RL_QuotaGlobalLimit"><s>The save-wide extra-floor quota is full, including transport reservations.</s><r>Квота на дополнительные этажи по всему сохранению заполнена, включая резервирование транспорта.</r></e>
+  <e k="K" key="RL_QuotaHardCapacity"><s>RimLayers supports elevations from −9 to +9.</s><r>RimLayers поддерживает высоту от −9 до +9.</r></e>
+  <e k="K" key="RL_QuotaSpace"><s>New floors are disabled on space maps; underground excavation is never allowed there.</s><r>Новые этажи отключены на космических картах; подземные раскопки там никогда не разрешаются.</r></e>
+  <e k="K" key="RL_QuotaUndergroundLimit"><s>The underground-floor limit prevents adding this floor.</s><r>Ограничение подземного этажа не позволяет добавить этот этаж.</r></e>
+  <e k="K" key="RL_QuotaUpperLimit"><s>The upper-floor limit prevents adding this floor.</s><r>Ограничение верхнего этажа не позволяет добавить этот этаж.</r></e>
+  <e k="K" key="RL_RecoveryBuildingWarning"><s>RimLayers: {0} unsupported buildings or construction plans need inspection. They are not moved or added to Pending recovery. See the log for object IDs and positions.</s><r>RimLayers: {0} неподдерживаемые здания или планы строительства требуют проверки. Они не перемещаются и не добавляются в список «Ожидают восстановления». Смотрите журнал для идентификаторов объектов и позиций.</r></e>
+  <e k="K" key="RL_RecoveryCannotLocate"><s>The source map or its original coordinates are no longer available.</s><r>Исходная карта или ее исходные координаты больше не доступны.</r></e>
+  <e k="K" key="RL_RecoveryChooseLanding"><s>Specify a landing for the selected entity</s><r>Укажите площадку для выбранного объекта</r></e>
+  <e k="K" key="RL_RecoveryChooseMap"><s>Choose map</s><r>Выбрать карту</r></e>
+  <e k="K" key="RL_RecoveryCounts"><s>{0} pending; {1} in suspended storage. Automatic retries use the original map only.</s><r>{0} в ожидании; {1} на приостановленном хранении. При автоматических повторных попытках используется только исходная карта.</r></e>
+  <e k="K" key="RL_RecoveryCrossMapConfirm"><s>Cross-map recovery requires a removed source map and explicit confirmation.</s><r>Для восстановления между картами требуется удаленная исходная карта и явное подтверждение.</r></e>
+  <e k="K" key="RL_RecoveryCrossMapQuestion"><s>The original map is gone. Move {0} to {1}?</s><r>Исходная карта исчезла. Переместить {0} в {1}?</r></e>
+  <e k="K" key="RL_RecoveryEmpty"><s>No entities are waiting for recovery.</s><r>Ни одна сущность не ждет восстановления.</r></e>
+  <e k="K" key="RL_RecoveryIllegalLanding"><s>That cell is not a legal, supported and safe landing for this entity.</s><r>Эта ячейка не является законной, поддерживаемой и безопасной посадкой для этого объекта.</r></e>
+  <e k="K" key="RL_RecoveryInspectionWarning"><s>RimLayers could not inspect {0} entities. See the log for details.</s><r>RimLayers не смог проверить объекты {0}. Подробности смотрите в журнале.</r></e>
+  <e k="K" key="RL_RecoveryLandingHelp"><s>X/Z are logical floor coordinates. No floors are created and no other entity is displaced. A removed source map requires explicit confirmation before recovery elsewhere.</s><r>X/Z — логические координаты этажа. Ни один этаж не создается, и никакой другой объект не перемещается. Удаленная исходная карта требует явного подтверждения перед восстановлением в другом месте.</r></e>
+  <e k="K" key="RL_RecoveryLocate"><s>Locate</s><r>Найдите</r></e>
+  <e k="K" key="RL_RecoveryManualOnly"><s>Manual review required</s><r>Требуется ручная проверка</r></e>
+  <e k="K" key="RL_RecoveryMissing"><s>Missing entity</s><r>Отсутствует объект</r></e>
+  <e k="K" key="RL_RecoveryNoGame"><s>Load a game first.</s><r>Сначала загрузите игру.</r></e>
+  <e k="K" key="RL_RecoveryNotStored"><s>The entity is no longer in recovery storage.</s><r>Объект больше не находится в хранилище для восстановления.</r></e>
+  <e k="K" key="RL_RecoveryReasonCollapse"><s>Structural collapse</s><r>Структурный коллапс</r></e>
+  <e k="K" key="RL_RecoveryReasonInvalidCoordinates"><s>Invalid map coordinates</s><r>Неверные координаты карты</r></e>
+  <e k="K" key="RL_RecoveryReasonIsolation"><s>Storage isolation band</s><r>Группа изоляции хранилища</r></e>
+  <e k="K" key="RL_RecoveryReasonPosition"><s>Moved into unsupported airspace</s><r>Перемещен в неподдерживаемое воздушное пространство</r></e>
+  <e k="K" key="RL_RecoveryReasonRepeatedMovement"><s>Repeated external movement; automatic correction paused</s><r>Повторяющееся внешнее движение; автоматическая коррекция приостановлена</r></e>
+  <e k="K" key="RL_RecoveryReasonSpawn"><s>Spawned without support</s><r>Создан без поддержки</r></e>
+  <e k="K" key="RL_RecoveryReasonStructure"><s>Support removed</s><r>Поддержка удалена</r></e>
+  <e k="K" key="RL_RecoveryReasonUnsupported"><s>Unsupported airspace</s><r>Неподдерживаемое воздушное пространство</r></e>
+  <e k="K" key="RL_RecoveryRelease"><s>Recover to this cell</s><r>Восстановить в эту ячейку</r></e>
+  <e k="K" key="RL_RecoveryRetry"><s>Retry</s><r>Повторить попытку</r></e>
+  <e k="K" key="RL_RecoverySelectHelp"><s>Select an entity to specify a legal landing. Stored entities keep their original identity and contents; their own simulation is suspended.</s><r>Выберите объект, чтобы указать законную целевую площадку. Сохраненные объекты сохраняют свою первоначальную идентичность и содержимое; их собственное моделирование приостановлено.</r></e>
+  <e k="K" key="RL_RecoverySource"><s>{0} (map {1}), source {2}</s><r>{0} (карта {1}), источник {2}</r></e>
+  <e k="K" key="RL_RecoveryStageCompleted"><s>Complete</s><r>Полный</r></e>
+  <e k="K" key="RL_RecoveryStageDiscovered"><s>Discovered</s><r>Обнаруженный</r></e>
+  <e k="K" key="RL_RecoveryStageFalling"><s>Logical fall</s><r>Логическое падение</r></e>
+  <e k="K" key="RL_RecoveryStagePending"><s>Pending</s><r>В ожидании</r></e>
+  <e k="K" key="RL_RecoveryStageResetting"><s>Safe reset</s><r>Безопасный сброс</r></e>
+  <e k="K" key="RL_RecoveryStageStored"><s>Suspended storage</s><r>Приостановленное хранилище</r></e>
+  <e k="K" key="RL_RecoveryTitle"><s>Pending recovery</s><r>Ожидает восстановления</r></e>
+  <e k="K" key="RL_RecoveryWarning"><s>RimLayers: {0} entities are still waiting for recovery. Open Mod settings → RimLayers → Recovery → Pending recovery.</s><r>RimLayers: {0} объекты все еще ждут восстановления. Откройте настройки мода → RimLayers → Восстановление → Ожидание восстановления.</r></e>
+  <e k="K" key="RL_Reject_Action_Build"><s>Building</s><r>Здание</r></e>
+  <e k="K" key="RL_Reject_Action_Expansion"><s>Expanding the map layers</s><r>Расширение слоев карты</r></e>
+  <e k="K" key="RL_Reject_Action_LiftShaft"><s>Extending a lift shaft</s><r>Удлинение лифтовой шахты</r></e>
+  <e k="K" key="RL_Reject_Action_PatchInstall"><s>Installing Harmony patches</s><r>Установка патчей Harmony</r></e>
+  <e k="K" key="RL_Reject_Action_ShipLanding"><s>Ship landing</s><r>Корабельный десант</r></e>
+  <e k="K" key="RL_Reject_Action_ShipTakeoff"><s>Ship takeoff</s><r>Взлет корабля</r></e>
+  <e k="K" key="RL_Reject_Action_Stairs"><s>Creating a floor</s><r>Создание пола</r></e>
+  <e k="K" key="RL_Reject_Cell"><s>Cell</s><r>Клетка</r></e>
+  <e k="K" key="RL_Reject_Close"><s>Close</s><r>Закрывать</r></e>
+  <e k="K" key="RL_Reject_Copied"><s>Copied to clipboard</s><r>Скопировано в буфер обмена</r></e>
+  <e k="K" key="RL_Reject_Copy"><s>Copy error report</s><r>Копировать отчет об ошибке</r></e>
+  <e k="K" key="RL_Reject_CulpritMod"><s>Involved mod</s><r>Задействованный мод</r></e>
+  <e k="K" key="RL_Reject_CulpritType"><s>Involved type (no mod matched)</s><r>Задействованный тип (ни один мод не соответствует)</r></e>
+  <e k="K" key="RL_Reject_Def"><s>Definition</s><r>Определение</r></e>
+  <e k="K" key="RL_Reject_Elevation"><s>Layer</s><r>Слой</r></e>
+  <e k="K" key="RL_Reject_Exception"><s>Exception</s><r>Исключение</r></e>
+  <e k="K" key="RL_Reject_Map"><s>Map</s><r>Карта</r></e>
+  <e k="K" key="RL_Reject_OpenLog"><s>Open log</s><r>Открыть журнал</r></e>
+  <e k="K" key="RL_Reject_PatchCount"><s>patch classes failed to install</s><r>классы исправлений не удалось установить</r></e>
+  <e k="K" key="RL_Reject_PatchFailed"><s>{0} Harmony patch classes failed to install; the behaviour they carried is silently missing. The details below can be copied as they are.</s><r>{0} Не удалось установить классы исправлений Harmony; поведение, которое они несли, молчаливо отсутствует. Детали ниже можно скопировать как есть.</r></e>
+  <e k="K" key="RL_Reject_Reason"><s>Reason</s><r>Причина</r></e>
+  <e k="K" key="RL_Reject_Title"><s>RimLayers refused this action</s><r>RimLayers отказалась от этой акции</r></e>
+  <e k="K" key="RL_RequiresLayerMap"><s>This requires a RimLayers map.</s><r>Для этого требуется карта RimLayers.</r></e>
+  <e k="K" key="RL_ReturnToLevel"><s>Return: {0}</s><r>Возврат: {0}</r></e>
+  <e k="K" key="RL_ReturnToLevelHelp"><s>View the other end of this passage.</s><r>Посмотрите на другой конец этого отрывка.</r></e>
+  <e k="K" key="RL_SettingsAutoRecovery"><s>Automatically recover entities in invalid airspace</s><r>Автоматически восстанавливать объекты в недействительном воздушном пространстве</r></e>
+  <e k="K" key="RL_SettingsCaveHives"><s>Initial cave insect hives</s><r>Первоначальные ульи пещерных насекомых</r></e>
+  <e k="K" key="RL_SettingsCaves"><s>Generate caves</s><r>Создание пещер</r></e>
+  <e k="K" key="RL_SettingsCombatInfo"><s>Combat information box</s><r>Боевой информационный ящик</r></e>
+  <e k="K" key="RL_SettingsCrossLayerInteraction"><s>Allow cross-layer pawn selection &amp; interaction</s><r>Разрешить межуровневый выбор и взаимодействие пешек</r></e>
+  <e k="K" key="RL_SettingsCurrentDefinitions"><s>Existing blueprints and demolition returns use the current definitions. Indirect-fire range is unchanged.</s><r>В существующих проектах и ​​отчетах о сносе используются текущие определения. Дальность стрельбы с закрытых позиций не изменилась.</r></e>
+  <e k="K" key="RL_SettingsDisplay"><s>Display</s><r>Отображать</r></e>
+  <e k="K" key="RL_SettingsEmergencyLiftTime"><s>Emergency lift travel time</s><r>Время в пути аварийного лифта</r></e>
+  <e k="K" key="RL_SettingsEnvironment"><s>Environment &amp; ecology</s><r>Окружающая среда и экология</r></e>
+  <e k="K" key="RL_SettingsExclusions"><s>Recovery exclusions (Def names, separated by commas)</s><r>Исключения восстановления (имена Def, разделенные запятыми)</r></e>
+  <e k="K" key="RL_SettingsExclusionsHelp"><s>Exclusions affect recovery only, not terrain, pathing or structural rules.</s><r>Исключения влияют только на восстановление, а не на рельеф, пути или структурные правила.</r></e>
+  <e k="K" key="RL_SettingsFallThenReset"><s>Fall first, then safe reset</s><r>Сначала падение, затем безопасный сброс</r></e>
+  <e k="K" key="RL_SettingsFloorPanel"><s>Floor panel</s><r>Панель пола</r></e>
+  <e k="K" key="RL_SettingsFloors"><s>Floors</s><r>Этажи</r></e>
+  <e k="K" key="RL_SettingsGameplay"><s>Gameplay</s><r>Геймплей</r></e>
+  <e k="K" key="RL_SettingsGenerated"><s>Generated: {0} / limit: {1}</s><r>Сгенерировано: {0} / лимит: {1}</r></e>
+  <e k="K" key="RL_SettingsGlobalLimit"><s>Extra floors across all maps</s><r>Дополнительные этажи на всех картах</r></e>
+  <e k="K" key="RL_SettingsHeightRange"><s>Direct-fire height range effect</s><r>Эффект дальности полета прямой наводкой</r></e>
+  <e k="K" key="RL_SettingsHiddenPanelHelp"><s>Hiding the panel keeps floor hotkeys active. Mountain migration is also available on the Recovery page.</s><r>Если скрыть панель, горячие клавиши этажа останутся активными. Горная миграция также доступна на странице восстановления.</r></e>
+  <e k="K" key="RL_SettingsImmediate"><s>Takes effect immediately</s><r>Вступает в силу немедленно</r></e>
+  <e k="K" key="RL_SettingsKeyHints"><s>Floor hotkey hints</s><r>Подсказки по горячим клавишам на этаже</r></e>
+  <e k="K" key="RL_SettingsLandingMarkers"><s>Stair markers</s><r>Маркеры лестниц</r></e>
+  <e k="K" key="RL_SettingsLayerTransitions"><s>Floor transition animation</s><r>Анимация перехода между этажами</r></e>
+  <e k="K" key="RL_SettingsLiftPower"><s>Lift power consumption</s><r>Потребляемая мощность лифта</r></e>
+  <e k="K" key="RL_SettingsLoadGameForUsage"><s>Load a game to see floor usage.</s><r>Загрузите игру, чтобы увидеть использование пола.</r></e>
+  <e k="K" key="RL_SettingsLowerBackground"><s>Lower-floor background and target picking</s><r>Фон нижнего этажа и выбор цели</r></e>
+  <e k="K" key="RL_SettingsMapUsage"><s>{0} (map {1}): {2} extra floors; {3} extra storage cells</s><r>{0} (карта {1}): {2} дополнительные этажи; {3} дополнительные ячейки памяти</r></e>
+  <e k="K" key="RL_SettingsMaterialCost"><s>Construction materials</s><r>Строительные материалы</r></e>
+  <e k="K" key="RL_SettingsMinerals"><s>Mineral quantity</s><r>Количество минералов</r></e>
+  <e k="K" key="RL_SettingsMist"><s>Drifting atmospheric mist</s><r>Дрейфующий атмосферный туман</r></e>
+  <e k="K" key="RL_SettingsMountainMigration"><s>Mountain migration</s><r>Горная миграция</r></e>
+  <e k="K" key="RL_SettingsNewFloors"><s>Limits new floors only; existing floors and access are preserved.</s><r>Ограничивает только новые этажи; существующие полы и доступ сохраняются.</r></e>
+  <e k="K" key="RL_SettingsNewUnderground"><s>New underground floors only</s><r>Только новые подземные этажи</r></e>
+  <e k="K" key="RL_SettingsOpenRecoveryList"><s>Pending recovery…</s><r>Ожидание восстановления…</r></e>
+  <e k="K" key="RL_SettingsPatchFailures"><s>Show the startup patch-install failure report</s><r>Показать отчет об ошибке установки исправления при запуске</r></e>
+  <e k="K" key="RL_SettingsPlanningBounds"><s>Construction planning boundary</s><r>Граница планирования строительства</r></e>
+  <e k="K" key="RL_SettingsPoweredLiftTime"><s>Powered lift travel time</s><r>Время в пути на механизированном лифте</r></e>
+  <e k="K" key="RL_SettingsQuotaHelp"><s>Empty floors count. Only removing a map releases its used quota. The quota protects resources; it is not a frame-rate guarantee. Space excavation remains unavailable.</s><r>Пустые этажи учитываются. Только удаление карты освобождает использованную квоту. Квота защищает ресурсы; это не гарантия частоты кадров. Космические раскопки остаются недоступными.</r></e>
+  <e k="K" key="RL_SettingsRecovery"><s>Recovery</s><r>Восстановление</r></e>
+  <e k="K" key="RL_SettingsRecoveryHelp"><s>Compatibility recovery adds no damage. If no legal position exists, the original entity waits in persistent storage. Disabling automatic recovery keeps existing queued entities.</s><r>Восстановление совместимости не добавляет никаких повреждений. Если юридической позиции не существует, исходный объект ожидает в постоянном хранилище. Отключение автоматического восстановления сохраняет существующие объекты в очереди.</r></e>
+  <e k="K" key="RL_SettingsRecoveryMode"><s>Recovery order</s><r>Порядок восстановления</r></e>
+  <e k="K" key="RL_SettingsRejectionDialogs"><s>Explain failures in a window</s><r>Объясните сбои в окне</r></e>
+  <e k="K" key="RL_SettingsRejectionHelp"><s>A window appears only when RimLayers actually failed: an exception was caught, another mod's per-cell buffer could not be expanded, or a Harmony patch class failed to install at startup. A startup failure is reported once as soon as a game is open; its &quot;Copy error report&quot; button puts the version, mod list, failed class names, the full exceptions and the enabled-mod list on the clipboard. An ordinary rule refusal - the layer cap is reached, the cell below has no roof, a landing is blocked - is just a normal &quot;no&quot; to a click: it shows one red line in the message bar and does not interrupt the game.</s><r>Окно появляется только тогда, когда RimLayers действительно произошел сбой: было перехвачено исключение, не удалось расширить буфер для каждой ячейки другого мода или класс патча Harmony не удалось установить при запуске. О сбое запуска сообщается один раз, как только игра открывается; его кнопка «Копировать отчет об ошибках» помещает в буфер обмена версию, список модов, имена неудачных классов, полные исключения и список включенных модов. Обычный отказ от правила - достигнута граница слоя, ячейка ниже не имеет крыши, площадка заблокирована - это обычное &quot;нет&quot; на клик: оно показывает одну красную линию в строке сообщений и не прерывает игру.</r></e>
+  <e k="K" key="RL_SettingsReserved"><s>Reserved for transport: {0}</s><r>Зарезервировано для транспортировки: {0}</r></e>
+  <e k="K" key="RL_SettingsReset"><s>Restore defaults</s><r>Восстановить настройки по умолчанию</r></e>
+  <e k="K" key="RL_SettingsResetConfirm"><s>Restore all RimLayers settings? Existing floors and recovery contents will be kept.</s><r>Восстановить все настройки RimLayers? Существующие полы и содержимое восстановления будут сохранены.</r></e>
+  <e k="K" key="RL_SettingsResetFirst"><s>Prefer safe reset</s><r>Предпочитаю безопасный сброс</r></e>
+  <e k="K" key="RL_SettingsRestart"><s>Requires restart — RimLayers definitions only</s><r>Требуется перезапуск — только определения RimLayers</r></e>
+  <e k="K" key="RL_SettingsRestartPending"><s>Definition changes pending restart</s><r>Изменения в определениях ожидают перезапуска</r></e>
+  <e k="K" key="RL_SettingsReturnButtons"><s>Return buttons</s><r>Кнопки возврата</r></e>
+  <e k="K" key="RL_SettingsSaveCompatibility"><s>Saves containing floors beyond the old ±2 limits cannot be loaded with an older RimLayers DLL.</s><r>Сохранения, содержащие этажи, превышающие старые пределы ±2, не могут быть загружены с помощью более старой библиотеки RimLayers DLL.</r></e>
+  <e k="K" key="RL_SettingsShipHeight"><s>A gravship payload can span at most six above-ground decks.</s><r>Полезная нагрузка гравитационного корабля может занимать максимум шесть надземных палуб.</r></e>
+  <e k="K" key="RL_SettingsSpaceExpansion"><s>Allow new floors on space maps</s><r>Разрешить новые этажи на космических картах</r></e>
+  <e k="K" key="RL_SettingsStairTime"><s>Stair travel time</s><r>Время перемещения по лестнице</r></e>
+  <e k="K" key="RL_SettingsTrajectory"><s>Trajectory preview</s><r>Предварительный просмотр траектории</r></e>
+  <e k="K" key="RL_SettingsUnderground"><s>Underground</s><r>Метро</r></e>
+  <e k="K" key="RL_SettingsUndergroundHelp"><s>Existing underground terrain is never regenerated. Initial hives also obey difficulty and scenario rules.</s><r>Существующая подземная местность никогда не восстанавливается. Начальные ульи также подчиняются правилам сложности и сценария.</r></e>
+  <e k="K" key="RL_SettingsUndergroundLimit"><s>Underground floors per map</s><r>Подземные этажи на карте</r></e>
+  <e k="K" key="RL_SettingsUpperLimit"><s>Upper floors per map</s><r>Верхние этажи на карте</r></e>
+  <e k="K" key="RL_SettingsWorkCost"><s>Construction work</s><r>Строительные работы</r></e>
+  <e k="K" key="RL_ShaftAlreadyConnected"><s>A station already occupies the next floor.</s><r>Станция уже занимает следующий этаж.</r></e>
+  <e k="K" key="RL_ShaftBuilding"><s>station under construction (slow access)</s><r>станция в стадии строительства (медленный доступ)</r></e>
+  <e k="K" key="RL_ShaftDownStatus"><s>Downward excavation: {0}</s><r>Раскопки вниз: {0}</r></e>
+  <e k="K" key="RL_ShaftMining"><s>clearing shaft / waiting for mining</s><r>очистка ствола / ожидание добычи</r></e>
+  <e k="K" key="RL_ShaftNeedsWorkCell"><s>The exit needs a supported adjacent construction position, clear of buildings.</s><r>Для выхода требуется поддерживаемая прилегающая строительная позиция, вдали от зданий.</r></e>
+  <e k="K" key="RL_ShaftUpStatus"><s>Upward extension: {0}</s><r>Расширение вверх: {0}</r></e>
+  <e k="K" key="RL_ShipBaseNeedsColonyFloor"><s>Build the initial gravship substructure on a supported ordinary structural floor.</s><r>Постройте первоначальную опорную конструкцию гравитационного корабля на обычном несущем полу с опорой.</r></e>
+  <e k="K" key="RL_ShipCapacity"><s>All decks: {0} / {1} substructure cells</s><r>Все колоды: {0} / {1} ячейки подструктуры.</r></e>
+  <e k="K" key="RL_ShipCoreSelected"><s>Ship construction core: {0}</s><r>Ядро судостроения: {0}</r></e>
+  <e k="K" key="RL_ShipDeckOccupied"><s>This cell already belongs to an ordinary floor. Remove it before building an upper ship deck.</s><r>Эта ячейка уже принадлежит обычному этажу. Удалите его перед постройкой верхней палубы корабля.</r></e>
+  <e k="K" key="RL_ShipDemolitionConfirm"><s>Takeoff will destroy {0} buildings crossing the ship boundary. Their contents will remain here.
+
+{1}
+
+Continue?</s><r>Взлет уничтожит {0} зданий, пересекающих границу корабля. Их содержимое останется здесь.
+
+{1}
+
+Продолжить?</r></e>
+  <e k="K" key="RL_ShipDestinationUnsupported"><s>This destination cannot safely acquire RimLayers floors (pocket or underground map).</s><r>Это место назначения не может безопасно получить этажи RimLayers (карманную или подземную карту).</r></e>
+  <e k="K" key="RL_ShipExpansionFailed"><s>The destination could not be prepared. Departure was cancelled; see the log for details.</s><r>Место назначения не удалось подготовить. Вылет был отменен; подробности смотрите в журнале.</r></e>
+  <e k="K" key="RL_ShipFloorOnly"><s>Ship structural floors require a connected gravship structure.</s><r>Структурные перекрытия корабля требуют наличия связанной конструкции грави-корабля.</r></e>
+  <e k="K" key="RL_ShipLandOnGround"><s>Land the gravship on the ground floor.</s><r>Посадите грави-корабль на первом этаже.</r></e>
+  <e k="K" key="RL_ShipLandingLayerOverflow"><s>The ship would occupy floors {0}–{1}, but this map supports up to floor {2}. Choose a lower landing floor.</s><r>Корабль будет занимать этажи {0}–{1}, но эта карта поддерживает этаж до {2}. Выберите нижний этаж.</r></e>
+  <e k="K" key="RL_ShipMigrateLegacy"><s>Convert legacy decks</s><r>Преобразование устаревших колод</r></e>
+  <e k="K" key="RL_ShipMigrateLegacyHelp"><s>Preview ordinary floors on the viewed upper floor that can be explicitly converted to this ship. No automatic conversion.</s><r>Предварительный просмотр обычных этажей на просматриваемом верхнем этаже, которые можно явно преобразовать в этот корабль. Нет автоматического преобразования.</r></e>
+  <e k="K" key="RL_ShipMigrationConfirm"><s>Convert the {0} highlighted ordinary floor cells into ship decks? These floors will leave with the ship and will no longer be restored as a colony platform. Decoration is preserved.</s><r>Преобразовать выделенные {0} обычные ячейки пола в палубы корабля? Эти этажи уйдут вместе с кораблем и больше не будут восстанавливаться как платформа колонии. Орнамент сохранен.</r></e>
+  <e k="K" key="RL_ShipMigrationEmpty"><s>No convertible legacy floors on the viewed floor. Select an upper floor and the intended construction core.</s><r>На просматриваемом этаже нет трансформируемых устаревших этажей. Выберите верхний этаж и предполагаемое ядро ​​конструкции.</r></e>
+  <e k="K" key="RL_ShipMultipleCores"><s>Multiple grav engines share this structure. Separate the ships before using cross-floor links.</s><r>Эту структуру разделяют несколько гравитационных двигателей. Разделите корабли, прежде чем использовать межэтажные связи.</r></e>
+  <e k="K" key="RL_ShipNeedsLayers"><s>This destination has no RimLayers floors. Choose a new map or an already layered map.</s><r>В этом пункте назначения нет этажей RimLayers. Выберите новую карту или уже многослойную карту.</r></e>
+  <e k="K" key="RL_ShipOutsideField"><s>Part of this ship lies outside its grav field.</s><r>Часть этого корабля находится за пределами гравитационного поля.</r></e>
+  <e k="K" key="RL_ShipOverCapacity"><s>Ship substructure exceeds capacity: {0} / {1}.</s><r>Подконструкция корабля превышает вместимость: {0} / {1}.</r></e>
+  <e k="K" key="RL_ShipSelectCore"><s>Use as construction core</s><r>Использование в качестве строительного ядра</r></e>
+  <e k="K" key="RL_ShipSelectCoreHelp"><s>Bind new ship decks to this engine when more than one ship is adjacent. This does not merge existing ships.</s><r>Привязывайте к этому движку новые палубы кораблей, если рядом находится более одного корабля. Это не объединяет существующие корабли.</r></e>
+  <e k="K" key="RL_ShipSplitFacility"><s>A gravship facility crosses the departure boundary. Move it fully onto the ship before takeoff.</s><r>Гравитационное судно пересекает границу отправления. Полностью переместите его на корабль перед взлетом.</r></e>
+  <e k="K" key="RL_ShipSplitObject"><s>Split the upper structure at the gravship boundary before launch: {0}.</s><r>Перед запуском разделите верхнюю конструкцию на границе гравитационного корабля: {0}.</r></e>
+  <e k="K" key="RL_ShipSplitZone"><s>Split this upper-floor zone at the gravship boundary before launch: {0}.</s><r>Разделите эту зону верхнего этажа на границе гравитационного корабля перед запуском: {0}.</r></e>
+  <e k="K" key="RL_ShipUnsupportedLanding"><s>The elevated ship bottom needs a supported platform or roof below.</s><r>Приподнятое днище корабля нуждается в опорной платформе или крыше внизу.</r></e>
+  <e k="K" key="RL_ShipUpperBlocked"><s>An upper deck would overlap an existing floor, roof or object.</s><r>Верхняя палуба будет перекрывать существующий пол, крышу или объект.</r></e>
+  <e k="K" key="RL_ShipUpperOutOfBounds"><s>An upper deck would be outside the map.</s><r>Верхняя палуба будет находиться за пределами карты.</r></e>
+  <e k="K" key="RL_ShipVerticalBlocked"><s>The vertical flight path is blocked at {0}.</s><r>Вертикальная траектория полета заблокирована в точке {0}.</r></e>
+  <e k="K" key="RL_SkyfallRecovered"><s>Cargo unloaded: {0}.</s><r>Груз выгружен: {0}.</r></e>
+  <e k="K" key="RL_SkyfallWaiting"><s>Cargo retained: {0}. Clear or extend this floor to unload.</s><r>Груз сохранен: {0}. Освободите или расширите этот этаж для разгрузки.</r></e>
+  <e k="K" key="RL_Sos2DeckNeedsHull"><s>SOS2 deck plating has to sit on a Save Our Ship 2 hull. Plate the deck below it first.</s><r>Палубная обшивка SOS2 должна располагаться на корпусе Save Our Ship 2. Сначала покройте колоду под ней.</r></e>
+  <e k="K" key="RL_Sos2DeckNeedsShipRoof"><s>SOS2 deck plating has to sit under the ship's own roof. A hull tile on the deck below provides it.</s><r>Палубная обшивка SOS2 должна располагаться под собственной крышей корабля. Об этом свидетельствует плитка корпуса на палубе ниже.</r></e>
+  <e k="K" key="RL_SpawnRecovered"><s>{0} was moved from unsupported air to a safe landing.</s><r>{0} был переведен из воздуха без поддержки на безопасную посадку.</r></e>
+  <e k="K" key="RL_StairExpansionBlocked"><s>This stair already failed to create the upper floor, so it is no longer retried automatically. Fix the cause, then use &quot;Retry upper floor&quot; on the stair.</s><r>Для этой лестницы уже не удалось создать верхний этаж, поэтому она больше не повторяется автоматически. Устраните причину, затем используйте «Повторить попытку на верхнем этаже» на лестнице.</r></e>
+  <e k="K" key="RL_StairExpansionFailed"><s>Upper floors could not be created. Check the log; unfinished stair frames and their materials are retained.</s><r>Верхние этажи создать не удалось. Проверьте журнал; сохранены незавершенные лестничные конструкции и их материалы.</r></e>
+  <e k="K" key="RL_StairMapUnsupported"><s>This map cannot acquire upper floors (pocket or underground map).</s><r>На этой карте нельзя получить верхние этажи (карманная или подземная карта).</r></e>
+  <e k="K" key="RL_StairRetry"><s>Retry upper floor</s><r>Повторить попытку на верхнем этаже</r></e>
+  <e k="K" key="RL_StairRetryHelp"><s>The failed attempt rolled the whole map back, so the stair itself is intact. Fix the cause (for example disable the mod named in the report, or move the stair) and press this. Every attempt rebuilds the entire map, so it is never repeated automatically.</s><r>Неудачная попытка откатила всю карту назад, поэтому сама лестница цела. Устраните причину (например, отключите мод, указанный в отчете, или переместите лестницу) и нажмите эту кнопку. Каждая попытка перестраивает всю карту, поэтому она никогда не повторяется автоматически.</r></e>
+  <e k="K" key="RL_StairRetryOk"><s>Upper floor created.</s><r>Верхний этаж создан.</r></e>
+  <e k="K" key="RL_StairsDown"><s>Down to {0}</s><r>Вниз до {0}</r></e>
+  <e k="K" key="RL_StairsDownHelp"><s>Stair entrance to the floor below. Click to view that floor.</s><r>Вход по лестнице на этаж ниже. Нажмите, чтобы просмотреть этот этаж.</r></e>
+  <e k="K" key="RL_StandardFloorOnly"><s>Use ship structural floors on a gravship.</s><r>Используйте конструкционные перекрытия корабля на гравии.</r></e>
+  <e k="K" key="RL_SurfaceLevel"><s>Floor {0}</s><r>Этаж {0}</r></e>
+  <e k="K" key="RL_SwitchHelp"><s>Switch floors with the keys shown below. Rebind them in Options &gt; Keyboard. Alt + Up/Down also works.</s><r>Переключайте этажи с помощью клавиш, показанных ниже. Свяжите их заново в меню «Параметры» &gt; «Клавиатура». Alt+Вверх/Вниз также работает.</r></e>
+  <e k="K" key="RL_TopLayer"><s>There is no layer above this one.</s><r>Над этим слоем нет.</r></e>
+  <e k="K" key="RL_UndergroundLevel"><s>B{0}</s><r>Б{0}</r></e>
+  <e k="K" key="RL_UpperOnly"><s>Structural floors are for upper layers.</s><r>Конструктивные перекрытия предназначены для верхних слоев.</r></e>
+  <e k="K" key="RL_UseShipFloorAbove"><s>Use ship structural floors on upper decks; native substructure is for the ground deck.</s><r>Использовать конструкционные перекрытия корабля на верхних палубах; родное основание предназначено для первой палубы.</r></e>
+  <e k="K" key="RL_VehicleAirCorridorBlocked"><s>The aircraft’s air corridor is obstructed.</s><r>Воздушный коридор самолета перекрыт.</r></e>
+  <e k="K" key="RL_VehicleCabinBlocked"><s>{0} is parked here but cannot reach another floor: {1}</s><r>{0} припаркован здесь, но не может добраться до другого этажа: {1}</r></e>
+  <e k="K" key="RL_VehicleCabinTooSmall"><s>The vehicle does not fit the destination cabin: the whole hull must sit inside the 9x9 platform with enough clearance.</s><r>Транспортное средство не подходит для кабины назначения: весь корпус должен располагаться внутри платформы 9x9 с достаточным зазором.</r></e>
+  <e k="K" key="RL_VehicleCancel"><s>Cancel vehicle transit</s><r>Отменить транзит автомобиля</r></e>
+  <e k="K" key="RL_VehicleCancelHelp"><s>Cancel the trip. A vehicle on a ramp backs down to its entry; a lift returns it to a legal source station. If unloading is blocked, the original vehicle stays in custody.</s><r>Отмените поездку. Автомобиль на пандусе пятится к въезду; лифт возвращает его на легальную исходную станцию. Если разгрузка заблокирована, исходное транспортное средство остается под стражей.</r></e>
+  <e k="K" key="RL_VehicleChooseFloor"><s>Go to floor</s><r>Иди на этаж</r></e>
+  <e k="K" key="RL_VehicleChooseFloorHelp"><s>Choose a stop in this lift shaft. The vehicle must be fully inside the cabin and ready to drive.</s><r>Выберите остановку в этой шахте лифта. Автомобиль должен полностью находиться в салоне и быть готовым к движению.</r></e>
+  <e k="K" key="RL_VehicleChooseLanding"><s>Choose landing site</s><r>Выберите место посадки</r></e>
+  <e k="K" key="RL_VehicleClearance"><s>There is insufficient overhead clearance.</s><r>Недостаточный просвет над головой.</r></e>
+  <e k="K" key="RL_VehicleDeckSupport"><s>Each corner of the nine-cell cabin needs an existing supported platform alongside it.</s><r>Каждый угол девятисекционной кабины нуждается в существующей поддерживаемой платформе рядом с ним.</r></e>
+  <e k="K" key="RL_VehicleDigBusy"><s>Finish or cancel vehicle journeys in this shaft first.</s><r>Сначала завершите или отмените поездку на автомобиле по этой шахте.</r></e>
+  <e k="K" key="RL_VehicleDigCancel"><s>Pause shaft excavation</s><r>Приостановить разработку шахты</r></e>
+  <e k="K" key="RL_VehicleDigClear"><s>Mine the rock and clear vehicles and other obstructions from both cabins first.</s><r>Сначала заминируйте камень и очистите обе каюты от транспортных средств и других препятствий.</r></e>
+  <e k="K" key="RL_VehicleDigComplete"><s>Shaft to the floor below is open</s><r>Шахта этажом ниже открыта</r></e>
+  <e k="K" key="RL_VehicleDigCompleteNeedStation"><s>The shaft has only one end. Build a second lift station on the opposite floor at the same position; the &quot;choose floor&quot; command appears once both ends are aligned.</s><r>Вал имеет только один конец. Постройте вторую станцию ​​лифта на противоположном этаже в том же месте; команда «выбрать этаж» появляется, когда оба конца выровнены.</r></e>
+  <e k="K" key="RL_VehicleDigCompleteUp"><s>Shaft to the floor above is open</s><r>Шахта этажом выше открыта</r></e>
+  <e k="K" key="RL_VehicleDigHelp"><s>Open the shaft to the floor below. An aligned station must already stand one floor down. Miners cut one cell at a time (600 work for rock, 120 for built flooring) and clear this cabin's ceiling, turning this station into the opening. Built slabs and paving are consumed, never refunded. The finished shaft carries vehicles in both directions; pausing keeps openings and progress.</s><r>Откройте шахту этажом ниже. Выровненная станция уже должна стоять этажом ниже. Шахтеры вырубают по одной ячейке (600 работ по камню, 120 по настилу) и очищают потолок этой хижины, превращая эту станцию ​​в проем. Построенные плиты и тротуарная плитка расходуются, но не возвращаются. Готовая шахта несет транспортные средства в обоих направлениях; пауза сохраняет открытия и прогресс.</r></e>
+  <e k="K" key="RL_VehicleDigHelpTwoEnds"><s>A lift needs a station on both the upper and lower floor. With one end missing there is no &quot;choose floor&quot; command. The shaft only opens the floor; it never builds a station.</s><r>Лифту нужна станция как на верхнем, так и на нижнем этаже. При отсутствии одного конца команда «выбрать этаж» отсутствует. Вал открывает только пол; он никогда не строит станции.</r></e>
+  <e k="K" key="RL_VehicleDigHelpUp"><s>Open the floor above this station. Miners cut the covering slab, flooring or natural rock above one cell at a time (600 work for rock, 120 for built flooring) and clear the ceiling of this cabin, so the floor above becomes a supported lift opening. Build the upper station afterwards. Travel works in both directions once the shaft is complete.</s><r>Откройте этаж над этой станцией. Шахтеры разрезают перекрывающую плиту, пол или натуральный камень над одной ячейкой за раз (600 работ для камня, 120 для встроенного пола) и очищают потолок этой кабины, так что пол над ней становится поддерживаемым лифтовым проемом. После этого постройте верхнюю станцию. После завершения вала перемещение работает в обоих направлениях.</r></e>
+  <e k="K" key="RL_VehicleDigNatural"><s>Excavation needs dry ground with no foundation. Water, impassable cells and ship foundations block the order; slabs, flooring and natural rock do not.</s><r>Для раскопок необходим сухой грунт без фундамента. Вода, непроходимые клетки и фундаменты кораблей блокируют порядок; плиты, полы и натуральный камень этого не делают.</r></e>
+  <e k="K" key="RL_VehicleDigNeedStation"><s>Build an aligned vehicle lift station on the floor immediately below first.</s><r>Сначала постройте выровненную станцию ​​подъема транспортных средств этажом ниже.</r></e>
+  <e k="K" key="RL_VehicleDigNoLevel"><s>There is no floor directly adjacent to this station to open a shaft into.</s><r>Непосредственно к этой станции нет этажа, в который можно было бы открыть шахту.</r></e>
+  <e k="K" key="RL_VehicleDigProgress"><s>Shaft below: {0}/{1} cells open</s><r>Вал внизу: ячейки {0}/{1} открыты.</r></e>
+  <e k="K" key="RL_VehicleDigProgressUp"><s>Shaft above: {0}/{1} cells open</s><r>Вал вверху: ячейки {0}/{1} открыты.</r></e>
+  <e k="K" key="RL_VehicleDigRoof"><s>Remove the constructed roof over the lower cabin first.</s><r>Сначала снимите построенную крышу над нижней кабиной.</r></e>
+  <e k="K" key="RL_VehicleDigStart"><s>Excavate shaft below</s><r>Выкопать шахту внизу</r></e>
+  <e k="K" key="RL_VehicleDigStartUp"><s>Open shaft above</s><r>Открытый вал выше</r></e>
+  <e k="K" key="RL_VehicleLandingHeld"><s>{0}: landing suspended. {1} Choose another landing site.</s><r>{0}: посадка приостановлена. {1} Выберите другое место посадки.</r></e>
+  <e k="K" key="RL_VehicleLandingRestriction"><s>The aircraft’s landing restrictions are not met.</s><r>Ограничения на посадку самолета не соблюдены.</r></e>
+  <e k="K" key="RL_VehicleLandingUnavailable"><s>The destination floor or map is unavailable.</s><r>Этаж или карта назначения недоступны.</r></e>
+  <e k="K" key="RL_VehicleLandingWaiting"><s>Aircraft awaiting landing ({0})</s><r>Самолет ожидает посадки ({0})</r></e>
+  <e k="K" key="RL_VehicleLiftOneEnd"><s>Only one end exists. Build a second lift station directly above or below at the same position.</s><r>Существует только один конец. Постройте вторую подъемную станцию ​​прямо над или под тем же местом.</r></e>
+  <e k="K" key="RL_VehicleLiftPaused"><s>Vehicle lift paused: no power</s><r>Подъемник автомобиля приостановлен: нет питания</r></e>
+  <e k="K" key="RL_VehicleLiftPowered"><s>Vehicle lift powered</s><r>Автомобильный подъемник с приводом</r></e>
+  <e k="K" key="RL_VehicleLocateRecovery"><s>{0}: show recovery location</s><r>{0}: показать место восстановления.</r></e>
+  <e k="K" key="RL_VehicleNoFloorRoute"><s>No opened lift shaft reaches another floor from this cabin. Both stations must be aligned, powered and the shaft fully excavated.</s><r>Ни одна открытая шахта лифта не достигает другого этажа из этой кабины. Обе станции должны быть выровнены, подключены к сети и полностью выкопаны.</r></e>
+  <e k="K" key="RL_VehicleNoPairedStation"><s>No second lift station exists in this shaft yet. Build an aligned station directly above or below this one.</s><r>В этой шахте пока нет второй подъемной станции. Постройте выровненную станцию ​​прямо над или под этой.</r></e>
+  <e k="K" key="RL_VehicleNoSurface"><s>The entire vehicle needs a supported, drivable surface.</s><r>Все транспортное средство нуждается в устойчивой, пригодной для движения поверхности.</r></e>
+  <e k="K" key="RL_VehicleNotReady"><s>The vehicle is not ready to drive. Check ignition, crew, fuel and damage.</s><r>Автомобиль не готов к поездке. Проверьте зажигание, экипаж, топливо и повреждения.</r></e>
+  <e k="K" key="RL_VehicleOccupied"><s>The vehicle's footprint is occupied.</s><r>След автомобиля занят.</r></e>
+  <e k="K" key="RL_VehicleParkedOutside"><s>The vehicle is not fully parked in the cabin. Drive the whole hull, tail included, onto the 9x9 platform and choose a floor again.</s><r>Автомобиль не полностью припаркован в салоне. Загоните весь корпус, включая хвостовое оперение, на платформу 9х9 и снова выберите этаж.</r></e>
+  <e k="K" key="RL_VehiclePhaseApproaching"><s>approaching</s><r>приближается</r></e>
+  <e k="K" key="RL_VehiclePhaseCrossing"><s>on ramp</s><r>на рампе</r></e>
+  <e k="K" key="RL_VehiclePhaseFinalLeg"><s>clearing exit</s><r>свободный выход</r></e>
+  <e k="K" key="RL_VehiclePhaseHeld"><s>in transit</s><r>в пути</r></e>
+  <e k="K" key="RL_VehiclePhaseQueued"><s>queued</s><r>в очереди</r></e>
+  <e k="K" key="RL_VehiclePhaseRecovering"><s>awaiting safe recovery</s><r>ждём благополучного выздоровления</r></e>
+  <e k="K" key="RL_VehiclePhaseWaiting"><s>boarding</s><r>посадка</r></e>
+  <e k="K" key="RL_VehicleRampJoin"><s>Only side-by-side modules with the same start and direction can join.</s><r>Могут соединяться только расположенные рядом модули с одинаковым началом и направлением.</r></e>
+  <e k="K" key="RL_VehicleRampLanding"><s>The upper end needs a supported landing.</s><r>Верхний конец нуждается в опорной посадке.</r></e>
+  <e k="K" key="RL_VehicleRampOpening"><s>Clear the space above all six ramp cells; roofs, slabs and rock cannot intersect the slope.</s><r>Очистите пространство над всеми шестью ячейками рампы; крыши, плиты и скала не могут пересекать склон.</r></e>
+  <e k="K" key="RL_VehicleRampUpper"><s>Open the adjacent upper floor before building a ramp.</s><r>Откройте соседний верхний этаж, прежде чем строить пандус.</r></e>
+  <e k="K" key="RL_VehicleRampWidth"><s>Aligned modules beside this ramp form its usable width.</s><r>Выровненные модули рядом с пандусом образуют его полезную ширину.</r></e>
+  <e k="K" key="RL_VehicleRecover"><s>Recover lift vehicle</s><r>Восстановить подъемный автомобиль</r></e>
+  <e k="K" key="RL_VehicleRecoverBlocked"><s>No held vehicle can unload here. Clear the whole footprint and restore a supported station in the same shaft.</s><r>Ни один задержанный автомобиль не может здесь разгрузиться. Очистите всю территорию и восстановите поддерживаемую станцию ​​в той же шахте.</r></e>
+  <e k="K" key="RL_VehicleRecoverHelp"><s>Unload a held vehicle at this station in the same shaft, if its entire footprint is clear.</s><r>Разгрузить задержанный автомобиль на этой станции в той же шахте, если вся зона его контакта свободна.</r></e>
+  <e k="K" key="RL_VehicleRecoverOriginal"><s>{0}: return to source</s><r>{0}: вернуться к исходному коду</r></e>
+  <e k="K" key="RL_VehicleRecoveryCount"><s>Recover vehicles ({0})</s><r>Эвакуационные машины ({0})</r></e>
+  <e k="K" key="RL_VehicleRestoreSource"><s>The original vehicle is held safely. Clear its full footprint and restore the supported source platform or lift station. It will unload when that location is safe.</s><r>Оригинальный автомобиль находится в безопасности. Полностью очистите его зону действия и восстановите поддерживаемую исходную платформу или подъемную станцию. Он разгрузится, когда это место станет безопасным.</r></e>
+  <e k="K" key="RL_VehicleRouteLost"><s>No usable vehicle route remains. The vehicle has stopped.</s><r>Ни одного пригодного для использования маршрута для транспортных средств не осталось. Транспортное средство остановилось.</r></e>
+  <e k="K" key="RL_VehicleShaftClear"><s>This cell is not part of a finished lift opening. Open the shaft from the station on the floor below first.</s><r>Эта ячейка не является частью готового лифтового проема. Сначала откройте шахту от станции этажом ниже.</r></e>
+  <e k="K" key="RL_VehicleShaftNoPower"><s>The shaft is open, but not every station in it is powered. Check power and the breaker switch.</s><r>Шахта открыта, но не каждая станция в ней запитана. Проверьте питание и выключатель.</r></e>
+  <e k="K" key="RL_VehicleShaftOccupied"><s>Paused: a person or vehicle occupies the shaft.</s><r>Пауза: человек или транспортное средство занимает шахту.</r></e>
+  <e k="K" key="RL_VehicleUnavailable"><s>Vehicle compatibility is not available.</s><r>Совместимость с автомобилем недоступна.</r></e>
+  <e k="K" key="RL_WaitingVerticalMine"><s>Waiting for vertical excavation (Mining work)</s><r>Ожидание вертикальной выемки (Горные работы)</r></e>
+</AutoTranslateCache>
