@@ -1,0 +1,638 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="ebsg.framework" name="EBSG Framework" language="Russian" version="1">
+  <e k="D" t="ConceptDef" key="EBSG_SpecialComa.helpText"><s>Some pawns require going into a special type of coma on occassion to avoid receiving penalties. This rest must be initiated in a bed, or a special building type in some cases. The specific details of the benefits and penalties may vary greatly based on mod author.</s><r>Некоторым пешкам время от времени приходится впадать в особый тип комы, чтобы избежать штрафов. Этот отдых должен быть инициирован на кровати или в некоторых случаях в специальном типе здания. Конкретные детали преимуществ и штрафов могут сильно различаться в зависимости от автора мода.</r></e>
+  <e k="D" t="ConceptDef" key="EBSG_SpecialComa.label"><s>Special coma rest genes</s><r>Особые гены комы покоя</r></e>
+  <e k="D" t="DamageDef" key="EBSG_GeneticDamage.deathMessage"><s>{0} has been killed by bad genes.</s><r>{0} был убит плохими генами.</r></e>
+  <e k="D" t="DamageDef" key="EBSG_GeneticDamage.label"><s>genetic damage</s><r>генетический ущерб</r></e>
+  <e k="D" t="EBSGRecorder" key="EBSG_Recorder.label"><s>EBSG recorder</s><r>Регистратор ЭБСГ</r></e>
+  <e k="D" t="EBSGRecorder" key="EBSG_Recorder.thinkTreeSettings.0.description"><s>These settings universally toggle whether certain AI things added to the EBSG tree by other mods will work. The main settings are disabled by default to avoid accidentally increasing performance costs with things that are not desired by the player.
+
+Settings in this tab usually don't require a restart, but if weird things happen you should try restarting before reporting just to be safe.</s><r>Эти настройки универсально переключают, будут ли работать определенные элементы ИИ, добавленные в дерево EBSG другими модами. Основные настройки по умолчанию отключены, чтобы избежать случайного увеличения затрат производительности из-за действий, которые не нужны игроку.
+
+Настройки на этой вкладке обычно не требуют перезапуска, но если происходят странные вещи, на всякий случай попробуйте перезапустить, прежде чем сообщать об этом.</r></e>
+  <e k="D" t="EBSGRecorder" key="EBSG_Recorder.thinkTreeSettings.0.individualSettings.0.description"><s>Toggles whether any mods can use the EBSG Think Tree. If you see this option, then that means there is a mod that adds to the tree, usually to set up ability auto-casts for abilities. Disabling this completely disables the EBSG tree.
+
+This should only be disabled if you're having performance issues or encountering weird bugs.</s><r>Переключает, могут ли какие-либо моды использовать дерево мышления EBSG. Если вы видите эту опцию, это означает, что существует мод, который добавляет в дерево, обычно для настройки автоматического применения способностей. Отключение этого параметра полностью отключает дерево EBSG.
+
+Это следует отключать только в том случае, если у вас проблемы с производительностью или вы столкнулись со странными ошибками.</r></e>
+  <e k="D" t="EBSGRecorder" key="EBSG_Recorder.thinkTreeSettings.0.individualSettings.0.label"><s>EBSG Think Tree</s><r>Дерево мышления EBSG</r></e>
+  <e k="D" t="EBSGRecorder" key="EBSG_Recorder.thinkTreeSettings.0.individualSettings.1.description"><s>Toggles whether any mods can cause colonists to autocast. This only impacts mods that directly add to the EBSG Tree's colonist AI, so any mod that uses other methods for implementing think tree stuff for colonists will be completely unaffected.</s><r>Включает, могут ли какие-либо моды вызывать автоматическое применение колонистов. Это влияет только на моды, которые напрямую добавляют к ИИ колонистов Дерева EBSG, поэтому любой мод, который использует другие методы для реализации элементов дерева мышления для колонистов, не будет полностью затронут.</r></e>
+  <e k="D" t="EBSGRecorder" key="EBSG_Recorder.thinkTreeSettings.0.individualSettings.1.label"><s>Colonist AI</s><r>ИИ поселенца</r></e>
+  <e k="D" t="EBSGRecorder" key="EBSG_Recorder.thinkTreeSettings.0.individualSettings.2.description"><s>Toggles whether any mods can cause drafted colonists to autocast. This only impacts mods that directly add to the EBSG Tree's drafted colonist AI, so any mod that uses other methods for implementing think tree stuff for colonists will be completely unaffected.</s><r>Включает, могут ли какие-либо моды вызывать автоматическое применение призванных колонистов. Это влияет только на моды, которые напрямую добавляют к созданному ИИ колонистов в дереве EBSG, поэтому любой мод, использующий другие методы реализации элементов дерева мышления для колонистов, не будет полностью затронут.</r></e>
+  <e k="D" t="EBSGRecorder" key="EBSG_Recorder.thinkTreeSettings.0.individualSettings.2.label"><s>Drafted AI</s><r>Разработанный ИИ</r></e>
+  <e k="D" t="EBSGRecorder" key="EBSG_Recorder.thinkTreeSettings.0.label"><s>EBSG Think Tree</s><r>Дерево мышления EBSG</r></e>
+  <e k="D" t="HediffDef" key="EBSG_BriefSterility.description"><s>This pawn is very briefly sterile to avoid having Rimworld attempt to make them pregnant again so quickly.</s><r>Эта пешка на очень короткое время становится бесплодной, чтобы Rimworld не попыталась так быстро снова забеременеть.</r></e>
+  <e k="D" t="HediffDef" key="EBSG_BriefSterility.label"><s>brief sterility</s><r>кратковременная стерильность</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticDamage.comps.1.instantlyPermanentLabel"><s>permanent genetic damage</s><r>необратимые генетические повреждения</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticDamage.comps.1.permanentLabel"><s>permanent genetic damage</s><r>необратимые генетические повреждения</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticDamage.description"><s>The genetic code for this part was damaged, causing it to no longer function properly.</s><r>Генетический код этой части был поврежден, в результате чего она больше не функционировала должным образом.</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticDamage.injuryProps.destroyedLabel"><s>Genetically Damaged</s><r>Генетически поврежденный</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticDamage.label"><s>genetic damage</s><r>генетический ущерб</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticDamage.labelNoun"><s>genetically damaged part</s><r>генетически поврежденная часть</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticDamage.labelNounPretty"><s>{0} in the {1}</s><r>{0} в {1}</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticDrugDependency.description"><s>This person has a genetically-induced biochemical dependency on a specific drug. Without regular consumption of the drug, their body cannot maintain itself in a healthy state and they will suffer degrading health and mood until they die.
+
+Takes effect after age: 13.</s><r>У этого человека имеется генетически обусловленная биохимическая зависимость от определенного препарата. Без регулярного употребления препарата их организм не может поддерживать себя в здоровом состоянии, и они будут страдать от ухудшения здоровья и настроения до самой смерти.
+
+Вступает в силу после достижения возраста: 13 лет.</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticDrugDependency.label"><s>chemical dependency</s><r>химическая зависимость</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticDrugDependency.stages.1.label"><s>deficiency</s><r>недостаток</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticDrugDependency.stages.2.overrideLabel"><s>a deficiency coma</s><r>дефицитная кома</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticDrugReliance.description"><s>This person has a genetically-induced biochemical reliance on a specific drug. Without frequent doses of the drug, their body cannot maintain itself in a healthy state and they will suffer degrading health and mood until they die.
+
+Takes effect after age: 13.</s><r>У этого человека генетически обусловленная биохимическая зависимость от определенного препарата. Без частых доз препарата их организм не может поддерживать себя в здоровом состоянии, и они будут страдать от ухудшения здоровья и настроения, пока не умрут.
+
+Вступает в силу после достижения возраста: 13 лет.</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticDrugReliance.label"><s>chemical reliance</s><r>химическая зависимость</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticDrugReliance.stages.1.label"><s>deficiency</s><r>недостаток</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticDrugReliance.stages.2.overrideLabel"><s>a deficiency coma</s><r>дефицитная кома</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticFoodDependency.description"><s>This person has a genetically-induced biochemical dependency on a specific food. Without regular consumption of the foods, their body cannot maintain itself in a healthy state and they will suffer degrading health and mood until they die.
+
+Takes effect after age: 13.</s><r>У этого человека имеется генетически обусловленная биохимическая зависимость от определенной пищи. Без регулярного потребления продуктов их организм не может поддерживать себя в здоровом состоянии, и они будут страдать от ухудшения здоровья и настроения, пока не умрут.
+
+Вступает в силу после достижения возраста: 13 лет.</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticFoodDependency.label"><s>food dependency</s><r>пищевая зависимость</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticFoodDependency.stages.1.label"><s>deficiency</s><r>недостаток</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticFoodDependency.stages.2.overrideLabel"><s>a deficiency coma</s><r>дефицитная кома</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticFoodGroupDependency.description"><s>This person has a genetically-induced biochemical dependency on a specific food group. Without regular consumption of the foods, their body cannot maintain itself in a healthy state and they will suffer degrading health and mood until they die.
+
+Takes effect after age: 13.</s><r>У этого человека имеется генетически обусловленная биохимическая зависимость от определенной группы продуктов питания. Без регулярного потребления продуктов их организм не может поддерживать себя в здоровом состоянии, и они будут страдать от ухудшения здоровья и настроения, пока не умрут.
+
+Вступает в силу после достижения возраста: 13 лет.</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticFoodGroupDependency.label"><s>food dependency</s><r>пищевая зависимость</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticFoodGroupDependency.stages.1.label"><s>deficiency</s><r>недостаток</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticFoodGroupDependency.stages.2.overrideLabel"><s>a deficiency coma</s><r>дефицитная кома</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticFoodGroupReliance.description"><s>This person has a genetically-induced biochemical reliance on a specific food group. Without frequent doses of the drug, their body cannot maintain itself in a healthy state and they will suffer degrading health and mood until they die.
+
+Takes effect after age: 13.</s><r>У этого человека генетически обусловленная биохимическая зависимость от определенной группы продуктов питания. Без частых доз препарата их организм не может поддерживать себя в здоровом состоянии, и они будут страдать от ухудшения здоровья и настроения, пока не умрут.
+
+Вступает в силу после достижения возраста: 13 лет.</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticFoodGroupReliance.label"><s>food reliance</s><r>зависимость от еды</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticFoodGroupReliance.stages.1.label"><s>deficiency</s><r>недостаток</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticFoodGroupReliance.stages.2.overrideLabel"><s>a deficiency coma</s><r>дефицитная кома</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticFoodReliance.description"><s>This person has a genetically-induced biochemical reliance on a specific food/food group. Without frequent doses of the drug, their body cannot maintain itself in a healthy state and they will suffer degrading health and mood until they die.
+
+Takes effect after age: 13.</s><r>У этого человека генетически обусловленная биохимическая зависимость от определенной пищи/группы продуктов. Без частых доз препарата их организм не может поддерживать себя в здоровом состоянии, и они будут страдать от ухудшения здоровья и настроения, пока не умрут.
+
+Вступает в силу после достижения возраста: 13 лет.</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticFoodReliance.label"><s>food reliance</s><r>зависимость от еды</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticFoodReliance.stages.1.label"><s>deficiency</s><r>недостаток</r></e>
+  <e k="D" t="HediffDef" key="EBSG_GeneticFoodReliance.stages.2.overrideLabel"><s>a deficiency coma</s><r>дефицитная кома</r></e>
+  <e k="D" t="JobDef" key="DRG_Consume.reportString"><s>consuming TargetA.</s><r>потребляя TargetA.</r></e>
+  <e k="D" t="JobDef" key="DRG_Deliver.reportString"><s>giving TargetA to TargetB.</s><r>от TargetA до TargetB.</r></e>
+  <e k="D" t="JobDef" key="DRG_FeedPatient.reportString"><s>giving TargetA to TargetB.</s><r>от TargetA до TargetB.</r></e>
+  <e k="D" t="JobDef" key="EBSG_EnterSleepCasket.reportString"><s>entering TargetA.</s><r>введя TargetA.</r></e>
+  <e k="D" t="JobDef" key="EBSG_GathererJob.reportString"><s>Finding things near TargetA.</s><r>Поиск вещей рядом с TargetA.</r></e>
+  <e k="D" t="JobDef" key="EBSG_InstallItem.reportString"><s>installing TargetA.</s><r>установка TargetA.</r></e>
+  <e k="D" t="JobDef" key="EBSG_NeedCharge.reportString"><s>using recharger.</s><r>с помощью зарядного устройства.</r></e>
+  <e k="D" t="JobDef" key="EBSG_RelaxInWater.reportString"><s>relaxing in water.</s><r>расслабляюсь в воде.</r></e>
+  <e k="D" t="JobDef" key="EBSG_ReloadAbility.reportString"><s>recharging ability.</s><r>возможность перезарядки.</r></e>
+  <e k="D" t="MentalStateDef" key="EBSG_AggressiveSummon.baseInspectLine"><s>Maddened: Aggressive Summon</s><r>Безумие: агрессивный призыв</r></e>
+  <e k="D" t="MentalStateDef" key="EBSG_AggressiveSummon.label"><s>aggressive summon</s><r>агрессивный призыв</r></e>
+  <e k="D" t="PawnKindDef" key="EBSG_BlankColonist.label"><s>colonist</s><r>колонист</r></e>
+  <e k="D" t="RoomRoleDef" key="EBSG_ComaRestChamber.label"><s>coma rest chamber</s><r>камера отдыха для комы</r></e>
+  <e k="D" t="StatDef" key="EBSG_AimingDelayFactorFactorMech.description"><s>An aiming delay factor applied to a mechanitor's mechs.</s><r>Коэффициент задержки прицеливания, применяемый к мехам механизатора.</r></e>
+  <e k="D" t="StatDef" key="EBSG_AimingDelayFactorFactorMech.label"><s>mech aiming delay factor</s><r>коэффициент задержки прицеливания механизма</r></e>
+  <e k="D" t="StatDef" key="EBSG_AimingDelayFactorOffsetMech.description"><s>An aiming delay factor offset applied to a mechanitor's mechs.</s><r>Смещение коэффициента задержки прицеливания, применяемое к мехам механизатора.</r></e>
+  <e k="D" t="StatDef" key="EBSG_AimingDelayFactorOffsetMech.label"><s>mech aiming delay factor offset</s><r>смещение коэффициента задержки прицеливания механизма</r></e>
+  <e k="D" t="StatDef" key="EBSG_ArmorRating_BluntFactorMech.description"><s>A blunt armor factor applied to a mechanitor's mechs.</s><r>Коэффициент тупой брони применяется к мехам механизатора.</r></e>
+  <e k="D" t="StatDef" key="EBSG_ArmorRating_BluntFactorMech.label"><s>mech blunt armor factor</s><r>коэффициент тупой брони меха</r></e>
+  <e k="D" t="StatDef" key="EBSG_ArmorRating_BluntOffsetMech.description"><s>A blunt armor offset applied to a mechanitor's mechs.</s><r>Тупое смещение брони применяется к мехам механизатора.</r></e>
+  <e k="D" t="StatDef" key="EBSG_ArmorRating_BluntOffsetMech.label"><s>mech blunt armor offset</s><r>смещение тупой брони меха</r></e>
+  <e k="D" t="StatDef" key="EBSG_ArmorRating_SharpFactorMech.description"><s>A sharp armor factor applied to a mechanitor's mechs.</s><r>К мехам механика применен резкий коэффициент брони.</r></e>
+  <e k="D" t="StatDef" key="EBSG_ArmorRating_SharpFactorMech.label"><s>mech sharp armor factor</s><r>фактор брони меха</r></e>
+  <e k="D" t="StatDef" key="EBSG_ArmorRating_SharpOffsetMech.description"><s>A sharp armor offset applied to a mechanitor's mechs.</s><r>Резкое смещение брони применено к мехам механика.</r></e>
+  <e k="D" t="StatDef" key="EBSG_ArmorRating_SharpOffsetMech.label"><s>mech sharp armor offset</s><r>мех острое смещение брони</r></e>
+  <e k="D" t="StatDef" key="EBSG_BandwidthCostFactorMech.description"><s>A bandwidth cost factor applied to a mechanitor's mechs.</s><r>Коэффициент стоимости полосы пропускания, применяемый к мехам механика.</r></e>
+  <e k="D" t="StatDef" key="EBSG_BandwidthCostFactorMech.label"><s>mech bandwidth cost factor</s><r>коэффициент стоимости полосы пропускания механизма</r></e>
+  <e k="D" t="StatDef" key="EBSG_BandwidthCostOffsetMech.description"><s>A bandwidth cost offset applied to a mechanitor's mechs.</s><r>Компенсация стоимости полосы пропускания, применяемая к мехам механизатора.</r></e>
+  <e k="D" t="StatDef" key="EBSG_BandwidthCostOffsetMech.label"><s>mech bandwidth cost offset</s><r>компенсация стоимости полосы пропускания механизма</r></e>
+  <e k="D" t="StatDef" key="EBSG_BeautyFallRate.description"><s>Alters how long it takes for a pawn to reach their current beauty limit. This only takes effect if the current level is above the target level.</s><r>Изменяет время, необходимое пешке, чтобы достичь текущего предела красоты. Это вступит в силу только в том случае, если текущий уровень выше целевого уровня.</r></e>
+  <e k="D" t="StatDef" key="EBSG_BeautyFallRate.label"><s>beauty fall rate</s><r>скорость падения красоты</r></e>
+  <e k="D" t="StatDef" key="EBSG_BeautyRiseRate.description"><s>Alters how long it takes for a pawn to reach their current beauty limit. This only takes effect if the current level is below the target level.</s><r>Изменяет время, необходимое пешке, чтобы достичь текущего предела красоты. Это вступает в силу только в том случае, если текущий уровень ниже целевого уровня.</r></e>
+  <e k="D" t="StatDef" key="EBSG_BeautyRiseRate.label"><s>beauty rise rate</s><r>скорость роста красоты</r></e>
+  <e k="D" t="StatDef" key="EBSG_BloodlossRecoveryBonus.description"><s>Alters how quickly pawns recover from bloodloss. At 0%, the pawn recovers blood at the normal rate, while at 100% the pawn recovers from bloodloss twice as fast as normal.</s><r>Изменяет скорость восстановления пешек после кровопотери. При 0% пешка восстанавливает кровь с нормальной скоростью, а при 100% пешка восстанавливается после кровопотери в два раза быстрее, чем обычно.</r></e>
+  <e k="D" t="StatDef" key="EBSG_BloodlossRecoveryBonus.label"><s>bloodloss recovery bonus</s><r>бонус за восстановление после кровопотери</r></e>
+  <e k="D" t="StatDef" key="EBSG_ComfortFallRate.description"><s>Alters how long it takes for a pawn to reach their current comfort limit. This only takes effect if the current level is above the target level.</s><r>Изменяет время, необходимое пешке для достижения текущего предела комфорта. Это вступит в силу только в том случае, если текущий уровень выше целевого уровня.</r></e>
+  <e k="D" t="StatDef" key="EBSG_ComfortFallRate.label"><s>comfort fall rate</s><r>комфортная скорость падения</r></e>
+  <e k="D" t="StatDef" key="EBSG_ComfortRiseRate.description"><s>Alters how long it takes for a pawn to reach their current comfort limit. This only takes effect if the current level is below the target level.</s><r>Изменяет время, необходимое пешке для достижения текущего предела комфорта. Это вступает в силу только в том случае, если текущий уровень ниже целевого уровня.</r></e>
+  <e k="D" t="StatDef" key="EBSG_ComfortRiseRate.label"><s>comfort rise rate</s><r>скорость повышения комфорта</r></e>
+  <e k="D" t="StatDef" key="EBSG_DamageFactor_Animal.description"><s>A multiplier on damage against animal targets.</s><r>Множитель урона по животным целям.</r></e>
+  <e k="D" t="StatDef" key="EBSG_DamageFactor_Animal.label"><s>damage factor (animal)</s><r>фактор повреждения (животное)</r></e>
+  <e k="D" t="StatDef" key="EBSG_DamageFactor_Dryad.description"><s>A multiplier on damage against dryad targets.</s><r>Множитель урона по целям дриад.</r></e>
+  <e k="D" t="StatDef" key="EBSG_DamageFactor_Dryad.label"><s>damage factor (dryad)</s><r>фактор урона (дриада)</r></e>
+  <e k="D" t="StatDef" key="EBSG_DamageFactor_Entity.description"><s>A multiplier on damage against entity targets.</s><r>Множитель урона по целям-сущностям.</r></e>
+  <e k="D" t="StatDef" key="EBSG_DamageFactor_Entity.label"><s>damage factor (entity)</s><r>коэффициент повреждения (сущность)</r></e>
+  <e k="D" t="StatDef" key="EBSG_DamageFactor_Humanlike.description"><s>A multiplier on damage against humanlike targets.</s><r>Множитель урона по человекоподобным целям.</r></e>
+  <e k="D" t="StatDef" key="EBSG_DamageFactor_Humanlike.label"><s>damage factor (humanlike)</s><r>фактор повреждения (человеческий)</r></e>
+  <e k="D" t="StatDef" key="EBSG_DamageFactor_Insect.description"><s>A multiplier on damage against insect targets.</s><r>Множитель урона по насекомым.</r></e>
+  <e k="D" t="StatDef" key="EBSG_DamageFactor_Insect.label"><s>damage factor (insect)</s><r>фактор повреждения (насекомое)</r></e>
+  <e k="D" t="StatDef" key="EBSG_DamageFactor_Mechanoid.description"><s>A multiplier on damage against mechanoid targets.</s><r>Множитель урона по целям-механоидам.</r></e>
+  <e k="D" t="StatDef" key="EBSG_DamageFactor_Mechanoid.label"><s>damage factor (mechanoid)</s><r>фактор повреждения (механоид)</r></e>
+  <e k="D" t="StatDef" key="EBSG_DeathrestEfficiency.description"><s>Changes the rate that a pawn progresses through deathrest. Higher values mean the minimum time a pawn needs to deathrest to avoid a debuff is decreased.</s><r>Изменяет скорость прохождения пешки через смертельный покой. Более высокие значения означают, что минимальное время, необходимое пешке для смертельного отдыха, чтобы избежать дебаффа, уменьшается.</r></e>
+  <e k="D" t="StatDef" key="EBSG_DeathrestEfficiency.label"><s>deathrest efficiency</s><r>эффективность смертельного покоя</r></e>
+  <e k="D" t="StatDef" key="EBSG_DeathrestFallRate.description"><s>Changes the rate that a pawn requires deathrest. The higher this value, the more often they need to deathrest.</s><r>Изменяет частоту, с которой пешка требует смертельного покоя. Чем выше это значение, тем чаще им требуется смертельный отдых.</r></e>
+  <e k="D" t="StatDef" key="EBSG_DeathrestFallRate.label"><s>deathrest fall rate</s><r>скорость падения смертоносного покоя</r></e>
+  <e k="D" t="StatDef" key="EBSG_DeathrestRiseRate.description"><s>Changes the rate that a pawn's deathrest need recovers. The higher this value, faster it goes. This should stack with deathrest efficiency.</s><r>Изменяет скорость восстановления смертельных покоев пешки. Чем выше это значение, тем быстрее это происходит. Это должно сочетаться с эффективностью смертельного покоя.</r></e>
+  <e k="D" t="StatDef" key="EBSG_DeathrestRiseRate.label"><s>deathrest rise rate</s><r>скорость роста смертности</r></e>
+  <e k="D" t="StatDef" key="EBSG_EMPResistanceFactorMech.description"><s>A EMP resistance factor applied to a mechanitor's mechs.</s><r>Коэффициент сопротивления ЭМИ, применяемый к мехам механизатора.</r></e>
+  <e k="D" t="StatDef" key="EBSG_EMPResistanceFactorMech.label"><s>mech EMP resistance factor</s><r>коэффициент сопротивления мех. ЭМИ</r></e>
+  <e k="D" t="StatDef" key="EBSG_EMPResistanceOffsetMech.description"><s>An EMP resistance offset applied to a mechanitor's mechs.</s><r>Смещение сопротивления ЭМИ, применяемое к мехам механизатора.</r></e>
+  <e k="D" t="StatDef" key="EBSG_EMPResistanceOffsetMech.label"><s>mech EMP resistance offset</s><r>смещение сопротивления мех. ЭМИ</r></e>
+  <e k="D" t="StatDef" key="EBSG_GrowthPointRate.description"><s>Multiplies how quickly this pawn gains growth points. The higher this multiplier is, the greater the effects of things like growth vats and high learning values.</s><r>Умножает, насколько быстро эта пешка получает очки роста. Чем выше этот множитель, тем сильнее влияние таких вещей, как ростовые чаны и высокая ценность обучения.</r></e>
+  <e k="D" t="StatDef" key="EBSG_GrowthPointRate.label"><s>growth point rate</s><r>скорость точек роста</r></e>
+  <e k="D" t="StatDef" key="EBSG_HemogenMaxFactor.description"><s>A multiplier on maximum hemogen, with a value of 200% allowing pawns to store 200 hemogen instead of 100. This also multiplies the maximum hemogen offset when applicable.</s><r>Множитель максимального гемогена со значением 200%, позволяющий пешкам хранить 200 гемогена вместо 100. Это также умножает максимальное смещение гемогена, когда это применимо.</r></e>
+  <e k="D" t="StatDef" key="EBSG_HemogenMaxFactor.label"><s>maximum hemogen multiplier</s><r>максимальный множитель гемогена</r></e>
+  <e k="D" t="StatDef" key="EBSG_HemogenMaxOffset.description"><s>An offset on maximum hemogen, with a value of 200% allowing pawns to store 300 hemogen instead of 100. This is added before the maximum hemogen multiplier takes effect.</s><r>Смещение максимального гемогена со значением 200% позволяет пешкам хранить 300 гемогена вместо 100. Это добавляется до того, как вступит в силу максимальный множитель гемогена.</r></e>
+  <e k="D" t="StatDef" key="EBSG_HemogenMaxOffset.label"><s>maximum hemogen offset</s><r>максимальное смещение гемогена</r></e>
+  <e k="D" t="StatDef" key="EBSG_HungerRateFactor.description"><s>Changes the rate that a pawn's food need falls.
+
+Due to how the food consumption stat display works, this will be reflected in the total, but cannot be listed as one of the causes in the breakdown.</s><r>Изменяет скорость падения потребности пешки в еде.
+
+В связи с тем, как работает отображение статистики потребления еды, это будет отражено в общем объеме, но не может быть указано в качестве одной из причин в разбивке.</r></e>
+  <e k="D" t="StatDef" key="EBSG_HungerRateFactor.label"><s>hunger rate factor</s><r>коэффициент голода</r></e>
+  <e k="D" t="StatDef" key="EBSG_IncomingDamageFactorFactorMech.description"><s>An incoming damage factor applied to a mechanitor's mechs.</s><r>Фактор входящего урона применяется к мехам механизатора.</r></e>
+  <e k="D" t="StatDef" key="EBSG_IncomingDamageFactorFactorMech.label"><s>mech incoming damage factor</s><r>коэффициент входящего урона меха</r></e>
+  <e k="D" t="StatDef" key="EBSG_IncomingDamageFactorOffsetMech.description"><s>An incoming damage factor offset applied to a mechanitor's mechs.</s><r>Смещение коэффициента входящего урона применяется к мехам механизатора.</r></e>
+  <e k="D" t="StatDef" key="EBSG_IncomingDamageFactorOffsetMech.label"><s>mech incoming damage factor offset</s><r>смещение коэффициента входящего урона меха</r></e>
+  <e k="D" t="StatDef" key="EBSG_IndoorsFallRate.description"><s>Alters how quickly a pawn misses being indoors.</s><r>Изменяет то, как быстро пешка не попадает в помещение.</r></e>
+  <e k="D" t="StatDef" key="EBSG_IndoorsFallRate.label"><s>indoors fall rate</s><r>скорость падения в помещении</r></e>
+  <e k="D" t="StatDef" key="EBSG_IndoorsRiseRate.description"><s>Alters how long this pawn takes to recover from being outdoors for a long time.</s><r>Изменяет время, необходимое этой пешке, чтобы прийти в себя после длительного пребывания на открытом воздухе.</r></e>
+  <e k="D" t="StatDef" key="EBSG_IndoorsRiseRate.label"><s>indoors rise rate</s><r>скорость подъема в помещении</r></e>
+  <e k="D" t="StatDef" key="EBSG_JoyRiseRate.description"><s>Alters how much this pawn gains from recreational activities.</s><r>Изменяет сумму, которую пешка получает от развлекательных мероприятий.</r></e>
+  <e k="D" t="StatDef" key="EBSG_JoyRiseRate.label"><s>recreation rise rate</s><r>темп роста отдыха</r></e>
+  <e k="D" t="StatDef" key="EBSG_KillThirstRate.description"><s>Alters how long it takes for a pawn to reach peak murderous tendencies. The higher this is, the more often the pawn must kill pawns to remain happy.</s><r>Изменяет время, необходимое пешке, чтобы достичь пика склонности к убийству. Чем оно выше, тем чаще пешка должна убивать пешек, чтобы оставаться счастливой.</r></e>
+  <e k="D" t="StatDef" key="EBSG_KillThirstRate.label"><s>kill satiety rate</s><r>убить скорость сытости</r></e>
+  <e k="D" t="StatDef" key="EBSG_MechEnergyLossPerHPFactorMech.description"><s>A repair energy cost factor applied to a mechanitor's mechs.</s><r>Коэффициент стоимости энергии ремонта, применяемый к мехам механика.</r></e>
+  <e k="D" t="StatDef" key="EBSG_MechEnergyLossPerHPFactorMech.label"><s>mech repair energy cost factor</s><r>коэффициент затрат энергии на ремонт меха</r></e>
+  <e k="D" t="StatDef" key="EBSG_MechEnergyLossPerHPOffsetMech.description"><s>A repair energy cost offset applied to a mechanitor's mechs.</s><r>Компенсация затрат на ремонтную энергию, применяемая к мехам механика.</r></e>
+  <e k="D" t="StatDef" key="EBSG_MechEnergyLossPerHPOffsetMech.label"><s>mech repair energy cost offset</s><r>компенсация затрат на энергию для ремонта меха</r></e>
+  <e k="D" t="StatDef" key="EBSG_MeleeDamageFactorFactorMech.description"><s>A melee damage factor applied to a mechanitor's mechs.</s><r>Фактор урона в ближнем бою, применяемый к мехам механизатора.</r></e>
+  <e k="D" t="StatDef" key="EBSG_MeleeDamageFactorFactorMech.label"><s>mech melee damage factor</s><r>коэффициент урона в ближнем бою</r></e>
+  <e k="D" t="StatDef" key="EBSG_MeleeDamageFactorOffsetMech.description"><s>A melee damage factor offset applied to a mechanitor's mechs.</s><r>Смещение коэффициента урона в ближнем бою применяется к мехам механизатора.</r></e>
+  <e k="D" t="StatDef" key="EBSG_MeleeDamageFactorOffsetMech.label"><s>mech melee damage factor offset</s><r>смещение фактора урона в ближнем бою для мехов</r></e>
+  <e k="D" t="StatDef" key="EBSG_MeleeDodgeChanceFactorMech.description"><s>A melee dodge chance factor applied to a mechanitor's mechs.</s><r>Коэффициент шанса уклонения в ближнем бою применяется к мехам механизатора.</r></e>
+  <e k="D" t="StatDef" key="EBSG_MeleeDodgeChanceFactorMech.label"><s>mech melee dodge chance factor</s><r>шанс уклонения в ближнем бою для меха</r></e>
+  <e k="D" t="StatDef" key="EBSG_MeleeDodgeChanceOffsetMech.description"><s>A melee dodge chance factor offset applied to a mechanitor's mechs.</s><r>Смещение коэффициента шанса уклонения в ближнем бою применяется к мехам механизатора.</r></e>
+  <e k="D" t="StatDef" key="EBSG_MeleeDodgeChanceOffsetMech.label"><s>mech melee dodge chance factor offset</s><r>коэффициент шанса уклонения в ближнем бою для мехов</r></e>
+  <e k="D" t="StatDef" key="EBSG_MeleeHitChanceFactorMech.description"><s>A melee hit chance factor applied to a mechanitor's mechs.</s><r>Коэффициент шанса попадания в ближнем бою применяется к мехам механизатора.</r></e>
+  <e k="D" t="StatDef" key="EBSG_MeleeHitChanceFactorMech.label"><s>mech melee hit chance factor</s><r>шанс попадания в ближнем бою для меха</r></e>
+  <e k="D" t="StatDef" key="EBSG_MeleeHitChanceOffsetMech.description"><s>A melee hit chance factor offset applied to a mechanitor's mechs.</s><r>Смещение коэффициента шанса попадания в ближнем бою применяется к мехам механизатора.</r></e>
+  <e k="D" t="StatDef" key="EBSG_MeleeHitChanceOffsetMech.label"><s>mech melee hit chance factor offset</s><r>смещение коэффициента шанса попадания в ближнем бою меха</r></e>
+  <e k="D" t="StatDef" key="EBSG_MoodFallRate.description"><s>Alters how long it takes for a pawn to reach their current mood limit. This only takes effect if the current level is above the target level.</s><r>Изменяет время, необходимое пешке для достижения текущего предела настроения. Это вступит в силу только в том случае, если текущий уровень выше целевого уровня.</r></e>
+  <e k="D" t="StatDef" key="EBSG_MoodFallRate.label"><s>mood fall rate</s><r>скорость падения настроения</r></e>
+  <e k="D" t="StatDef" key="EBSG_MoodRiseRate.description"><s>Alters how long it takes for a pawn to reach their current mood limit. This only takes effect if the current level is below the target level.</s><r>Изменяет время, необходимое пешке для достижения текущего предела настроения. Это вступает в силу только в том случае, если текущий уровень ниже целевого уровня.</r></e>
+  <e k="D" t="StatDef" key="EBSG_MoodRiseRate.label"><s>mood rise rate</s><r>скорость подъема настроения</r></e>
+  <e k="D" t="StatDef" key="EBSG_MoveSpeedFactorMech.description"><s>A move speed factor applied to a mechanitor's mechs.</s><r>Коэффициент скорости перемещения, применяемый к мехам механизатора.</r></e>
+  <e k="D" t="StatDef" key="EBSG_MoveSpeedFactorMech.label"><s>mech move speed factor</s><r>коэффициент скорости перемещения механизма</r></e>
+  <e k="D" t="StatDef" key="EBSG_MoveSpeedOffsetMech.description"><s>A move speed offset applied to a mechanitor's mechs.</s><r>Смещение скорости движения применяется к мехам механизатора.</r></e>
+  <e k="D" t="StatDef" key="EBSG_MoveSpeedOffsetMech.formatString"><s>{0} c/s</s><r>{0} к/с</r></e>
+  <e k="D" t="StatDef" key="EBSG_MoveSpeedOffsetMech.label"><s>mech move speed offset</s><r>смещение скорости движения механизма</r></e>
+  <e k="D" t="StatDef" key="EBSG_OutdoorsFallRate.description"><s>Alters how quickly a pawn misses being outdoors.</s><r>Изменяет то, как быстро пешка скучает по выходу на улицу.</r></e>
+  <e k="D" t="StatDef" key="EBSG_OutdoorsFallRate.label"><s>outdoors fall rate</s><r>скорость падения на открытом воздухе</r></e>
+  <e k="D" t="StatDef" key="EBSG_OutdoorsRiseRate.description"><s>Alters how long this pawn takes to recover from being indoors for a long time.</s><r>Изменяет время, необходимое этой пешке, чтобы прийти в себя после длительного пребывания в помещении.</r></e>
+  <e k="D" t="StatDef" key="EBSG_OutdoorsRiseRate.label"><s>outdoors rise rate</s><r>скорость роста на открытом воздухе</r></e>
+  <e k="D" t="StatDef" key="EBSG_OutgoingDamageFactor.description"><s>A multiplier on all outgoing damage.</s><r>Множитель всего исходящего урона.</r></e>
+  <e k="D" t="StatDef" key="EBSG_OutgoingDamageFactor.label"><s>outgoing damage factor</s><r>исходящий урон</r></e>
+  <e k="D" t="StatDef" key="EBSG_OutgoingDamageFactor.parts.0.label"><s>Offset from mechanitor</s><r>Смещение от механизатора</r></e>
+  <e k="D" t="StatDef" key="EBSG_OutgoingDamageFactor.parts.1.label"><s>Factor from mechanitor</s><r>Фактор от механизатора</r></e>
+  <e k="D" t="StatDef" key="EBSG_OutgoingDamageFactorFactorMech.description"><s>An outgoing damage factor applied to a mechanitor's mechs.</s><r>Фактор исходящего урона применяется к мехам механизатора.</r></e>
+  <e k="D" t="StatDef" key="EBSG_OutgoingDamageFactorFactorMech.label"><s>mech outgoing damage factor</s><r>исходящий урон меха</r></e>
+  <e k="D" t="StatDef" key="EBSG_OutgoingDamageFactorOffsetMech.description"><s>An outgoing damage factor offset applied to a mechanitor's mechs.</s><r>Смещение фактора исходящего урона применяется к мехам механизатора.</r></e>
+  <e k="D" t="StatDef" key="EBSG_OutgoingDamageFactorOffsetMech.label"><s>mech outgoing damage factor offset</s><r>компенсация фактора исходящего урона меха</r></e>
+  <e k="D" t="StatDef" key="EBSG_OutgoingDamageFactor_Animal.description"><s>A multiplier on outgoing damage against animal targets.</s><r>Множитель исходящего урона по животным целям.</r></e>
+  <e k="D" t="StatDef" key="EBSG_OutgoingDamageFactor_Animal.label"><s>outgoing damage factor (animal)</s><r>исходящий урон (животное)</r></e>
+  <e k="D" t="StatDef" key="EBSG_OutgoingDamageFactor_Dryad.description"><s>A multiplier on outgoing damage against dryad targets.</s><r>Множитель исходящего урона по целям дриад.</r></e>
+  <e k="D" t="StatDef" key="EBSG_OutgoingDamageFactor_Dryad.label"><s>outgoing damage factor (dryad)</s><r>исходящий урон (дриада)</r></e>
+  <e k="D" t="StatDef" key="EBSG_OutgoingDamageFactor_Entity.description"><s>A multiplier on outgoing damage against entity targets.</s><r>Множитель исходящего урона по целям-сущностям.</r></e>
+  <e k="D" t="StatDef" key="EBSG_OutgoingDamageFactor_Entity.label"><s>outgoing damage factor (entity)</s><r>исходящий коэффициент повреждения (сущность)</r></e>
+  <e k="D" t="StatDef" key="EBSG_OutgoingDamageFactor_Humanlike.description"><s>A multiplier on outgoing damage against humanlike targets.</s><r>Множитель исходящего урона по человекоподобным целям.</r></e>
+  <e k="D" t="StatDef" key="EBSG_OutgoingDamageFactor_Humanlike.label"><s>outgoing damage factor (humanlike)</s><r>фактор исходящего урона (человеческий)</r></e>
+  <e k="D" t="StatDef" key="EBSG_OutgoingDamageFactor_Insect.description"><s>A multiplier on outgoing damage against insect targets.</s><r>Множитель исходящего урона по насекомым.</r></e>
+  <e k="D" t="StatDef" key="EBSG_OutgoingDamageFactor_Insect.label"><s>outgoing damage factor (insect)</s><r>исходящий урон (насекомое)</r></e>
+  <e k="D" t="StatDef" key="EBSG_OutgoingDamageFactor_Mechanoid.description"><s>A multiplier on outgoing damage against mechanoid targets.</s><r>Множитель исходящего урона по целям-механоидам.</r></e>
+  <e k="D" t="StatDef" key="EBSG_OutgoingDamageFactor_Mechanoid.label"><s>outgoing damage factor (mechanoid)</s><r>исходящий урон (механоид)</r></e>
+  <e k="D" t="StatDef" key="EBSG_PawnGestationSpeed.description"><s>Changes how quickly a pawn's pregnancy progresses. The higher this value, the less time a pregnancy lasts. A pregnancy speed of 1 is normal speed, while a speed of 10 would cause the pregnancy to progress 10 times faster.</s><r>Изменяет скорость развития беременности пешки. Чем выше это значение, тем меньше времени длится беременность. Скорость беременности, равная 1, является нормальной скоростью, а скорость, равная 10, приведет к тому, что беременность будет развиваться в 10 раз быстрее.</r></e>
+  <e k="D" t="StatDef" key="EBSG_PawnGestationSpeed.label"><s>pregnancy speed</s><r>скорость беременности</r></e>
+  <e k="D" t="StatDef" key="EBSG_PsyfocusFallRateFactor.description"><s>A multiplier on the psyfocus change rate. This takes effect after psyfocus fall rate offset.</s><r>Множитель скорости изменения психофокуса. Это вступает в силу после компенсации скорости падения психофокуса.</r></e>
+  <e k="D" t="StatDef" key="EBSG_PsyfocusFallRateFactor.label"><s>psyfocus fall rate factor</s><r>фактор скорости падения психофокуса</r></e>
+  <e k="D" t="StatDef" key="EBSG_PsyfocusFallRateOffset.description"><s>An offset on the psyfocus change rate. This takes effect before psyfocus fall rate factor, and when negative it can cause the pawn to regenerate focus without meditating, assuming its value is low enough.</s><r>Смещение скорости изменения психофокуса. Это вступает в силу до фактора скорости падения психофокуса, и, если оно отрицательное, может заставить пешку восстановить фокус без медитации, если его значение достаточно низкое.</r></e>
+  <e k="D" t="StatDef" key="EBSG_PsyfocusFallRateOffset.label"><s>psyfocus fall rate offset</s><r>компенсация скорости падения психофокуса</r></e>
+  <e k="D" t="StatDef" key="EBSG_ShootingAccuracyPawnFactorMech.description"><s>A shooting accuracy factor applied to a mechanitor's mechs.</s><r>Коэффициент точности стрельбы, применяемый к мехам механика.</r></e>
+  <e k="D" t="StatDef" key="EBSG_ShootingAccuracyPawnFactorMech.label"><s>mech shooting accuracy factor</s><r>коэффициент точности стрельбы из меха</r></e>
+  <e k="D" t="StatDef" key="EBSG_ShootingAccuracyPawnOffsetMech.description"><s>A shooting accuracy factor offset applied to a mechanitor's mechs.</s><r>Смещение коэффициента точности стрельбы, применяемое к мехам механика.</r></e>
+  <e k="D" t="StatDef" key="EBSG_ShootingAccuracyPawnOffsetMech.label"><s>mech shooting accuracy factor offset</s><r>смещение коэффициента точности стрельбы из меха</r></e>
+  <e k="D" t="StatDef" key="EBSG_SkillLossRate.description"><s>The rate at which the pawn loses their skill knowledge.</s><r>Скорость, с которой пешка теряет свои навыки.</r></e>
+  <e k="D" t="StatDef" key="EBSG_SkillLossRate.label"><s>skill loss rate</s><r>скорость потери навыков</r></e>
+  <e k="D" t="StatDef" key="EBSG_WastepacksPerRechargeFactorMech.description"><s>A wastepacks per recharge factor applied to a mechanitor's mechs.</s><r>Коэффициент перезарядки пакетов отходов, применяемый к мехам механика.</r></e>
+  <e k="D" t="StatDef" key="EBSG_WastepacksPerRechargeFactorMech.label"><s>mech wastepacks per recharge factor</s><r>механические отходы на коэффициент перезарядки</r></e>
+  <e k="D" t="StatDef" key="EBSG_WastepacksPerRechargeOffsetMech.description"><s>A wastepacks per recharge offset applied to a mechanitor's mechs.</s><r>Смещение пакетов отходов за перезарядку, применяемое к мехам механика.</r></e>
+  <e k="D" t="StatDef" key="EBSG_WastepacksPerRechargeOffsetMech.label"><s>mech wastepacks per recharge offset</s><r>механические пакеты за перезарядку</r></e>
+  <e k="D" t="StatDef" key="EBSG_WorkSpeedGlobalFactorMech.description"><s>A work speed factor applied to a mechanitor's mechs.</s><r>Коэффициент скорости работы, применяемый к мехам механика.</r></e>
+  <e k="D" t="StatDef" key="EBSG_WorkSpeedGlobalFactorMech.label"><s>mech work speed factor</s><r>коэффициент скорости работы механизма</r></e>
+  <e k="D" t="ThingDef" key="EBSG_FlightPod.description"><s>A pawn capable of moving themselves to various places in the world.</s><r>Пешка, способная перемещаться в разные места мира.</r></e>
+  <e k="D" t="ThingDef" key="EBSG_FlightPod.label"><s>flying pawn</s><r>летающая пешка</r></e>
+  <e k="D" t="ThingDef" key="EBSG_OrbitalCenter_Black.label"><s>orital strike ability center</s><r>центр способностей орального удара</r></e>
+  <e k="D" t="ThingDef" key="EBSG_OrbitalCenter_Blue.label"><s>orital strike ability center</s><r>центр способностей орального удара</r></e>
+  <e k="D" t="ThingDef" key="EBSG_OrbitalCenter_Clear.label"><s>orital strike ability center</s><r>центр способностей орального удара</r></e>
+  <e k="D" t="ThingDef" key="EBSG_OrbitalCenter_Colorless.label"><s>orital strike ability center</s><r>центр способностей орального удара</r></e>
+  <e k="D" t="ThingDef" key="EBSG_OrbitalCenter_Green.label"><s>orital strike ability center</s><r>центр способностей орального удара</r></e>
+  <e k="D" t="ThingDef" key="EBSG_OrbitalCenter_Orange.label"><s>orital strike ability center</s><r>центр способностей орального удара</r></e>
+  <e k="D" t="ThingDef" key="EBSG_OrbitalCenter_Purple.label"><s>orital strike ability center</s><r>центр способностей орального удара</r></e>
+  <e k="D" t="ThingDef" key="EBSG_OrbitalCenter_Red.label"><s>orital strike ability center</s><r>центр способностей орального удара</r></e>
+  <e k="D" t="ThingDef" key="EBSG_OrbitalCenter_White.label"><s>orital strike ability center</s><r>центр способностей орального удара</r></e>
+  <e k="D" t="ThingDef" key="EBSG_OrbitalCenter_Yellow.label"><s>orital strike ability center</s><r>центр способностей орального удара</r></e>
+  <e k="D" t="ThingDef" key="EBSG_PawnArriving.label"><s>flying pawn</s><r>летающая пешка</r></e>
+  <e k="D" t="ThingDef" key="EBSG_PawnLanding.label"><s>pawn landing</s><r>пешка приземляется</r></e>
+  <e k="D" t="ThingDef" key="EBSG_PawnLeaving.label"><s>flying pawn</s><r>летающая пешка</r></e>
+  <e k="D" t="ThoughtDef" key="EBSG_GeneticDrugDependency.stages.0.description"><s>I need {DEPENDENCY} because of my genetic deficiency. It's been so long since I've had any.</s><r>Мне нужно {DEPENDENCY} из-за моего генетического дефекта. Прошло так много времени с тех пор, как у меня их было.</r></e>
+  <e k="D" t="ThoughtDef" key="EBSG_GeneticDrugDependency.stages.0.label"><s>genetic {DEPENDENCY} dependency</s><r>генетическая {DEPENDENCY} зависимость</r></e>
+  <e k="D" t="ThoughtDef" key="EBSG_GeneticDrugReliance.stages.0.description"><s>I need {DEPENDENCY} because of my genetic deficiency. It's been so long since I've had any.</s><r>Мне нужно {DEPENDENCY} из-за моего генетического дефицита. Прошло так много времени с тех пор, как у меня их было.</r></e>
+  <e k="D" t="ThoughtDef" key="EBSG_GeneticDrugReliance.stages.0.label"><s>genetic {DEPENDENCY} dependency</s><r>генетическая {DEPENDENCY} зависимость</r></e>
+  <e k="D" t="ThoughtDef" key="EBSG_GeneticFoodDependency.stages.0.description"><s>I need {DEPENDENCY} because of my genetic deficiency. It's been so long since I've had any.</s><r>Мне нужно {DEPENDENCY} из-за моего генетического дефекта. Прошло так много времени с тех пор, как у меня их было.</r></e>
+  <e k="D" t="ThoughtDef" key="EBSG_GeneticFoodDependency.stages.0.label"><s>genetic {DEPENDENCY} dependency</s><r>генетическая {DEPENDENCY} зависимость</r></e>
+  <e k="D" t="ThoughtDef" key="EBSG_GeneticFoodGroupDependency.stages.0.description"><s>I need {DEPENDENCY} because of my genetic deficiency. It's been so long since I've had any.</s><r>Мне нужно {DEPENDENCY} из-за моего генетического дефекта. Прошло так много времени с тех пор, как у меня их было.</r></e>
+  <e k="D" t="ThoughtDef" key="EBSG_GeneticFoodGroupDependency.stages.0.label"><s>genetic {DEPENDENCY} dependency</s><r>генетическая {DEPENDENCY} зависимость</r></e>
+  <e k="D" t="ThoughtDef" key="EBSG_GeneticFoodGroupReliance.stages.0.description"><s>I need {DEPENDENCY} because of my genetic deficiency. It's been so long since I've had any.</s><r>Мне нужно {DEPENDENCY} из-за моего генетического дефекта. Прошло так много времени с тех пор, как у меня их было.</r></e>
+  <e k="D" t="ThoughtDef" key="EBSG_GeneticFoodGroupReliance.stages.0.label"><s>genetic {DEPENDENCY} dependency</s><r>генетическая {DEPENDENCY} зависимость</r></e>
+  <e k="D" t="ThoughtDef" key="EBSG_GeneticFoodReliance.stages.0.description"><s>I need {DEPENDENCY} because of my genetic deficiency. It's been so long since I've had any.</s><r>Мне нужно {DEPENDENCY} из-за моего генетического дефекта. Прошло так много времени с тех пор, как у меня их было.</r></e>
+  <e k="D" t="ThoughtDef" key="EBSG_GeneticFoodReliance.stages.0.label"><s>genetic {DEPENDENCY} dependency</s><r>генетическая {DEPENDENCY} зависимость</r></e>
+  <e k="D" t="WorkGiverDef" key="DRG_AdministerResource.gerund"><s>administering resource pack to</s><r>администрирование пакета ресурсов для</r></e>
+  <e k="D" t="WorkGiverDef" key="DRG_AdministerResource.label"><s>administer resource pack</s><r>администрировать пакет ресурсов</r></e>
+  <e k="D" t="WorkGiverDef" key="DRG_AdministerResource.verb"><s>administer resource pack to</s><r>администрировать пакет ресурсов для</r></e>
+  <e k="D" t="WorkGiverDef" key="DRG_DeliverResourceToPrisoner.gerund"><s>delivering resource pack for</s><r>предоставление пакета ресурсов для</r></e>
+  <e k="D" t="WorkGiverDef" key="DRG_DeliverResourceToPrisoner.label"><s>deliver resource pack to prisoners</s><r>доставить пакет ресурсов заключенным</r></e>
+  <e k="D" t="WorkGiverDef" key="DRG_DeliverResourceToPrisoner.verb"><s>deliver resource pack for</s><r>доставить пакет ресурсов для</r></e>
+  <e k="D" t="WorkGiverDef" key="EBSG_DeliverDependencyToPrisoner.gerund"><s>delivering TargetA for</s><r>доставляю TargetA за</r></e>
+  <e k="D" t="WorkGiverDef" key="EBSG_DeliverDependencyToPrisoner.label"><s>deliver dependency to prisoners</s><r>доставить зависимость заключенным</r></e>
+  <e k="D" t="WorkGiverDef" key="EBSG_DeliverDependencyToPrisoner.verb"><s>deliver dependency item for</s><r>доставить элемент зависимости для</r></e>
+  <e k="D" t="WorkGiverDef" key="EBSG_FeedDependency.gerund"><s>administering TargetA to</s><r>вводя TargetA, чтобы</r></e>
+  <e k="D" t="WorkGiverDef" key="EBSG_FeedDependency.label"><s>administer dependency</s><r>администрировать зависимость</r></e>
+  <e k="D" t="WorkGiverDef" key="EBSG_FeedDependency.verb"><s>satisfy dependency</s><r>удовлетворить зависимость</r></e>
+  <e k="D" t="WorldObjectDef" key="EBSG_PawnFlying.description"><s>Pawn in flight.</s><r>Пешка в полете.</r></e>
+  <e k="D" t="WorldObjectDef" key="EBSG_PawnFlying.label"><s>flying pawn</s><r>летающая пешка</r></e>
+  <e k="K" key="AbilityCantApplyAwake"><s>{0_labelShort} is awake.</s><r>{0_labelShort} проснулся.</r></e>
+  <e k="K" key="AbilityCasterAgeAbove"><s>Caster must be {0} or older</s><r>Кастер должен быть {0} или старше.</r></e>
+  <e k="K" key="AbilityCasterAgeBelow"><s>Caster must be {0} or younger</s><r>Кастер должен быть {0} или младше.</r></e>
+  <e k="K" key="AbilityCasterAgeBetween"><s>Caster must be between {0} and {1} years old</s><r>Кастеру должно быть от {0} до {1} лет.</r></e>
+  <e k="K" key="AbilityCasterAgeNotBetween"><s>Caster cannot be between {0} and {1} years old</s><r>Кастеру не может быть от {0} до {1} лет.</r></e>
+  <e k="K" key="AbilityCasterFaction"><s>Caster not in the right faction</s><r>Кастер не в той фракции</r></e>
+  <e k="K" key="AbilityCasterFactionOne"><s>Caster not a part of the {0} faction</s><r>Кастер не входит во фракцию {0}</r></e>
+  <e k="K" key="AbilityCasterHediff"><s>Caster has certain hediff(s)</s><r>У Кастер есть определенные хедиффы.</r></e>
+  <e k="K" key="AbilityCasterHediffOne"><s>Caster has the {0} hediff</s><r>У Кастер есть хедифф {0}.</r></e>
+  <e k="K" key="AbilityCasterHighCheck"><s>Caster's {0} is too high</s><r>{0} Кастер слишком высок.</r></e>
+  <e k="K" key="AbilityCasterInventory"><s>The caster's inventory is missing required items.</s><r>В инвентаре заклинателя отсутствуют необходимые предметы.</r></e>
+  <e k="K" key="AbilityCasterLightLevel"><s>Caster must be in an area with brightness between {0} and {1}</s><r>Кастер должен находиться в области с яркостью от {0} до {1}.</r></e>
+  <e k="K" key="AbilityCasterLightLevelInvert"><s>Caster must be in an area with brightness below {0} and above {1}</s><r>Кастер должен находиться в области с яркостью ниже {0} и выше {1}.</r></e>
+  <e k="K" key="AbilityCasterLowCheck"><s>Caster's {0} is too low</s><r>{0} Кастер слишком низкий.</r></e>
+  <e k="K" key="AbilityCasterNeedsCheck"><s>Caster's needs are not in the correct ranges</s><r>Потребности Кастер не находятся в правильном диапазоне.</r></e>
+  <e k="K" key="AbilityCasterNoFaction"><s>Caster cannot be in the {0} faction</s><r>Кастер не может состоять во фракции {0}.</r></e>
+  <e k="K" key="AbilityCasterNoMap"><s>Caster doesn't have a valid map to target.</s><r>У Кастер нет подходящей карты для цели.</r></e>
+  <e k="K" key="AbilityCasterNoRoof"><s>Caster cannot be under a roof</s><r>Кастер не может находиться под крышей</r></e>
+  <e k="K" key="AbilityCasterNoThickRoof"><s>Caster cannot be under a thick roof</s><r>Кастер не может находиться под толстой крышей</r></e>
+  <e k="K" key="AbilityCasterNoneCheck"><s>Caster can't use {0}</s><r>Кастер не может использовать {0}</r></e>
+  <e k="K" key="AbilityCasterRoof"><s>Caster must be under a roof</s><r>Кастер должен быть под крышей</r></e>
+  <e k="K" key="AbilityCasterThickRoof"><s>Caster must be under a thick roof</s><r>Кастер должно быть под толстой крышей</r></e>
+  <e k="K" key="AbilityCasterTraitOne"><s>Caster has the {0} trait</s><r>У Кастер есть черта {0}.</r></e>
+  <e k="K" key="AbilityDisabledNoResource"><s>{0_labelShort} does not have enough {1}.</s><r>{0_labelShort} не хватает {1}.</r></e>
+  <e k="K" key="AbilityDisabledNoResourceGene"><s>{0_labelShort} lacks the {1} gene.</s><r>У {0_labelShort} отсутствует ген {1}.</r></e>
+  <e k="K" key="AbilityDisabledTooMuchResource"><s>{0_labelShort} has too much {1}.</s><r>В {0_labelShort} слишком много {1}.</r></e>
+  <e k="K" key="AbilityGameCondition"><s>An existing map condition is obstructing the ability from working.</s><r>Существующее состояние карты препятствует работе способности.</r></e>
+  <e k="K" key="AbilityGameConditionOne"><s>This map is currently experiencing a(n) {0}</s><r>На этой карте в настоящее время наблюдается (n) {0}</r></e>
+  <e k="K" key="AbilityGameNoCondition"><s>The map must be experiencing certain conditions</s><r>Карта должна находиться в определенных условиях.</r></e>
+  <e k="K" key="AbilityGameNoConditionOne"><s>This map is not currently experiencing a(n) {0}</s><r>Эта карта в настоящее время не испытывает (n) {0}</r></e>
+  <e k="K" key="AbilityGoToAlly"><s>Go to random ally</s><r>Перейти к случайному союзнику</r></e>
+  <e k="K" key="AbilityHighBattery"><s>Battery level is too high.</s><r>Уровень заряда батареи слишком высок.</r></e>
+  <e k="K" key="AbilityHighRain"><s>It's raining too much</s><r>Слишком сильный дождь</r></e>
+  <e k="K" key="AbilityHighSnow"><s>It's snowing too much</s><r>Слишком много снега</r></e>
+  <e k="K" key="AbilityHomeTeleport"><s>Go to random area in home</s><r>Перейти в случайную область дома</r></e>
+  <e k="K" key="AbilityJoinCaravan"><s>Join caravan</s><r>Присоединяйтесь к каравану</r></e>
+  <e k="K" key="AbilityLowBattery"><s>Battery level is too low.</s><r>Уровень заряда батареи слишком низкий.</r></e>
+  <e k="K" key="AbilityLowRain"><s>It's not raining enough</s><r>Недостаточно дождя</r></e>
+  <e k="K" key="AbilityLowSnow"><s>It's not snowing enough</s><r>Снега недостаточно</r></e>
+  <e k="K" key="AbilityMapTeleport"><s>Go to random area in map</s><r>Перейти в случайную область на карте</r></e>
+  <e k="K" key="AbilityNoCasterHediff"><s>Caster is missing a required hediff</s><r>У Кастер отсутствует необходимый хедифф</r></e>
+  <e k="K" key="AbilityNoCasterHediffOne"><s>Caster must have the hediff {0}</s><r>У Кастер должен быть хедифф {0}</r></e>
+  <e k="K" key="AbilityNoCasterTrait"><s>Caster is missing a required trait</s><r>У Кастер отсутствует обязательная черта</r></e>
+  <e k="K" key="AbilityNoCasterTraitOne"><s>Caster must have the trait {0}</s><r>У Кастера должна быть черта {0}.</r></e>
+  <e k="K" key="AbilityNoPollution"><s>Must target an area filled with pollution.</s><r>Должен быть нацелен на область, заполненную загрязнением.</r></e>
+  <e k="K" key="AbilityNoRoof"><s>Must target an area that is completely roofed.</s><r>Должна быть нацелена на полностью крытую территорию.</r></e>
+  <e k="K" key="AbilityNoTargetGene"><s>Target is missing a required gene</s><r>Target отсутствует необходимый ген</r></e>
+  <e k="K" key="AbilityNoTargetGeneOne"><s>Target must have the {0} gene</s><r>Target должен иметь ген {0}</r></e>
+  <e k="K" key="AbilityNoTargetHediff"><s>Target is missing a required hediff</s><r>Target отсутствует обязательный хедифф</r></e>
+  <e k="K" key="AbilityNoTargetHediffOne"><s>Target must have the {0} hediff</s><r>Target должен иметь хедифф {0}</r></e>
+  <e k="K" key="AbilityNoTargetTrait"><s>Target is missing a required trait</s><r>Target отсутствует обязательная черта</r></e>
+  <e k="K" key="AbilityNoTargetTraitOne"><s>Target must have the trait {0}</s><r>Target должен иметь черту {0}</r></e>
+  <e k="K" key="AbilityNoWater"><s>Must target an area filled with water.</s><r>Должен быть нацелен на область, заполненную водой.</r></e>
+  <e k="K" key="AbilityNoWeather"><s>Requires certain types of weather</s><r>Требует определенных типов погоды</r></e>
+  <e k="K" key="AbilityNoWeatherOne"><s>Map needs specific weather: {0}</s><r>Для карты нужна определенная погода: {0}</r></e>
+  <e k="K" key="AbilityNotBattery"><s>Must target a battery.</s><r>Должен быть нацелен на батарею.</r></e>
+  <e k="K" key="AbilityPawnKind"><s>Target is not a valid pawn kind</s><r>Target недопустимый вид пешки</r></e>
+  <e k="K" key="AbilityPlant"><s>Must target an area that has no plants.</s><r>Должен быть нацелен на область, где нет растений.</r></e>
+  <e k="K" key="AbilityPollution"><s>Must target an area without pollution.</s><r>Должен быть нацелен на территорию без загрязнения.</r></e>
+  <e k="K" key="AbilityRequiresResearch"><s>Must research {0}</s><r>Необходимо изучить {0}</r></e>
+  <e k="K" key="AbilityTargetAgeAbove"><s>Target must be {0} or older</s><r>Target должно быть {0} или старше</r></e>
+  <e k="K" key="AbilityTargetAgeBelow"><s>Target must be {0} or younger</s><r>Target должен быть {0} или младше</r></e>
+  <e k="K" key="AbilityTargetAgeBetween"><s>Target must be between {0} and {1} years old</s><r>Target должно быть от {0} до {1} лет.</r></e>
+  <e k="K" key="AbilityTargetAgeNotBetween"><s>Target cannot be between {0} and {1} years old</s><r>Target не может быть между {0} и {1} годами</r></e>
+  <e k="K" key="AbilityTargetFaction"><s>Target not in the right faction</s><r>Target не в той фракции</r></e>
+  <e k="K" key="AbilityTargetFactionNone"><s>Target cannot be in a faction</s><r>Target не может состоять во фракции</r></e>
+  <e k="K" key="AbilityTargetFactionOne"><s>Target not a part of the {0} faction</s><r>Target не входит во фракцию {0}</r></e>
+  <e k="K" key="AbilityTargetGene"><s>Target has certain gene(s)</s><r>Target имеет определённый ген(ы)</r></e>
+  <e k="K" key="AbilityTargetGeneOne"><s>Target has the {0} gene</s><r>Target имеет ген {0}</r></e>
+  <e k="K" key="AbilityTargetHediff"><s>Target has certain hediff(s)</s><r>Target имеет определенные хедиффы</r></e>
+  <e k="K" key="AbilityTargetHediffOne"><s>Target has the {0} hediff</s><r>Target имеет {0} хедифф</r></e>
+  <e k="K" key="AbilityTargetHighCheck"><s>Target's {0} is too high</s><r>Target {0} слишком велико</r></e>
+  <e k="K" key="AbilityTargetHostile"><s>Target must be hostile</s><r>Target должен быть враждебным</r></e>
+  <e k="K" key="AbilityTargetInventory"><s>The target's inventory is missing required items.</s><r>В инвентаре цели отсутствуют необходимые предметы.</r></e>
+  <e k="K" key="AbilityTargetLightLevel"><s>Target must be in an area with brightness between {0} and {1}</s><r>Target должен находиться в области с яркостью от {0} до {1}.</r></e>
+  <e k="K" key="AbilityTargetLightLevelInvert"><s>Target must be in an area with brightness below {0} and above {1}</s><r>Target должен находиться в области с яркостью ниже {0} и выше {1}.</r></e>
+  <e k="K" key="AbilityTargetLowCheck"><s>Target's {0} is too low</s><r>Target {0} слишком низкое</r></e>
+  <e k="K" key="AbilityTargetMentalState"><s>Not in valid mental state</s><r>Не в допустимом психическом состоянии</r></e>
+  <e k="K" key="AbilityTargetMentalStateForbidden"><s>Is in {0} mental state</s><r>Находится в психическом состоянии {0}</r></e>
+  <e k="K" key="AbilityTargetMustBePawn"><s>Target must be a pawn</s><r>Target должна быть пешкой</r></e>
+  <e k="K" key="AbilityTargetNeedsCheck"><s>Target's needs are not in the correct ranges</s><r>Потребности Target не находятся в правильном диапазоне</r></e>
+  <e k="K" key="AbilityTargetNoFaction"><s>Target cannot be in the {0} faction</s><r>Target не может быть во фракции {0}</r></e>
+  <e k="K" key="AbilityTargetNoRoof"><s>Target cannot be under a roof</s><r>Target не может находиться под крышей</r></e>
+  <e k="K" key="AbilityTargetNoThickRoof"><s>Target cannot be under a thick roof</s><r>Target не может находиться под толстой крышей</r></e>
+  <e k="K" key="AbilityTargetNonPlayer"><s>Target must not be in your faction</s><r>Target не должен быть в вашей фракции</r></e>
+  <e k="K" key="AbilityTargetNoneCheck"><s>Target can't use {0}</s><r>Target нельзя использовать {0}</r></e>
+  <e k="K" key="AbilityTargetPlayer"><s>Target must be in your faction</s><r>Target должен быть в вашей фракции</r></e>
+  <e k="K" key="AbilityTargetRoof"><s>Target must be under a roof</s><r>Target должно быть под крышей</r></e>
+  <e k="K" key="AbilityTargetThickRoof"><s>Target must be under a thick roof</s><r>Target должно быть под толстой крышей</r></e>
+  <e k="K" key="AbilityTargetTraitOne"><s>Target has the {0} trait</s><r>Target имеет черту {0}</r></e>
+  <e k="K" key="AbilityTargetXenotype"><s>Target is a {0}</s><r>Target — это {0}</r></e>
+  <e k="K" key="AbilityTargetXenotypeOne"><s>Target is not a {0}</s><r>Target не является {0}</r></e>
+  <e k="K" key="AbilityThing"><s>Must target an area that has nothing in it.</s><r>Должен быть нацелен на область, в которой ничего нет.</r></e>
+  <e k="K" key="AbilityTime"><s>Hour must be between {0} and {1}</s><r>Час должен быть между {0} и {1}.</r></e>
+  <e k="K" key="AbilityWater"><s>Must target an area without water.</s><r>Должен быть нацелен на область без воды.</r></e>
+  <e k="K" key="AbilityWeatherOne"><s>Map currently has bad weather: {0}</s><r>На карте сейчас плохая погода: {0}.</r></e>
+  <e k="K" key="AlertLowResource"><s>Low resource</s><r>Низкий ресурс</r></e>
+  <e k="K" key="AlertLowResourceDesc"><s>A colonist is runnning out of a resource</s><r>У колониста заканчиваются ресурсы</r></e>
+  <e k="K" key="AlreadyActiveWeather"><s>Map has this type of weather already: {0}.</s><r>На карте уже есть такая погода: {0}.</r></e>
+  <e k="K" key="ArchitePsychicInfluencer"><s>     Archite Psychic Influencer removes the Psychic Bond Torn mood.</s><r>     Archite Psychic Influencer убирает настроение «Разрыв психических связей».</r></e>
+  <e k="K" key="AutoTakeResourceDesc"><s>This determines whether {PAWN_nameDef} will automatically ingest {RESOURCE} packs when {PAWN_possessive} {RESOURCE} is below {MIN}.
+
+Automatic ingestion is currently {ONOFF}.</s><r>Это определяет, будет ли {PAWN_nameDef} автоматически принимать {RESOURCE} пакеты, когда {PAWN_possessive} {RESOURCE} ниже {MIN}.
+
+В настоящее время автоматическое получение составляет {ONOFF}.</r></e>
+  <e k="K" key="ConsumeResourceBelow"><s>Consume {0} below</s><r>Употребите {0} ниже</r></e>
+  <e k="K" key="DRG_Consuming"><s>Consuming {0}</s><r>Потребление {0}</r></e>
+  <e k="K" key="EAG_ModName"><s>Expanded Archite Genes</s><r>Расширенные гены архита</r></e>
+  <e k="K" key="EBSGAiO_ModName"><s>Expanded Biotech Style Genes</s><r>Расширенные гены биотехнологического стиля</r></e>
+  <e k="K" key="EBSGBleed_ModName"><s>Bleeding Genes</s><r>Кровоточащие гены</r></e>
+  <e k="K" key="EBSGMechanitor_ModName"><s>Mechanitor Genes</s><r>Механитор Гены</r></e>
+  <e k="K" key="EBSGPsychic_ModName"><s>Expanded Psychic Genes</s><r>Расширенные психические гены</r></e>
+  <e k="K" key="EBSG_AbilitySpawnHumanlike"><s>A pawn has been created by {0}, and {1}</s><r>Пешку создали {0} и {1}.</r></e>
+  <e k="K" key="EBSG_AboveLight"><s>light level above {0}</s><r>уровень освещенности выше {0}</r></e>
+  <e k="K" key="EBSG_AboveTemperature"><s>temperature level above {0}</s><r>уровень температуры выше {0}</r></e>
+  <e k="K" key="EBSG_AgeLimitedAgeless"><s>    Age Limited Ageless (Requires Biotech)</s><r>    Возрастное ограничение: нестареющее (требуется биотехнология)</r></e>
+  <e k="K" key="EBSG_AgeLimitedAgelessDescription"><s>When the ageless gene is applied (or the pawn spawns with it) to a pawn with an age over 30, their body will be instantly rejuvenated to be between 18 and 30 years old.</s><r>Когда ген нестарения применяется (или пешка появляется вместе с ним) к пешке в возрасте старше 30 лет, ее тело мгновенно омолаживается до возраста от 18 до 30 лет.</r></e>
+  <e k="K" key="EBSG_AlertLowComaPawn"><s>{PAWN} needs coma</s><r>{PAWN} нужна кома</r></e>
+  <e k="K" key="EBSG_AlertLowComaPawns"><s>{NUMCULPRITS} colonists need to start a coma</s><r>{NUMCULPRITS} колонистам нужно впасть в кому</r></e>
+  <e k="K" key="EBSG_AvailableSlots"><s>{2} used: {0}/{1}</s><r>{2} используется: {0}/{1}</r></e>
+  <e k="K" key="EBSG_BecameAHealthyBaby"><s>became a healthy baby!</s><r>стал здоровым малышом!</r></e>
+  <e k="K" key="EBSG_BelowLight"><s>light level below {0}</s><r>уровень освещенности ниже {0}</r></e>
+  <e k="K" key="EBSG_BelowTemperature"><s>temperature level below {0}</s><r>уровень температуры ниже {0}</r></e>
+  <e k="K" key="EBSG_Born"><s>born</s><r>рожденный</r></e>
+  <e k="K" key="EBSG_CannotEject"><s>Unable to eject</s><r>Невозможно извлечь</r></e>
+  <e k="K" key="EBSG_CannotRest"><s>cannot start {0}</s><r>не могу начать {0}</r></e>
+  <e k="K" key="EBSG_Capacity"><s>{0} capacity</s><r>{0} емкость</r></e>
+  <e k="K" key="EBSG_CasterNeedOffsets"><s>Base caster need offsets:</s><r>Базовому кастингу нужны смещения:</r></e>
+  <e k="K" key="EBSG_ChooseCategory"><s>    Choose category</s><r>    Выберите категорию</r></e>
+  <e k="K" key="EBSG_ComaAutoWakeDesc"><s>When on, {PAWN_nameDef} will automatically wake once {PAWN_possessive} {0} is complete.
+
+While off, {PAWN_pronoun} will continue {1} until you wake {PAWN_objective} manually.</s><r>Когда включено, {PAWN_nameDef} автоматически просыпается после завершения {PAWN_possessive} {0}. 
+
+В выключенном состоянии {PAWN_pronoun} будет продолжать {1} до тех пор, пока вы не разбудите {PAWN_objective} вручную.</r></e>
+  <e k="K" key="EBSG_ComaBuildingBound"><s>{BUILDING_labelShort} has been bound to {PAWN_nameDef} ({CUR}/{MAX} {0} capacity).</s><r>{BUILDING_labelShort} привязано к {PAWN_nameDef} ({CUR}/{MAX} {0} емкости).</r></e>
+  <e k="K" key="EBSG_ComaCapacityChanged"><s>{PAWN_nameDef}'s {0} capacity has increased from {OLD} to {NEW}.</s><r>Вместимость {0} {PAWN_nameDef} увеличилась с {OLD} до {NEW}.</r></e>
+  <e k="K" key="EBSG_ComaChamber"><s>{0} chamber</s><r>{0} камера</r></e>
+  <e k="K" key="EBSG_ComaNoBuildingBonusWarning"><s>
+
+They will not gain any benefits from linked {0} buildings.</s><r>
+
+Они не получат никаких преимуществ от связанных зданий {0}.</r></e>
+  <e k="K" key="EBSG_ComaPaused"><s>{0} paused</s><r>{0} приостановлено</r></e>
+  <e k="K" key="EBSG_ComaRestCapacityDesc"><s>This determines how many buildings a person can connect to while {0}. Each building confers a specific benefit, so it's better to be able to connect to more of them.
+
+Methods for increasing this vary by gene, if they exist.</s><r>Это определяет, к скольким зданиям человек может подключиться, пока {0}. Каждое здание дает определенное преимущество, поэтому лучше иметь возможность подключиться к большему количеству из них.
+
+Методы увеличения этого преимущества зависят от гена, если они существуют.</r></e>
+  <e k="K" key="EBSG_ComaSafeWake"><s>{PAWN_nameDef} can now wake from {0} safely.</s><r>{PAWN_nameDef} теперь может безопасно выходить из {0}.</r></e>
+  <e k="K" key="EBSG_ComaSunlightWake"><s>{PAWN_nameDef} was woken from {PAWN_possessive} {0} due to sunlight exposure.</s><r>{PAWN_nameDef} проснулся из {PAWN_possessive} {0} из-за воздействия солнечного света.</r></e>
+  <e k="K" key="EBSG_ComaUnbindDesc"><s>Unbinds {0} from this building so another may try to bind themselves to it.</s><r>Отвязывает {0} от этого здания, чтобы другой мог попытаться привязать себя к нему.</r></e>
+  <e k="K" key="EBSG_ComaWakeDesc"><s>Wake up from {0}.
+
+{PAWN_nameDef} has been in {0} for {DURATION}.</s><r>Просыпайтесь из {0}.
+
+{PAWN_nameDef} находится в {0} уже {DURATION}.</r></e>
+  <e k="K" key="EBSG_ComaWakeExtraDesc_Exhaustion"><s>{PAWN_nameDef} needs to {0} for at least {TOTAL}. Waking {PAWN_objective} early will make {PAWN_objective} ill.</s><r>{PAWN_nameDef} должно быть {0} как минимум на {TOTAL}. Раннее пробуждение на {PAWN_objective} приведет к заболеванию на {PAWN_objective}.</r></e>
+  <e k="K" key="EBSG_ComaWillBindOnFirstUse"><s>Will bind with pawn on use.</s><r>Привязывается пешкой при использовании.</r></e>
+  <e k="K" key="EBSG_CommandSleepCasketEjectDesc"><s>Wake up the pawn inside and eject them.</s><r>Разбудите пешку внутри и вытолкните ее.</r></e>
+  <e k="K" key="EBSG_CompSpawnPawnHediffText"><s>A pawn has finished developing inside of {0}, and {1}</s><r>Пешка закончила развитие внутри {0} и {1}.</r></e>
+  <e k="K" key="EBSG_CompSpawnPawnText"><s>A child has finished developing in {0} and became a healthy baby!</s><r>Ребенок завершил развитие в {0} и стал здоровым малышом!</r></e>
+  <e k="K" key="EBSG_ConditionsNotMet"><s>Conditions not met.</s><r>Условия не выполнены.</r></e>
+  <e k="K" key="EBSG_Constant"><s>constant</s><r>постоянный</r></e>
+  <e k="K" key="EBSG_CorrectCapacities"><s>correct health capacities</s><r>правильные возможности здоровья</r></e>
+  <e k="K" key="EBSG_CorrectConditions"><s>correct conditions</s><r>правильные условия</r></e>
+  <e k="K" key="EBSG_CorrectGenes"><s>has correct genes</s><r>имеет правильные гены</r></e>
+  <e k="K" key="EBSG_CorrectHediffs"><s>has correct hediffs</s><r>имеет правильные хедиффы</r></e>
+  <e k="K" key="EBSG_CorrectLight"><s>light level between {0} and {1}</s><r>уровень освещенности между {0} и {1}</r></e>
+  <e k="K" key="EBSG_CorrectNeeds"><s>correct need levels</s><r>правильный уровень потребностей</r></e>
+  <e k="K" key="EBSG_CorrectRainSnow"><s>correct rain/snow rate</s><r>правильная скорость дождя/снега</r></e>
+  <e k="K" key="EBSG_CorrectSkills"><s>correct skill levels</s><r>правильный уровень навыков</r></e>
+  <e k="K" key="EBSG_CorrectTemperature"><s>temperature between {0} and {1}</s><r>температура между {0} и {1}</r></e>
+  <e k="K" key="EBSG_CorrectTime"><s>correct time</s><r>правильное время</r></e>
+  <e k="K" key="EBSG_CustomizableAsexualHediffs"><s>    Customizable Asexual Hediffs</s><r>    Настраиваемые бесполые хедиффы</r></e>
+  <e k="K" key="EBSG_CustomizableThings"><s>Customizable Things</s><r>Настраиваемые вещи</r></e>
+  <e k="K" key="EBSG_CustomizableThingsDescription"><s>This mod makes it easier for other mods to make certain things customizable for users. Whenever another mod requests the EBSG Framework make one of those fields customizable, it will appear here.</s><r>Этот мод позволяет другим модам настраивать определенные вещи для пользователей. Всякий раз, когда другой мод запрашивает EBSG Framework сделать одно из этих полей настраиваемым, оно появляется здесь.</r></e>
+  <e k="K" key="EBSG_DefaultToRecipeIcon"><s>    Default to Recipe Icon (shouldn't required a reset)</s><r>    По умолчанию используется значок рецепта (сброс не требуется)</r></e>
+  <e k="K" key="EBSG_DefaultToRecipeIconDescription"><s>At time of writing, most recipe defs that produce something are unable to use the uiIconPath tag because the recipe will attempt to default to displaying the product instead of the texture said modder wants to use. This setting will cause the game to default to the special icon the modder wants to use if it detects one of those situations. This won't require the modder in question do anything beyond setting their icon path in their recipe, and in the event that the vanilla code is changed this setting becomes benign.</s><r>На момент написания большинство определений рецептов, которые что-то производят, не могут использовать тег uiIconPath, потому что рецепт по умолчанию попытается отобразить продукт вместо текстуры, которую моддер хочет использовать. Этот параметр приведет к тому, что игра по умолчанию будет использовать специальный значок, который моддер хочет использовать, если обнаружит одну из таких ситуаций. Это не потребует от моддера делать что-либо, кроме установки пути к значку в своем рецепте, и в случае изменения ванильного кода этот параметр становится безопасным.</r></e>
+  <e k="K" key="EBSG_DependencyNeedDurationDescription"><s>After {0} days, {PAWN_pronoun} will experience {1}.</s><r>Через {0} дней {PAWN_pronoun} испытает {1}.</r></e>
+  <e k="K" key="EBSG_DependencyNeedDurationDescriptionBase"><s>{PAWN_nameDef} needs to ingest {0} on a regular basis to survive.</s><r>{PAWN_nameDef} необходимо регулярно поглощать {0}, чтобы выжить.</r></e>
+  <e k="K" key="EBSG_DependencyNeedDurationDescriptionDeath"><s>After {0} days, {PAWN_pronoun} will die.</s><r>Через {0} дней {PAWN_pronoun} умрет.</r></e>
+  <e k="K" key="EBSG_DependencyNeedDurationDescriptionFirst"><s>After {1} days without {0}, {PAWN_pronoun} will experience {2}.</s><r>Через {1} дней без {0}, {PAWN_pronoun} произойдет {2}.</r></e>
+  <e k="K" key="EBSG_DoQ"><s>valid day of the quadrum</s><r>действительный день четверки</r></e>
+  <e k="K" key="EBSG_DoY"><s>valid day of the year</s><r>действительный день года</r></e>
+  <e k="K" key="EBSG_Eject"><s>Eject</s><r>Извлечь</r></e>
+  <e k="K" key="EBSG_EjectModuleFrom"><s>Eject module from</s><r>Извлечь модуль из</r></e>
+  <e k="K" key="EBSG_EnterSleepCasket"><s>Enter {0}</s><r>Введите {0}</r></e>
+  <e k="K" key="EBSG_FailReviveOnHeadRemoval"><s>If {PAWN_labelShort} loses {PAWN_possessive} head or brain, this will always fail to revive {PAWN_objective}.</s><r>Если {PAWN_labelShort} потеряет {PAWN_possessive} голову или мозг, ему всегда не удастся возродить {PAWN_objective}.</r></e>
+  <e k="K" key="EBSG_ForbiddenList"><s>{0} can't equip this</s><r>{0} не могу это экипировать</r></e>
+  <e k="K" key="EBSG_GeneRestrictedEquipment_All"><s>Missing at least one required gene.</s><r>Отсутствует хотя бы один необходимый ген.</r></e>
+  <e k="K" key="EBSG_GeneRestrictedEquipment_AnyOne"><s>Has none of required genes.</s><r>Не имеет ни одного из необходимых генов.</r></e>
+  <e k="K" key="EBSG_GeneRestrictedEquipment_None"><s>Has the {0} gene.</s><r>Имеет ген {0}.</r></e>
+  <e k="K" key="EBSG_GenesAdded"><s>Genes added to {0}.</s><r>Гены добавлены к {0}.</r></e>
+  <e k="K" key="EBSG_GenesNotFound"><s>Genes are required to equip this item.</s><r>Для оснащения этого предмета необходимы гены.</r></e>
+  <e k="K" key="EBSG_GenesRemoved"><s>Genes removed from {0}.</s><r>Гены удалены из {0}.</r></e>
+  <e k="K" key="EBSG_GeneticRomanceChance"><s>Carrier Gene(s)</s><r>Ген-носитель (ы)</r></e>
+  <e k="K" key="EBSG_GoodTerrain"><s>in/on good terrain</s><r>на/на хорошей местности</r></e>
+  <e k="K" key="EBSG_HateTerrain"><s>not in/on bad terrain</s><r>не на плохой местности</r></e>
+  <e k="K" key="EBSG_HediffRestrictedEquipment_All"><s>Missing at least one required hediff</s><r>Отсутствует хотя бы один обязательный хедифф.</r></e>
+  <e k="K" key="EBSG_HediffRestrictedEquipment_AnyOne"><s>Has none of required hediffs</s><r>Не имеет ни одного из необходимых хедиффов</r></e>
+  <e k="K" key="EBSG_HediffRestrictedEquipment_None"><s>Has {0}</s><r>Имеет {0}</r></e>
+  <e k="K" key="EBSG_HideHairGenes"><s>    Hide Inactive Hair Color Genes</s><r>    Скрыть неактивные гены цвета волос</r></e>
+  <e k="K" key="EBSG_HideHairGenesDescription"><s>This setting will cause all inactive hair color genes to not show up in the genes section. No more having to look at all 4 options for the xenotype's hair color when it can only have one at any time anyway.
+
+Note: It's still there, it's just hidden.</s><r>Эта настройка приведет к тому, что все неактивные гены цвета волос не будут отображаться в разделе генов. Больше не нужно просматривать все 4 варианта цвета волос ксенотипа, поскольку в любой момент времени у него может быть только один.
+
+Примечание: он все еще здесь, он просто скрыт.</r></e>
+  <e k="K" key="EBSG_HideSkinGenes"><s>    Hide Inactive Skin Color Genes</s><r>    Скрыть неактивные гены цвета кожи</r></e>
+  <e k="K" key="EBSG_HideSkinGenesDescription"><s>This setting will cause all inactive skin color genes to not show up in the genes section. No more having to look at all 4 options for the xenotype's skin color when it can only have one at any time anyway.
+
+Note: It's still there, it's just hidden.</s><r>Эта настройка приведет к тому, что все неактивные гены цвета кожи не будут отображаться в разделе генов. Больше не нужно просматривать все 4 варианта цвета кожи ксенотипа, поскольку в любой момент времени у него может быть только один.
+
+Примечание: он все еще здесь, он просто скрыт.</r></e>
+  <e k="K" key="EBSG_Immortal"><s>Nothing should ever be able to permanently kill {PAWN_nameDef}.</s><r>Ничто и никогда не сможет навсегда убить {PAWN_nameDef}.</r></e>
+  <e k="K" key="EBSG_InPollution"><s>in pollution</s><r>в загрязнении</r></e>
+  <e k="K" key="EBSG_InTheWay"><s>{0} is in the way</s><r>{0} мешает</r></e>
+  <e k="K" key="EBSG_Install"><s>Install {0}</s><r>Установить {0}</r></e>
+  <e k="K" key="EBSG_InstallIn"><s>Install {0} in {1} ({2})</s><r>Установите {0} в {1} ({2})</r></e>
+  <e k="K" key="EBSG_InsufficientMaterial"><s>Insufficient material</s><r>Недостаточно материала</r></e>
+  <e k="K" key="EBSG_InvalidGenes"><s>Invalid genes</s><r>Неверные гены</r></e>
+  <e k="K" key="EBSG_LastIngestedDurationAgo"><s>Last ingested {0} {1} ago.</s><r>Последний раз был принят {0} {1} назад.</r></e>
+  <e k="K" key="EBSG_LastLife"><s>{PAWN_nameDef} is on their last life.</s><r>{PAWN_nameDef} находится в своей последней жизни.</r></e>
+  <e k="K" key="EBSG_LimitedList"><s>{0} can only use certain equipment</s><r>{0} можно использовать только определенное оборудование</r></e>
+  <e k="K" key="EBSG_LivesLeft"><s>{PAWN_nameDef} has {0} extra lives remaining.</s><r>У {PAWN_nameDef} осталось {0} дополнительных жизней.</r></e>
+  <e k="K" key="EBSG_LowComaNeedDesc"><s>A colonist has not been in their special coma for a long time. If they go too long without this special type of rest, they will become exhausted.
+
+To start this rest, select the colonist then right-click on their assigned bed or a related building.
+
+These people need rest:
+{CULPRITS}</s><r>Колонист давно не находился в своей особой коме. Если они будут слишком долго обходиться без этого особого типа отдыха, они устанут.
+
+Чтобы начать этот отдых, выберите колониста, затем щелкните правой кнопкой мыши на назначенной ему кровати или соответствующем здании.
+
+Этим людям нужен отдых:
+{CULPRITS}</r></e>
+  <e k="K" key="EBSG_MapCondition"><s>correct map conditions</s><r>правильные условия карты</r></e>
+  <e k="K" key="EBSG_MapWeather"><s>correct map weather</s><r>правильная погода на карте</r></e>
+  <e k="K" key="EBSG_Missing"><s>missing {0}</s><r>отсутствует {0}</r></e>
+  <e k="K" key="EBSG_MissingGathererComp"><s>{0} is missing some parts of its code. Please notify the mod dev.</s><r>В коде {0} отсутствуют некоторые части кода. Пожалуйста, сообщите разработчику мода.</r></e>
+  <e k="K" key="EBSG_ModName"><s>EBSG Framework</s><r>Структура EBSG</r></e>
+  <e k="K" key="EBSG_NeedLow"><s>Low Need(s)</s><r>Низкая потребность(и)</r></e>
+  <e k="K" key="EBSG_NeedLowDescription"><s>Low need(s): 
+ {0} 
+
+ At least one pawn has a dangerously low need. The method to fix this depends on the specific need in question.</s><r>Низкая потребность(и): 
+ {0} 
+
+ По крайней мере одна пешка имеет опасно низкую потребность. Способ устранения этой проблемы зависит от конкретной потребности.</r></e>
+  <e k="K" key="EBSG_NeedOffsets"><s>Base target need offsets:</s><r>Базовая цель требует смещения:</r></e>
+  <e k="K" key="EBSG_NextComaNeed"><s>{0} should start their {1} within {2} to avoid exhaustion.</s><r>{0} должны начать свою {1} в пределах {2}, чтобы избежать истощения.</r></e>
+  <e k="K" key="EBSG_NoApparel"><s>{0} prevents wearing apparel</s><r>{0} предотвращает ношение одежды</r></e>
+  <e k="K" key="EBSG_NoEject"><s>No ejectable modules</s><r>Нет выдвижных модулей</r></e>
+  <e k="K" key="EBSG_NoEquipment"><s>{0} prevents using equipment</s><r>{0} предотвращает использование оборудования</r></e>
+  <e k="K" key="EBSG_NoIdeologyPossible"><s>Target cannot have an ideology.</s><r>Target не может иметь идеологии.</r></e>
+  <e k="K" key="EBSG_NoIdeologyTarget"><s>Target would not change ideology.</s><r>Target не поменяет идеологию.</r></e>
+  <e k="K" key="EBSG_NoJobFound"><s>No job was found</s><r>Работа не найдена</r></e>
+  <e k="K" key="EBSG_NoOptionsAvailable"><s>No options available.</s><r>Нет доступных вариантов.</r></e>
+  <e k="K" key="EBSG_NoSlots"><s>No valid slots availible.</s><r>Нет доступных доступных слотов.</r></e>
+  <e k="K" key="EBSG_NoStanceFound"><s>No stance was found</s><r>Позиция не найдена</r></e>
+  <e k="K" key="EBSG_NoTargetFound"><s>They do not currently have a target</s><r>В настоящее время у них нет цели</r></e>
+  <e k="K" key="EBSG_NoValidItem"><s>No valid item</s><r>Нет действительного элемента</r></e>
+  <e k="K" key="EBSG_NoValidTarget"><s>{0} tried to use {1}, but couldn't find a valid target.</s><r>{0} пытался использовать {1}, но не смог найти подходящую цель.</r></e>
+  <e k="K" key="EBSG_NoViableTarget"><s>No viable target</s><r>Нет жизнеспособной цели</r></e>
+  <e k="K" key="EBSG_NoWater"><s>out of water</s><r>из воды</r></e>
+  <e k="K" key="EBSG_NoWaterGood"><s>out of water or in good water</s><r>вне воды или в хорошей воде</r></e>
+  <e k="K" key="EBSG_NoWaterHated"><s>on good terrain</s><r>на хорошей местности</r></e>
+  <e k="K" key="EBSG_NoWeapon"><s>{0} prevents using weapons</s><r>{0} предотвращает использование оружия</r></e>
+  <e k="K" key="EBSG_NotInPollution"><s>not in pollution</s><r>не в загрязнении</r></e>
+  <e k="K" key="EBSG_OneLifeLeft"><s>{PAWN_nameDef} has 1 extra life remaining.</s><r>У {PAWN_nameDef} осталась 1 дополнительная жизнь.</r></e>
+  <e k="K" key="EBSG_OneLifeStill"><s>{PAWN_nameDef} still has an extra life.</s><r>{PAWN_nameDef} все еще имеет дополнительную жизнь.</r></e>
+  <e k="K" key="EBSG_OnlyMelee"><s>{0} can only use melee weapons</s><r>{0} может использовать только оружие ближнего боя</r></e>
+  <e k="K" key="EBSG_OnlyRanged"><s>{0} can only use ranged weapons</s><r>{0} может использовать только оружие дальнего боя</r></e>
+  <e k="K" key="EBSG_OpenSleepCasket"><s>Open {0}</s><r>Открыть {0}</r></e>
+  <e k="K" key="EBSG_PawnCurrentJob"><s>Pawn is currently performing the job </s><r>Пешка в настоящее время выполняет работу </r></e>
+  <e k="K" key="EBSG_PawnCurrentStance"><s>Pawn is current stance is </s><r>Пешка – текущая позиция </r></e>
+  <e k="K" key="EBSG_PawnCurrentTarget"><s>Current target is {0}, and the current distance is {1}</s><r>Текущая цель — {0}, а текущее расстояние — {1}.</r></e>
+  <e k="K" key="EBSG_PawnIsConnectedToBuildings"><s>{PAWN_nameDef} is connected to {CURRENT} / {MAX} (max) buildings.</s><r>{PAWN_nameDef} соединен со зданиями {CURRENT}/{MAX} (макс.).</r></e>
+  <e k="K" key="EBSG_PsychicBondDistanceWillBeActive"><s>This will strain {PAWN_nameDef}'s psychic bond with {BOND_nameDef}, causing stress to both partners.
+
+Are you sure you want to continue?</s><r>Это нарушит психическую связь {PAWN_nameDef} с {BOND_nameDef}, вызывая стресс у обоих партнёров.
+
+Вы уверены, что хотите продолжить?</r></e>
+  <e k="K" key="EBSG_Random"><s>Random option</s><r>Случайный вариант</r></e>
+  <e k="K" key="EBSG_RandomGenesGenerated"><s>Random genes successfully generated!</s><r>Случайные гены успешно сгенерированы!</r></e>
+  <e k="K" key="EBSG_Recharge"><s>Recharge {0}</s><r>Перезарядка {0}</r></e>
+  <e k="K" key="EBSG_RejectApply"><s>Cannot apply</s><r>Невозможно подать заявку</r></e>
+  <e k="K" key="EBSG_RequireGenes"><s>Target doesn't have genes.</s><r>Target не имеет генов.</r></e>
+  <e k="K" key="EBSG_Reset"><s>Reset</s><r>Перезагрузить</r></e>
+  <e k="K" key="EBSG_RestrictedLayer"><s>{0} restricts apparel layer(s)</s><r>{0} ограничивает слой(и) одежды</r></e>
+  <e k="K" key="EBSG_RevivalImminent"><s>{PAWN_nameDef} will be revived soon.</s><r>{PAWN_nameDef} скоро будет возрожден.</r></e>
+  <e k="K" key="EBSG_ReviveFailChance"><s>There is a {0} chance that this will fail to activate, which will cause it to consume additional lives until it passes or the pawn runs out of extra lives.</s><r>Существует вероятность {0}, что это не сработает, что приведет к потреблению дополнительных жизней до тех пор, пока оно не пройдет или у пешки не закончатся дополнительные жизни.</r></e>
+  <e k="K" key="EBSG_ReviveFailOneChance"><s>There is a {0} chance that this will fail to activate, causes the pawn to not revive on death.</s><r>Существует вероятность {0}, что это не сработает, из-за чего пешка не возродится после смерти.</r></e>
+  <e k="K" key="EBSG_Season"><s>valid season</s><r>действительный сезон</r></e>
+  <e k="K" key="EBSG_SeasonOne"><s>is {0}</s><r>это {0}</r></e>
+  <e k="K" key="EBSG_SeasonWrong"><s>wrong season</s><r>неправильный сезон</r></e>
+  <e k="K" key="EBSG_SelectArrivalAction"><s>Select arrival action</s><r>Выберите действие по прибытии</r></e>
+  <e k="K" key="EBSG_SettingMenuLabel"><s>EBSG Framework</s><r>Структура EBSG</r></e>
+  <e k="K" key="EBSG_SettingMenuLabel_EBSGThinkTree"><s>EBSG Think Tree</s><r>Дерево мышления EBSG</r></e>
+  <e k="K" key="EBSG_SettingMenuLabel_EBSGThinkTreeDescription"><s>These settings universally toggle whether certain AI things added to the EBSG tree by other mods will work. The main settings are disabled by default to avoid accidentally increasing performance costs with things that either don't actually have a use or are not desired by the player. Settings in this section usually don't require a restart.
+
+The checkmarks next to the names are just to show and hide the sections, and do not influence anything in-game.</s><r>Эти настройки универсально переключают, будут ли работать определенные элементы ИИ, добавленные в дерево EBSG другими модами. Основные настройки по умолчанию отключены, чтобы избежать случайного увеличения затрат производительности из-за вещей, которые на самом деле бесполезны или нежелательны игроку. Настройки в этом разделе обычно не требуют перезагрузки.
+
+Галочки рядом с названиями предназначены только для отображения и скрытия разделов и ни на что не влияют в игре.</r></e>
+  <e k="K" key="EBSG_SettingMenuLabel_EBSGThinkTreeEmpty"><s>The EBSG think tree is not active.</s><r>Дерево мыслей EBSG не активно.</r></e>
+  <e k="K" key="EBSG_SettingMenuLabel_EBSGThinkTreeEmptyDescription"><s>If you see this message, then there weren't any mods found that were trying to use the EBSG Framework's think tree. In addition to this not having a settings menu, the tree has been automatically disabled to prevent it from causing any performance issues.</s><r>Если вы видите это сообщение, значит, не обнаружено ни одного мода, пытающегося использовать дерево мышления EBSG Framework. Помимо отсутствия меню настроек, дерево было автоматически отключено, чтобы оно не вызывало проблем с производительностью.</r></e>
+  <e k="K" key="EBSG_SettingMenuLabel_FlexSettings"><s>Others' Settings</s><r>Другие настройки</r></e>
+  <e k="K" key="EBSG_SettingMenuLabel_Main"><s>EBSG Main</s><r>ЭБСГ Главная</r></e>
+  <e k="K" key="EBSG_Shield"><s>A protective shield.</s><r>Защитный щит.</r></e>
+  <e k="K" key="EBSG_ShouldComaRestNow"><s>{0} should start their {1} soon to avoid exhaustion.</s><r>{0} должны вскоре начать свой {1}, чтобы избежать истощения.</r></e>
+  <e k="K" key="EBSG_StartRest"><s>Start {0}</s><r>Начало {0}</r></e>
+  <e k="K" key="EBSG_StatsReport_ComaRestConnectionLimit"><s>Connection limit</s><r>Лимит подключений</r></e>
+  <e k="K" key="EBSG_StatsReport_ComaRestConnectionLimit_Desc"><s>How many of these buildings can connect to a pawn while resting. This number is also limited by the person's capacity for the related gene.</s><r>Сколько из этих зданий можно подключить к пешке во время отдыха. Это число также ограничено способностью человека к соответствующему гену.</r></e>
+  <e k="K" key="EBSG_StatsReport_ComaRestEffectiveness"><s>Special coma effectiveness</s><r>Особая эффективность при коме</r></e>
+  <e k="K" key="EBSG_StatsReport_ComaRestEffectiveness_Desc"><s>A multiplier on how effective this is when used to replenish a special rest need. The higher this is, the less time a user needs to rest here.</s><r>Множитель того, насколько это эффективно при использовании для восполнения особой потребности в отдыхе. Чем оно выше, тем меньше времени пользователю нужно здесь отдыхать.</r></e>
+  <e k="K" key="EBSG_StopBreak"><s>Stop break chance: {0}%</s><r>Вероятность прорыва стопа: {0}%</r></e>
+  <e k="K" key="EBSG_SuccessChance"><s>Success chance: {0}%</s><r>Шанс успеха: {0}%</r></e>
+  <e k="K" key="EBSG_ThinkingPawnName"><s> - thinking pawn's name: </s><r> - имя думающей пешки: </r></e>
+  <e k="K" key="EBSG_TimeActiveThisComaRest"><s>Time active this rest</s><r>Время активного отдыха</r></e>
+  <e k="K" key="EBSG_TimeTillLifeGain"><s>{PAWN_nameDef} will gain an extra life in {0} days.</s><r>{PAWN_nameDef} получит дополнительную жизнь через {0} дней.</r></e>
+  <e k="K" key="EBSG_TimeTillLifeLoss"><s>{PAWN_nameDef} will lose one of their lives in {0} days.</s><r>{PAWN_nameDef} потеряют одну из своих жизней через {0} дней.</r></e>
+  <e k="K" key="EBSG_TimeTillRevival"><s>{PAWN_nameDef} will be revived in {0} hours.</s><r>{PAWN_nameDef} будет возрожден через {0} часа.</r></e>
+  <e k="K" key="EBSG_TraitRestrictedEquipment_All"><s>Missing at least one required trait</s><r>Отсутствует хотя бы одна обязательная черта</r></e>
+  <e k="K" key="EBSG_TraitRestrictedEquipment_AnyOne"><s>Has none of required traits</s><r>Не имеет ни одного из необходимых качеств</r></e>
+  <e k="K" key="EBSG_TryAnotherLocation"><s>Try moving it to another location.</s><r>Попробуйте переместить его в другое место.</r></e>
+  <e k="K" key="EBSG_Unbind"><s>Unbind</s><r>Отвязать</r></e>
+  <e k="K" key="EBSG_WarningWakingInterruptsComa"><s>Waking {PAWN_nameDef} before {MINDURATION} has passed will interrupt {PAWN_possessive} {0}, leaving {PAWN_objective} sick for some time while {PAWN_pronoun} recovers. {PAWN_pronoun} has been {1} for {CURDURATION}.
+
+Are you sure you wish to wake {PAWN_nameDef}?</s><r>Пробуждение {PAWN_nameDef} до того, как пройдет {MINDURATION}, прервет {PAWN_possessive} {0}, оставив {PAWN_objective} больным на некоторое время, пока {PAWN_pronoun} не выздоровеет. {PAWN_pronoun} было {1} для {CURDURATION}.
+
+Вы уверены, что хотите разбудить {PAWN_nameDef}?</r></e>
+  <e k="K" key="EBSG_Water"><s>in water</s><r>в воде</r></e>
+  <e k="K" key="EBSG_WaterGood"><s>in water or on good terrain</s><r>в воде или на хорошей местности</r></e>
+  <e k="K" key="EBSG_WaterHated"><s>in good water</s><r>в хорошей воде</r></e>
+  <e k="K" key="EBSG_XenoRestrictedEquipment_AnyOne"><s>Is not any of the required xenotypes.</s><r>Нет ни одного из требуемых ксенотипов.</r></e>
+  <e k="K" key="EBSG_XenoRestrictedEquipment_None"><s>Is a {0}.</s><r>Это {0}.</r></e>
+  <e k="K" key="EBSG_XenoRestrictedEquipment_One"><s>Is not a {0}.</s><r>Это не {0}.</r></e>
+  <e k="K" key="EBSG_XenotypeApplied"><s>Xenotype applied to {0}.</s><r>Ксенотип применен к {0}.</r></e>
+  <e k="K" key="LayerMustBe"><s>Must be {1} {0}</s><r>Должно быть {1} {0}</r></e>
+  <e k="K" key="LayerMustNotBe"><s>Cannot be {1} {0}</s><r>Не может быть {1} {0}</r></e>
+  <e k="K" key="MessagePawnArrived"><s>A pawn has arrived at their destination and needs new orders.</s><r>Пешка прибыла в пункт назначения и нуждается в новых приказах.</r></e>
+  <e k="K" key="NoIngredients"><s>No available packs.</s><r>Нет доступных пакетов.</r></e>
+  <e k="K" key="NoInnateMechlinkPrereq"><s>    No innate mechlink prereq on mechanitor genes.</s><r>    В генах механаторов нет врожденных требований к мехлинку.</r></e>
+  <e k="K" key="NoInnateMechlinkPrereqDescription"><s>Prevents EBSG genes from requiring the innate mechlink gene. This can make it easy to create unbalanced xenotypes if you add negative mechanitor genes on a pawn without the mechlink gene.</s><r>Предотвращает необходимость генов EBSG во врожденном гене mechlink. Это может облегчить создание несбалансированных ксенотипов, если вы добавите отрицательные гены-механоры к пешке без гена мехлинка.</r></e>
+  <e k="K" key="NoInnatePsylinkPrereq"><s>    No innate psychic amplifier prereq on psychic genes.</s><r>    Никаких врожденных психических усилителей, необходимых для психических генов, не требуется.</r></e>
+  <e k="K" key="NoInnatePsylinkPrereqDescription"><s>Prevents EBSG genes from requiring the innate psychic amplifier gene. This can make it easy to create unbalanced xenotypes if you add negative psychic genes on a pawn without the psychic amplifier gene.</s><r>Предотвращает необходимость генов EBSG во врожденном гене психического усилителя. Это может облегчить создание несбалансированных ксенотипов, если вы добавите отрицательные психические гены к пешке без гена психического усилителя.</r></e>
+  <e k="K" key="NoInnateRemotePrereq"><s>        No innate remotes prereq on mechanitor genes.</s><r>        Гены механизаторов не требуют врожденных дистанций.</r></e>
+  <e k="K" key="NoInnateRemotePrereqDescription"><s>Expands no innate mechlink to include the innate remote shielder and repairer genes. This makes it even easier to create unbalanced xenotypes if you add negative mechanitor genes on a pawn without the related innate gene.</s><r>Не расширяет врожденную механическую связь, включая врожденные гены удаленного щита и восстановления. Это еще больше упрощает создание несбалансированных ксенотипов, если вы добавляете отрицательные гены-механизаторы к пешке без соответствующего врожденного гена.</r></e>
+  <e k="K" key="NotAllowedResource"><s>Resource packs disabled by food restriction.</s><r>Пакеты ресурсов отключены из-за ограничения на еду.</r></e>
+  <e k="K" key="PlaceWorkerAvoidTerrain"><s>Can't be placed near {0}.</s><r>Невозможно разместить рядом с {0}.</r></e>
+  <e k="K" key="PlaceWorkerLessWater"><s>Requires area with no water around.</s><r>Требуется место без воды.</r></e>
+  <e k="K" key="PlaceWorkerMoreTerrain"><s>Requires more {0} near it.</s><r>Требуется больше {0} рядом с ним.</r></e>
+  <e k="K" key="PlaceWorkerMoreWater"><s>Requires more water near it.</s><r>Требует больше воды рядом с собой.</r></e>
+  <e k="K" key="PlaceWorkerTerrain"><s>Needs to be on or near certain types of terrain.</s><r>Необходимо находиться на определенных типах местности или рядом с ними.</r></e>
+  <e k="K" key="PsychicInsulationMood"><s>    Psychic Insulation removes Psychic Bond mood bonuses and penalties.</s><r>    Психическая изоляция снимает бонусы и штрафы настроения Психической связи.</r></e>
+  <e k="K" key="PsychicInsulationOpinion"><s>    Psychic Insulation removes the Psychic Bond opinion bonus.</s><r>    Психическая изоляция удаляет бонус мнения Психической связи.</r></e>
+  <e k="K" key="ResourceCost"><s>{0} cost</s><r>{0} стоимость</r></e>
+  <e k="K" key="ResourceCostPerTile"><s>{0} cost per tile</s><r>{0} стоимость за плитку</r></e>
+  <e k="K" key="ResourceDrain"><s>{0} drain</s><r>{0} слив</r></e>
+  <e k="K" key="ResourceGain"><s>{0} generation</s><r>{0} поколение</r></e>
+  <e k="K" key="ResourceGainPerTile"><s>{0} generation per tile</s><r>{0} поколение на плитку</r></e>
+  <e k="K" key="SuperclottingArchite"><s>    Superclotting uses archite, not metabolic efficiency</s><r>    Суперсвертывание использует архите, а не метаболическую эффективность</r></e>
+  <e k="K" key="TargetSizeInvert"><s>Must have body size smaller than {0} or greater than {1}</s><r>Размер тела должен быть меньше {0} или больше {1}.</r></e>
+  <e k="K" key="TargetTooLarge"><s>Too large</s><r>Слишком большой</r></e>
+  <e k="K" key="TargetTooSmall"><s>Too small</s><r>Слишком маленький</r></e>
+</AutoTranslateCache>
