@@ -1,0 +1,443 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="potemkinvillager.closeairsupport" name="Close Air Support: A-10 Warthog &amp; Su-25 Frogfoot" language="Russian" version="1">
+  <e k="D" t="AmmoSetDef" key="AmmoSet_Frogfoot57mmRocket.label"><s>57mm Rocket</s><r>57-мм ракета</r></e>
+  <e k="D" t="JobDef" key="CAS_AutoLand.reportString"><s>landing.</s><r>посадка.</r></e>
+  <e k="D" t="JobDef" key="CAS_FlyToCell.reportString"><s>flying.</s><r>летающий.</r></e>
+  <e k="D" t="JobDef" key="CAS_LandAtCell.reportString"><s>landing.</s><r>посадка.</r></e>
+  <e k="D" t="JobDef" key="CAS_LandHere.reportString"><s>landing.</s><r>посадка.</r></e>
+  <e k="D" t="JobDef" key="CAS_Launch.reportString"><s>launching.</s><r>запуск.</r></e>
+  <e k="D" t="JobDef" key="CAS_RearmVehicle.reportString"><s>rearming TargetB.</s><r>перевооружение TargetB.</r></e>
+  <e k="D" t="JobDef" key="Warthog_LoadBombParts.reportString"><s>loading bomb parts into TargetB.</s><r>загрузка частей бомбы в TargetB.</r></e>
+  <e k="D" t="JobDef" key="Warthog_LoadFlares.reportString"><s>loading flares into TargetB.</s><r>загрузка вспышек в TargetB.</r></e>
+  <e k="D" t="KeyBindingCategoryDef" key="CAS_Aircraft.description"><s>Commands for the A-10 Warthog and Su-25 Frogfoot.</s><r>Команды для А-10 «Бородавочник» и Су-25 «Фрогфут».</r></e>
+  <e k="D" t="KeyBindingCategoryDef" key="CAS_Aircraft.label"><s>A-10 / Su-25 aircraft</s><r>Самолет А-10/Су-25</r></e>
+  <e k="D" t="KeyBindingDef" key="CAS_BoardNearby.label"><s>A-10 / Su-25 board nearby</s><r>Борт А-10/Су-25 рядом</r></e>
+  <e k="D" t="KeyBindingDef" key="CAS_DisembarkCrew.label"><s>A-10 / Su-25 disembark crew</s><r>Высадка экипажа А-10/Су-25</r></e>
+  <e k="D" t="KeyBindingDef" key="CAS_TakeOffLand.label"><s>A-10 / Su-25 take off / land</s><r>Взлет/посадка А-10/Су-25</r></e>
+  <e k="D" t="ThingDef" key="Bullet_Frogfoot57mmRocket_AP.label"><s>57mm rocket (AP)</s><r>57-мм ракета (АП)</r></e>
+  <e k="D" t="ThingDef" key="Bullet_Frogfoot57mmRocket_HE.label"><s>57mm rocket (HE)</s><r>57-мм ракета (ОФ)</r></e>
+  <e k="D" t="ThingDef" key="Bullet_Frogfoot57mmRocket_HEAT.label"><s>57mm rocket (HEAT)</s><r>57-мм ракета (кумулятивная)</r></e>
+  <e k="D" t="ThingDef" key="Bullet_Frogfoot_30mm.label"><s>auto-cannon shell</s><r>снаряд для автоматической пушки</r></e>
+  <e k="D" t="ThingDef" key="Bullet_Warthog_30mm.label"><s>auto-cannon shell</s><r>снаряд для автоматической пушки</r></e>
+  <e k="D" t="ThingDef" key="CAS_Bomb500lb.description"><s>A 500 lb (227 kg) Mk. 82 general-purpose high-explosive aircraft bomb. Too heavy to carry more than one at a time; colonists load it onto a landed aircraft's bomb rack.</s><r>500 фунтов (227 кг) Mk. 82 универсальные фугасные авиабомбы общего назначения. Слишком тяжелый, чтобы носить с собой более одного одновременно; колонисты загружают его на бомбодержатель приземлившегося самолета.</r></e>
+  <e k="D" t="ThingDef" key="CAS_Bomb500lb.label"><s>Mk. 82 HE</s><r>Мк. 82 ОН</r></e>
+  <e k="D" t="ThingDef" key="CAS_Projectile_Bomb500lb.label"><s>500 lb bomb</s><r>500-фунтовая бомба</r></e>
+  <e k="D" t="ThingDef" key="CAS_ShotFlash.label"><s>Mote</s><r>Соринка</r></e>
+  <e k="D" t="ThingDef" key="CAS_ShotFlash_UnderVehicle.label"><s>Mote</s><r>Соринка</r></e>
+  <e k="D" t="ThingDef" key="Frogfoot_AirShell30mm.label"><s>auto-cannon shell</s><r>снаряд для автоматической пушки</r></e>
+  <e k="D" t="ThingDef" key="Frogfoot_FAB250Bomb.description"><s>A 250 kg FAB-250 general-purpose high-explosive aircraft bomb. Too heavy to carry more than one at a time; colonists load it onto a landed Su-25's bomb racks. Keep it away from fire: set alight or badly damaged, it cooks off.</s><r>Универсальная фугасная авиационная бомба ФАБ-250 массой 250 кг. Слишком тяжелый, чтобы носить с собой более одного одновременно; колонисты загружают его на бомбодержатели приземлившегося Су-25. Берегите его от огня: если его поджечь или сильно повредить, он сгорит.</r></e>
+  <e k="D" t="ThingDef" key="Frogfoot_FAB250Bomb.label"><s>FAB-250</s><r>ФАБ-250</r></e>
+  <e k="D" t="ThingDef" key="Frogfoot_Jet.&lt;CompPropsVehicleTurrets&gt;k__BackingField.turrets.0.gizmoLabel"><s>GSh-30-2 cannon</s><r>Пушка ГШ-30-2</r></e>
+  <e k="D" t="ThingDef" key="Frogfoot_Jet.components.1.label"><s>armoured cockpit</s><r>бронированная кабина</r></e>
+  <e k="D" t="ThingDef" key="Frogfoot_Jet.components.2.label"><s>port engine</s><r>левый двигатель</r></e>
+  <e k="D" t="ThingDef" key="Frogfoot_Jet.components.3.label"><s>starboard engine</s><r>правый двигатель</r></e>
+  <e k="D" t="ThingDef" key="Frogfoot_Jet.components.4.label"><s>self-sealing fuel tanks</s><r>самоуплотняющиеся топливные баки</r></e>
+  <e k="D" t="ThingDef" key="Frogfoot_Jet.label"><s>Su-25 Frogfoot</s><r>Су-25 Фрогфут</r></e>
+  <e k="D" t="ThingDef" key="Frogfoot_Jet_Blueprint.description"><s>A twin-engined, single-seat ground-attack jet with a titanium cockpit tub and a twin-barrel 30 mm cannon for strafe runs, plus a choice of rocket pods, FAB-250 bombs and RBK-250 cluster bombs. Faster and lighter than the A-10. Beacon runway take-off and landing.</s><r>Двухмоторный одноместный штурмовик с титановой кабиной и двухствольной 30-мм пушкой для бреющего полета, а также набором ракетных блоков, бомб ФАБ-250 и кассетных бомб РБК-250. Быстрее и легче А-10. Взлет и посадка на взлетно-посадочной полосе.</r></e>
+  <e k="D" t="ThingDef" key="Frogfoot_Jet_Blueprint.label"><s>Su-25 Frogfoot</s><r>Су-25 Фрогфут</r></e>
+  <e k="D" t="ThingDef" key="Frogfoot_Projectile_FAB250Bomb.label"><s>FAB-250 bomb</s><r>Бомба ФАБ-250</r></e>
+  <e k="D" t="ThingDef" key="Frogfoot_Projectile_RBK250Bomb.label"><s>RBK-250 cluster bomb</s><r>Кассетная бомба РБК-250</r></e>
+  <e k="D" t="ThingDef" key="Frogfoot_Projectile_S8Rocket.label"><s>S-5 rocket</s><r>Ракета С-5</r></e>
+  <e k="D" t="ThingDef" key="Warthog_AirShell30mm.label"><s>auto-cannon shell</s><r>снаряд для автоматической пушки</r></e>
+  <e k="D" t="ThingDef" key="Warthog_ClusterBomb.description"><s>An RBK-250 air-dropped cluster bomb: a casing that opens just above the ground and scatters its bomblets over a wide area. Colonists load it onto a landed Su-25's inner pylons when the RBK-250s, FAB-250s and Cannon loadout is fitted. Keep it away from fire: set alight or badly damaged, it cooks off and scatters its bomblets.</s><r>Кассетная авиационная бомба РБК-250: корпус, который открывается прямо над землей и разбрасывает бомбы на большую площадь. Колонисты загружают его на внутренние пилоны приземлившегося Су-25, когда установлены РБК-250, ФАБ-250 и пушечная установка. Держите его подальше от огня: если его поджечь или сильно повредить, он сгорит и разлетится бомбами.</r></e>
+  <e k="D" t="ThingDef" key="Warthog_ClusterBomb.label"><s>RBK-250 cluster bomb</s><r>Кассетная бомба РБК-250</r></e>
+  <e k="D" t="ThingDef" key="Warthog_FlareGlow.label"><s>flare light</s><r>факельный свет</r></e>
+  <e k="D" t="ThingDef" key="Warthog_HeavyClusterBomb.description"><s>A CBU-87 combined-effects cluster bomb: a heavy casing that opens just above the ground and scatters shaped-charge bomblets that punch through armour. Colonists load it onto a landed A-10's wing pylons when the Cluster Bombs and Cannon loadout is fitted. Keep it away from fire: set alight or badly damaged, it cooks off and scatters its bomblets.</s><r>Кассетная бомба комбинированного действия CBU-87: тяжелый корпус, который открывается прямо над землей и разбрасывает кумулятивные бомбы, пробивающие броню. Колонисты загружают его на пилоны крыла приземлившегося А-10, когда установлены кассетные бомбы и пушки. Держите его подальше от огня: если его поджечь или сильно повредить, он сгорит и разлетится бомбами.</r></e>
+  <e k="D" t="ThingDef" key="Warthog_HeavyClusterBomb.label"><s>CBU-87 cluster bomb</s><r>Кассетная бомба CBU-87</r></e>
+  <e k="D" t="ThingDef" key="Warthog_Jet.components.1.label"><s>armoured cockpit</s><r>бронированная кабина</r></e>
+  <e k="D" t="ThingDef" key="Warthog_Jet.components.2.label"><s>port engine</s><r>левый двигатель</r></e>
+  <e k="D" t="ThingDef" key="Warthog_Jet.components.3.label"><s>starboard engine</s><r>правый двигатель</r></e>
+  <e k="D" t="ThingDef" key="Warthog_Jet.components.4.label"><s>self-sealing fuel tanks</s><r>самоуплотняющиеся топливные баки</r></e>
+  <e k="D" t="ThingDef" key="Warthog_Jet.description"><s>A twin-engined, single-seat ground-attack jet built around a huge GAU-8/A Avenger 30 mm rotary cannon, with an armoured cockpit tub. It takes off from and lands on a beacon-marked runway, flies as a fixed-wing aircraft, and keeps flying on one engine, barely slowed. It stays over the map a long time. The cannon is used on strafe runs along a line placed on the map; bombs, fitted as a loadout, on bomb runs placed on the map.
+
+&lt;color=#bb8f04&gt;Crew:&lt;/color&gt; Pilot x1
+&lt;color=#bb8f04&gt;Armament:&lt;/color&gt; GAU-8/A Avenger 30 mm rotary cannon (1,150 rounds, 100 a pass: eleven strafe runs). Loadouts: cannon only, or with 10 Mk. 82 HE bombs (in pairs), or with 6 CBU-87 cluster bombs
+&lt;color=#bb8f04&gt;Rearming:&lt;/color&gt; On the ground only, from the colony's storage
+&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 30x173mm NATO (cannon), Mk. 82 HE bombs and CBU-87 cluster bombs (machining table)
+&lt;color=#bb8f04&gt;Fuel type:&lt;/color&gt; Chemfuel</s><r>Двухмоторный одноместный штурмовик, построенный на базе огромной 30-мм роторной пушки GAU-8/A Avenger с бронированной кабиной. Он взлетает и приземляется на взлетно-посадочную полосу, отмеченную маяками, летает как самолет и продолжает лететь на одном двигателе, почти не замедляясь. Он остается над картой долгое время. Пушка используется при обстреле вдоль линии, нанесенной на карту; бомбы, установленные в качестве снаряжения, на бомбовых трассах, размещенных на карте.
+
+&lt;color=#bb8f04&gt;Экипаж:&lt;/color&gt; Пилот x1
+&lt;color=#bb8f04&gt;Вооружение:&lt;/color&gt; 30-мм роторная пушка GAU-8/A Avenger (1150 выстрелов, 100 заходов: одиннадцать выстрелов). Комплектация: только пушка или 10 Mk. 82 фугасных бомбы (парами) или 6 кассетными бомбами CBU-87
+&lt;color=#bb8f04&gt;Перевооружение:&lt;/color&gt; Только на земле, со склада колонии
+&lt;color=#bb8f04&gt;Боекомплект:&lt;/color&gt; 30х173мм НАТО (пушка), Mk. 82 фугасные бомбы и кассетные бомбы CBU-87 (стол для обработки)
+&lt;color=#bb8f04&gt;Тип топлива:&lt;/color&gt; Химическое топливо</r></e>
+  <e k="D" t="ThingDef" key="Warthog_Jet.label"><s>A-10 Warthog</s><r>А-10 Бородавочник</r></e>
+  <e k="D" t="ThingDef" key="Warthog_Jet_Blueprint.description"><s>A twin-engined, single-seat ground-attack jet with an armoured cockpit and a GAU-8/A Avenger 30 mm rotary cannon for strafe runs, plus a choice of Mk. 82 bombs or CBU-87 cluster bombs. Beacon runway take-off and landing.</s><r>Двухмоторный одноместный штурмовик с бронированной кабиной и 30-мм поворотной пушкой GAU-8/A Avenger для бреющего полета, а также на выбор Mk. 82 бомбы или кассетные бомбы CBU-87. Взлет и посадка на взлетно-посадочной полосе.</r></e>
+  <e k="D" t="ThingDef" key="Warthog_Jet_Blueprint.label"><s>A-10 Warthog</s><r>А-10 Бородавочник</r></e>
+  <e k="D" t="ThingDef" key="Warthog_Projectile_ClusterBomb.label"><s>CBU-87 cluster bomb</s><r>Кассетная бомба CBU-87</r></e>
+  <e k="D" t="ThingDef" key="Warthog_Projectile_Mk82Bomb.label"><s>Mk. 82 bomb</s><r>Мк. 82 бомбы</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Frogfoot_UpgradeTree.modExtensions.0.groupLabel"><s>CHOOSE ONE</s><r>ВЫБЕРИТЕ ОДИН</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Frogfoot_UpgradeTree.nodes.0.description"><s>The GSh-30-2 cannon alone, as built: clean wings, nothing under the pylons. Fitting it takes off any other loadout.
+Rearm: 30x165mm rounds.</s><r>Одна только пушка ГШ-30-2 в сборе: крылья чистые, под пилонами ничего. При его установке снимается любое другое снаряжение.
+Rearm: патроны 30x165 мм.</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Frogfoot_UpgradeTree.nodes.0.label"><s>Cannon Only</s><r>Только пушка</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Frogfoot_UpgradeTree.nodes.1.description"><s>Four UB-16 rocket pods on the outer pylons (64 S-5 rockets, 16 a pass) and four FAB-250 bombs on the inner pylons, dropped in pairs on bomb runs. Keeps the cannon.
+Rearm: 57mm rockets (AP, HE or HEAT); FAB-250 bombs, made at the machining table.</s><r>Четыре ракетные установки УБ-16 на внешних пилонах (64 ракеты С-5, 16 проходных) и четыре бомбы ФАБ-250 на внутренних пилонах, сброшенные попарно при бомбометании. Сохраняет пушку.
+ Вооружение: 57-мм ракеты (AP, HE или HEAT); Бомба ФАБ-250, изготовленная на станке.</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Frogfoot_UpgradeTree.nodes.1.label"><s>Rocket Pods, FAB-250s and Cannon</s><r>Ракетные блоки, ФАБ-250 и пушки</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Frogfoot_UpgradeTree.nodes.1.upgrades.1.turrets.0.gizmoLabel"><s>UB-16 rocket pods</s><r>Ракетные блоки УБ-16</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Frogfoot_UpgradeTree.nodes.1.upgrades.1.turrets.1.gizmoLabel"><s>FAB-250 bombs</s><r>Бомбы ФАБ-250</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Frogfoot_UpgradeTree.nodes.2.description"><s>Eight FAB-250 high-explosive bombs on the wing pylons, four a side, dropped in pairs on bomb runs. Keeps the cannon.
+Rearm: FAB-250 bombs, made at the machining table.</s><r>Восемь фугасных бомб ФАБ-250 на пилонах крыла, по четыре с каждого борта, сбрасывались парами при бомбометании. Оставляет пушку.
+Перевооружение: бомбы ФАБ-250, изготовленные на станке.</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Frogfoot_UpgradeTree.nodes.2.label"><s>FAB-250 Bombs and Cannon</s><r>Бомбы и пушки ФАБ-250</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Frogfoot_UpgradeTree.nodes.2.upgrades.1.turrets.0.gizmoLabel"><s>FAB-250 bombs</s><r>Бомбы ФАБ-250</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Frogfoot_UpgradeTree.nodes.3.description"><s>Eight RBK-250 cluster bombs on the wing pylons, four a side, dropped in pairs on bomb runs. Each opens just above the ground and scatters 40 heavy bomblets over about 21 x 13 cells. Keeps the cannon.
+Rearm: RBK-250 cluster bombs, made at the machining table.</s><r>Восемь кассетных бомб РБК-250 на пилонах крыла, по четыре с каждой стороны, сбрасывались парами при бомбометании. Каждый открывается прямо над землей и разбрасывает 40 тяжелых бомб примерно на 21 х 13 ячеек. Оставляет пушку.
+Перевооружение: кассетные бомбы РБК-250, изготовленные на станочном столе.</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Frogfoot_UpgradeTree.nodes.3.label"><s>RBK-250 Bombs and Cannon</s><r>Бомбы и пушка РБК-250</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Frogfoot_UpgradeTree.nodes.3.upgrades.1.turrets.0.gizmoLabel"><s>RBK-250 cluster bombs</s><r>Кассетные бомбы РБК-250</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Frogfoot_UpgradeTree.nodes.4.description"><s>Sturdier landing gear with low-pressure tyres and a mudguard on the nose wheel. The Su-25 can take off from and land on dirt strips: any dry, natural ground inside the runway beacons (soil, gravel, sand), as long as it is clear of trees, rocks and buildings. Marsh, mud and water still can't be used. Fitted alongside any loadout.</s><r>Более прочное шасси с шинами низкого давления и брызговиком на носовом колесе. Су-25 может взлетать и приземляться на грунтовых полосах: на любом сухом естественном грунте внутри маяков ВПП (грунт, гравий, песок), при условии, что на нем нет деревьев, камней и построек. Болото, грязь и воду по-прежнему использовать нельзя. Устанавливается вместе с любым снаряжением.</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Frogfoot_UpgradeTree.nodes.4.label"><s>Rough-Field Gear</s><r>Снаряжение для суровых условий</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Frogfoot_UpgradeTree.nodes.5.description"><s>Plasteel plates over the airframe, engines and fuel tank: 25% more armour everywhere except the cockpit tub. The extra weight means 15% more fuel used. Fitted alongside any loadout.</s><r>Пластины из пластали над фюзеляжем, двигателями и топливным баком: на 25 % больше брони везде, кроме бака кабины. Дополнительный вес означает увеличение расхода топлива на 15%. Устанавливается вместе с любым снаряжением.</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Frogfoot_UpgradeTree.nodes.5.label"><s>Plasteel Armour</s><r>Пластальная броня</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Frogfoot_UpgradeTree.nodes.6.description"><s>Missile approach warning and flare dispensers on top of the rear fuselage, between the engines. Holds 72 flares, fired 12 at a time manually or automatically. While they fall, 20% of shots from turrets, vehicles and mechanoids miss the Su-25, and guided missiles are usually decoyed. Reloaded with chemfuel on the ground. Fitted alongside any loadout.</s><r>Предупреждение о приближении ракеты и сигнальные ракетницы на верхней части хвостовой части фюзеляжа, между двигателями. Вмещает 72 ракеты, запускаемые по 12 одновременно вручную или автоматически. Пока они падают, 20% выстрелов турелей, техники и механоидов не попадают в Су-25, а управляемые ракеты обычно оказываются ложными. Перезагрузка химтоплива на земле. Устанавливается вместе с любым снаряжением.</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Frogfoot_UpgradeTree.nodes.6.label"><s>Self-Protection Suite</s><r>Комплект самозащиты</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Warthog_UpgradeTree.modExtensions.0.groupLabel"><s>CHOOSE ONE</s><r>ВЫБЕРИТЕ ОДИН</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Warthog_UpgradeTree.nodes.0.description"><s>The GAU-8/A alone, as built: clean wings, nothing under the pylons. Fitting it takes off any bomb loadout.
+Rearm: 30x173mm NATO rounds.</s><r>Один только GAU-8/A в собранном виде: крылья чистые, под пилонами ничего нет. При его установке снимается любая бомбовая нагрузка.
+ Вооружение: патроны НАТО 30x173 мм.</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Warthog_UpgradeTree.nodes.0.label"><s>Cannon Only</s><r>Только пушка</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Warthog_UpgradeTree.nodes.1.description"><s>Ten Mk. 82 HE bombs: eight on the wing pylons, four a side, and two on the hardpoints either side of the fuselage, dropped in pairs on bomb runs. Keeps the cannon.
+Rearm: Mk. 82 HE bombs, made at the machining table.</s><r>Десять Мк. 82 фугасные бомбы: восемь на пилонах крыла, четыре по бокам и две на узлах подвески по обе стороны фюзеляжа, сброшенные парами при бомбометании. Оставляет пушку.
+Перевооружение: Mk. 82 фугасные бомбы, изготовленные на станочном столе.</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Warthog_UpgradeTree.nodes.1.label"><s>Mk. 82 Bombs and Cannon</s><r>Мк. 82 Бомбы и Пушка</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Warthog_UpgradeTree.nodes.1.upgrades.1.turrets.0.gizmoLabel"><s>Mk. 82 bombs</s><r>Мк. 82 бомбы</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Warthog_UpgradeTree.nodes.2.description"><s>Six CBU-87 heavy anti-armour cluster bombs on the wing pylons, three a side, dropped in pairs on bomb runs. Each opens just above the ground and scatters 40 shaped-charge bomblets over about 18 x 11 cells, deadly to armour as well as infantry. Keeps the cannon.
+Rearm: CBU-87 cluster bombs, made at the machining table.</s><r>Шесть тяжелых противотанковых кассетных бомб CBU-87 на пилонах крыла, по три с каждой стороны, сбрасывались парами при бомбометании. Каждый открывается прямо над землей и разбрасывает 40 кумулятивных бомб примерно на 18 х 11 ячеек, смертоносных как для бронетехники, так и для пехоты. Оставляет пушку.
+Перевооружение: кассетные бомбы CBU-87, изготовленные на обрабатывающем столе.</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Warthog_UpgradeTree.nodes.2.label"><s>CBU-87 Bombs and Cannon</s><r>Бомбы и пушки CBU-87</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Warthog_UpgradeTree.nodes.2.upgrades.1.turrets.0.gizmoLabel"><s>CBU-87 cluster bombs</s><r>Кассетные бомбы CBU-87</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Warthog_UpgradeTree.nodes.3.description"><s>Plasteel plates over the airframe, engines and fuel tank: 25% more armour everywhere except the cockpit tub. The extra weight means 15% more fuel used. Fitted alongside any loadout.</s><r>Пластины из пластали над фюзеляжем, двигателями и топливным баком: на 25 % больше брони везде, кроме бака кабины. Дополнительный вес означает увеличение расхода топлива на 15%. Устанавливается вместе с любым снаряжением.</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Warthog_UpgradeTree.nodes.3.label"><s>Plasteel Armour</s><r>Пластальная броня</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Warthog_UpgradeTree.nodes.4.description"><s>Missile approach warning and flare dispensers in the wingtips and main gear pods. Holds 72 flares, fired 12 at a time manually or automatically. While they fall, 20% of shots from turrets, vehicles and mechanoids miss the A-10, and guided missiles are usually decoyed. Reloaded with chemfuel on the ground. Fitted alongside any loadout.</s><r>Сигнализаторы приближения ракет и сигнальные ракетницы на законцовках крыла и в блоках основных шасси. Вмещает 72 ракеты, запускаемые по 12 одновременно вручную или автоматически. Пока они падают, 20% выстрелов турелей, техники и механоидов не попадают в А-10, а управляемые ракеты обычно оказываются ложными. Перезагрузка химтоплива на земле. Устанавливается вместе с любым снаряжением.</r></e>
+  <e k="D" t="UpgradeTreeDef" key="Warthog_UpgradeTree.nodes.4.label"><s>Self-Protection Suite</s><r>Комплект самозащиты</r></e>
+  <e k="D" t="VehicleTurretDef" key="Frogfoot_Cannon.description"><s>A twin-barrel 30 mm cannon under the nose, fed from a magazine of 250 30x165mm rounds, enough for five strafe runs. It is used only on strafe runs: press where the run should start and drag to point it, or click for a run centred on the spot; the run is 20 cells long. The aircraft lines up on the line and walks a stream of 50 rounds straight down it from end to end. The line stays where it was placed. Click an enemy aircraft in flight instead and the jet chases it, firing 25-shell bursts at it from 30 cells and coming round again until it is down or lands. Rearmed only on the ground, with 30x165mm rounds from storage: AP, AP-I, AP-HE or Sabot.</s><r>Двухствольная 30-мм пушка под носом, питающаяся из магазина на 250 патронов 30х165 мм, достаточного для пяти залпов. Он используется только при беге с обстрелом: нажмите в том месте, где должен начаться бег, и перетащите его, чтобы указать на него, или щелкните, чтобы запустить бег с центром на месте; длина пробега составляет 20 ячеек. Самолет выстраивается на линию и идет потоком из 50 снарядов прямо по ней из конца в конец. Линия остается там, где она была размещена. Вместо этого щелкните летящий вражеский самолет, и самолет преследует его, выпуская по нему 25 очередей из 30 ячеек и снова оборачиваясь, пока он не упадет или не приземлится. Перевооружается только на земле, патронами 30х165 мм со склада: AP, AP-I, AP-HE или Sabot.</r></e>
+  <e k="D" t="VehicleTurretDef" key="Frogfoot_Cannon.gizmoDescription"><s>Select a target.
+
+Fire for effect.</s><r>Выберите цель.
+
+Стреляйте по эффекту.</r></e>
+  <e k="D" t="VehicleTurretDef" key="Frogfoot_Cannon.label"><s>GSh-30-2 cannon</s><r>Пушка ГШ-30-2</r></e>
+  <e k="D" t="VehicleTurretDef" key="Frogfoot_FAB250Bombs.description"><s>Eight FAB-250 high-explosive bombs, four under each wing, dropped in pairs on level bomb runs: place the run, and the aircraft lines up and releases over the target. All eight on one pass (four pairs down the target), or one pair per pass. Fitted with the FAB-250 Bombs loadout. Rearmed only on the ground, with FAB-250 bombs from storage (made at the machining table).</s><r>Восемь фугасных бомб ФАБ-250, по четыре под каждым крылом, сбрасываются попарно на горизонтальных бомбометаниях: ставишь разлет, и самолет выстраивается и выпускает над целью. Все восемь за один пас (четыре пары до цели) или одна пара за пас. Оснащен бомбовым комплектом ФАБ-250. Перевооружение только на земле, бомбами ФАБ-250 со склада (изготовленными на станочном столе).</r></e>
+  <e k="D" t="VehicleTurretDef" key="Frogfoot_FAB250Bombs.fireModes.0.label"><s>All bombs on one pass</s><r>Все бомбы за один проход</r></e>
+  <e k="D" t="VehicleTurretDef" key="Frogfoot_FAB250Bombs.fireModes.1.label"><s>One pair per pass</s><r>Одна пара за проход</r></e>
+  <e k="D" t="VehicleTurretDef" key="Frogfoot_FAB250Bombs.gizmoDescription"><s>Select a target.
+
+Fire for effect.</s><r>Выберите цель.
+
+Стреляйте по эффекту.</r></e>
+  <e k="D" t="VehicleTurretDef" key="Frogfoot_FAB250Bombs.label"><s>FAB-250 bombs</s><r>Бомбы ФАБ-250</r></e>
+  <e k="D" t="VehicleTurretDef" key="Frogfoot_FAB250BombsInner.description"><s>Four FAB-250 high-explosive bombs, two under each wing on the inner two pylons, dropped in pairs on level bomb runs: place the run, and the aircraft lines up and releases over the target. All four on one pass, or one pair per pass. Fitted with the Rocket Pods, FAB-250s and Cannon loadout. Rearmed only on the ground, with FAB-250 bombs from storage (made at the machining table).</s><r>Четыре фугасные бомбы ФАБ-250, по две под каждым крылом на двух внутренних пилонах, сбрасываются попарно на горизонтальных бомбометаниях: ставишь разлет, и самолет выстраивается и выпускает над целью. Все четыре за один проход или одна пара за проход. Оснащен ракетными установками, ФАБ-250 и пушечным вооружением. Перевооружение только на земле, бомбами ФАБ-250 со склада (изготовленными на станочном столе).</r></e>
+  <e k="D" t="VehicleTurretDef" key="Frogfoot_FAB250BombsInner.fireModes.0.label"><s>All bombs on one pass</s><r>Все бомбы за один проход</r></e>
+  <e k="D" t="VehicleTurretDef" key="Frogfoot_FAB250BombsInner.fireModes.1.label"><s>One pair per pass</s><r>Одна пара за проход</r></e>
+  <e k="D" t="VehicleTurretDef" key="Frogfoot_FAB250BombsInner.gizmoDescription"><s>Select a target.
+
+Fire for effect.</s><r>Выберите цель.
+
+Стреляйте по эффекту.</r></e>
+  <e k="D" t="VehicleTurretDef" key="Frogfoot_FAB250BombsInner.label"><s>FAB-250 bombs</s><r>Бомбы ФАБ-250</r></e>
+  <e k="D" t="VehicleTurretDef" key="Frogfoot_RBK250BombsEight.description"><s>Eight RBK-250 cluster bombs, four under each wing, dropped in pairs on level bomb runs: place the run (press and drag across the target), and the aircraft lines up and releases over it. Each bomb opens just above the ground and scatters 40 heavy bomblets over an area about 21 cells long and 13 wide, deadly to anyone in the open but weak against walls. All four pairs on one pass, or one pair per pass. Fitted with the RBK-250 Bombs and Cannon loadout. Rearmed only on the ground, with RBK-250 cluster bombs from storage (made at the machining table).</s><r>Восемь кассетных бомб РБК-250, по четыре под каждым крылом, сбрасываются попарно при горизонтальном бомбометании: сделайте разлет (нажмите и перетащите через цель), и самолет выстроится и спустится над ней. Каждая бомба взрывается прямо над землей и разбрасывает 40 тяжелых бомб по площади примерно 21 ячейки в длину и 13 в ширину, смертельно опасную для любого, кто находится на открытом воздухе, но слабую против стен. Все четыре пары за один проход или одна пара за проход. Оснащен бомбами и пушкой РБК-250. Перевооружение только на земле, кассетными бомбами РБК-250 со склада (сделано на станочном столе).</r></e>
+  <e k="D" t="VehicleTurretDef" key="Frogfoot_RBK250BombsEight.fireModes.0.label"><s>All bombs on one pass</s><r>Все бомбы за один проход</r></e>
+  <e k="D" t="VehicleTurretDef" key="Frogfoot_RBK250BombsEight.fireModes.1.label"><s>One pair per pass</s><r>Одна пара за проход</r></e>
+  <e k="D" t="VehicleTurretDef" key="Frogfoot_RBK250BombsEight.gizmoDescription"><s>Select a target.
+
+Fire for effect.</s><r>Выберите цель.
+
+Стреляйте по эффекту.</r></e>
+  <e k="D" t="VehicleTurretDef" key="Frogfoot_RBK250BombsEight.label"><s>RBK-250 cluster bombs</s><r>Кассетные бомбы РБК-250</r></e>
+  <e k="D" t="VehicleTurretDef" key="Frogfoot_RocketPodsOuter.description"><s>Four UB-16 rocket pods on the outer pylons, two a side, 16 S-5 rockets in each: 64 rockets in all. Place a rocket run on the map as for a bomb run: the Su-25 lines up on a straight run-in and fires 16 rockets in pairs, each flying straight ahead from its pod, so they burst in two lines about 4.5 cells apart, one either side of the run line, then pulls straight off. With Repeat runs ticked it comes round again while rockets remain, 4 passes on a full load. The pods stay on the wings when empty. Fitted with the Rocket Pods, FAB-250s and Cannon loadout. Rearmed only on the ground, with 57mm rockets from storage: AP (Simple Launchers research), HE or HEAT (Advanced Launchers research).</s><r>Четыре ракетные установки УБ-16 на крайних пилонах, по две с каждой стороны, по 16 ракет С-5 в каждой: всего 64 ракеты. Разместите запуск ракеты на карте так же, как запуск бомбы: Су-25 выстраивается в линию на прямом заходе и запускает 16 ракет парами, каждая из которых летит прямо вперед из своей капсулы, поэтому они взрываются двумя линиями на расстоянии примерно 4,5 клеток друг от друга, по одной с каждой стороны от линии запуска, а затем отрываются. Если отмечена галочка «Повторить запуск», он снова запускается, пока остаются ракеты, 4 прохода при полной загрузке. Когда капсулы пусты, они остаются на крыльях. Оснащен ракетными установками, ФАБ-250 и пушечным вооружением. Перевооружается только на земле, 57-мм ракетами со склада: AP (исследование простых пусковых установок), HE или HEAT (исследование усовершенствованных пусковых установок).</r></e>
+  <e k="D" t="VehicleTurretDef" key="Frogfoot_RocketPodsOuter.fireModes.0.label"><s>Salvo: 16 rockets per pass</s><r>Залп: 16 ракет за проход</r></e>
+  <e k="D" t="VehicleTurretDef" key="Frogfoot_RocketPodsOuter.gizmoDescription"><s>Select a target.
+
+Fire for effect.</s><r>Выберите цель.
+
+Стреляйте по эффекту.</r></e>
+  <e k="D" t="VehicleTurretDef" key="Frogfoot_RocketPodsOuter.label"><s>UB-16 rocket pods</s><r>Ракетные блоки УБ-16</r></e>
+  <e k="D" t="VehicleTurretDef" key="Warthog_Cannon.description"><s>A GAU-8/A Avenger, a seven-barrel 30 mm rotary cannon in the nose, fed from a drum of 1,150 30x173mm rounds, enough for eleven strafe runs. It is used only on strafe runs: press where the run should start and drag to point it, or click for a run centred on the spot; the run is 20 cells long. The aircraft lines up on the line and walks a stream of 100 rounds straight down it from end to end. The line stays where it was placed. Click an enemy aircraft in flight instead and the jet chases it, firing 50-shell bursts at it from 30 cells and coming round again until it is down or lands. Spent cases stay in the drum. Rearmed only on the ground, with 30x173mm NATO rounds from storage: AP, AP-I, AP-HE or Sabot.</s><r>GAU-8/A Avenger, семиствольная 30-мм ротационная пушка в носовой части, питаемая из барабана на 1150 снарядов калибра 30х173 мм, чего достаточно для одиннадцати залпов. Он используется только при беге с обстрелом: нажмите в том месте, где должен начаться бег, и перетащите его, чтобы указать на него, или щелкните, чтобы запустить бег с центром на месте; длина пробега составляет 20 ячеек. Самолет выстраивается на линию и идет потоком из 100 патронов прямо по ней из конца в конец. Линия остается там, где она была размещена. Вместо этого щелкните вражеский самолет в полете, и самолет преследует его, выпуская по нему 50 очередей из 30 ячеек и снова оборачиваясь, пока он не упадет или не приземлится. Отработанные гильзы остаются в барабане. Перевооружается только на земле, патронами 30х173мм НАТО со склада: AP, AP-I, AP-HE или Sabot.</r></e>
+  <e k="D" t="VehicleTurretDef" key="Warthog_Cannon.gizmoDescription"><s>Select a target.
+
+Fire for effect.</s><r>Выберите цель.
+
+Стреляйте по эффекту.</r></e>
+  <e k="D" t="VehicleTurretDef" key="Warthog_Cannon.label"><s>GAU-8/A Avenger</s><r>ГАУ-8/А Мститель</r></e>
+  <e k="D" t="VehicleTurretDef" key="Warthog_ClusterBombs.description"><s>Six CBU-87 heavy anti-armour cluster bombs under the wings, dropped in pairs on level bomb runs: place the run (press and drag across the target), and the aircraft lines up and releases over it. Each bomb opens just above the ground and scatters 40 shaped-charge bomblets over an area about 18 cells long and 11 wide: they punch through armour, so mechs, vehicles and turrets suffer as much as anyone in the open, but they are weak against walls. All six on one pass (three pairs, about 48 cells of ground), or one pair per pass. Fitted with the Cluster Bombs loadout. Rearmed only on the ground, with CBU-87 cluster bombs from storage (made at the machining table).</s><r>Шесть тяжелых противоброневых кассетных бомб CBU-87 под крыльями, сбрасываемых попарно при горизонтальном бомбометании: сделайте разлет (нажмите и перетащите через цель), и самолет выстроится и спустится над ней. Каждая бомба открывается прямо над землей и разбрасывает 40 кумулятивных бомб на площади около 18 ячеек в длину и 11 в ширину: они пробивают броню, поэтому мехи, транспортные средства и турели страдают не меньше, чем все остальные на открытой местности, но против стен они слабы. Все шесть за один проход (три пары, около 48 ячеек земли), или одна пара за проход. Оснащен комплектом кассетных бомб. Перевооружался только на земле, кассетными бомбами СБУ-87 со склада (изготовленными на станочном столе).</r></e>
+  <e k="D" t="VehicleTurretDef" key="Warthog_ClusterBombs.fireModes.0.label"><s>All bombs on one pass</s><r>Все бомбы за один проход</r></e>
+  <e k="D" t="VehicleTurretDef" key="Warthog_ClusterBombs.fireModes.1.label"><s>One pair per pass</s><r>Одна пара за проход</r></e>
+  <e k="D" t="VehicleTurretDef" key="Warthog_ClusterBombs.gizmoDescription"><s>Select a target.
+
+Fire for effect.</s><r>Выберите цель.
+
+Стреляйте по эффекту.</r></e>
+  <e k="D" t="VehicleTurretDef" key="Warthog_ClusterBombs.label"><s>CBU-87 cluster bombs</s><r>Кассетные бомбы CBU-87</r></e>
+  <e k="D" t="VehicleTurretDef" key="Warthog_Mk82Bombs.description"><s>Ten Mk. 82 HE bombs, four under each wing and two on the hardpoints either side of the fuselage, dropped in pairs on level bomb runs: place the run, and the aircraft lines up and releases over the target. All ten on one pass (five pairs down the target), or one pair per pass. Fitted with the Aerial Bombs loadout. Rearmed only on the ground, with Mk. 82 HE bombs from storage (made at the machining table).</s><r>Десять Мк. 82 фугасные бомбы, по четыре под каждым крылом и две на узлах подвески с каждой стороны фюзеляжа, сбрасывались парами при горизонтальном заходе бомб: сделайте разлет, и самолет выстроится в линию и сбросит бомбу над целью. Все десять за один пас (пять пар до цели) или одна пара за пас. Оснащен комплектом авиационных бомб. Перевооружался только на земле, на Mk. 82 фугасные бомбы со склада (сделаны на станке).</r></e>
+  <e k="D" t="VehicleTurretDef" key="Warthog_Mk82Bombs.fireModes.0.label"><s>All bombs on one pass</s><r>Все бомбы за один проход</r></e>
+  <e k="D" t="VehicleTurretDef" key="Warthog_Mk82Bombs.fireModes.1.label"><s>One pair per pass</s><r>Одна пара за проход</r></e>
+  <e k="D" t="VehicleTurretDef" key="Warthog_Mk82Bombs.gizmoDescription"><s>Select a target.
+
+Fire for effect.</s><r>Выберите цель.
+
+Стреляйте по эффекту.</r></e>
+  <e k="D" t="VehicleTurretDef" key="Warthog_Mk82Bombs.label"><s>Mk. 82 bombs</s><r>Мк. 82 бомбы</r></e>
+  <e k="D" t="WorkGiverDef" key="CAS_RearmVehicle.gerund"><s>rearming</s><r>перевооружение</r></e>
+  <e k="D" t="WorkGiverDef" key="CAS_RearmVehicle.label"><s>rearm aircraft</s><r>перевооружить самолет</r></e>
+  <e k="D" t="WorkGiverDef" key="CAS_RearmVehicle.verb"><s>rearm</s><r>перевооружать</r></e>
+  <e k="D" t="WorkGiverDef" key="Warthog_ClearParkingPad.gerund"><s>moving items off a parking pad</s><r>перемещение предметов с парковочной площадки</r></e>
+  <e k="D" t="WorkGiverDef" key="Warthog_ClearParkingPad.label"><s>clear parking pads</s><r>прозрачные парковочные площадки</r></e>
+  <e k="D" t="WorkGiverDef" key="Warthog_ClearParkingPad.verb"><s>move</s><r>двигаться</r></e>
+  <e k="D" t="WorkGiverDef" key="Warthog_LoadBombParts.gerund"><s>loading bomb parts into</s><r>загрузка частей бомбы в</r></e>
+  <e k="D" t="WorkGiverDef" key="Warthog_LoadBombParts.label"><s>load bomb parts</s><r>загрузить части бомбы</r></e>
+  <e k="D" t="WorkGiverDef" key="Warthog_LoadBombParts.verb"><s>load bomb parts into</s><r>загрузить части бомбы в</r></e>
+  <e k="D" t="WorkGiverDef" key="Warthog_LoadFlares.gerund"><s>loading flares into</s><r>загрузка сигнальных ракет в</r></e>
+  <e k="D" t="WorkGiverDef" key="Warthog_LoadFlares.label"><s>load flares into a jet</s><r>загрузить ракеты в реактивный самолет</r></e>
+  <e k="D" t="WorkGiverDef" key="Warthog_LoadFlares.verb"><s>load flares into</s><r>загрузить факелы в</r></e>
+  <e k="K" key="AlreadyLaunching"><s>Already launching.</s><r>Уже запускаю.</r></e>
+  <e k="K" key="CAS_AircraftArrived"><s>Aircraft arrived.</s><r>Самолет прибыл.</r></e>
+  <e k="K" key="CAS_AttackBoxEdge"><s>too close to the map edge</s><r>слишком близко к краю карты</r></e>
+  <e k="K" key="CAS_AttackBoxFriendly"><s>warning, {0} friendly in the box</s><r>предупреждение, {0} дружелюбный в квадрате</r></e>
+  <e k="K" key="CAS_AttackBoxRoof"><s>under a mountain roof</s><r>под горной крышей</r></e>
+  <e k="K" key="CAS_AttackRunNeedsFlight"><s>{0} must be flying to make an attack run.</s><r>{0} должен летать, чтобы совершить атаку.</r></e>
+  <e k="K" key="CAS_AttackRunNoAmmo"><s>No ammunition left in the {0}. Land to rearm.</s><r>В {0} не осталось боеприпасов. Земля для перевооружения.</r></e>
+  <e k="K" key="CAS_AttackRunNoCrew"><s>No pilot to fire.</s><r>Нет пилота, который мог бы стрелять.</r></e>
+  <e k="K" key="CAS_AttackRunOutEdge"><s>too close to the map edge to pull away: the aircraft needs about {0} cells of straight flight past the start. Turn the arrow (drag, or Q/E) or move the run in from the edge</s><r>слишком близко к краю карты, чтобы оторваться: самолету нужно около {0} ячеек прямого полета после старта. Поверните стрелку (перетащите или Q/E) или переместите забег от края</r></e>
+  <e k="K" key="CAS_AutoLandBombsDesc"><s>When every primary munition (bombs, rockets) has been used, return to base. Turret and cannon ammunition doesn't count. The attack run in progress is flown out first.
+
+Over a colony: land on the runway this aircraft took off from, in the opposite direction, or on the nearest clear beacon runway if that one is gone, blocked or has no room for the approach.
+
+On a sortie: fly home over the world map and land there.</s><r>Когда все основные боеприпасы (бомбы, ракеты) будут использованы, вернитесь на базу. Боекомплект башни и пушки не в счет. Идущая атака вылетает первой.
+
+Над колонией: приземлитесь на взлетно-посадочной полосе, с которой взлетел этот самолет, в противоположном направлении или на ближайшей взлетно-посадочной полосе, свободной от маяка, если она отсутствует, заблокирована или не имеет места для захода на посадку.
+
+На вылете: летите домой по карте мира и приземляйтесь там.</r></e>
+  <e k="K" key="CAS_AutoLandBombsGone"><s>{0}: munitions spent, returning to land.</s><r>{0}: боеприпасы израсходованы, возвращаются на сушу.</r></e>
+  <e k="K" key="CAS_AutoLandBombsLabel"><s>Return when munitions spent</s><r>Возврат, когда израсходованы боеприпасы</r></e>
+  <e k="K" key="CAS_AutoLandDesc"><s>Land to the saved landing spot at {0}. Right-click to clear the saved spot.</s><r>Приземлитесь в сохраненной точке приземления в точке {0}. Щелкните правой кнопкой мыши, чтобы очистить сохраненное место.</r></e>
+  <e k="K" key="CAS_AutoLandLabel"><s>Auto land</s><r>Авто земля</r></e>
+  <e k="K" key="CAS_AutoLandNoRunway"><s>{0}: there is no clear beacon runway to land on. The approach needs about {1} cells of open map before the runway's end. Circling.</s><r>{0}: нет свободной взлетно-посадочной полосы с маяками, на которую можно было бы приземлиться. Для захода на посадку требуется около {1} ячеек открытой карты до конца взлетно-посадочной полосы. Кружение.</r></e>
+  <e k="K" key="CAS_AutoLandNoRunwayArrived"><s>{0}: arrived, but there is no clear beacon runway to land on. The approach needs about {1} cells of open map before the runway's end. Circling.</s><r>{0}: прибыл, но нет свободной взлетно-посадочной полосы, на которую можно было бы приземлиться. Для захода на посадку требуется около {1} ячеек открытой карты до конца взлетно-посадочной полосы. Кружение.</r></e>
+  <e k="K" key="CAS_AutoLandingStarted"><s>{0}: auto landing at {1}.</s><r>{0}: автоматическая посадка в {1}.</r></e>
+  <e k="K" key="CAS_AutoTargetDesc"><s>Automatically acquire hostile targets in weapon range and fire arc.</s><r>Автоматически захватывайте враждебные цели в радиусе действия оружия и на дуге огня.</r></e>
+  <e k="K" key="CAS_AutoTargetLabel"><s>Auto target</s><r>Автоматическая цель</r></e>
+  <e k="K" key="CAS_BeaconFitsNone"><s>no aircraft yet</s><r>самолета еще нет</r></e>
+  <e k="K" key="CAS_BeaconNoRunway"><s>Not part of a runway yet. Four beacons on the corner tiles of a rectangle mark one.</s><r>Еще не является частью взлетно-посадочной полосы. Четыре маяка на угловых плитках прямоугольника обозначают один.</r></e>
+  <e k="K" key="CAS_BeaconRunway"><s>Runway {0} × {1} cells. Long and wide enough for: {2}.</s><r>Ячейки ВПП {0} × {1}. Достаточно длинный и широкий для: {2}.</r></e>
+  <e k="K" key="CAS_BoardCrewDesc"><s>Assign pawns to aircraft crew seats.</s><r>Распределите пешки по местам экипажа самолета.</r></e>
+  <e k="K" key="CAS_BoardCrewLabel"><s>Board crew</s><r>Бортовой экипаж</r></e>
+  <e k="K" key="CAS_BoardCrewOption"><s>{0} as {1} ({2}/{3})</s><r>{0} как {1} ({2}/{3})</r></e>
+  <e k="K" key="CAS_BoardNearbyDesc"><s>Board nearby pawns into this vehicle.</s><r>Посадите ближайших пешек в эту машину.</r></e>
+  <e k="K" key="CAS_BoardNearbyLabel"><s>Board nearby</s><r>Доска поблизости</r></e>
+  <e k="K" key="CAS_BoardNearbyLandingDesc"><s>Land if needed, then order nearby pawns to board this vehicle.</s><r>Приземлитесь, если необходимо, а затем прикажите ближайшим пешкам сесть на эту машину.</r></e>
+  <e k="K" key="CAS_BoardNearbyLandingLabel"><s>Board nearby</s><r>Доска поблизости</r></e>
+  <e k="K" key="CAS_BombRunDesc"><s>Bomb with the {0}. Click where the bombs should land and drag north, east, south or west for the way to fly; Q and E turn it; a plain click takes the side nearest the aircraft's approach. All {1} bombs are released together and land side by side across the arrow. The rings show how far each blast reaches, a radius of about {2} cells. Colonists and buildings inside a ring are marked in yellow but don't stop the run. Not under mountain roofs.</s><r>Бомба с {0}. Нажмите, где должны приземлиться бомбы, и потяните их на север, восток, юг или запад, чтобы полететь; Q и E поворачивают его; простой щелчок выбирает сторону, ближайшую к самолету. Все бомбы {1} выбрасываются вместе и приземляются рядом друг с другом поперек стрелы. Кольца показывают, как далеко простирается каждый взрыв, радиус около {2} клеток. Колонисты и здания внутри кольца отмечены желтым, но не останавливают бег. Не под горными крышами.</r></e>
+  <e k="K" key="CAS_BombRunDescPair"><s>Bomb with the {0}: {1} of the {2} bombs on this run (release set to pairs), side by side {3} cells apart across the arrow, on the clicked cell. Click where they should land and drag north, east, south or west for the way to fly; Q and E turn it; a plain click takes the side nearest the aircraft's approach. The rings show how far each blast reaches, a radius of about {4} cells. Colonists and buildings inside a ring are marked in yellow but don't stop the run. Not under mountain roofs.</s><r>Бомба с помощью {0}: {1} из {2} бомб в этом забеге (сброс установлен на пары), расположенных рядом ячеек {3}, разделенных стрелкой, на ячейке, на которую щелкнули. Нажмите, где они должны приземлиться, и перетащите их на север, восток, юг или запад, чтобы выбрать способ полета; Q и E поворачивают его; простой щелчок выбирает сторону, ближайшую к самолету. Кольца показывают, как далеко простирается каждый взрыв, радиус около {4} клеток. Колонисты и здания внутри кольца отмечены желтым, но не останавливают бег. Не под горными крышами.</r></e>
+  <e k="K" key="CAS_BombRunDescSalvo"><s>Bomb with the {0}. Click where the bombs should land and drag north, east, south or west for the way to fly; Q and E turn it; a plain click takes the side nearest the aircraft's approach. The {1} bombs are released {2} at a time, in {3} salvos one after another down the arrow, {4} cells apart, centred on the clicked cell. Each bomb slows as it falls, so the aircraft is clear before it bursts. The rings show how far each blast reaches, a radius of about {5} cells. Colonists and buildings inside a ring are marked in yellow but don't stop the run. Not under mountain roofs.</s><r>Бомба с {0}. Нажмите, где должны приземлиться бомбы, и потяните их на север, восток, юг или запад, чтобы полететь; Q и E поворачивают его; простой щелчок выбирает сторону, ближайшую к самолету. Бомбы {1} выпускаются {2} за раз, залпами {3} одна за другой вниз по стрелке, на расстоянии {4} ячеек друг от друга, в центре выбранной ячейки. Каждая бомба замедляется при падении, поэтому самолет успевает покинуть самолет до того, как он взорвется. Кольца показывают, как далеко простирается каждый взрыв, радиус около {5} клеток. Колонисты и здания внутри кольца отмечены желтым, но не останавливают бег. Не под горными крышами.</r></e>
+  <e k="K" key="CAS_BombRunLabel"><s>Bomb</s><r>Бомбить</r></e>
+  <e k="K" key="CAS_CancelRunDesc"><s>Call off the attack run and keep circling.</s><r>Отмените атаку и продолжайте кружить.</r></e>
+  <e k="K" key="CAS_CancelRunLabel"><s>Cancel run</s><r>Отменить запуск</r></e>
+  <e k="K" key="CAS_CannotBoardAirborne"><s>{0} is airborne.</s><r>{0} находится в воздухе.</r></e>
+  <e k="K" key="CAS_CannotBoardOrLoadAirborne"><s>{0} can only board pawns or load cargo while grounded.</s><r>{0} может садиться на пешек или загружать груз только при заземлении.</r></e>
+  <e k="K" key="CAS_CannotDisembarkCrewAirborne"><s>{0} can only disembark crew while grounded.</s><r>{0} может высадить экипаж только при заземлении.</r></e>
+  <e k="K" key="CAS_CannotDisembarkPilotAirborne"><s>{0}'s pilot cannot disembark while airborne.</s><r>Пилот {0} не может высадиться в воздухе.</r></e>
+  <e k="K" key="CAS_CannotLandBlocked"><s>{0}: landing area is blocked.</s><r>{0}: зона приземления заблокирована.</r></e>
+  <e k="K" key="CAS_CannotLandRunway"><s>{0} can't land there. Pick the touchdown cell and drag along the runway. {1}</s><r>{0} не может там приземлиться. Выберите ячейку приземления и перетащите ее вдоль взлетно-посадочной полосы. {1}</r></e>
+  <e k="K" key="CAS_CannotTurnBlocked"><s>{0} can't turn here: {1} is in the way.</s><r>{0} здесь повернуть нельзя: {1} мешает.</r></e>
+  <e k="K" key="CAS_CannotTurnHere"><s>{0} has no room to turn here.</s><r>{0} здесь некуда повернуться.</r></e>
+  <e k="K" key="CAS_ClearLandingSpotLabel"><s>Clear saved landing spot at {0}</s><r>Очистить сохраненную точку приземления в {0}.</r></e>
+  <e k="K" key="CAS_ClearLandingSpotNone"><s>No saved landing spot for this map.</s><r>Для этой карты не сохранено место приземления.</r></e>
+  <e k="K" key="CAS_ClearWeaponTargetDesc"><s>Stop aircraft weapons from firing at the current target.</s><r>Остановить авиационное вооружение от стрельбы по текущей цели.</r></e>
+  <e k="K" key="CAS_ClearWeaponTargetLabel"><s>Clear weapon target</s><r>Очистить цель оружия</r></e>
+  <e k="K" key="CAS_CrashDestroyed"><s>{0}: destroyed during landing.</s><r>{0}: уничтожен при приземлении.</r></e>
+  <e k="K" key="CAS_CrashLanding"><s>{0}: crash landed after taking {1} collision damage.</s><r>{0}: совершил аварийную посадку после получения {1} урона от столкновения.</r></e>
+  <e k="K" key="CAS_CrewCannotChangeNow"><s>Crew can only board or disembark while the aircraft is grounded.</s><r>Экипаж может садиться или высаживаться только тогда, когда самолет стоит на земле.</r></e>
+  <e k="K" key="CAS_CrewNoCandidates"><s>No available pawns for {0}.</s><r>Нет доступных пешек для {0}.</r></e>
+  <e k="K" key="CAS_DisembarkCrewDesc"><s>Land if needed, then disembark passenger-role pawns. Press again before landing to include gunner roles.</s><r>Приземлитесь, если необходимо, затем высадите пешек в роли пассажиров. Нажмите еще раз перед приземлением, чтобы включить роли стрелка.</r></e>
+  <e k="K" key="CAS_DisembarkCrewLabel"><s>Disembark crew</s><r>Высадка экипажа</r></e>
+  <e k="K" key="CAS_DiveRunLabel"><s>Dive bomb</s><r>Пикирующая бомба</r></e>
+  <e k="K" key="CAS_EmergencyLanding"><s>{0}: out of fuel, emergency landing.</s><r>{0}: закончилось топливо, аварийная посадка.</r></e>
+  <e k="K" key="CAS_EnterMapAtEdge"><s>Enter {0} at map edge</s><r>Введите {0} на краю карты.</r></e>
+  <e k="K" key="CAS_FlyRaidOn"><s>Fly a raid on {0}</s><r>Совершите налет на {0}</r></e>
+  <e k="K" key="CAS_FlySortieTo"><s>Fly a sortie to {0}</s><r>Совершите вылет в {0}</r></e>
+  <e k="K" key="CAS_GoAround"><s>{0} missed the approach and is going around.</s><r>{0} пропустил подход и идет в обход.</r></e>
+  <e k="K" key="CAS_LandAtColony"><s>Land at {0}</s><r>Приземлитесь в {0}</r></e>
+  <e k="K" key="CAS_LandDesc"><s>Land at the aircraft's current position.</s><r>Приземлитесь в текущем положении самолета.</r></e>
+  <e k="K" key="CAS_LandLabel"><s>Land</s><r>Земля</r></e>
+  <e k="K" key="CAS_LandingRunwayClear"><s>Runway clear: touches down here, rolls toward the arrow</s><r>Взлетно-посадочная полоса свободна: приземляется здесь, катится к стрелке.</r></e>
+  <e k="K" key="CAS_LandingSpotCleared"><s>{0}: landing spot cleared.</s><r>{0}: место приземления очищено.</r></e>
+  <e k="K" key="CAS_LandingSpotInvalid"><s>{0}: saved landing spot is no longer valid.</s><r>{0}: сохраненное место приземления больше не действительно.</r></e>
+  <e k="K" key="CAS_LandingSpotSaved"><s>{0}: landing spot saved at {1}.</s><r>{0}: место приземления сохранено в {1}.</r></e>
+  <e k="K" key="CAS_LaunchToWorldLabel"><s>Launch to World Map</s><r>Запуск на карту мира</r></e>
+  <e k="K" key="CAS_LineUpCantReach"><s>{0} can't taxi to the take-off position from here.</s><r>{0} отсюда не может подрулить к взлетной позиции.</r></e>
+  <e k="K" key="CAS_LineUpDesc"><s>Taxi to a take-off position and turn down the runway, ready to take off. It uses the nearest take-off point marker this aircraft can take off from; with none, the nearest end of a beacon runway it fits, tail at the runway's edge. The engines are started if they are off.</s><r>Выруливайте на взлетную позицию и поверните на взлетно-посадочную полосу, приготовьтесь к взлету. Он использует ближайший маркер точки взлета, из которой может взлететь этот самолет; без него, ближайший конец взлетно-посадочной полосы с маяком подходит, хвост у края взлетно-посадочной полосы. Двигатели запускаются, если они выключены.</r></e>
+  <e k="K" key="CAS_LineUpDone"><s>{0}: lined up, ready for take-off.</s><r>{0}: выстроен в линию, готов к взлету.</r></e>
+  <e k="K" key="CAS_LineUpLabel"><s>Line up</s><r>Расстановка</r></e>
+  <e k="K" key="CAS_LineUpMarkersBlocked"><s>{0} can't use any take-off point here: {1}</s><r>{0} здесь нельзя использовать какую-либо точку взлета: {1}</r></e>
+  <e k="K" key="CAS_LineUpNoRunway"><s>{0} has no clear beacon runway it fits on this map.</s><r>У {0} нет четкой взлетно-посадочной полосы с маяком, которая бы соответствовала этой карте.</r></e>
+  <e k="K" key="CAS_LineUpToMarker"><s>{0}: taxiing to the take-off point.</s><r>{0}: руление к точке взлета.</r></e>
+  <e k="K" key="CAS_LineUpToRunwayEnd"><s>{0}: taxiing to the end of the runway.</s><r>{0}: руление до конца ВПП.</r></e>
+  <e k="K" key="CAS_LoiterHere"><s>{0} will circle here</s><r>{0} будет кружиться здесь</r></e>
+  <e k="K" key="CAS_MoveOrder"><s>{0}: moving to {1}.</s><r>{0}: переход к {1}.</r></e>
+  <e k="K" key="CAS_NeedsRunwayToLand"><s>{0} needs a runway to land: use Land and drag along the runway.</s><r>Для приземления {0} нужна взлетно-посадочная полоса: используйте «Приземление» и перетащите его вдоль взлетно-посадочной полосы.</r></e>
+  <e k="K" key="CAS_NoCrewToDisembark"><s>No passenger or gunner pawns aboard.</s><r>На борту нет ни пассажиров, ни стрелков.</r></e>
+  <e k="K" key="CAS_NoNearbyPawnsToBoard"><s>No nearby pawns can board.</s><r>Никакие ближайшие пешки не могут подняться на борт.</r></e>
+  <e k="K" key="CAS_OrbitClockwiseLabel"><s>Orbit: clockwise</s><r>Орбита: по часовой стрелке</r></e>
+  <e k="K" key="CAS_OrbitCounterLabel"><s>Orbit: counter-clockwise</s><r>Орбита: против часовой стрелки</r></e>
+  <e k="K" key="CAS_OrbitDesc"><s>Switch the direction this aircraft circles its target.</s><r>Измените направление полета самолета вокруг цели.</r></e>
+  <e k="K" key="CAS_ParkingAssignDesc"><s>Choose the aircraft parking spot this aircraft uses: click a spot on the map. Right-click to clear it.
+
+After every landing the aircraft taxis to its spot, turns to face the way the spot's arrow points, and shuts down its engines. With no spot on this map it taxis back to the cell it took off from, facing down the runway again.</s><r>Выберите место стоянки самолета, которое использует этот самолет: щелкните место на карте. Щелкните правой кнопкой мыши, чтобы очистить его.
+
+После каждой приземления самолет подруливает к месту, поворачивается лицом в ту сторону, куда указывает стрелка места, и выключает двигатели. Не имея места на этой карте, он выруливает обратно в ячейку, из которой вылетел, снова лицом к взлетно-посадочной полосе.</r></e>
+  <e k="K" key="CAS_ParkingAssignLabel"><s>Parking spot</s><r>Парковочное место</r></e>
+  <e k="K" key="CAS_ParkingAssigned"><s>Assigned to: {0}</s><r>Назначено: {0}</r></e>
+  <e k="K" key="CAS_ParkingAssignedMessage"><s>{0} will park here.</s><r>{0} припаркуется здесь.</r></e>
+  <e k="K" key="CAS_ParkingCantReach"><s>{0} can't taxi to its parking place from here.</s><r>{0} отсюда не может подрулить к своей стоянке.</r></e>
+  <e k="K" key="CAS_ParkingCurrentNone"><s>No spot assigned: it returns to where it took off.</s><r>Место не назначено: он возвращается туда, откуда взлетел.</r></e>
+  <e k="K" key="CAS_ParkingCurrentSpot"><s>Current spot: at {1} ({0}).</s><r>Текущая точка: {1} ({0}).</r></e>
+  <e k="K" key="CAS_ParkingNoAircraft"><s>No fixed-wing aircraft on this map.</s><r>На этой карте нет самолетов.</r></e>
+  <e k="K" key="CAS_ParkingSpotAssignDesc"><s>Choose the aircraft that parks here. Each spot holds one aircraft; assigning another moves the first one off it.</s><r>Выберите самолет, который припаркуется здесь. На каждом месте находится один самолет; назначение другого удаляет первый из него.</r></e>
+  <e k="K" key="CAS_ParkingUnassign"><s>Unassign {0}</s><r>Отменить назначение {0}</r></e>
+  <e k="K" key="CAS_ParkingUnassigned"><s>No aircraft assigned.</s><r>Ни один самолет не назначен.</r></e>
+  <e k="K" key="CAS_RTBArrivedHome"><s>{0}: home, landing.</s><r>{0}: дом, посадка.</r></e>
+  <e k="K" key="CAS_RTBBingo"><s>{0}: bingo fuel, returning to {1}.</s><r>{0}: топливо для бинго, возвращение к {1}.</r></e>
+  <e k="K" key="CAS_RTBDesc"><s>On a sortie: break off at once, even mid-run, and fly home over the world map, then land on a beacon runway there.
+
+Over a colony: land now on the best beacon runway, the takeoff runway reversed if it's here.</s><r>При вылете: сразу прервитесь, даже на середине пути, и летите домой по карте мира, а затем приземлитесь на взлетно-посадочной полосе там.</r></e>
+  <e k="K" key="CAS_RTBLabel"><s>Return to base</s><r>Вернуться на базу</r></e>
+  <e k="K" key="CAS_RTBLandingHere"><s>{0}: landing on the best runway.</s><r>{0}: приземление на лучшую взлетно-посадочную полосу.</r></e>
+  <e k="K" key="CAS_RTBMunitions"><s>{0}: munitions spent, returning to {1}.</s><r>{0}: израсходованные боеприпасы возвращаются к {1}.</r></e>
+  <e k="K" key="CAS_RTBNoHome"><s>{0} can't return to base: no colony has a beacon runway it fits. Circling.</s><r>{0} не может вернуться на базу: ни одна колония не имеет подходящей взлетно-посадочной полосы. Кружение.</r></e>
+  <e k="K" key="CAS_RTBNoHomeShort"><s>No colony with a beacon runway this aircraft fits.</s><r>Ни для одной колонии с взлетно-посадочной полосой этот самолет не подойдет.</r></e>
+  <e k="K" key="CAS_RTBOrdered"><s>{0}: returning to {1}.</s><r>{0}: возврат к {1}.</r></e>
+  <e k="K" key="CAS_RaidArrived"><s>{0} is over {1}. It circles the middle of the map; give it attacks. It returns to base when its munitions are spent or its fuel runs low.</s><r>{0} закончилось {1}. Он окружает середину карты; нападайте на него. Он возвращается на базу, когда у него израсходованы боеприпасы или заканчивается топливо.</r></e>
+  <e k="K" key="CAS_ReleaseFullLabel"><s>Release: full load</s><r>Выпуск: полная загрузка</r></e>
+  <e k="K" key="CAS_ReleaseModeDesc"><s>How much of the {0} goes on each bomb run. Click to switch.
+
+Full load: all {2} bombs on one run, {1} at a time in quick succession down the target.
+Pairs: only {1} bombs per run, so the rack lasts for several runs.</s><r>Сколько {0} уходит на каждый запуск бомбы. Нажмите, чтобы переключиться.
+
+Полная загрузка: все {2} бомбы за один заход, {1} одновременно в быстрой последовательности вниз по цели.
+Пары: только {1} бомбы за один заход, поэтому стойки хватает на несколько заходов.</r></e>
+  <e k="K" key="CAS_ReleasePairsLabel"><s>Release: {0} per pass</s><r>Релиз: {0} за проход</r></e>
+  <e k="K" key="CAS_RepeatRunsDesc"><s>After each run, go round and repeat it on the same target until the weapon is empty, the target is gone or the run can no longer be flown. Applies to all this aircraft's weapons. Cancel run or any move order stops it.</s><r>После каждого забега обходите и повторяйте его на той же цели, пока оружие не опустеет, цель не исчезнет или забег больше не будет возможен. Применяется ко всему вооружению этого самолета. Отмените бег, или любой приказ о движении остановит его.</r></e>
+  <e k="K" key="CAS_RepeatRunsLabel"><s>Repeat runs</s><r>Повторите прогоны</r></e>
+  <e k="K" key="CAS_RoughLandingAbandoned"><s>{0}: the landing ground is gone and there is nowhere to put down here. Landing abandoned; circling.</s><r>{0}: посадочной площадки больше нет и приземляться здесь негде. Посадка заброшена; кружить.</r></e>
+  <e k="K" key="CAS_RoughLandingDone"><s>{0} made a rough landing: the airframe is damaged, {1} crew hurt.</s><r>{0} совершил жесткую посадку: поврежден планер, {1} экипаж пострадал.</r></e>
+  <e k="K" key="CAS_RoughLandingImpossible"><s>{0} can't land here: {1}, and the ground is too obstructed even for a rough landing ({2}).</s><r>{0} не может приземлиться здесь: {1}, а земля слишком засыпана даже для грубого приземления ({2}).</r></e>
+  <e k="K" key="CAS_RoughLandingStarted"><s>{0}: no usable runway ({1}). Making a rough landing: expect damage and possible crew injuries.</s><r>{0}: нет пригодной к использованию взлетно-посадочной полосы ({1}). Совершаем жесткую посадку: ожидайте повреждений и возможных травм экипажа.</r></e>
+  <e k="K" key="CAS_RoughLandingSwitched"><s>{0}: the runway is no longer usable ({1}). Committing to a rough landing.</s><r>{0}: взлетно-посадочная полоса больше не пригодна для использования ({1}). Готовимся к жесткой посадке.</r></e>
+  <e k="K" key="CAS_RoughLandingTargeter"><s>Rough landing ({0}): {1}</s><r>Грубая посадка ({0}): {1}</r></e>
+  <e k="K" key="CAS_RoughProblemTerrain"><s>impassable ground ({0})</s><r>непроходимая земля ({0})</r></e>
+  <e k="K" key="CAS_RoughSeverityHeavy"><s>rough ground, heavy damage likely, crew may be hurt</s><r>неровная местность, возможны серьезные повреждения, экипаж может пострадать</r></e>
+  <e k="K" key="CAS_RoughSeverityLight"><s>open ground, light damage likely</s><r>открытая местность, возможны легкие повреждения</r></e>
+  <e k="K" key="CAS_RoughSeveritySevere"><s>trees or buildings in the way, severe damage, crew likely hurt</s><r>деревья или здания на пути, серьезные повреждения, вероятно, пострадал экипаж</r></e>
+  <e k="K" key="CAS_RunwayDiagonal"><s>{0} must face north, east, south or west along a runway to take off.</s><r>{0} должен быть обращен на север, восток, юг или запад вдоль взлетно-посадочной полосы для взлета.</r></e>
+  <e k="K" key="CAS_RunwayInvalid"><s>{0} needs a runway {1} cells long and {2} cells wide ahead of its nose: {3}.</s><r>{0} нужна взлетно-посадочная полоса длиной {1} и шириной {2} перед носом: {3}.</r></e>
+  <e k="K" key="CAS_RunwayProblemBlocked"><s>{0} is in the way</s><r>{0} мешает</r></e>
+  <e k="K" key="CAS_RunwayProblemEdge"><s>the runway runs off the map</s><r>взлетно-посадочная полоса уходит за пределы карты</r></e>
+  <e k="K" key="CAS_RunwayProblemFog"><s>part of it is unexplored</s><r>часть его неисследована</r></e>
+  <e k="K" key="CAS_RunwayProblemNoBeacons"><s>there is no marked runway: place four runway beacons on the corner tiles of a rectangle</s><r>нет обозначенной взлетно-посадочной полосы: поместите четыре маяка взлетно-посадочной полосы на угловые плитки прямоугольника.</r></e>
+  <e k="K" key="CAS_RunwayProblemOutsideBeacons"><s>it is not inside a runway marked by four runway beacons</s><r>он не находится внутри взлетно-посадочной полосы, отмеченной четырьмя взлетно-посадочными маяками</r></e>
+  <e k="K" key="CAS_RunwayProblemRoof"><s>part of it is roofed</s><r>часть его покрыта крышей</r></e>
+  <e k="K" key="CAS_RunwayProblemSurface"><s>some cells are not a built floor or smoothed rock</s><r>некоторые камеры не представляют собой построенный пол или выровненный камень</r></e>
+  <e k="K" key="CAS_SaveLandingSpotDesc"><s>Save this aircraft's current position and facing as its landing spot for this map.</s><r>Сохраните текущее положение и направление полета этого самолета в качестве места посадки на этой карте.</r></e>
+  <e k="K" key="CAS_SaveLandingSpotLabel"><s>Save landing spot</s><r>Сохранить место посадки</r></e>
+  <e k="K" key="CAS_SetWeaponTargetDesc"><s>Choose a target for the aircraft weapons.</s><r>Выберите цель для вооружения самолета.</r></e>
+  <e k="K" key="CAS_SetWeaponTargetLabel"><s>Set weapon target</s><r>Установить цель оружия</r></e>
+  <e k="K" key="CAS_SortieArrived"><s>{0}: on station. It will circle here until given orders, and returns to base when its munitions are spent or its fuel runs low.</s><r>{0}: на станции. Он будет кружить здесь до получения приказа и вернется на базу, когда у него израсходуются боеприпасы или закончится топливо.</r></e>
+  <e k="K" key="CAS_SortieDesc"><s>Send this aircraft on a strike: opens the world map to pick a target. A site whose map is already open: it circles a point you choose. A faction base or a site with no map yet: it raids, opening the map and arriving over it from the edge. It takes off from this runway if it is parked, and returns to base when its munitions are spent, its fuel runs low, or you order it.
+
+To fly to another colony instead, use Launch to World Map.</s><r>Отправьте этот самолет в атаку: открывает карту мира, чтобы выбрать цель. Сайт, карта которого уже открыта: она обводит выбранную вами точку. База фракции или участок без карты: он совершает набег, открывая карту и заходя на нее с края. Он взлетает с этой взлетно-посадочной полосы, если он припаркован, и возвращается на базу, когда у него израсходованы боеприпасы, заканчивается топливо или вы его заказываете.
+
+Чтобы вместо этого полететь в другую колонию, используйте «Запуск на карту мира».</r></e>
+  <e k="K" key="CAS_SortieLabel"><s>Sortie</s><r>Вылазка</r></e>
+  <e k="K" key="CAS_SortieNeedsOpenMap"><s>{0} can only fly to a colony, a site or a faction base, not an empty tile.</s><r>{0} может лететь только в колонию, на территорию или на базу фракции, а не на пустую клетку.</r></e>
+  <e k="K" key="CAS_SortieNoTargets"><s>No map is open to strike. Send a caravan to attack a site or accept a quest first.</s><r>Ни одна карта не открыта для удара. Отправьте караван атаковать объект или сначала примите квест.</r></e>
+  <e k="K" key="CAS_SortieNotEnoughFuel"><s>{0} needs {1} fuel for this sortie (there and back, a minute over the target and a 10% reserve) and has {2}.</s><r>{0} необходимо {1} топлива для этого вылета (туда и обратно, минута превышения цели и 10% запас) и имеет {2}.</r></e>
+  <e k="K" key="CAS_SortieOnlyStrike"><s>A sortie strikes a site, not a colony. To fly {0} to a colony, use Launch to World Map.</s><r>Вылазка поражает объект, а не колонию. Чтобы перелететь {0} в колонию, используйте «Запуск на карту мира».</r></e>
+  <e k="K" key="CAS_StrafeRunDesc"><s>Strafe a box with the {0}. Press where the run starts and drag north, east, south or west for the way to fly through it ({1} × {2} cells); Q and E turn it; a plain click takes the side nearest the aircraft's approach. The aircraft positions itself, lines up, then sweeps a long burst down the length of the box before circling it. Each pass uses a lot of ammunition. Colonists and buildings in the box are marked in yellow but don't stop the run. Not under mountain roofs.</s><r>Обстреляйте коробку с помощью {0}. Нажмите на место начала забега и перетащите его на север, восток, юг или запад, чтобы пролететь через него (ячейки {1} × {2}); Q и E поворачивают его; простой щелчок выбирает сторону, ближайшую к самолету. Самолет занимает позицию, выстраивается в линию, затем производит длинную очередь по всей длине ящика, прежде чем облететь его. На каждый проход расходуется много боеприпасов. Колонисты и здания в поле отмечены желтым, но не останавливают бег. Не под горными крышами.</r></e>
+  <e k="K" key="CAS_StrafeRunLabel"><s>Strafe</s><r>Стрейф</r></e>
+  <e k="K" key="CAS_TakeOffDesc"><s>Start the aircraft and enter flight mode.</s><r>Запустите дрон и войдите в режим полета.</r></e>
+  <e k="K" key="CAS_TakeOffLabel"><s>Take off</s><r>Снимать</r></e>
+  <e k="K" key="CAS_TakeoffPointInspect"><s>Take-off point: aircraft line up here facing {0}.</s><r>Точка взлета: здесь выстраиваются самолеты лицом к {0}.</r></e>
+  <e k="K" key="CAS_TurnDesc"><s>Turn the parked aircraft in place to the next heading (north, east, south or west) to line up on a runway. Left-click turns clockwise, right-click counter-clockwise.</s><r>Поверните припаркованный самолет на месте в следующем направлении (север, восток, юг или запад), чтобы выровняться на взлетно-посадочной полосе. Щелчок левой кнопкой мыши поворачивается по часовой стрелке, щелчок правой кнопкой мыши — против часовой стрелки.</r></e>
+  <e k="K" key="CAS_TurnLabel"><s>Turn 90°</s><r>Поворот на 90°</r></e>
+  <e k="K" key="CAS_WeaponTargetSet"><s>{0}: weapon target set.</s><r>{0}: набор целей для оружия.</r></e>
+  <e k="K" key="Warthog_AboardVehicle"><s>aboard {VEHICLE}</s><r>на борту {VEHICLE}</r></e>
+  <e k="K" key="Warthog_AirAttackTarget"><s>Chase {0} and fire at it</s><r>Преследуйте {0} и стреляйте в него.</r></e>
+  <e k="K" key="Warthog_AirGunEmpty"><s>{0}: cannon empty or unmanned. Breaking off the air attack.</s><r>{0}: пушка пустая или беспилотная. Отражение воздушной атаки.</r></e>
+  <e k="K" key="Warthog_AirTargetGone"><s>{0}: {1} is down. Breaking off.</s><r>{0}: {1} не работает. Разрыв.</r></e>
+  <e k="K" key="Warthog_AirTargetLanded"><s>{0}: {1} has landed. Breaking off the air attack.</s><r>{0}: {1} приземлился. Отражение воздушной атаки.</r></e>
+  <e k="K" key="Warthog_AllEnginesLost"><s>{0} has lost both engines and made an emergency landing.</s><r>{0} потерял оба двигателя и совершил вынужденную посадку.</r></e>
+  <e k="K" key="Warthog_AmmoAny"><s>Any acceptable type, nearest first</s><r>Любой приемлемый тип, ближайший первым</r></e>
+  <e k="K" key="Warthog_AmmoAnyShort"><s>any acceptable type</s><r>любой приемлемый тип</r></e>
+  <e k="K" key="Warthog_AmmoButton"><s>{0} ammo</s><r>{0} патроны</r></e>
+  <e k="K" key="Warthog_AmmoChose"><s>{0}: the ground crew will load {1}.</s><r>{0}: наземная команда загрузит {1}.</r></e>
+  <e k="K" key="Warthog_AmmoChoseAny"><s>{0}: the ground crew will load any acceptable ammunition.</s><r>{0}: наземная команда загрузит любые приемлемые боеприпасы.</r></e>
+  <e k="K" key="Warthog_AmmoInStorage"><s>{0} in storage</s><r>{0} на складе</r></e>
+  <e k="K" key="Warthog_AmmoLoaded"><s>{0} loaded</s><r>{0} загружено</r></e>
+  <e k="K" key="Warthog_AmmoSelected"><s>(selected)</s><r>(выбрано)</r></e>
+  <e k="K" key="Warthog_AmmoTooltip"><s>Choose the ammunition the ground crew loads when the aircraft is landed.
+Current choice: {0}
+
+A magazine is only topped up with the kind already in it. Choosing another kind empties it once on the ground and refills it with that kind. With &quot;any acceptable type&quot;, the first kind brought to an empty magazine is the one it keeps.</s><r>Выберите боеприпасы, которые наземная команда загружает при приземлении самолета.
+Текущий выбор: {0}
+
+Магазин пополняется только тем типом, который уже в нем. Выбор другого типа опустошает его на земле и снова наполняет его тем же типом. При «любом приемлемом типе» в пустой магазин попадает тот, который первым попадает в него.</r></e>
+  <e k="K" key="Warthog_AmmoWillSwap"><s>The {0} {1} loaded will be swapped out when it is landed.</s><r>Загруженный {0} {1} будет заменен при приземлении.</r></e>
+  <e k="K" key="Warthog_BombCookingOff"><s>A {0} is cooking off and about to explode!</s><r>{0} готовится и вот-вот взорвется!</r></e>
+  <e k="K" key="Warthog_BombWick"><s>Cooking off: about to explode!</s><r>Готовим: вот-вот взорвусь!</r></e>
+  <e k="K" key="Warthog_CannotStayUp"><s>{0} hasn't the engine power to stay in the air and is crash-landing.</s><r>{0} не хватает мощности двигателя, чтобы оставаться в воздухе, и он совершает аварийную посадку.</r></e>
+  <e k="K" key="Warthog_CockpitCrash"><s>{0}'s cockpit was destroyed with nowhere to land, and it crashed.</s><r>Кабина {0} была разрушена, приземлиться было некуда, и он разбился.</r></e>
+  <e k="K" key="Warthog_CockpitCrashLanding"><s>{0}'s cockpit was destroyed: it crash-landed.</s><r>Кабина {0} была разрушена: он совершил аварийную посадку.</r></e>
+  <e k="K" key="Warthog_CockpitDestroyed"><s>The cockpit is destroyed. Repair it first.</s><r>Кабина разрушена. Сначала отремонтируйте его.</r></e>
+  <e k="K" key="Warthog_CookOffExploded"><s>{0} has exploded.</s><r>{0} взорвался.</r></e>
+  <e k="K" key="Warthog_CookOffStarted"><s>{0}'s airframe is breaking up and on fire. It is going to explode!</s><r>Планер {0} разваливается и горит. Он собирается взорваться!</r></e>
+  <e k="K" key="Warthog_CrashLandingFailed"><s>{0} crash-landed with nowhere to stop, and was destroyed.</s><r>{0} совершил аварийную посадку, не имея возможности остановиться, и был уничтожен.</r></e>
+  <e k="K" key="Warthog_EngineLost"><s>{0} has lost an engine and is flying slower on the other.</s><r>У {0} отказал двигатель, и другой летит медленнее.</r></e>
+  <e k="K" key="Warthog_FlaresAutoDesc"><s>When ticked, flares are fired automatically as soon as a guided missile is on its way to the jet.</s><r>Если этот флажок установлен, сигнальные ракеты запускаются автоматически, как только управляемая ракета приближается к самолету.</r></e>
+  <e k="K" key="Warthog_FlaresAutoLabel"><s>Missile warning</s><r>Предупреждение о ракетном нападении</r></e>
+  <e k="K" key="Warthog_FlaresCoolingDown"><s>Reloading the dispensers.</s><r>Перезагрузка дозаторов.</r></e>
+  <e k="K" key="Warthog_FlaresDispenseDesc"><s>Fire {0} flares. For about five seconds 20% of shots from turrets, vehicles and mechanoids miss the jet, rockets and grenades may go for the flares, and guided missiles have an 80% chance of being decoyed.
+
+In flight only. Colonists reload them with {1} on the ground.</s><r>Вспыхивает огонь {0}. Примерно в течение пяти секунд 20% выстрелов турелей, техники и механоидов не попадают в реактивный самолет, ракеты и гранаты могут попасть в сигнальные ракеты, а управляемые ракеты имеют 80% шанс быть обманутыми.
+
+ Только в полете. Колонисты перезаряжают их {1} на земле.</r></e>
+  <e k="K" key="Warthog_FlaresDispenseLabel"><s>Flares ({0}/{1})</s><r>Вспышки ({0}/{1})</r></e>
+  <e k="K" key="Warthog_FlaresEmpty"><s>No flares left. Colonists refill them while the jet is on the ground.</s><r>Никаких бликов не осталось. Колонисты заправляют их, пока самолет находится на земле.</r></e>
+  <e k="K" key="Warthog_FlaresInspect"><s>Flares: {0}/{1}</s><r>Вспышки: {0}/{1}</r></e>
+  <e k="K" key="Warthog_FlaresInspectManual"><s>(missile warning off)</s><r>(предупреждение о ракете выключено)</r></e>
+  <e k="K" key="Warthog_FlaresInspectWhenHit"><s>(automatic)</s><r>(автоматический)</r></e>
+  <e k="K" key="Warthog_FlaresNoCrew"><s>Nobody aboard to fire them.</s><r>На борту нет никого, кто мог бы их уволить.</r></e>
+  <e k="K" key="Warthog_FlaresNotAirborne"><s>Only in flight.</s><r>Только в полете.</r></e>
+  <e k="K" key="Warthog_FlaresWhenHitDesc"><s>Fire flares automatically in flight when a guided missile comes within 40 cells, or when turrets, vehicles, mechanoids, rockets or grenades target the jet.</s><r>Огонь вспыхивает автоматически в полете, когда управляемая ракета приближается к 40 клеткам или когда турели, транспортные средства, механоиды, ракеты или гранаты нацелены на самолет.</r></e>
+  <e k="K" key="Warthog_FlaresWhenHitLabel"><s>Automatic flares</s><r>Автоматические факелы</r></e>
+  <e k="K" key="Warthog_GunRunHint"><s>Press where the run starts and drag to point it</s><r>Нажмите, где начинается бег, и перетащите его, чтобы указать на него.</r></e>
+  <e k="K" key="Warthog_GunRunInfo"><s>{0} cells, {1} rounds</s><r>{0} ячеек, {1} раундов</r></e>
+  <e k="K" key="Warthog_NoPlantsOnPad"><s>Nothing grows on a parking pad.</s><r>На парковочной площадке ничего не растет.</r></e>
+  <e k="K" key="Warthog_PadNumber"><s>Pad number: {0}</s><r>Номер площадки: {0}</r></e>
+  <e k="K" key="Warthog_PadTooClose"><s>Too close to another parking pad.</s><r>Слишком близко к другой парковочной площадке.</r></e>
+  <e k="K" key="Warthog_PilotLost"><s>{0} has lost its pilot and is going down.</s><r>{0} потерял пилота и идет ко дну.</r></e>
+  <e k="K" key="Warthog_PilotLostCrash"><s>{0} has crashed and exploded.</s><r>{0} разбился и взорвался.</r></e>
+  <e k="K" key="Warthog_RearmAboard"><s>(aboard: {0})</s><r>(на борту: {0})</r></e>
+  <e k="K" key="Warthog_RearmLine"><s>{0} {1}/{2}: each needs {3}</s><r>{0} {1}/{2}: каждому нужно {3}</r></e>
+  <e k="K" key="Warthog_ReportAerialBombRun"><s>Making a bombing run.</s><r>Совершаем бомбардировочный забег.</r></e>
+  <e k="K" key="Warthog_ReportBombRun"><s>Making a cluster bomb run.</s><r>Запуск кассетной бомбы.</r></e>
+  <e k="K" key="Warthog_ReportBoundFor"><s>flying to {PLACE}.</s><r>летим в {PLACE}.</r></e>
+  <e k="K" key="Warthog_ReportFlying"><s>Flying.</s><r>Летающий.</r></e>
+  <e k="K" key="Warthog_ReportLanding"><s>Landing.</s><r>Посадка.</r></e>
+  <e k="K" key="Warthog_ReportLeaving"><s>leaving the area.</s><r>покидая территорию.</r></e>
+  <e k="K" key="Warthog_ReportMissileRun"><s>Making a missile run.</s><r>Запуск ракеты.</r></e>
+  <e k="K" key="Warthog_ReportMissileRunOn"><s>Making a missile run on {TARGET}.</s><r>Запуск ракеты на {TARGET}.</r></e>
+  <e k="K" key="Warthog_ReportReturning"><s>returning to base at {PLACE}.</s><r>возвращаемся на базу в {PLACE}.</r></e>
+  <e k="K" key="Warthog_ReportRocketRun"><s>Making a rocket run.</s><r>Запуск ракеты.</r></e>
+  <e k="K" key="Warthog_ReportStrafeRun"><s>Making a strafing run.</s><r>Совершение обстрела.</r></e>
+  <e k="K" key="Warthog_ReportStrafeRunOn"><s>Making a strafing run on {TARGET}.</s><r>Совершаем обстрел {TARGET}.</r></e>
+  <e k="K" key="Warthog_ReportTakingOff"><s>Taking off.</s><r>Взлет.</r></e>
+  <e k="K" key="Warthog_RoughLandingEngine"><s>{0}: engines wrecked in the rough landing. Repair them before taxiing.</s><r>{0}: двигатели вышли из строя при грубой посадке. Отремонтируйте их перед рулением.</r></e>
+  <e k="K" key="Warthog_StrafeCellsSkipped"><s>{0} cells under a mountain roof or off the map (red) will be skipped</s><r>{0} ячейки под крышей горы или за пределами карты (красный) будут пропущены</r></e>
+  <e k="K" key="Warthog_StrafeGround"><s>Strafe this ground</s><r>Стрейф по этой земле</r></e>
+  <e k="K" key="Warthog_StrafeTarget"><s>Strafe {0}</s><r>Стрейф {0}</r></e>
+  <e k="K" key="Warthog_StrafeTargetRoofed"><s>{0} is under a mountain roof: the guns can't reach it.</s><r>{0} находится под крышей горы: орудия не могут до него добраться.</r></e>
+  <e k="K" key="Warthog_TakeoffNumber"><s>Runway number: {0}</s><r>Номер взлетно-посадочной полосы: {0}</r></e>
+  <e k="K" key="Warthog_TakeoffTooClose"><s>Too close to another take-off point.</s><r>Слишком близко к другой точке взлета.</r></e>
+</AutoTranslateCache>
