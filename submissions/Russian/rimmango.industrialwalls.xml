@@ -1,0 +1,432 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="rimmango.industrialwalls" name="Dams &amp; Waterworks" language="Russian" version="1">
+  <e k="D" t="DesignationCategoryDef" key="RMIW_IndustrialWalls.label"><s>Water infrastructure</s><r>Водная инфраструктура</r></e>
+  <e k="D" t="HediffDef" key="RMIW_ReservoirDrowning.description"><s>Unable to breathe beneath deep reservoir water. Prolonged submersion leads to suffocation. Leaving deep water or lowering the water level allows recovery.</s><r>Невозможно дышать под глубокой водой резервуара. Длительное пребывание под водой приводит к удушью. Выход из глубокой воды или понижение уровня воды позволяет восстановиться.</r></e>
+  <e k="D" t="HediffDef" key="RMIW_ReservoirDrowning.label"><s>drowning</s><r>тонуть</r></e>
+  <e k="D" t="HediffDef" key="RMIW_ReservoirDrowning.stages.0.label"><s>holding breath</s><r>затаив дыхание</r></e>
+  <e k="D" t="HediffDef" key="RMIW_ReservoirDrowning.stages.1.label"><s>breathless</s><r>задыхающийся</r></e>
+  <e k="D" t="HediffDef" key="RMIW_ReservoirDrowning.stages.2.label"><s>suffocating</s><r>удушающий</r></e>
+  <e k="D" t="JobDef" key="RMIW_DrinkAtDispenser.reportString"><s>Drinking water.</s><r>Питьевая вода.</r></e>
+  <e k="D" t="JobDef" key="RMIW_DrinkAtWater.reportString"><s>Drinking at the water's edge.</s><r>Пью у кромки воды.</r></e>
+  <e k="D" t="JobDef" key="RMIW_DrinkAtWell.reportString"><s>Drawing water from TargetA.</s><r>Черпаем воду из TargetA.</r></e>
+  <e k="D" t="JobDef" key="RMIW_FeedFish.reportString"><s>Carrying feed to TargetA.</s><r>Переносим подачу на TargetA.</r></e>
+  <e k="D" t="JobDef" key="RMIW_HarvestFish.reportString"><s>Collecting mature fish at TargetA.</s><r>Сбор взрослой рыбы в TargetA.</r></e>
+  <e k="D" t="JobDef" key="RMIW_RefillCoolerFromPlant.reportString"><s>Checking the water in TargetA.</s><r>Проверяем воду в TargetA.</r></e>
+  <e k="D" t="JobDef" key="RMIW_StockFish.reportString"><s>Stocking TargetA with roe.</s><r>Чулок TargetA с икрой.</r></e>
+  <e k="D" t="JobDef" key="RMIW_TakeShower.reportString"><s>Showering.</s><r>Принятие душа.</r></e>
+  <e k="D" t="JobDef" key="RMIW_WashAtWater.reportString"><s>Washing at the water's edge.</s><r>Мытье у кромки воды.</r></e>
+  <e k="D" t="NeedDef" key="RMIW_Hygiene.description"><s>How clean the body is. Hygiene gradually falls while awake and active. When dirty, people seek an available shower or wash at a nearby water bank.</s><r>Насколько чистое тело. Гигиена постепенно снижается во время бодрствования и активности. Когда люди грязные, люди ищут доступный душ или моются на ближайшем водоеме.</r></e>
+  <e k="D" t="NeedDef" key="RMIW_Hygiene.label"><s>hygiene</s><r>гигиена</r></e>
+  <e k="D" t="NeedDef" key="RMIW_Thirst.description"><s>Water available to the body. Hydration gradually falls during waking activity, and thirst lowers mood. Thirsty people seek a supplied water cooler, then a groundwater well or a nearby freshwater bank when no cooler is available.</s><r>Доступная для организма вода. Во время бодрствования уровень гидратации постепенно снижается, а жажда снижает настроение. Люди, испытывающие жажду, ищут кулер с подаваемой водой, а затем колодец с грунтовыми водами или близлежащий берег пресной воды, когда кулера нет.</r></e>
+  <e k="D" t="NeedDef" key="RMIW_Thirst.label"><s>hydration</s><r>гидратация</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.description"><s>Reinforce riverbanks and build dams to store and guide water. Develop the foundations of a water network for irrigation, treatment and daily use.</s><r>Укрепите берега рек и постройте плотины для хранения и направления воды. Разработать основы водопроводной сети для орошения, очистки и повседневного использования.</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.0"><s>subject-&gt;innovation's path</s><r>subject-&gt;путь инноваций</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.1"><s>subject_story-&gt;unveiled simple truths behind complex phenomena</s><r>subject_story-&gt;раскрыл простые истины, стоящие за сложными явлениями</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.10"><s>subject-&gt;seeds of tomorrow</s><r>subject-&gt;семена завтрашнего дня</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.11"><s>subject_story-&gt;planted ideas that would grow into transformative solutions</s><r>subject_story-&gt;посадил идеи, которые переросли в преобразующие решения</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.12"><s>subject_story-&gt;cultivated a garden of knowledge, ripe with potential</s><r>subject_story-&gt;возделывал сад знаний, полный потенциала</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.13"><s>subject_story-&gt;nurtured the roots of change with care and foresight</s><r>subject_story-&gt;заботливо и дальновидно взращивали корни перемен</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.14"><s>subject_gerund-&gt;sowing the future with today’s discoveries</s><r>subject_gerund-&gt;сея будущее с сегодняшними открытиями</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.15"><s>subject-&gt;the ripple of curiosity</s><r>subject-&gt;волна любопытства</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.16"><s>subject_story-&gt;set forth waves of inquiry that echoed through time</s><r>subject_story-&gt;излагать волны исследований, которые эхом отдавались во времени</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.17"><s>subject_story-&gt;dropped pebbles of innovation into the pond of knowledge</s><r>subject_story-&gt;бросил камешки инноваций в пруд знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.18"><s>subject_story-&gt;watched as one question led to another, expanding the circle of understanding</s><r>subject_story-&gt;наблюдал, как один вопрос влек за собой другой, расширяя круг понимания</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.19"><s>subject_gerund-&gt;casting stones to create waves of progress</s><r>subject_gerund-&gt;бросать камни для создания волн прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.2"><s>subject_story-&gt;simplified the intricate to make way for practical applications</s><r>subject_story-&gt;упростил сложную задачу, освободив место для практического применения</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.20"><s>subject-&gt;the alchemy of progress</s><r>subject-&gt;алхимия прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.21"><s>subject_story-&gt;merged disparate disciplines to unlock new realms of possibility</s><r>subject_story-&gt;объединили разрозненные дисциплины, чтобы открыть новые сферы возможностей</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.22"><s>subject_story-&gt;turned the impossible into the inevitable through sheer ingenuity</s><r>subject_story-&gt;превратил невозможное в неизбежное благодаря своей изобретательности</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.23"><s>subject_story-&gt;crafted solutions that reshaped the understanding of what's achievable</s><r>subject_story-&gt;разработанные решения, которые изменили понимание того, что достижимо</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.24"><s>subject_gerund-&gt;blending science and magic into the fabric of reality</s><r>subject_gerund-&gt;смешивание науки и магии в ткань реальности</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.25"><s>subject-&gt;the tapestry of discovery</s><r>subject-&gt;гобелен открытий</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.26"><s>subject_story-&gt;wove together threads of knowledge from the four corners of the world</s><r>subject_story-&gt;сплели воедино нити знаний из четырех уголков мира</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.27"><s>subject_story-&gt;revealed patterns in the chaos, charting paths to untold innovations</s><r>subject_story-&gt;выявил закономерности в хаосе, проложив пути к неисчислимым инновациям</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.28"><s>subject_story-&gt;embroidered the annals of history with tales of serendipitous breakthroughs</s><r>subject_story-&gt;украсили анналы истории рассказами о счастливых открытиях</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.29"><s>subject_gerund-&gt;weaving the future from the loom of the present</s><r>subject_gerund-&gt;плетение будущего на станке настоящего</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.3"><s>subject_story-&gt;harnessed basic principles to achieve remarkable feats</s><r>subject_story-&gt;использовал основные принципы для достижения выдающихся подвигов</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.30"><s>subject-&gt;the crucible of creation</s><r>subject-&gt;тигель творения</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.31"><s>subject_story-&gt;fused raw elements into the building blocks of tomorrow</s><r>subject_story-&gt;соединил необработанные элементы в строительные блоки завтрашнего дня</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.32"><s>subject_story-&gt;tempered the fires of creativity to forge unprecedented technologies</s><r>subject_story-&gt;умерил огонь творчества, чтобы создать беспрецедентные технологии</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.33"><s>subject_story-&gt;quenched the thirst for knowledge with the elixir of invention</s><r>subject_story-&gt;утолил жажду знаний эликсиром изобретательности</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.34"><s>subject_gerund-&gt;molding the raw materials of today into the artifacts of the future</s><r>subject_gerund-&gt;превращение сегодняшнего сырья в артефакты будущего</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.35"><s>subject-&gt;the beacon of enlightenment</s><r>subject-&gt;маяк просвещения</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.36"><s>subject_story-&gt;illuminated the dark corners of ignorance, guiding the way forward</s><r>subject_story-&gt;освещал темные уголки невежества, указывая путь вперед</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.37"><s>subject_story-&gt;cast light on the unknown, making the unseen visible to curious minds</s><r>subject_story-&gt;пролить свет на неизведанное, сделать невидимое видимым для любопытных умов</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.38"><s>subject_story-&gt;ignited the flames of curiosity, kindling a worldwide pursuit of understanding</s><r>subject_story-&gt;зажег пламя любопытства, разжигая стремление к пониманию во всем мире.</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.39"><s>subject_gerund-&gt;lighting the torches of progress and knowledge</s><r>subject_gerund-&gt;зажигая факелы прогресса и знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.4"><s>subject_gerund-&gt;streamlining the essence of discovery</s><r>subject_gerund-&gt;оптимизация сути открытия</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.40"><s>subject-&gt;the frontier of knowledge</s><r>subject-&gt;граница знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.41"><s>subject_story-&gt;crossed new horizons in the pursuit of understanding</s><r>subject_story-&gt;пересек новые горизонты в поисках понимания</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.42"><s>subject_story-&gt;challenged the status quo with groundbreaking theories</s><r>subject_story-&gt;бросил вызов статус-кво с помощью новаторских теорий</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.43"><s>subject_story-&gt;merged ancient wisdom with modern technology for innovative solutions</s><r>subject_story-&gt;объединили древнюю мудрость с современными технологиями для инновационных решений</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.44"><s>subject_gerund-&gt;pushing the boundaries of science and art</s><r>subject_gerund-&gt;расширяя границы науки и искусства</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.45"><s>subject-&gt;the essence of innovation</s><r>subject-&gt;суть инноваций</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.46"><s>subject_story-&gt;transformed everyday materials into extraordinary tools</s><r>subject_story-&gt;превратил повседневные материалы в необычные инструменты</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.47"><s>subject_story-&gt;paved the way for future generations with sustainable practices</s><r>subject_story-&gt;проложили путь будущим поколениям с помощью устойчивых методов</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.48"><s>subject_story-&gt;harnessed the power of nature to fuel new advancements</s><r>subject_story-&gt;использовали силу природы для стимулирования новых достижений</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.49"><s>subject_gerund-&gt;fostering an ecosystem of creativity and progress</s><r>subject_gerund-&gt;содействие развитию экосистемы творчества и прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.5"><s>subject-&gt;building blocks of progress</s><r>subject-&gt;строительные блоки прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.50"><s>subject-&gt;the architects of tomorrow</s><r>subject-&gt;архитекторы завтрашнего дня</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.51"><s>subject_story-&gt;built the foundations for a utopia where technology serves all</s><r>subject_story-&gt;заложил основы утопии, где технологии служат всем</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.52"><s>subject_story-&gt;envisioned a future where harmony between technology and nature thrives</s><r>subject_story-&gt;представлял будущее, в котором процветает гармония между технологиями и природой</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.53"><s>subject_story-&gt;crafted tools that empower humanity to reach its fullest potential</s><r>subject_story-&gt;созданные инструменты, которые позволяют человечеству полностью раскрыть свой потенциал</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.54"><s>subject_gerund-&gt;laying the keystones for future landscapes</s><r>subject_gerund-&gt;закладываем краеугольные камни для будущих пейзажей</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.55"><s>subject-&gt;exploratory leaps</s><r>subject-&gt;исследовательские прыжки</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.56"><s>subject_story-&gt;stepped boldly into uncharted territories of knowledge</s><r>subject_story-&gt;смело шагнул на неизведанные территории знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.57"><s>subject_story-&gt;bridged the gap between the known and the unknown</s><r>subject_story-&gt;преодолел разрыв между известным и неизвестным</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.58"><s>subject_story-&gt;ventured where curiosity dared to lead</s><r>subject_story-&gt;рискнул туда, где любопытство осмелилось привести</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.59"><s>subject_gerund-&gt;embarking on journeys of discovery</s><r>subject_gerund-&gt;отправляясь в путешествие открытий</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.6"><s>subject_story-&gt;laid the groundwork for monumental leaps forward</s><r>subject_story-&gt;заложил основу для монументального скачка вперед</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.60"><s>subject-&gt;the essence of ingenuity</s><r>subject-&gt;суть изобретательности</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.61"><s>subject_story-&gt;transformed challenges into opportunities for growth</s><r>subject_story-&gt;превратил проблемы в возможности для роста</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.62"><s>subject_story-&gt;applied creative thinking to overcome traditional obstacles</s><r>subject_story-&gt;применил творческое мышление для преодоления традиционных препятствий</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.63"><s>subject_story-&gt;crafted elegant solutions with a blend of art and science</s><r>subject_story-&gt;созданные элегантные решения, сочетающие искусство и науку</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.64"><s>subject_gerund-&gt;unlocking potential through innovation</s><r>subject_gerund-&gt;раскрытие потенциала через инновации</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.65"><s>subject-&gt;knowledge’s harvest</s><r>subject-&gt;урожай знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.66"><s>subject_story-&gt;gathered insights as one reaps the fields at harvest</s><r>subject_story-&gt;собирал идеи, когда собираешь урожай на полях</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.67"><s>subject_story-&gt;cultivated a bounty of understanding from the seeds of inquiry</s><r>subject_story-&gt;вырастил щедрость понимания из семян исследования</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.68"><s>subject_story-&gt;shared the fruits of research with the world</s><r>subject_story-&gt;поделился плодами исследований со всем миром</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.69"><s>subject_gerund-&gt;reaping the rewards of relentless curiosity</s><r>subject_gerund-&gt;пожинать плоды неустанного любопытства</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.7"><s>subject_story-&gt;connected dots across disciplines to reveal new insights</s><r>subject_story-&gt;связали точки между дисциплинами, чтобы выявить новые идеи</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.70"><s>subject-&gt;the puzzle of progress</s><r>subject-&gt;загадка прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.71"><s>subject_story-&gt;assembled the pieces of mystery to reveal the big picture</s><r>subject_story-&gt;собрал кусочки тайны, чтобы раскрыть общую картину</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.72"><s>subject_story-&gt;matched theory with practice to solve longstanding puzzles</s><r>subject_story-&gt;сочетать теорию с практикой для решения давних загадок</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.73"><s>subject_story-&gt;uncovered hidden connections that unlocked new possibilities</s><r>subject_story-&gt;раскрыл скрытые связи, которые открыли новые возможности</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.74"><s>subject_gerund-&gt;piecing together the elements of advancement</s><r>subject_gerund-&gt;собираем воедино элементы продвижения</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.8"><s>subject_story-&gt;crafted the foundation upon which future innovations stand</s><r>subject_story-&gt;создали основу, на которой стоят будущие инновации</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.generalRules.rulesStrings.9"><s>subject_gerund-&gt;laying down the keystones of advancement</s><r>subject_gerund-&gt;закладывая краеугольные камни продвижения</r></e>
+  <e k="D" t="ResearchProjectDef" key="RMIW_Waterworks.label"><s>waterworks engineering</s><r>гидротехническое строительство</r></e>
+  <e k="D" t="StatDef" key="RMIW_KitchenFoodPoisonFactor.description"><s>Multiplier applied to new food contamination caused by cooking skill or kitchen filth when a supplied sink supports this stove.</s><r>Множитель применяется к новому загрязнению пищевых продуктов, вызванному навыками приготовления пищи или кухонной грязью, когда поставленная раковина поддерживает эту плиту.</r></e>
+  <e k="D" t="StatDef" key="RMIW_KitchenFoodPoisonFactor.label"><s>cooking food poisoning factor</s><r>фактор пищевого отравления при приготовлении пищи</r></e>
+  <e k="D" t="TerrainDef" key="RMIW_BridgeRiverbankFoundation.description"><s>Open concrete supports beneath a reinforced crossing.</s><r>Открытые бетонные опоры под армированным переходом.</r></e>
+  <e k="D" t="TerrainDef" key="RMIW_BridgeRiverbankFoundation.label"><s>bridge riverbank supports</s><r>опоры берега реки моста</r></e>
+  <e k="D" t="TerrainDef" key="RMIW_ChannelRiverFull.label"><s>chest-deep moving water</s><r>движущаяся вода по грудь</r></e>
+  <e k="D" t="TerrainDef" key="RMIW_ChannelRiverFull.tools.0.label"><s>water</s><r>вода</r></e>
+  <e k="D" t="TerrainDef" key="RMIW_DischargeWater.label"><s>shallow moving water</s><r>мелкая движущаяся вода</r></e>
+  <e k="D" t="TerrainDef" key="RMIW_DischargeWater.tools.0.label"><s>water</s><r>вода</r></e>
+  <e k="D" t="TerrainDef" key="RMIW_DivertedRiver.label"><s>shallow moving water</s><r>мелкая движущаяся вода</r></e>
+  <e k="D" t="TerrainDef" key="RMIW_DivertedRiver.tools.0.label"><s>water</s><r>вода</r></e>
+  <e k="D" t="TerrainDef" key="RMIW_FishBridgeFoundation.description"><s>A floating walkway with a fish retention net below.</s><r>Плавучий переход с сеткой для удержания рыбы внизу.</r></e>
+  <e k="D" t="TerrainDef" key="RMIW_FishBridgeFoundation.label"><s>floating fish bridge</s><r>плавучий рыбный мост</r></e>
+  <e k="D" t="TerrainDef" key="RMIW_FishFeederFoundation.description"><s>A small walkable support underneath the automatic feeder.</s><r>Небольшая опора для ходьбы под автоматической кормушкой.</r></e>
+  <e k="D" t="TerrainDef" key="RMIW_FishFeederFoundation.label"><s>fish feeder platform</s><r>платформа для кормления рыбы</r></e>
+  <e k="D" t="TerrainDef" key="RMIW_FloodedFloorFull.label"><s>chest-deep moving water</s><r>движущаяся вода по грудь</r></e>
+  <e k="D" t="TerrainDef" key="RMIW_FloodedFloorFull.tools.0.label"><s>water</s><r>вода</r></e>
+  <e k="D" t="TerrainDef" key="RMIW_FloodedFloorReceding.label"><s>receding shallow water</s><r>отступающая мелководье</r></e>
+  <e k="D" t="TerrainDef" key="RMIW_FloodedFloorReceding.tools.0.label"><s>water</s><r>вода</r></e>
+  <e k="D" t="TerrainDef" key="RMIW_FloodedFloorShallow.label"><s>shallow moving water</s><r>мелкая движущаяся вода</r></e>
+  <e k="D" t="TerrainDef" key="RMIW_FloodedFloorShallow.tools.0.label"><s>water</s><r>вода</r></e>
+  <e k="D" t="TerrainDef" key="RMIW_IrrigatedSoil.label"><s>irrigated soil</s><r>орошаемая почва</r></e>
+  <e k="D" t="TerrainDef" key="RMIW_RecedingRiver.label"><s>receding shallow water</s><r>отступающая мелководье</r></e>
+  <e k="D" t="TerrainDef" key="RMIW_RecedingRiver.tools.0.label"><s>water</s><r>вода</r></e>
+  <e k="D" t="TerrainDef" key="RMIW_ReinforcedBridge.description"><s>A stronger version of the basic bridge which supports heavy structures on top. You can build a whole colony on water with this.</s><r>Усиленная версия базового моста, поддерживающая тяжелые конструкции сверху. С его помощью можно построить целую колонию на воде.</r></e>
+  <e k="D" t="TerrainDef" key="RMIW_ReinforcedBridge.label"><s>heavy bridge</s><r>тяжелый мост</r></e>
+  <e k="D" t="TerrainDef" key="RMIW_ReservoirDeep.label"><s>deep reservoir</s><r>глубокий резервуар</r></e>
+  <e k="D" t="TerrainDef" key="RMIW_ReservoirDeep.tools.0.label"><s>water</s><r>вода</r></e>
+  <e k="D" t="TerrainDef" key="RMIW_ReservoirShallow.label"><s>shallow reservoir</s><r>неглубокий водоем</r></e>
+  <e k="D" t="TerrainDef" key="RMIW_ReservoirShallow.tools.0.label"><s>water</s><r>вода</r></e>
+  <e k="D" t="ThingCategoryDef" key="RMIW_DrinkingWater.label"><s>drinking water</s><r>питьевая вода</r></e>
+  <e k="D" t="ThingDef" key="RMIW_BridgeRiverbank.description"><s>A concrete crossing supported by open concrete spans. Its level deck joins reinforced riverbanks while water and fish pass underneath. It can span shallow or deep water, firm ground or existing bridges. It cannot hold back a reservoir or enclose a fish pond.</s><r>Бетонный переход, поддерживаемый открытыми бетонными пролетами. Его ровная площадка соединяется с укрепленными берегами реки, а вода и рыба проходят под ней. Он может охватывать мелководье или глубокую воду, твердую почву или существующие мосты. Он не может сдерживать водоем или окружать пруд с рыбой.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_BridgeRiverbank.label"><s>bridge riverbank</s><r>мост берег реки</r></e>
+  <e k="D" t="ThingDef" key="RMIW_CleanWaterPipe.description"><s>A blue pipe carrying clean water from a treatment plant outlet to storage tanks, household facilities and ceiling fire sprinklers. Crossing raw-water pipes does not mix their contents.</s><r>Голубая труба, по которой чистая вода поступает из очистных сооружений в резервуары для хранения, бытовые помещения и потолочные пожарные спринклеры. Пересечение труб с сырой водой не приводит к смешиванию их содержимого.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_CleanWaterPipe.label"><s>clean water pipe</s><r>чистая водопроводная труба</r></e>
+  <e k="D" t="ThingDef" key="RMIW_CleanWaterPipeBuried.description"><s>An underground pipe carrying clean water from a treatment plant outlet to storage tanks, household facilities and ceiling fire sprinklers. Crossing raw-water pipes does not mix their contents.</s><r>Подземный трубопровод, по которому чистая вода поступает от выпускного отверстия очистных сооружений к резервуарам для хранения, бытовым помещениям и потолочным спринклерным системам пожаротушения. Пересечение труб с сырой водой не приводит к смешиванию их содержимого.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_CleanWaterPipeBuried.label"><s>buried clean water pipe</s><r>заглубленная труба с чистой водой</r></e>
+  <e k="D" t="ThingDef" key="RMIW_CleanWaterTank.description"><s>A sealed tank that collects spare clean water from treatment plants. It supplies connected facilities from its reserve when pumping or treatment stops.
+
+Connect it to water pipes. No electricity is needed, and closing the valve stops both filling and supply.</s><r>Герметичный резервуар, в котором собирается запасная чистая вода из очистных сооружений. Он снабжает подключенные объекты из своего резерва при остановке откачки или очистки.
+
+Подключите его к водопроводным трубам. Электричество не требуется, а закрытие клапана прекращает как наполнение, так и подачу.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_CleanWaterTank.label"><s>clean-water tank</s><r>резервуар для чистой воды</r></e>
+  <e k="D" t="ThingDef" key="RMIW_FireSprinkler.description"><s>A compact ceiling sprinkler that detects fires and sprays clean water in every direction within six cells. Solid walls block its spray.
+
+It consumes water only while fighting fire and receives priority over other facilities. It needs no electricity and can hang above furniture.</s><r>Компактный потолочный спринклер, который обнаруживает возгорание и распыляет чистую воду во всех направлениях в пределах шести ячеек. Твердые стены блокируют его брызги.
+
+Он потребляет воду только во время тушения пожара и получает приоритет перед другими объектами. Он не требует электричества и может висеть над мебелью.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_FireSprinkler.label"><s>ceiling fire sprinkler</s><r>потолочный пожарный спринклер</r></e>
+  <e k="D" t="ThingDef" key="RMIW_FishBarrier.description"><s>A modular walkway on ivory floats, with a submerged net that retains fish while letting water pass. Join sections around a pond and place a fish farm marker inside.</s><r>Модульная дорожка на поплавках из слоновой кости с погружной сетью, которая удерживает рыбу, пропуская воду. Соедините участки вокруг пруда и поместите внутри маркер рыбной фермы.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_FishBarrier.label"><s>aquaculture pontoon bridge</s><r>понтонный мост для аквакультуры</r></e>
+  <e k="D" t="ThingDef" key="RMIW_FishFarm.description"><s>A sign marking a pond enclosed by retention nets or riverbanks. Handlers stock roe of the chosen species here and collect mature fish. Automatic feeders supply their food.
+
+Place it in a closed enclosure with at least 16 water cells and access from shore or a bridge. Markers in the same pond share its capacity.</s><r>Знак, обозначающий пруд, огороженный удерживающими сетками или берегами реки. Обработчики хранят здесь икру выбранных видов и собирают взрослую рыбу. Автоматические кормушки поставляют им пищу.
+
+Поместите ее в закрытый вольер с минимум 16 резервуарами для воды и доступом с берега или моста. Маркеры в одном пруду разделяют его емкость.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_FishFarm.label"><s>fish farm marker</s><r>маркер рыбной фермы</r></e>
+  <e k="D" t="ThingDef" key="RMIW_FishFeeder.description"><s>A powered hopper that dispenses only as much food as the fish need. Haulers fill it with kibble, grain or hay according to its storage settings.
+
+It can stand over water, with water and fish passing beneath its small platform. Keep a route open for refilling, and avoid straddling two ponds.</s><r>Бункер с электроприводом, который выдает ровно столько корма, сколько необходимо рыбе. Самосвалы наполняют его крупкой, зерном или сеном в соответствии с условиями хранения.
+
+Он может стоять над водой, а под его небольшой платформой проходит вода и рыба. Держите маршрут открытым для дозаправки и избегайте пересечения двух прудов.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_FishFeeder.label"><s>automatic fish feeder</s><r>автоматическая кормушка для рыбы</r></e>
+  <e k="D" t="ThingDef" key="RMIW_Gate.description"><s>A heavy steel gate set into a reinforced frame. Its broad upper platform and sturdy supports match the surrounding walls.</s><r>Тяжелые стальные ворота в усиленном каркасе. Его широкая верхняя платформа и прочные опоры гармонично сочетаются с окружающими стенами.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_Gate.label"><s>reinforced gate</s><r>усиленные ворота</r></e>
+  <e k="D" t="ThingDef" key="RMIW_GroundwaterWell.description"><s>A lined well sunk into the ground, with a hand pump and a small electric motor. Groundwater slowly collects in its chamber even in arid country, providing water where there is no river or lake.
+
+People can draw drinking water by hand without electricity. With power, its built-in raw-water pipe supplies irrigation or a water treatment plant. Sustained demand beyond the well's recharge rate will drain its reserve. It must be dug into solid ground, not a bridge or ice sheet.</s><r>Заглубленный в землю облицованный колодец с ручным насосом и небольшим электродвигателем. Грунтовые воды медленно собираются в своей камере даже в засушливых странах, обеспечивая воду там, где нет рек или озер.
+
+Люди могут брать питьевую воду вручную, без электричества. Благодаря электропитанию встроенный трубопровод сырой воды обеспечивает орошение или установку очистки воды. Устойчивый спрос, превышающий скорость восполнения запасов скважины, истощит ее запасы. Его необходимо вкопать в твердую землю, а не в мост или ледяной покров.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_GroundwaterWell.label"><s>groundwater well</s><r>колодец подземных вод</r></e>
+  <e k="D" t="ThingDef" key="RMIW_HygieneConnector.description"><s>A compact 200 L buffer tank connected to the water network. Stored water is shared with other connected fixtures. Raw-water pipes cannot supply it. Close the inlet to stop receiving treated water.</s><r>Компактный буферный бак емкостью 200 л, подключенный к водопроводной сети. Накопленная вода используется совместно с другими подключенными приборами. Трубы с сырой водой не могут ее обеспечить. Закройте входное отверстие, чтобы прекратить поступление очищенной воды.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_HygieneConnector.label"><s>hygiene plumbing connector</s><r>гигиенический сантехнический соединитель</r></e>
+  <e k="D" t="ThingDef" key="RMIW_IrrigationPipe.description"><s>A pale-cyan pipe carrying raw water from a well or reservoir intake pump to agricultural sprinklers or a water treatment plant inlet. It can pass beneath walls and buildings. Crossing water pipes does not mix their contents.</s><r>Бледно-голубая труба, по которой сырая вода поступает из водозаборного насоса колодца или резервуара в сельскохозяйственные разбрызгиватели или на вход водоочистной станции. Он может проходить под стенами и зданиями. Пересечение водопроводных труб не приводит к смешиванию их содержимого.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_IrrigationPipe.label"><s>raw water pipe</s><r>труба сырой воды</r></e>
+  <e k="D" t="ThingDef" key="RMIW_IrrigationPipeBuried.description"><s>An underground pipe carrying raw water from a well or reservoir to agricultural sprinklers or a water treatment plant inlet. Crossing water pipes does not mix their contents.</s><r>Подземная труба, по которой сырая вода поступает из колодца или резервуара в сельскохозяйственные разбрызгиватели или на вход водоочистной станции. Пересечение водопроводных труб не приводит к смешиванию их содержимого.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_IrrigationPipeBuried.label"><s>buried raw water pipe</s><r>заглубленная труба с сырой водой</r></e>
+  <e k="D" t="ThingDef" key="RMIW_IrrigationPump.description"><s>A compact electric pump that draws water from a reservoir into raw-water pipes. Its intake must reach the reservoir.</s><r>Компактный электрический насос, перекачивающий воду из резервуара в трубы с сырой водой. Его водозабор должен достигать резервуара.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_IrrigationPump.label"><s>reservoir intake pump</s><r>всасывающий насос резервуара</r></e>
+  <e k="D" t="ThingDef" key="RMIW_IrrigationPumpLarge.description"><s>An electric pumping station with a broad intake and holding chamber. It draws reservoir water through its forward intake and supplies connected raw-water pipes.</s><r>Электронасосная станция с широкой приемно-сборной камерой. Он забирает воду из резервуара через передний водозабор и подает подключенные к нему трубы сырой воды.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_IrrigationPumpLarge.label"><s>large reservoir intake pump</s><r>всасывающий насос с большим резервуаром</r></e>
+  <e k="D" t="ThingDef" key="RMIW_IrrigationWallPump.description"><s>A cylindrical intake tower projecting into the reservoir. A short walkway joins it to a reinforced wall foundation that withstands the water pressure. Its electric pump draws reservoir water into connected raw-water pipes.</s><r>Цилиндрическая водозаборная башня, выступающая в резервуар. Короткий переход соединяет его с усиленным фундаментом стены, выдерживающим давление воды. Его электрический насос перекачивает воду из резервуара в подсоединенные трубы сырой воды.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_IrrigationWallPump.label"><s>reservoir intake tower</s><r>водозаборная башня резервуара</r></e>
+  <e k="D" t="ThingDef" key="RMIW_KitchenSink.description"><s>A sink for washing hands and utensils during food preparation. A clean-water supply reduces the risk of food poisoning when cooking at a nearby electric or fueled stove.
+
+The stove must be within three cells with an unobstructed line of sight. No electricity is needed. It cannot clean already-contaminated food, and extra sinks do not increase the benefit.</s><r>Раковина для мытья рук и посуды во время приготовления пищи. Наличие чистой воды снижает риск пищевого отравления при приготовлении пищи на ближайшей электрической или топливной плите.
+
+Плита должна находиться в пределах трех камер с беспрепятственной прямой видимостью. Никакого электричества не требуется. Он не может очистить уже загрязненную пищу, а дополнительные раковины не увеличивают пользу.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_KitchenSink.label"><s>kitchen sink</s><r>кухонная раковина</r></e>
+  <e k="D" t="ThingDef" key="RMIW_NarrowWall.description"><s>A thick reinforced wall with broad, smooth panels and a protected upper surface. Built to withstand heavy impacts.</s><r>Толстая армированная стена с широкими гладкими панелями и защищенной верхней поверхностью. Создан, чтобы выдерживать сильные удары.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_NarrowWall.label"><s>narrow reinforced wall</s><r>узкая армированная стена</r></e>
+  <e k="D" t="ThingDef" key="RMIW_PurifiedWater.description"><s>An old container once used to carry drinking water. It is no longer fit for use.</s><r>Старый контейнер, в котором когда-то хранили питьевую воду. Он больше не пригоден для использования.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_PurifiedWater.label"><s>worn water container</s><r>изношенный контейнер для воды</r></e>
+  <e k="D" t="ThingDef" key="RMIW_Riverbank.description"><s>A low embankment with a thick concrete cap and solid stone facing. It contains river water and guides it through open channels. Build it on shallow water, shallow or deep moving river water, firm ground or heavy bridges. It can support reinforced walls, and its level top allows people to cross without slowing down.</s><r>Невысокая насыпь с толстым бетонным верхом и прочной каменной облицовкой. Он содержит речную воду и направляет ее по открытым каналам. Стройте его на мелководье, мелкой или глубокой речной воде, твердой почве или тяжелых мостах. Он может поддерживать усиленные стены, а его ровный верх позволяет людям переходить дорогу, не замедляя скорость.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_Riverbank.label"><s>reinforced riverbank</s><r>укрепленный берег реки</r></e>
+  <e k="D" t="ThingDef" key="RMIW_Roe_Fish_Bass.description"><s>A small clutch of fertilized bass eggs, kept for stocking a freshwater pond. Keep cool until delivered to a fish farm.</s><r>Небольшая кладка оплодотворенных икринок окуня, которую хранят для зарыбления пресноводного пруда. Храните в прохладе до доставки на рыбную ферму.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_Roe_Fish_Bass.label"><s>fertilized bass roe</s><r>оплодотворенная икра окуня</r></e>
+  <e k="D" t="ThingDef" key="RMIW_Roe_Fish_Catfish.description"><s>A small clutch of fertilized catfish eggs, kept for stocking a freshwater pond. Keep cool until delivered to a fish farm.</s><r>Небольшая кладка оплодотворенной икры сома, которую хранят для зарыбления пресноводного пруда. Храните в прохладе до доставки на рыбную ферму.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_Roe_Fish_Catfish.label"><s>fertilized catfish roe</s><r>оплодотворенная икра сома</r></e>
+  <e k="D" t="ThingDef" key="RMIW_Roe_Fish_Piranha.description"><s>A small clutch of fertilized piranha eggs, kept for stocking a freshwater pond. Keep cool until delivered to a fish farm.</s><r>Небольшая кладка оплодотворенных яиц пираний, которую хранят для зарыбления пруда с пресной водой. Храните в прохладе до доставки на рыбную ферму.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_Roe_Fish_Piranha.label"><s>fertilized piranha roe</s><r>оплодотворенная икра пираньи</r></e>
+  <e k="D" t="ThingDef" key="RMIW_Roe_Fish_Salmon.description"><s>A small clutch of fertilized salmon eggs, kept for stocking a freshwater pond. Keep cool until delivered to a fish farm.</s><r>Небольшая кладка оплодотворенной икры лосося, предназначенная для зарыбления пресноводного пруда. Храните в прохладе до доставки на рыбную ферму.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_Roe_Fish_Salmon.label"><s>fertilized salmon roe</s><r>оплодотворенная икра лосося</r></e>
+  <e k="D" t="ThingDef" key="RMIW_Roe_Fish_Tilapia.description"><s>A small clutch of fertilized tilapia eggs, kept for stocking a freshwater pond. Keep cool until delivered to a fish farm.</s><r>Небольшая кладка оплодотворенных яиц тилапии, которую хранят для зарыбления пресноводного пруда. Храните в прохладе до доставки на рыбную ферму.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_Roe_Fish_Tilapia.label"><s>fertilized tilapia roe</s><r>оплодотворенная икра тилапии</r></e>
+  <e k="D" t="ThingDef" key="RMIW_Sluice.description"><s>A sluice combining a turbine generator, lifting winch and intake pump. Closing the gate stores reservoir water; releasing it drives the generator.
+
+The intake pump draws raw water from behind the gate into its built-in conduit. Generation and pumping can be controlled separately, and pumping requires electricity. Sluices sharing a reservoir draw from the same stored water.</s><r>Шлюз, сочетающий в себе турбогенератор, подъемную лебедку и водозаборный насос. Закрытие затвора сохраняет воду из резервуара; его отпускание приводит в движение генератор.
+
+Всасывающий насос всасывает сырую воду из-за затвора во встроенный трубопровод. Генерацией и перекачкой можно управлять отдельно, а для перекачки требуется электричество. Шлюзы, использующие общий резервуар, используют одну и ту же хранящуюся воду.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_Sluice.label"><s>hydroelectric sluice</s><r>гидроэлектрический шлюз</r></e>
+  <e k="D" t="ThingDef" key="RMIW_Sprinkler.description"><s>A pressure-driven agricultural sprinkler with three rotating arms. Fed by raw-water pipes, it gradually moistens soil within five cells, spreading outward from its base.
+
+Well-watered ground becomes fertile irrigated soil and dries from the edges when supply stops. Its spray also suppresses fires, but cannot pass through solid walls.</s><r>Сельскохозяйственный дождеватель с приводом под давлением и тремя вращающимися рычагами. Питаясь по трубам с сырой водой, он постепенно увлажняет почву в пределах пяти ячеек, распространяясь наружу от ее основания.
+
+Хорошо политая земля становится плодородной орошаемой почвой и высыхает с краев, когда подача прекращается. Его брызги также подавляют пожары, но не могут пройти сквозь твердые стены.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_Sprinkler.label"><s>irrigation sprinkler</s><r>спринклер для орошения</r></e>
+  <e k="D" t="ThingDef" key="RMIW_Wall.description"><s>A thick reinforced wall with broad, smooth panels and a protected upper surface. Built to withstand heavy impacts.</s><r>Толстая армированная стена с широкими гладкими панелями и защищенной верхней поверхностью. Создан, чтобы выдерживать сильные удары.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_Wall.label"><s>reinforced wall</s><r>усиленная стена</r></e>
+  <e k="D" t="ThingDef" key="RMIW_WallEnd.description"><s>A thick reinforced wall with broad, smooth panels and a protected upper surface. Built to withstand heavy impacts.</s><r>Толстая армированная стена с широкими гладкими панелями и защищенной верхней поверхностью. Создан, чтобы выдерживать сильные удары.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_WallEnd.label"><s>reinforced wall end</s><r>усиленный торец стены</r></e>
+  <e k="D" t="ThingDef" key="RMIW_WallL.description"><s>A thick reinforced wall with broad, smooth panels and a protected upper surface. Built to withstand heavy impacts.</s><r>Толстая армированная стена с широкими гладкими панелями и защищенной верхней поверхностью. Создан, чтобы выдерживать сильные удары.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_WallL.label"><s>reinforced wall corner</s><r>усиленный угол стены</r></e>
+  <e k="D" t="ThingDef" key="RMIW_WallShower.description"><s>A compact steel shower attached to a wall. It keeps a small reserve supplied by water pipes.
+
+A thorough wash restores hygiene and leaves the bather refreshed for a while. No electricity is needed. Leave space beneath the fitting for someone to stand.</s><r>Компактный стальной душ, прикрепленный к стене. Он сохраняет небольшой запас, подаваемый из водопровода.
+
+ Тщательная стирка восстанавливает гигиену и на некоторое время оставляет купающегося освеженным. Никакого электричества не требуется. Оставьте место под фитингом, чтобы кто-нибудь мог стоять.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_WallShower.label"><s>wall shower</s><r>настенный душ</r></e>
+  <e k="D" t="ThingDef" key="RMIW_WallT.description"><s>A thick reinforced wall with broad, smooth panels and a protected upper surface. Built to withstand heavy impacts.</s><r>Толстая армированная стена с широкими гладкими панелями и защищенной верхней поверхностью. Создан, чтобы выдерживать сильные удары.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_WallT.label"><s>reinforced wall T junction</s><r>т-образное соединение усиленной стены</r></e>
+  <e k="D" t="ThingDef" key="RMIW_WallX.description"><s>A thick reinforced wall with broad, smooth panels and a protected upper surface. Built to withstand heavy impacts.</s><r>Толстая армированная стена с широкими гладкими панелями и защищенной верхней поверхностью. Создан, чтобы выдерживать сильные удары.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_WallX.label"><s>reinforced wall cross junction</s><r>перемычка усиленной стены</r></e>
+  <e k="D" t="ThingDef" key="RMIW_WashingMachine.description"><s>An automatic washer for clothing worn by the dead. Haulers fill its internal compartment according to its storage settings.
+
+It needs electricity and clean water. Washing preserves quality and durability. Finished clothing is placed in a free nearby space; if the surroundings are blocked, it stays inside until space is available.</s><r>Автоматическая стиральная машина для одежды умерших. Самосвалы заполняют его внутренний отсек в соответствии с условиями хранения.
+
+Ему нужно электричество и чистая вода. Стирка сохраняет качество и долговечность. Готовую одежду размещают на свободном близлежащем месте; если окружение заблокировано, оно остается внутри, пока не освободится место.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_WashingMachine.label"><s>washing machine</s><r>стиральная машина</r></e>
+  <e k="D" t="ThingDef" key="RMIW_WaterCirculator.description"><s>A compact standing fan that circulates air and uses evaporating clean water to cool a room. Airflow can be set to low, medium or high.
+
+It stops using water when the room is cool enough. The fan keeps running as long as electricity is available, even if water runs out.</s><r>Компактный стоячий вентилятор, который обеспечивает циркуляцию воздуха и использует испаряющуюся чистую воду для охлаждения помещения. Воздушный поток можно установить на низкий, средний или высокий.
+
+Использование воды прекращается, когда в помещении становится достаточно прохладно. Вентилятор продолжает работать, пока есть электричество, даже если заканчивается вода.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_WaterCirculator.label"><s>circulator</s><r>циркулятор</r></e>
+  <e k="D" t="ThingDef" key="RMIW_WaterDispenser.description"><s>A drinking-water cooler fed by water pipes. Its upper tank keeps a reserve for thirsty colonists. It needs electricity and clean water. Leave room in front for someone to stand.</s><r>Охладитель питьевой воды, питаемый по водопроводным трубам. В его верхнем резервуаре хранится запас для жаждущих колонистов. Ему нужно электричество и чистая вода. Оставьте место впереди, чтобы кто-нибудь мог стоять.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_WaterDispenser.label"><s>water cooler</s><r>кулер для воды</r></e>
+  <e k="D" t="ThingDef" key="RMIW_WaterJug.description"><s>An old container once used to carry drinking water. It is no longer fit for use.</s><r>Старый контейнер, в котором когда-то хранили питьевую воду. Он больше не пригоден для использования.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_WaterJug.label"><s>worn water container</s><r>изношенный контейнер для воды</r></e>
+  <e k="D" t="ThingDef" key="RMIW_WaterPurifier.description"><s>A small settling basin with an integrated filter. Suspended sediment settles out of raw water as a central drive circulates it through treatment.
+
+Raw water enters through the pale-cyan inlet and clean water leaves through the blue outlet. The ports can turn to suit the pipe layout. While powered, the drive keeps turning and the plant treats water as connected facilities need it.</s><r>Небольшой отстойник со встроенным фильтром. Взвешенные осадки оседают из сырой воды, когда центральный привод циркулирует в процессе очистки.
+
+Сырая вода поступает через бледно-голубой вход, а чистая вода выходит через синий выход. Порты можно поворачивать в соответствии с расположением труб. При включении привод продолжает вращаться, и установка очищает воду по мере необходимости подключенных объектов.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_WaterPurifier.label"><s>small water treatment plant</s><r>небольшая станция очистки воды</r></e>
+  <e k="D" t="ThingDef" key="RMIW_WaterPurifierLarge.description"><s>A large settling basin and filter for treating substantial volumes of raw water. Its central drive circulates water while suspended sediment settles out.
+
+Raw water enters through the pale-cyan inlet and clean water leaves through the blue outlet. The ports can turn to suit the pipe layout. While powered, the drive keeps turning and the plant treats water as connected facilities need it.</s><r>Большой отстойник и фильтр для очистки значительных объемов сырой воды. Его центральный привод обеспечивает циркуляцию воды, в то время как взвешенные осадки оседают.
+
+Сырая вода поступает через бледно-голубой вход, а чистая вода выходит через синий выход. Порты можно поворачивать в соответствии с расположением труб. При включении привод продолжает вращаться, и установка очищает воду по мере необходимости подключенных объектов.</r></e>
+  <e k="D" t="ThingDef" key="RMIW_WaterPurifierLarge.label"><s>large water treatment plant</s><r>большая водоочистная станция</r></e>
+  <e k="D" t="ThoughtDef" key="RMIW_RefreshedShower.stages.0.description"><s>A short shower left me feeling refreshed.</s><r>Короткий душ заставил меня почувствовать себя отдохнувшим.</r></e>
+  <e k="D" t="ThoughtDef" key="RMIW_RefreshedShower.stages.0.label"><s>refreshing shower</s><r>освежающий душ</r></e>
+  <e k="D" t="ThoughtDef" key="RMIW_Thirsty.stages.0.description"><s>I could use a drink of clean water.</s><r>Мне бы не помешало выпить чистой воды.</r></e>
+  <e k="D" t="ThoughtDef" key="RMIW_Thirsty.stages.0.label"><s>thirsty</s><r>испытывающий жажду</r></e>
+  <e k="D" t="ThoughtDef" key="RMIW_Thirsty.stages.1.description"><s>My mouth is terribly dry. I need some clean water.</s><r>Во рту ужасно сухо. Мне нужна чистая вода.</r></e>
+  <e k="D" t="ThoughtDef" key="RMIW_Thirsty.stages.1.label"><s>very thirsty</s><r>очень хочу пить</r></e>
+  <e k="D" t="WorkGiverDef" key="RMIW_ManageFishFarm.gerund"><s>managing the fish farm</s><r>управление рыбной фермой</r></e>
+  <e k="D" t="WorkGiverDef" key="RMIW_ManageFishFarm.label"><s>manage fish farms</s><r>управлять рыбными фермами</r></e>
+  <e k="D" t="WorkGiverDef" key="RMIW_ManageFishFarm.verb"><s>manage</s><r>управлять</r></e>
+  <e k="K" key="RMIW_Adjust"><s>Adjust opening</s><r>Отрегулировать открытие</r></e>
+  <e k="K" key="RMIW_AdjustDesc"><s>Set the height of the water gate. A wider opening releases more water.</s><r>Установите высоту водяных ворот. Более широкое отверстие выпускает больше воды.</r></e>
+  <e k="K" key="RMIW_AutoBoundary"><s>Automatic inlet boundary</s><r>Автоматическая граница впуска</r></e>
+  <e k="K" key="RMIW_AutoBoundaryDesc"><s>Clear the manual boundary and include all upstream land enclosed by mountains and walls, including wide valley sections and the upstream map edge.</s><r>Очистите установленную вручную границу и включите всю территорию выше по течению, окруженную горами и стенами, включая широкие участки долины и край карты вверх по течению.</r></e>
+  <e k="K" key="RMIW_BoundaryRange"><s>Select an in-bounds cell upstream of the intake. The construction-restricted border and outermost row are allowed.</s><r>Выберите входную ячейку перед водозабором. Разрешены граница с ограниченным строительством и крайний ряд.</r></e>
+  <e k="K" key="RMIW_BridgeRiverbankGround"><s>Must be built on water, firm ground or a bridge.</s><r>Должен быть построен на воде, твердой земле или мосте.</r></e>
+  <e k="K" key="RMIW_CeilingRequired"><s>Requires a ceiling (roof)</s><r>Требуется потолок (крыша)</r></e>
+  <e k="K" key="RMIW_CleanInPlant"><s>Clean water in plant: {0} L</s><r>Чистая вода на заводе: {0} л</r></e>
+  <e k="K" key="RMIW_CleanOutlet"><s>Clean outlet</s><r>Чистая розетка</r></e>
+  <e k="K" key="RMIW_CleanStorage"><s>Stored clean water: {0} / {1} L</s><r>Запас чистой воды: {0} / {1} л.</r></e>
+  <e k="K" key="RMIW_CleanWaterEmpty"><s>Waiting for piped clean water</s><r>В ожидании чистой воды из водопровода</r></e>
+  <e k="K" key="RMIW_CleanWaterPipeStatus"><s>Clean water pipeline</s><r>Трубопровод чистой воды</r></e>
+  <e k="K" key="RMIW_Close"><s>Close sluice</s><r>Закрыть шлюз</r></e>
+  <e k="K" key="RMIW_CloseDesc"><s>Lower the panel to stop the discharge.</s><r>Опустите панель, чтобы остановить выброс.</r></e>
+  <e k="K" key="RMIW_Closed"><s>Sluice closed</s><r>Шлюз закрыт</r></e>
+  <e k="K" key="RMIW_DBHConnectorReady"><s>Clean-water buffer for hygiene plumbing</s><r>Буфер чистой воды для гигиенической сантехники</r></e>
+  <e k="K" key="RMIW_DBHContaminated"><s>Contaminated buffer: clean-water intake stopped</s><r>Загрязненный буфер: прекращен забор чистой воды.</r></e>
+  <e k="K" key="RMIW_DBHExporting"><s>Receiving clean water for hygiene plumbing</s><r>Получение чистой воды для гигиенического водопровода</r></e>
+  <e k="K" key="RMIW_DeconstructWaterPipes"><s>Deconstruct water pipes</s><r>Разобрать водопроводные трубы</r></e>
+  <e k="K" key="RMIW_DeconstructWaterPipesDesc"><s>Designate exposed and buried raw-water and water pipes for deconstruction. Drag to select multiple cells. Buildings and walls above them remain intact. Open Water infrastructure in the architect menu to reveal hidden and covered pipes.</s><r>Назначьте открытые и подземные трубы сырой воды и водопровода для демонтажа. Перетащите, чтобы выбрать несколько ячеек. Здания и стены над ними остались нетронутыми. Инфраструктура открытой воды в меню архитектора, чтобы выявить скрытые и закрытые трубы.</r></e>
+  <e k="K" key="RMIW_Discharging"><s>Discharging</s><r>Разгрузка</r></e>
+  <e k="K" key="RMIW_DispenserNeedsJug"><s>Waiting for piped clean water</s><r>В ожидании чистой воды из водопровода</r></e>
+  <e k="K" key="RMIW_DispenserReady"><s>Ready to drink</s><r>Готов пить</r></e>
+  <e k="K" key="RMIW_DispenserStorage"><s>Stored drinking water: {0} / {1} L</s><r>Хранящаяся питьевая вода: {0} / {1} л</r></e>
+  <e k="K" key="RMIW_DrainUnavailable"><s>No drainage: connect an operational sewage outlet or treatment facility.</s><r>Нет дренажа: подключить действующую канализационную систему или очистное сооружение.</r></e>
+  <e k="K" key="RMIW_DrinkAtWell"><s>Drink from well</s><r>Пить из колодца</r></e>
+  <e k="K" key="RMIW_DrinkUnavailable"><s>Cannot drink: check water, power, access and hydration</s><r>Не могу пить: проверьте воду, электроэнергию, доступ и гидратацию.</r></e>
+  <e k="K" key="RMIW_DrinkWater"><s>Drink water</s><r>Пить воду</r></e>
+  <e k="K" key="RMIW_DrowningWarning"><s>{0} is submerged in a full reservoir. Rescue them from deep water or lower the water level.</s><r>{0} погружен в полный резервуар. Спасите их с глубокой воды или понизьте уровень воды.</r></e>
+  <e k="K" key="RMIW_FanCirculating"><s>Air circulation (evaporative cooling paused)</s><r>Циркуляция воздуха (испарительное охлаждение приостановлено)</r></e>
+  <e k="K" key="RMIW_FanCooling"><s>Evaporative cooling (clean water 2 L/s)</s><r>Испарительное охлаждение (чистая вода 2 л/с)</r></e>
+  <e k="K" key="RMIW_FanDryCirculating"><s>Air circulation (no cooling water)</s><r>Циркуляция воздуха (без охлаждающей воды)</r></e>
+  <e k="K" key="RMIW_FanNoRoom"><s>No enclosed room to cool</s><r>Нет закрытого помещения для охлаждения</r></e>
+  <e k="K" key="RMIW_FanWindDesc"><s>Select airflow strength. Stronger airflow cools the room faster and uses more power.</s><r>Выберите силу воздушного потока. Более сильный поток воздуха охлаждает помещение быстрее и потребляет больше энергии.</r></e>
+  <e k="K" key="RMIW_FanWindHigh"><s>High</s><r>Высокий</r></e>
+  <e k="K" key="RMIW_FanWindLow"><s>Low</s><r>Низкий</r></e>
+  <e k="K" key="RMIW_FanWindMedium"><s>Medium</s><r>Середина</r></e>
+  <e k="K" key="RMIW_FanWindSetting"><s>Airflow: {0}</s><r>Воздушный поток: {0}</r></e>
+  <e k="K" key="RMIW_FeederAmbiguous"><s>Touches multiple ponds: move toward the pond to feed</s><r>Касается нескольких прудов: подойдите к пруду, чтобы покормиться.</r></e>
+  <e k="K" key="RMIW_FeederDryGround"><s>Build on water, a bridge or firm ground.</s><r>Стройте на воде, мосте или твердой земле.</r></e>
+  <e k="K" key="RMIW_FeederEmpty"><s>No feed: check storage settings and hauling work</s><r>Нет корма: проверьте настройки хранилища и работу по транспортировке.</r></e>
+  <e k="K" key="RMIW_FeederFlooded"><s>Feeder platform is unavailable</s><r>Платформа подачи недоступна</r></e>
+  <e k="K" key="RMIW_FeederNoPond"><s>No pond connected: place inside or on the edge of a marked pond</s><r>Пруд не подключен: разместите внутри или на краю отмеченного пруда.</r></e>
+  <e k="K" key="RMIW_FeederNoPower"><s>No power</s><r>Нет мощности</r></e>
+  <e k="K" key="RMIW_FeederOff"><s>Feeding switched off</s><r>Кормление отключено</r></e>
+  <e k="K" key="RMIW_FeederReady"><s>Automatic feeding ready</s><r>Автоматическая подача готова</r></e>
+  <e k="K" key="RMIW_FeederStored"><s>Stored feed: {0} nutrition / Kibble, rice, corn or hay</s><r>Запасенный корм: {0} питательная ценность / сухой корм, рис, кукуруза или сено.</r></e>
+  <e k="K" key="RMIW_FireActive"><s>Suppressing fire (2 L/s)</s><r>Подавление огня (2 л/с)</r></e>
+  <e k="K" key="RMIW_FireRadius"><s>Fire suppression radius: {0} cells</s><r>Радиус пожаротушения: {0} ячеек</r></e>
+  <e k="K" key="RMIW_FireStandby"><s>Monitoring for fire (no water consumed)</s><r>Мониторинг пожара (вода не потребляется)</r></e>
+  <e k="K" key="RMIW_FishBarrierWater"><s>Must be built over water.</s><r>Должен быть построен над водой.</r></e>
+  <e k="K" key="RMIW_FishDevHatchDesc"><s>Hatch this marker's stocked eggs into fry immediately. Stock count, stored feed and other markers stay unchanged.</s><r>Немедленно вылупите мальков из икры этого маркера. Количество запасов, сохраненный корм и другие маркеры остаются неизменными.</r></e>
+  <e k="K" key="RMIW_FishDevHatchLabel"><s>DEV: Hatch eggs</s><r>РАЗРАБОТЧИК: Высиживать яйца</r></e>
+  <e k="K" key="RMIW_FishDevMatureDesc"><s>Mature this marker's eggs and fry to their species' harvest age. Enable adult harvesting for handlers to collect them.</s><r>Созрейте яйца этого маркера и поджарьте до возраста урожая своего вида. Включите сбор урожая взрослыми людьми, чтобы их могли собирать обработчики.</r></e>
+  <e k="K" key="RMIW_FishDevMatureLabel"><s>DEV: Mature fish</s><r>РАЗРАБОТЧИК: зрелая рыба</r></e>
+  <e k="K" key="RMIW_FishDevNeedPond"><s>Place the marker inside an enclosed pond with at least 16 water cells.</s><r>Поместите маркер в закрытый пруд, содержащий не менее 16 ячеек с водой.</r></e>
+  <e k="K" key="RMIW_FishDevNoEggs"><s>No stocked eggs. Deliver roe first.</s><r>Никаких запасенных яиц. Сначала доставьте икру.</r></e>
+  <e k="K" key="RMIW_FishDevNoYoung"><s>No eggs or fry to mature.</s><r>Никаких яиц и жареного мяса для созревания.</r></e>
+  <e k="K" key="RMIW_FishHarvest"><s>Harvest adults</s><r>Урожай взрослых особей</r></e>
+  <e k="K" key="RMIW_FishHarvestDesc"><s>Harvest adult fish and collect one matching roe bundle for every four adults. Partial harvests carry over.</s><r>Выловите взрослую рыбу и соберите по одной связке икры на каждые четыре взрослых особи. Частичный урожай переносится.</r></e>
+  <e k="K" key="RMIW_FishSpecies"><s>Fish species</s><r>Виды рыб</r></e>
+  <e k="K" key="RMIW_FishSpeciesDesc"><s>Choose a species for an empty pond. Handlers deliver the matching fertilized roe.</s><r>Выбирайте вид для пустого пруда. Обработчики доставляют соответствующую оплодотворенную икру.</r></e>
+  <e k="K" key="RMIW_FishStock"><s>Stock roe</s><r>Икра</r></e>
+  <e k="K" key="RMIW_FishStockDesc"><s>Allow handlers to deliver the selected roe while there is room. Each clutch raises four fish.</s><r>Позвольте проводникам доставить выбранную икру, пока есть место. Каждая кладка приносит по четыре рыбы.</r></e>
+  <e k="K" key="RMIW_Flow"><s>Discharge: {0} L/s</s><r>Разряд: {0} л/с</r></e>
+  <e k="K" key="RMIW_Generation"><s>Generate power</s><r>Генерировать энергию</r></e>
+  <e k="K" key="RMIW_GenerationDesc"><s>Generate electricity from released water. Turn off to bypass the turbines and release water only. The gate opening stays unchanged.</s><r>Вырабатывать электроэнергию из сбрасываемой воды. Выключите, чтобы обойти турбины и спустить только воду. Открытие ворот остается неизменным.</r></e>
+  <e k="K" key="RMIW_Inflow"><s>Natural inflow: {0} L/s</s><r>Естественный приток: {0} л/с</r></e>
+  <e k="K" key="RMIW_InvalidGround"><s>This terrain cannot support the facility.</s><r>Эта местность не может поддерживать объект.</r></e>
+  <e k="K" key="RMIW_IrrigationConnected"><s>Facilities requesting water: {0}</s><r>Объекты, требующие воды: {0}</r></e>
+  <e k="K" key="RMIW_IrrigationNoDemand"><s>No facilities currently requesting water</s><r>Ни один объект в настоящее время не запрашивает воду</r></e>
+  <e k="K" key="RMIW_IrrigationNoPower"><s>No power</s><r>Нет мощности</r></e>
+  <e k="K" key="RMIW_IrrigationNoSource"><s>No reservoir water at intake</s><r>Нет воды из резервуара на входе</r></e>
+  <e k="K" key="RMIW_IrrigationNoWater"><s>Insufficient reservoir water or supply</s><r>Недостаточно воды в резервуаре или запасе</r></e>
+  <e k="K" key="RMIW_IrrigationOff"><s>Switched off</s><r>Выключено</r></e>
+  <e k="K" key="RMIW_IrrigationPipeStatus"><s>Raw water pipeline</s><r>Трубопровод сырой воды</r></e>
+  <e k="K" key="RMIW_IrrigationPumpFlow"><s>Pumping: {0} L/s</s><r>Накачка: {0} л/с</r></e>
+  <e k="K" key="RMIW_IrrigationRadius"><s>Watering radius: {0} cells</s><r>Радиус полива: {0} ячеек</r></e>
+  <e k="K" key="RMIW_IrrigationRunning"><s>Supplying water</s><r>Подача воды</r></e>
+  <e k="K" key="RMIW_Leaking"><s>Boundary open: stored water is draining</s><r>Граница открыта: накопленная вода сливается</r></e>
+  <e k="K" key="RMIW_MenuAquaculture"><s>Aquaculture</s><r>Аквакультура</r></e>
+  <e k="K" key="RMIW_MenuDam"><s>Dam structures</s><r>Плотинные сооружения</r></e>
+  <e k="K" key="RMIW_MenuDomestic"><s>Utilities</s><r>Утилиты</r></e>
+  <e k="K" key="RMIW_MenuIrrigation"><s>Irrigation</s><r>Орошение</r></e>
+  <e k="K" key="RMIW_MenuTreatment"><s>Treatment</s><r>Уход</r></e>
+  <e k="K" key="RMIW_NoHead"><s>Waiting: insufficient stored water or level difference</s><r>Ожидание: недостаточно запасенной воды или разница уровней.</r></e>
+  <e k="K" key="RMIW_NoReservoir"><s>No reservoir: check upstream walls, mountains and river inlet.</s><r>Водохранилища нет: проверьте стены, расположенные вверх по течению, горы и устье реки.</r></e>
+  <e k="K" key="RMIW_NoWater"><s>No water at the intake</s><r>Нет воды на входе</r></e>
+  <e k="K" key="RMIW_Open"><s>Open sluice</s><r>Открытый шлюз</r></e>
+  <e k="K" key="RMIW_OpenDesc"><s>Raise the panel fully to release water.</s><r>Полностью поднимите панель, чтобы выпустить воду.</r></e>
+  <e k="K" key="RMIW_Opening"><s>Opening: {0}% → {1}%</s><r>Открытие: {0}% → {1}%</r></e>
+  <e k="K" key="RMIW_OutOfBounds"><s>The facility and its inlet and outlet must be inside the map.</s><r>Объект, а также его вход и выход должны находиться внутри карты.</r></e>
+  <e k="K" key="RMIW_OutletBlocked"><s>Outlet blocked</s><r>Розетка заблокирована</r></e>
+  <e k="K" key="RMIW_Percent"><s>Open {0}%</s><r>Открыто {0}%</r></e>
+  <e k="K" key="RMIW_PondCapacity"><s>Water: {0} cells / Stock: {1} / Capacity: {2}</s><r>Вода: {0} ячеек / Запас: {1} / Емкость: {2}</r></e>
+  <e k="K" key="RMIW_PondCrowded"><s>Overcrowded: stock at risk</s><r>Переполнено: акции под угрозой</r></e>
+  <e k="K" key="RMIW_PondDry"><s>No water inside the enclosure</s><r>Нет воды внутри корпуса</r></e>
+  <e k="K" key="RMIW_PondFeedGuide"><s>Store feed in an automatic fish feeder; haulers keep it supplied.</s><r>Храните корм в автоматической кормушке для рыбы; перевозчики держат его в запасе.</r></e>
+  <e k="K" key="RMIW_PondFeederSupply"><s>Automatic feeders: {0} / Stored feed: {1} nutrition</s><r>Автоматические кормушки: {0} / Запасной корм: {1} питательность</r></e>
+  <e k="K" key="RMIW_PondHungry"><s>Feed shortage: growth slowed</s><r>Нехватка кормов: рост замедлился</r></e>
+  <e k="K" key="RMIW_PondLegacyFeed"><s>Remaining reserved feed: {0} nutrition</s><r>Оставшийся зарезервированный корм: {0} питание.</r></e>
+  <e k="K" key="RMIW_PondLosses"><s>Lost fish: {0}</s><r>Потерянная рыба: {0}</r></e>
+  <e k="K" key="RMIW_PondMarkerHarvest"><s>Manage stocking and harvest at the fish farm marker.</s><r>Управляйте зарыблением и сбором урожая на рыбной ферме.</r></e>
+  <e k="K" key="RMIW_PondNoStock"><s>No stocked fish</s><r>Нет зарыбленной рыбы</r></e>
+  <e k="K" key="RMIW_PondOccupied"><s>Harvest the current stock first.</s><r>Сначала соберите текущий запас.</r></e>
+  <e k="K" key="RMIW_PondOpen"><s>Enclosure incomplete: existing stock may escape</s><r>Вложение незавершенное: имеющиеся запасы могут ускользнуть</r></e>
+  <e k="K" key="RMIW_PondReady"><s>Pond managed</s><r>Пруд управляемый</r></e>
+  <e k="K" key="RMIW_PondRelocate"><s>Reinstall the marker inside an enclosed pond. Existing stock is preserved until then.</s><r>Переустановите маркер внутри закрытого пруда. Существующие запасы сохраняются до тех пор.</r></e>
+  <e k="K" key="RMIW_PondRoeYield"><s>Harvest yield: 1 roe bundle per {0} adult fish</s><r>Урожай: 1 связка икры на {0} взрослую рыбу.</r></e>
+  <e k="K" key="RMIW_PondSmall"><s>Insufficient water: at least 16 cells required</s><r>Недостаточно воды: требуется не менее 16 ячеек.</r></e>
+  <e k="K" key="RMIW_PondStock"><s>Incubating: {0} / Fry: {1} / Adults: {2}</s><r>Инкубация: {0} / Мальки: {1} / Взрослые особи: {2}</r></e>
+  <e k="K" key="RMIW_PondWaterStock"><s>Farmed fish: {0} ({1}/{2})</s><r>Выращенная рыба: {0} ({1}/{2})</r></e>
+  <e k="K" key="RMIW_PortRotationBlocked"><s>The rotated ports would be outside the map.</s><r>Повернутые порты будут находиться за пределами карты.</r></e>
+  <e k="K" key="RMIW_PumpPower"><s>Pump consumption: {0} W (included in net output)</s><r>Потребление насоса: {0} Вт (входит в чистую мощность)</r></e>
+  <e k="K" key="RMIW_Pumping"><s>Pump raw water</s><r>Насос сырой воды</r></e>
+  <e k="K" key="RMIW_PumpingDesc"><s>Draw raw water from the reservoir behind this sluice into connected pipes. Operates independently of discharge and generation, using 350 W while pumping.</s><r>Наберите сырую воду из резервуара за этим шлюзом в соединенные трубы. Работает независимо от сброса и генерации, используя при накачке мощность 350 Вт.</r></e>
+  <e k="K" key="RMIW_PurifierActive"><s>Supplying clean water</s><r>Поставка чистой воды</r></e>
+  <e k="K" key="RMIW_PurifierPorts"><s>Pale-cyan inlet: raw pipe / Blue outlet: clean pipe</s><r>Бледно-голубой вход: необработанная труба / Синий выход: чистая труба</r></e>
+  <e k="K" key="RMIW_PurifierProgress"><s>Filtering progress: {0} / {1} L</s><r>Ход фильтрации: {0} / {1} L</r></e>
+  <e k="K" key="RMIW_PurifierStandby"><s>Waiting for clean demand, storage space or raw supply</s><r>Ожидание чистого спроса, места для хранения или поставок сырья</r></e>
+  <e k="K" key="RMIW_RawInlet"><s>Raw inlet</s><r>Сырой вход</r></e>
+  <e k="K" key="RMIW_Rescan"><s>Rescan reservoir</s><r>Повторное сканирование резервуара</r></e>
+  <e k="K" key="RMIW_RescanDesc"><s>Recheck the upstream region enclosed by walls and mountains. Sluices on the same reservoir share its storage.</s><r>Еще раз проверьте регион вверх по течению, окруженный стенами и горами. Шлюзы на одном водохранилище делят его хранилище.</r></e>
+  <e k="K" key="RMIW_Reservoir"><s>Storage: {0}% / area: {1} cells
+Water: {2} / {3} L</s><r>Хранение: {0}%/площадь: {1} ячеек
+Вода: {2} / {3} л</r></e>
+  <e k="K" key="RMIW_RiverAbsent"><s>No connected natural river found</s><r>Не найдена связанная естественная река</r></e>
+  <e k="K" key="RMIW_RiverBlocked"><s>Downstream blocked: leave an opening between the banks.</s><r>Ниже по течению заблокировано: оставьте проход между берегами.</r></e>
+  <e k="K" key="RMIW_RiverBoundary"><s>Upstream boundary: {0} cells from intake (row included)</s><r>Граница вверх по течению: {0} клеток от забора (включая ряд)</r></e>
+  <e k="K" key="RMIW_RiverConnected"><s>Downstream course connected to the map outlet</s><r>Курс вниз по течению, подключенный к розетке карты</r></e>
+  <e k="K" key="RMIW_RiverDiverted"><s>River diverted around the banks</s><r>Река развернулась по берегам</r></e>
+  <e k="K" key="RMIW_RiverFallback"><s>No downstream river connection: discharge reaches up to 6 cells</s><r>Нет связи с рекой ниже по течению: расход достигает до 6 ячеек.</r></e>
+  <e k="K" key="RMIW_RiverNatural"><s>Original river course maintained</s><r>Первоначальное русло реки сохранено</r></e>
+  <e k="K" key="RMIW_RiverUnresolved"><s>River inlet and outlet not found</s><r>Вход и выход реки не найдены</r></e>
+  <e k="K" key="RMIW_RiverWaiting"><s>Downstream course awaiting discharge</s><r>Курс вниз по течению ожидает выписки</r></e>
+  <e k="K" key="RMIW_RiverbankGround"><s>Build riverbanks on shallow water, moving river water or firm ground.</s><r>Стройте берега рек на мелководье, на движущейся речной воде или на твердой почве.</r></e>
+  <e k="K" key="RMIW_RotateWaterPorts"><s>Rotate water ports</s><r>Поворот водяных портов</r></e>
+  <e k="K" key="RMIW_RotateWaterPortsDesc"><s>Turn the raw-water inlet and clean-water outlet 90 degrees clockwise without moving the building. Reconnect pipes at the new marked cells.</s><r>Поверните вход сырой воды и выход чистой воды на 90 градусов по часовой стрелке, не перемещая здание. Подсоедините трубы в новых отмеченных ячейках.</r></e>
+  <e k="K" key="RMIW_SetBoundary"><s>Set upstream boundary</s><r>Установить границу вверх по течению</r></e>
+  <e k="K" key="RMIW_SetBoundaryDesc"><s>Click an upstream map cell. The construction-restricted border and outermost map row are selectable. Water includes the selected row. Mountains or walls must enclose the sides and downstream boundary.</s><r>Щелкните ячейку карты выше по течению. Можно выбрать границу с ограниченным строительством и крайнюю строку карты. Вода включает выбранную строку. Горы или стены должны окружать боковые стороны и границу вниз по течению.</r></e>
+  <e k="K" key="RMIW_ShowerNeedsWall"><s>Requires a supporting wall</s><r>Требуется несущая стена</r></e>
+  <e k="K" key="RMIW_ShowerReady"><s>Ready for a shower</s><r>Готов принять душ</r></e>
+  <e k="K" key="RMIW_ShowerUnavailable"><s>Cannot shower: check wall, clean water and access</s><r>Невозможно принять душ: проверьте стену, чистую воду и доступ.</r></e>
+  <e k="K" key="RMIW_SinkReady"><s>Cooking hygiene ready (food poisoning chance ×50%)</s><r>Гигиена приготовления пищи готова (вероятность пищевого отравления ×50%)</r></e>
+  <e k="K" key="RMIW_SterilizationActive"><s>Water network sterilization active</s><r>Стерилизация водопроводной сети активна</r></e>
+  <e k="K" key="RMIW_SterilizationDisconnected"><s>Water network sterilization pending · connect outlet</s><r>Ожидается стерилизация водопроводной сети · подключить розетку</r></e>
+  <e k="K" key="RMIW_SterilizationStopped"><s>Water network sterilization stopped</s><r>Стерилизация водопроводной сети остановлена</r></e>
+  <e k="K" key="RMIW_TakeShower"><s>Take a shower (20 L clean water)</s><r>Примите душ (20 л чистой воды).</r></e>
+  <e k="K" key="RMIW_TankReady"><s>Clean storage ready</s><r>Чистое хранилище готово</r></e>
+  <e k="K" key="RMIW_Target"><s>Target opening: {0}%</s><r>Target открытие: {0}%</r></e>
+  <e k="K" key="RMIW_TreatmentRate"><s>Clean-water treatment: {0} / {1} L/s</s><r>Очистка чистой воды: {0} / {1} л/с</r></e>
+  <e k="K" key="RMIW_TurbineBypass"><s>Turbines: bypass (generation disabled)</s><r>Турбины: байпас (генерация отключена)</r></e>
+  <e k="K" key="RMIW_TurbineEnabled"><s>Turbines: generation enabled (up to 10000 W)</s><r>Турбины: включена генерация (до 10000 Вт)</r></e>
+  <e k="K" key="RMIW_WasherNoLaundry"><s>Waiting for clothing to wash</s><r>Ожидание стирки одежды</r></e>
+  <e k="K" key="RMIW_WasherProgress"><s>Wash progress: {0} / {1} L</s><r>Ход стирки: {0} / {1} L</r></e>
+  <e k="K" key="RMIW_WasherRunning"><s>Washing apparel</s><r>Стирка одежды</r></e>
+  <e k="K" key="RMIW_WellInvalidGround"><s>Requires solid ground. Wells cannot be dug in water, on bridges or on ice.</s><r>Требует твердой почвы. Колодцы нельзя рыть в воде, на мостах или на льду.</r></e>
+  <e k="K" key="RMIW_WellManual"><s>Hand drawing available · automatic pump unpowered</s><r>Доступен чертеж от руки · автоматический насос отключен от электропитания</r></e>
+  <e k="K" key="RMIW_WellPumpStopped"><s>Hand drawing available · automatic pump stopped</s><r>Доступен рисунок от руки · автоматический насос остановлен</r></e>
+  <e k="K" key="RMIW_WellRate"><s>Groundwater recharge: {0} L/s · maximum pump flow: {1} L/s</s><r>Пополнение грунтовых вод: {0} л/с · максимальный расход насоса: {1} л/с</r></e>
+  <e k="K" key="RMIW_WellReady"><s>Ready to draw water</s><r>Готов набрать воду</r></e>
+  <e k="K" key="RMIW_WellRefilling"><s>Groundwater collecting</s><r>Сбор подземных вод</r></e>
+  <e k="K" key="RMIW_WellStorage"><s>Well reserve: {0} / {1} L</s><r>Запас скважины: {0} / {1} L</r></e>
+  <e k="K" key="RMIW_WrongDirection"><s>Face the outlet downstream, along the river flow.</s><r>Лицом к выходу вниз по течению, вдоль течения реки.</r></e>
+</AutoTranslateCache>
