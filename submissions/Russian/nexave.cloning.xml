@@ -1,0 +1,600 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="nexave.cloning" name="Nexave's Cloning" language="Russian" version="1">
+  <e k="D" t="HediffDef" key="NC_CloneRecovery.description"><s>Temporary unconsciousness after leaving a cloning tank. The clone can be carried to a bed and wakes naturally when recovery ends. This effect causes no injury.</s><r>Временное бессознательное состояние после выхода из резервуара для клонирования. Клона можно перенести в кровать, и он естественным образом просыпается, когда выздоровление заканчивается. Этот эффект не вызывает травм.</r></e>
+  <e k="D" t="HediffDef" key="NC_CloneRecovery.label"><s>post-incubation recovery</s><r>постинкубационное восстановление</r></e>
+  <e k="D" t="JobDef" key="SCD_AnalyzeDNA.reportString"><s>Decoding DNA at TargetB.</s><r>Расшифровка ДНК по адресу TargetB.</r></e>
+  <e k="D" t="JobDef" key="SCD_CreateTemplateDisk.reportString"><s>Creating template disk at TargetB.</s><r>Создание диска шаблона в TargetB.</r></e>
+  <e k="D" t="JobDef" key="SCD_EnterDNACollector.reportString"><s>Entering DNA collector.</s><r>Вход в сборщик ДНК.</r></e>
+  <e k="D" t="JobDef" key="SCD_FieldExtractDNA.reportString"><s>Collecting donor DNA.</s><r>Сбор донорской ДНК.</r></e>
+  <e k="D" t="JobDef" key="SCD_LoadBiogel.reportString"><s>Loading clonogenic biogel.</s><r>Загрузка клоногенного биогеля.</r></e>
+  <e k="D" t="JobDef" key="SCD_LoadCloneDNA.reportString"><s>Loading clone DNA into TargetB.</s><r>Загрузка ДНК клона в TargetB.</r></e>
+  <e k="D" t="JobDef" key="SCD_LoadCopyDNA.reportString"><s>Loading DNA for duplication.</s><r>Загрузка ДНК для дублирования.</r></e>
+  <e k="D" t="JobDef" key="SCD_LoadTemplateDisk.reportString"><s>Installing template disk in TargetB.</s><r>Установка диска шаблона в TargetB.</r></e>
+  <e k="D" t="JobDef" key="SCD_ReleaseClones.reportString"><s>Releasing ready clones from TargetA.</s><r>Выпуск готовых клонов из TargetA.</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.description"><s>Unlock construction of a clone center with four independent tanks.</s><r>Разблокируйте строительство центра клонов с четырьмя независимыми резервуарами.</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.0"><s>subject-&gt;innovation's path</s><r>subject-&gt;путь инноваций</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.1"><s>subject_story-&gt;unveiled simple truths behind complex phenomena</s><r>subject_story-&gt;раскрыл простые истины, стоящие за сложными явлениями</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.10"><s>subject-&gt;seeds of tomorrow</s><r>subject-&gt;семена завтрашнего дня</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.11"><s>subject_story-&gt;planted ideas that would grow into transformative solutions</s><r>subject_story-&gt;посадил идеи, которые переросли в преобразующие решения</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.12"><s>subject_story-&gt;cultivated a garden of knowledge, ripe with potential</s><r>subject_story-&gt;возделывал сад знаний, полный потенциала</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.13"><s>subject_story-&gt;nurtured the roots of change with care and foresight</s><r>subject_story-&gt;заботливо и дальновидно взращивали корни перемен</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.14"><s>subject_gerund-&gt;sowing the future with today’s discoveries</s><r>subject_gerund-&gt;сея будущее с сегодняшними открытиями</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.15"><s>subject-&gt;the ripple of curiosity</s><r>subject-&gt;волна любопытства</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.16"><s>subject_story-&gt;set forth waves of inquiry that echoed through time</s><r>subject_story-&gt;излагать волны исследований, которые эхом отдавались во времени</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.17"><s>subject_story-&gt;dropped pebbles of innovation into the pond of knowledge</s><r>subject_story-&gt;бросил камешки инноваций в пруд знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.18"><s>subject_story-&gt;watched as one question led to another, expanding the circle of understanding</s><r>subject_story-&gt;наблюдал, как один вопрос влек за собой другой, расширяя круг понимания</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.19"><s>subject_gerund-&gt;casting stones to create waves of progress</s><r>subject_gerund-&gt;бросать камни для создания волн прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.2"><s>subject_story-&gt;simplified the intricate to make way for practical applications</s><r>subject_story-&gt;упростил сложную задачу, освободив место для практического применения</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.20"><s>subject-&gt;the alchemy of progress</s><r>subject-&gt;алхимия прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.21"><s>subject_story-&gt;merged disparate disciplines to unlock new realms of possibility</s><r>subject_story-&gt;объединили разрозненные дисциплины, чтобы открыть новые сферы возможностей</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.22"><s>subject_story-&gt;turned the impossible into the inevitable through sheer ingenuity</s><r>subject_story-&gt;превратил невозможное в неизбежное благодаря своей изобретательности</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.23"><s>subject_story-&gt;crafted solutions that reshaped the understanding of what's achievable</s><r>subject_story-&gt;разработанные решения, которые изменили понимание того, что достижимо</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.24"><s>subject_gerund-&gt;blending science and magic into the fabric of reality</s><r>subject_gerund-&gt;смешивание науки и магии в ткань реальности</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.25"><s>subject-&gt;the tapestry of discovery</s><r>subject-&gt;гобелен открытий</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.26"><s>subject_story-&gt;wove together threads of knowledge from the four corners of the world</s><r>subject_story-&gt;сплели воедино нити знаний из четырех уголков мира</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.27"><s>subject_story-&gt;revealed patterns in the chaos, charting paths to untold innovations</s><r>subject_story-&gt;выявил закономерности в хаосе, проложив пути к неисчислимым инновациям</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.28"><s>subject_story-&gt;embroidered the annals of history with tales of serendipitous breakthroughs</s><r>subject_story-&gt;украсили анналы истории рассказами о счастливых открытиях</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.29"><s>subject_gerund-&gt;weaving the future from the loom of the present</s><r>subject_gerund-&gt;плетение будущего на станке настоящего</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.3"><s>subject_story-&gt;harnessed basic principles to achieve remarkable feats</s><r>subject_story-&gt;использовал основные принципы для достижения выдающихся подвигов</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.30"><s>subject-&gt;the crucible of creation</s><r>subject-&gt;тигель творения</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.31"><s>subject_story-&gt;fused raw elements into the building blocks of tomorrow</s><r>subject_story-&gt;соединил необработанные элементы в строительные блоки завтрашнего дня</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.32"><s>subject_story-&gt;tempered the fires of creativity to forge unprecedented technologies</s><r>subject_story-&gt;умерил огонь творчества, чтобы создать беспрецедентные технологии</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.33"><s>subject_story-&gt;quenched the thirst for knowledge with the elixir of invention</s><r>subject_story-&gt;утолил жажду знаний эликсиром изобретательности</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.34"><s>subject_gerund-&gt;molding the raw materials of today into the artifacts of the future</s><r>subject_gerund-&gt;превращение сегодняшнего сырья в артефакты будущего</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.35"><s>subject-&gt;the beacon of enlightenment</s><r>subject-&gt;маяк просвещения</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.36"><s>subject_story-&gt;illuminated the dark corners of ignorance, guiding the way forward</s><r>subject_story-&gt;освещал темные уголки невежества, указывая путь вперед</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.37"><s>subject_story-&gt;cast light on the unknown, making the unseen visible to curious minds</s><r>subject_story-&gt;пролить свет на неизведанное, сделать невидимое видимым для любопытных умов</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.38"><s>subject_story-&gt;ignited the flames of curiosity, kindling a worldwide pursuit of understanding</s><r>subject_story-&gt;зажег пламя любопытства, разжигая стремление к пониманию во всем мире.</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.39"><s>subject_gerund-&gt;lighting the torches of progress and knowledge</s><r>subject_gerund-&gt;зажигая факелы прогресса и знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.4"><s>subject_gerund-&gt;streamlining the essence of discovery</s><r>subject_gerund-&gt;оптимизация сути открытия</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.40"><s>subject-&gt;the frontier of knowledge</s><r>subject-&gt;граница знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.41"><s>subject_story-&gt;crossed new horizons in the pursuit of understanding</s><r>subject_story-&gt;пересек новые горизонты в поисках понимания</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.42"><s>subject_story-&gt;challenged the status quo with groundbreaking theories</s><r>subject_story-&gt;бросил вызов статус-кво с помощью новаторских теорий</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.43"><s>subject_story-&gt;merged ancient wisdom with modern technology for innovative solutions</s><r>subject_story-&gt;объединили древнюю мудрость с современными технологиями для инновационных решений</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.44"><s>subject_gerund-&gt;pushing the boundaries of science and art</s><r>subject_gerund-&gt;расширяя границы науки и искусства</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.45"><s>subject-&gt;the essence of innovation</s><r>subject-&gt;суть инноваций</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.46"><s>subject_story-&gt;transformed everyday materials into extraordinary tools</s><r>subject_story-&gt;превратил повседневные материалы в необычные инструменты</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.47"><s>subject_story-&gt;paved the way for future generations with sustainable practices</s><r>subject_story-&gt;проложили путь будущим поколениям с помощью устойчивых методов</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.48"><s>subject_story-&gt;harnessed the power of nature to fuel new advancements</s><r>subject_story-&gt;использовали силу природы для стимулирования новых достижений</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.49"><s>subject_gerund-&gt;fostering an ecosystem of creativity and progress</s><r>subject_gerund-&gt;содействие развитию экосистемы творчества и прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.5"><s>subject-&gt;building blocks of progress</s><r>subject-&gt;строительные блоки прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.50"><s>subject-&gt;the architects of tomorrow</s><r>subject-&gt;архитекторы завтрашнего дня</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.51"><s>subject_story-&gt;built the foundations for a utopia where technology serves all</s><r>subject_story-&gt;заложил основы утопии, где технологии служат всем</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.52"><s>subject_story-&gt;envisioned a future where harmony between technology and nature thrives</s><r>subject_story-&gt;представлял будущее, в котором процветает гармония между технологиями и природой</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.53"><s>subject_story-&gt;crafted tools that empower humanity to reach its fullest potential</s><r>subject_story-&gt;созданные инструменты, которые позволяют человечеству полностью раскрыть свой потенциал</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.54"><s>subject_gerund-&gt;laying the keystones for future landscapes</s><r>subject_gerund-&gt;закладываем краеугольные камни для будущих пейзажей</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.55"><s>subject-&gt;exploratory leaps</s><r>subject-&gt;исследовательские прыжки</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.56"><s>subject_story-&gt;stepped boldly into uncharted territories of knowledge</s><r>subject_story-&gt;смело шагнул на неизведанные территории знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.57"><s>subject_story-&gt;bridged the gap between the known and the unknown</s><r>subject_story-&gt;преодолел разрыв между известным и неизвестным</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.58"><s>subject_story-&gt;ventured where curiosity dared to lead</s><r>subject_story-&gt;рискнул туда, где любопытство осмелилось привести</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.59"><s>subject_gerund-&gt;embarking on journeys of discovery</s><r>subject_gerund-&gt;отправляясь в путешествие открытий</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.6"><s>subject_story-&gt;laid the groundwork for monumental leaps forward</s><r>subject_story-&gt;заложил основу для монументального скачка вперед</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.60"><s>subject-&gt;the essence of ingenuity</s><r>subject-&gt;суть изобретательности</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.61"><s>subject_story-&gt;transformed challenges into opportunities for growth</s><r>subject_story-&gt;превратил проблемы в возможности для роста</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.62"><s>subject_story-&gt;applied creative thinking to overcome traditional obstacles</s><r>subject_story-&gt;применил творческое мышление для преодоления традиционных препятствий</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.63"><s>subject_story-&gt;crafted elegant solutions with a blend of art and science</s><r>subject_story-&gt;созданные элегантные решения, сочетающие искусство и науку</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.64"><s>subject_gerund-&gt;unlocking potential through innovation</s><r>subject_gerund-&gt;раскрытие потенциала через инновации</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.65"><s>subject-&gt;knowledge’s harvest</s><r>subject-&gt;урожай знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.66"><s>subject_story-&gt;gathered insights as one reaps the fields at harvest</s><r>subject_story-&gt;собирал идеи, когда собираешь урожай на полях</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.67"><s>subject_story-&gt;cultivated a bounty of understanding from the seeds of inquiry</s><r>subject_story-&gt;вырастил щедрость понимания из семян исследования</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.68"><s>subject_story-&gt;shared the fruits of research with the world</s><r>subject_story-&gt;поделился плодами исследований со всем миром</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.69"><s>subject_gerund-&gt;reaping the rewards of relentless curiosity</s><r>subject_gerund-&gt;пожинать плоды неустанного любопытства</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.7"><s>subject_story-&gt;connected dots across disciplines to reveal new insights</s><r>subject_story-&gt;связали точки между дисциплинами, чтобы выявить новые идеи</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.70"><s>subject-&gt;the puzzle of progress</s><r>subject-&gt;загадка прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.71"><s>subject_story-&gt;assembled the pieces of mystery to reveal the big picture</s><r>subject_story-&gt;собрал кусочки тайны, чтобы раскрыть общую картину</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.72"><s>subject_story-&gt;matched theory with practice to solve longstanding puzzles</s><r>subject_story-&gt;сочетать теорию с практикой для решения давних загадок</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.73"><s>subject_story-&gt;uncovered hidden connections that unlocked new possibilities</s><r>subject_story-&gt;раскрыл скрытые связи, которые открыли новые возможности</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.74"><s>subject_gerund-&gt;piecing together the elements of advancement</s><r>subject_gerund-&gt;собираем воедино элементы продвижения</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.8"><s>subject_story-&gt;crafted the foundation upon which future innovations stand</s><r>subject_story-&gt;создали основу, на которой стоят будущие инновации</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.generalRules.rulesStrings.9"><s>subject_gerund-&gt;laying down the keystones of advancement</s><r>subject_gerund-&gt;закладывая краеугольные камни продвижения</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneCenter.label"><s>clone center</s><r>центр клонов</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.description"><s>Unlock the donor scanning capsule. Records genes, traits, backstories, skills and passions in a single DNA sample without surgery.</s><r>Разблокируйте капсулу донорского сканирования. Записывает гены, черты характера, предысторию, навыки и увлечения в одном образце ДНК без хирургического вмешательства.</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.0"><s>subject-&gt;innovation's path</s><r>subject-&gt;путь инноваций</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.1"><s>subject_story-&gt;unveiled simple truths behind complex phenomena</s><r>subject_story-&gt;раскрыл простые истины, стоящие за сложными явлениями</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.10"><s>subject-&gt;seeds of tomorrow</s><r>subject-&gt;семена завтрашнего дня</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.11"><s>subject_story-&gt;planted ideas that would grow into transformative solutions</s><r>subject_story-&gt;посадил идеи, которые переросли в преобразующие решения</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.12"><s>subject_story-&gt;cultivated a garden of knowledge, ripe with potential</s><r>subject_story-&gt;возделывал сад знаний, полный потенциала</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.13"><s>subject_story-&gt;nurtured the roots of change with care and foresight</s><r>subject_story-&gt;заботливо и дальновидно взращивали корни перемен</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.14"><s>subject_gerund-&gt;sowing the future with today’s discoveries</s><r>subject_gerund-&gt;сея будущее с сегодняшними открытиями</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.15"><s>subject-&gt;the ripple of curiosity</s><r>subject-&gt;волна любопытства</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.16"><s>subject_story-&gt;set forth waves of inquiry that echoed through time</s><r>subject_story-&gt;излагать волны исследований, которые эхом отдавались во времени</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.17"><s>subject_story-&gt;dropped pebbles of innovation into the pond of knowledge</s><r>subject_story-&gt;бросил камешки инноваций в пруд знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.18"><s>subject_story-&gt;watched as one question led to another, expanding the circle of understanding</s><r>subject_story-&gt;наблюдал, как один вопрос влек за собой другой, расширяя круг понимания</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.19"><s>subject_gerund-&gt;casting stones to create waves of progress</s><r>subject_gerund-&gt;бросать камни для создания волн прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.2"><s>subject_story-&gt;simplified the intricate to make way for practical applications</s><r>subject_story-&gt;упростил сложную задачу, освободив место для практического применения</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.20"><s>subject-&gt;the alchemy of progress</s><r>subject-&gt;алхимия прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.21"><s>subject_story-&gt;merged disparate disciplines to unlock new realms of possibility</s><r>subject_story-&gt;объединили разрозненные дисциплины, чтобы открыть новые сферы возможностей</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.22"><s>subject_story-&gt;turned the impossible into the inevitable through sheer ingenuity</s><r>subject_story-&gt;превратил невозможное в неизбежное благодаря своей изобретательности</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.23"><s>subject_story-&gt;crafted solutions that reshaped the understanding of what's achievable</s><r>subject_story-&gt;разработанные решения, которые изменили понимание того, что достижимо</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.24"><s>subject_gerund-&gt;blending science and magic into the fabric of reality</s><r>subject_gerund-&gt;смешивание науки и магии в ткань реальности</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.25"><s>subject-&gt;the tapestry of discovery</s><r>subject-&gt;гобелен открытий</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.26"><s>subject_story-&gt;wove together threads of knowledge from the four corners of the world</s><r>subject_story-&gt;сплели воедино нити знаний из четырех уголков мира</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.27"><s>subject_story-&gt;revealed patterns in the chaos, charting paths to untold innovations</s><r>subject_story-&gt;выявил закономерности в хаосе, проложив пути к неисчислимым инновациям</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.28"><s>subject_story-&gt;embroidered the annals of history with tales of serendipitous breakthroughs</s><r>subject_story-&gt;украсили анналы истории рассказами о счастливых открытиях</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.29"><s>subject_gerund-&gt;weaving the future from the loom of the present</s><r>subject_gerund-&gt;плетение будущего на станке настоящего</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.3"><s>subject_story-&gt;harnessed basic principles to achieve remarkable feats</s><r>subject_story-&gt;использовал основные принципы для достижения выдающихся подвигов</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.30"><s>subject-&gt;the crucible of creation</s><r>subject-&gt;тигель творения</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.31"><s>subject_story-&gt;fused raw elements into the building blocks of tomorrow</s><r>subject_story-&gt;соединил необработанные элементы в строительные блоки завтрашнего дня</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.32"><s>subject_story-&gt;tempered the fires of creativity to forge unprecedented technologies</s><r>subject_story-&gt;умерил огонь творчества, чтобы создать беспрецедентные технологии</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.33"><s>subject_story-&gt;quenched the thirst for knowledge with the elixir of invention</s><r>subject_story-&gt;утолил жажду знаний эликсиром изобретательности</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.34"><s>subject_gerund-&gt;molding the raw materials of today into the artifacts of the future</s><r>subject_gerund-&gt;превращение сегодняшнего сырья в артефакты будущего</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.35"><s>subject-&gt;the beacon of enlightenment</s><r>subject-&gt;маяк просвещения</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.36"><s>subject_story-&gt;illuminated the dark corners of ignorance, guiding the way forward</s><r>subject_story-&gt;освещал темные уголки невежества, указывая путь вперед</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.37"><s>subject_story-&gt;cast light on the unknown, making the unseen visible to curious minds</s><r>subject_story-&gt;пролить свет на неизведанное, сделать невидимое видимым для любопытных умов</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.38"><s>subject_story-&gt;ignited the flames of curiosity, kindling a worldwide pursuit of understanding</s><r>subject_story-&gt;зажег пламя любопытства, разжигая стремление к пониманию во всем мире.</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.39"><s>subject_gerund-&gt;lighting the torches of progress and knowledge</s><r>subject_gerund-&gt;зажигая факелы прогресса и знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.4"><s>subject_gerund-&gt;streamlining the essence of discovery</s><r>subject_gerund-&gt;оптимизация сути открытия</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.40"><s>subject-&gt;the frontier of knowledge</s><r>subject-&gt;граница знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.41"><s>subject_story-&gt;crossed new horizons in the pursuit of understanding</s><r>subject_story-&gt;пересек новые горизонты в поисках понимания</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.42"><s>subject_story-&gt;challenged the status quo with groundbreaking theories</s><r>subject_story-&gt;бросил вызов статус-кво с помощью новаторских теорий</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.43"><s>subject_story-&gt;merged ancient wisdom with modern technology for innovative solutions</s><r>subject_story-&gt;объединили древнюю мудрость с современными технологиями для инновационных решений</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.44"><s>subject_gerund-&gt;pushing the boundaries of science and art</s><r>subject_gerund-&gt;расширяя границы науки и искусства</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.45"><s>subject-&gt;the essence of innovation</s><r>subject-&gt;суть инноваций</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.46"><s>subject_story-&gt;transformed everyday materials into extraordinary tools</s><r>subject_story-&gt;превратил повседневные материалы в необычные инструменты</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.47"><s>subject_story-&gt;paved the way for future generations with sustainable practices</s><r>subject_story-&gt;проложили путь будущим поколениям с помощью устойчивых методов</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.48"><s>subject_story-&gt;harnessed the power of nature to fuel new advancements</s><r>subject_story-&gt;использовали силу природы для стимулирования новых достижений</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.49"><s>subject_gerund-&gt;fostering an ecosystem of creativity and progress</s><r>subject_gerund-&gt;содействие развитию экосистемы творчества и прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.5"><s>subject-&gt;building blocks of progress</s><r>subject-&gt;строительные блоки прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.50"><s>subject-&gt;the architects of tomorrow</s><r>subject-&gt;архитекторы завтрашнего дня</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.51"><s>subject_story-&gt;built the foundations for a utopia where technology serves all</s><r>subject_story-&gt;заложил основы утопии, где технологии служат всем</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.52"><s>subject_story-&gt;envisioned a future where harmony between technology and nature thrives</s><r>subject_story-&gt;представлял будущее, в котором процветает гармония между технологиями и природой</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.53"><s>subject_story-&gt;crafted tools that empower humanity to reach its fullest potential</s><r>subject_story-&gt;созданные инструменты, которые позволяют человечеству полностью раскрыть свой потенциал</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.54"><s>subject_gerund-&gt;laying the keystones for future landscapes</s><r>subject_gerund-&gt;закладываем краеугольные камни для будущих пейзажей</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.55"><s>subject-&gt;exploratory leaps</s><r>subject-&gt;исследовательские прыжки</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.56"><s>subject_story-&gt;stepped boldly into uncharted territories of knowledge</s><r>subject_story-&gt;смело шагнул на неизведанные территории знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.57"><s>subject_story-&gt;bridged the gap between the known and the unknown</s><r>subject_story-&gt;преодолел разрыв между известным и неизвестным</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.58"><s>subject_story-&gt;ventured where curiosity dared to lead</s><r>subject_story-&gt;рискнул туда, где любопытство осмелилось привести</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.59"><s>subject_gerund-&gt;embarking on journeys of discovery</s><r>subject_gerund-&gt;отправляясь в путешествие открытий</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.6"><s>subject_story-&gt;laid the groundwork for monumental leaps forward</s><r>subject_story-&gt;заложил основу для монументального скачка вперед</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.60"><s>subject-&gt;the essence of ingenuity</s><r>subject-&gt;суть изобретательности</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.61"><s>subject_story-&gt;transformed challenges into opportunities for growth</s><r>subject_story-&gt;превратил проблемы в возможности для роста</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.62"><s>subject_story-&gt;applied creative thinking to overcome traditional obstacles</s><r>subject_story-&gt;применил творческое мышление для преодоления традиционных препятствий</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.63"><s>subject_story-&gt;crafted elegant solutions with a blend of art and science</s><r>subject_story-&gt;созданные элегантные решения, сочетающие искусство и науку</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.64"><s>subject_gerund-&gt;unlocking potential through innovation</s><r>subject_gerund-&gt;раскрытие потенциала через инновации</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.65"><s>subject-&gt;knowledge’s harvest</s><r>subject-&gt;урожай знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.66"><s>subject_story-&gt;gathered insights as one reaps the fields at harvest</s><r>subject_story-&gt;собирал идеи, когда собираешь урожай на полях</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.67"><s>subject_story-&gt;cultivated a bounty of understanding from the seeds of inquiry</s><r>subject_story-&gt;вырастил щедрость понимания из семян исследования</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.68"><s>subject_story-&gt;shared the fruits of research with the world</s><r>subject_story-&gt;поделился плодами исследований со всем миром</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.69"><s>subject_gerund-&gt;reaping the rewards of relentless curiosity</s><r>subject_gerund-&gt;пожинать плоды неустанного любопытства</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.7"><s>subject_story-&gt;connected dots across disciplines to reveal new insights</s><r>subject_story-&gt;связали точки между дисциплинами, чтобы выявить новые идеи</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.70"><s>subject-&gt;the puzzle of progress</s><r>subject-&gt;загадка прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.71"><s>subject_story-&gt;assembled the pieces of mystery to reveal the big picture</s><r>subject_story-&gt;собрал кусочки тайны, чтобы раскрыть общую картину</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.72"><s>subject_story-&gt;matched theory with practice to solve longstanding puzzles</s><r>subject_story-&gt;сочетать теорию с практикой для решения давних загадок</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.73"><s>subject_story-&gt;uncovered hidden connections that unlocked new possibilities</s><r>subject_story-&gt;раскрыл скрытые связи, которые открыли новые возможности</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.74"><s>subject_gerund-&gt;piecing together the elements of advancement</s><r>subject_gerund-&gt;собираем воедино элементы продвижения</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.8"><s>subject_story-&gt;crafted the foundation upon which future innovations stand</s><r>subject_story-&gt;создали основу, на которой стоят будущие инновации</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.generalRules.rulesStrings.9"><s>subject_gerund-&gt;laying down the keystones of advancement</s><r>subject_gerund-&gt;закладывая краеугольные камни продвижения</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchCloneSkills.label"><s>clone DNA collector</s><r>сборщик ДНК клонов</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.description"><s>Unlock clonogenic biogel synthesis from neutroamine and hemogen packs, providing a growth medium for cloning.</s><r>Разблокируйте синтез клоногенного биогеля из пакетов нейтроамина и гемогена, предоставив питательную среду для клонирования.</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.0"><s>subject-&gt;innovation's path</s><r>subject-&gt;путь инноваций</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.1"><s>subject_story-&gt;unveiled simple truths behind complex phenomena</s><r>subject_story-&gt;раскрыл простые истины, стоящие за сложными явлениями</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.10"><s>subject-&gt;seeds of tomorrow</s><r>subject-&gt;семена завтрашнего дня</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.11"><s>subject_story-&gt;planted ideas that would grow into transformative solutions</s><r>subject_story-&gt;посадил идеи, которые переросли в преобразующие решения</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.12"><s>subject_story-&gt;cultivated a garden of knowledge, ripe with potential</s><r>subject_story-&gt;возделывал сад знаний, полный потенциала</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.13"><s>subject_story-&gt;nurtured the roots of change with care and foresight</s><r>subject_story-&gt;заботливо и дальновидно взращивали корни перемен</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.14"><s>subject_gerund-&gt;sowing the future with today’s discoveries</s><r>subject_gerund-&gt;сея будущее с сегодняшними открытиями</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.15"><s>subject-&gt;the ripple of curiosity</s><r>subject-&gt;волна любопытства</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.16"><s>subject_story-&gt;set forth waves of inquiry that echoed through time</s><r>subject_story-&gt;излагать волны исследований, которые эхом отдавались во времени</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.17"><s>subject_story-&gt;dropped pebbles of innovation into the pond of knowledge</s><r>subject_story-&gt;бросил камешки инноваций в пруд знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.18"><s>subject_story-&gt;watched as one question led to another, expanding the circle of understanding</s><r>subject_story-&gt;наблюдал, как один вопрос влек за собой другой, расширяя круг понимания</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.19"><s>subject_gerund-&gt;casting stones to create waves of progress</s><r>subject_gerund-&gt;бросать камни для создания волн прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.2"><s>subject_story-&gt;simplified the intricate to make way for practical applications</s><r>subject_story-&gt;упростил сложную задачу, освободив место для практического применения</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.20"><s>subject-&gt;the alchemy of progress</s><r>subject-&gt;алхимия прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.21"><s>subject_story-&gt;merged disparate disciplines to unlock new realms of possibility</s><r>subject_story-&gt;объединили разрозненные дисциплины, чтобы открыть новые сферы возможностей</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.22"><s>subject_story-&gt;turned the impossible into the inevitable through sheer ingenuity</s><r>subject_story-&gt;превратил невозможное в неизбежное благодаря своей изобретательности</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.23"><s>subject_story-&gt;crafted solutions that reshaped the understanding of what's achievable</s><r>subject_story-&gt;разработанные решения, которые изменили понимание того, что достижимо</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.24"><s>subject_gerund-&gt;blending science and magic into the fabric of reality</s><r>subject_gerund-&gt;смешивание науки и магии в ткань реальности</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.25"><s>subject-&gt;the tapestry of discovery</s><r>subject-&gt;гобелен открытий</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.26"><s>subject_story-&gt;wove together threads of knowledge from the four corners of the world</s><r>subject_story-&gt;сплели воедино нити знаний из четырех уголков мира</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.27"><s>subject_story-&gt;revealed patterns in the chaos, charting paths to untold innovations</s><r>subject_story-&gt;выявил закономерности в хаосе, проложив пути к неисчислимым инновациям</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.28"><s>subject_story-&gt;embroidered the annals of history with tales of serendipitous breakthroughs</s><r>subject_story-&gt;украсили анналы истории рассказами о счастливых открытиях</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.29"><s>subject_gerund-&gt;weaving the future from the loom of the present</s><r>subject_gerund-&gt;плетение будущего на станке настоящего</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.3"><s>subject_story-&gt;harnessed basic principles to achieve remarkable feats</s><r>subject_story-&gt;использовал основные принципы для достижения выдающихся подвигов</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.30"><s>subject-&gt;the crucible of creation</s><r>subject-&gt;тигель творения</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.31"><s>subject_story-&gt;fused raw elements into the building blocks of tomorrow</s><r>subject_story-&gt;соединил необработанные элементы в строительные блоки завтрашнего дня</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.32"><s>subject_story-&gt;tempered the fires of creativity to forge unprecedented technologies</s><r>subject_story-&gt;умерил огонь творчества, чтобы создать беспрецедентные технологии</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.33"><s>subject_story-&gt;quenched the thirst for knowledge with the elixir of invention</s><r>subject_story-&gt;утолил жажду знаний эликсиром изобретательности</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.34"><s>subject_gerund-&gt;molding the raw materials of today into the artifacts of the future</s><r>subject_gerund-&gt;превращение сегодняшнего сырья в артефакты будущего</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.35"><s>subject-&gt;the beacon of enlightenment</s><r>subject-&gt;маяк просвещения</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.36"><s>subject_story-&gt;illuminated the dark corners of ignorance, guiding the way forward</s><r>subject_story-&gt;освещал темные уголки невежества, указывая путь вперед</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.37"><s>subject_story-&gt;cast light on the unknown, making the unseen visible to curious minds</s><r>subject_story-&gt;пролить свет на неизведанное, сделать невидимое видимым для любопытных умов</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.38"><s>subject_story-&gt;ignited the flames of curiosity, kindling a worldwide pursuit of understanding</s><r>subject_story-&gt;зажег пламя любопытства, разжигая стремление к пониманию во всем мире.</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.39"><s>subject_gerund-&gt;lighting the torches of progress and knowledge</s><r>subject_gerund-&gt;зажигая факелы прогресса и знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.4"><s>subject_gerund-&gt;streamlining the essence of discovery</s><r>subject_gerund-&gt;оптимизация сути открытия</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.40"><s>subject-&gt;the frontier of knowledge</s><r>subject-&gt;граница знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.41"><s>subject_story-&gt;crossed new horizons in the pursuit of understanding</s><r>subject_story-&gt;пересек новые горизонты в поисках понимания</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.42"><s>subject_story-&gt;challenged the status quo with groundbreaking theories</s><r>subject_story-&gt;бросил вызов статус-кво с помощью новаторских теорий</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.43"><s>subject_story-&gt;merged ancient wisdom with modern technology for innovative solutions</s><r>subject_story-&gt;объединили древнюю мудрость с современными технологиями для инновационных решений</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.44"><s>subject_gerund-&gt;pushing the boundaries of science and art</s><r>subject_gerund-&gt;расширяя границы науки и искусства</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.45"><s>subject-&gt;the essence of innovation</s><r>subject-&gt;суть инноваций</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.46"><s>subject_story-&gt;transformed everyday materials into extraordinary tools</s><r>subject_story-&gt;превратил повседневные материалы в необычные инструменты</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.47"><s>subject_story-&gt;paved the way for future generations with sustainable practices</s><r>subject_story-&gt;проложили путь будущим поколениям с помощью устойчивых методов</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.48"><s>subject_story-&gt;harnessed the power of nature to fuel new advancements</s><r>subject_story-&gt;использовали силу природы для стимулирования новых достижений</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.49"><s>subject_gerund-&gt;fostering an ecosystem of creativity and progress</s><r>subject_gerund-&gt;содействие развитию экосистемы творчества и прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.5"><s>subject-&gt;building blocks of progress</s><r>subject-&gt;строительные блоки прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.50"><s>subject-&gt;the architects of tomorrow</s><r>subject-&gt;архитекторы завтрашнего дня</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.51"><s>subject_story-&gt;built the foundations for a utopia where technology serves all</s><r>subject_story-&gt;заложил основы утопии, где технологии служат всем</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.52"><s>subject_story-&gt;envisioned a future where harmony between technology and nature thrives</s><r>subject_story-&gt;представлял будущее, в котором процветает гармония между технологиями и природой</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.53"><s>subject_story-&gt;crafted tools that empower humanity to reach its fullest potential</s><r>subject_story-&gt;созданные инструменты, которые позволяют человечеству полностью раскрыть свой потенциал</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.54"><s>subject_gerund-&gt;laying the keystones for future landscapes</s><r>subject_gerund-&gt;закладываем краеугольные камни для будущих пейзажей</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.55"><s>subject-&gt;exploratory leaps</s><r>subject-&gt;исследовательские прыжки</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.56"><s>subject_story-&gt;stepped boldly into uncharted territories of knowledge</s><r>subject_story-&gt;смело шагнул на неизведанные территории знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.57"><s>subject_story-&gt;bridged the gap between the known and the unknown</s><r>subject_story-&gt;преодолел разрыв между известным и неизвестным</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.58"><s>subject_story-&gt;ventured where curiosity dared to lead</s><r>subject_story-&gt;рискнул туда, где любопытство осмелилось привести</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.59"><s>subject_gerund-&gt;embarking on journeys of discovery</s><r>subject_gerund-&gt;отправляясь в путешествие открытий</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.6"><s>subject_story-&gt;laid the groundwork for monumental leaps forward</s><r>subject_story-&gt;заложил основу для монументального скачка вперед</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.60"><s>subject-&gt;the essence of ingenuity</s><r>subject-&gt;суть изобретательности</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.61"><s>subject_story-&gt;transformed challenges into opportunities for growth</s><r>subject_story-&gt;превратил проблемы в возможности для роста</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.62"><s>subject_story-&gt;applied creative thinking to overcome traditional obstacles</s><r>subject_story-&gt;применил творческое мышление для преодоления традиционных препятствий</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.63"><s>subject_story-&gt;crafted elegant solutions with a blend of art and science</s><r>subject_story-&gt;созданные элегантные решения, сочетающие искусство и науку</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.64"><s>subject_gerund-&gt;unlocking potential through innovation</s><r>subject_gerund-&gt;раскрытие потенциала через инновации</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.65"><s>subject-&gt;knowledge’s harvest</s><r>subject-&gt;урожай знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.66"><s>subject_story-&gt;gathered insights as one reaps the fields at harvest</s><r>subject_story-&gt;собирал идеи, когда собираешь урожай на полях</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.67"><s>subject_story-&gt;cultivated a bounty of understanding from the seeds of inquiry</s><r>subject_story-&gt;вырастил щедрость понимания из семян исследования</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.68"><s>subject_story-&gt;shared the fruits of research with the world</s><r>subject_story-&gt;поделился плодами исследований со всем миром</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.69"><s>subject_gerund-&gt;reaping the rewards of relentless curiosity</s><r>subject_gerund-&gt;пожинать плоды неустанного любопытства</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.7"><s>subject_story-&gt;connected dots across disciplines to reveal new insights</s><r>subject_story-&gt;связали точки между дисциплинами, чтобы выявить новые идеи</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.70"><s>subject-&gt;the puzzle of progress</s><r>subject-&gt;загадка прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.71"><s>subject_story-&gt;assembled the pieces of mystery to reveal the big picture</s><r>subject_story-&gt;собрал кусочки тайны, чтобы раскрыть общую картину</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.72"><s>subject_story-&gt;matched theory with practice to solve longstanding puzzles</s><r>subject_story-&gt;сочетать теорию с практикой для решения давних загадок</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.73"><s>subject_story-&gt;uncovered hidden connections that unlocked new possibilities</s><r>subject_story-&gt;раскрыл скрытые связи, которые открыли новые возможности</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.74"><s>subject_gerund-&gt;piecing together the elements of advancement</s><r>subject_gerund-&gt;собираем воедино элементы продвижения</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.8"><s>subject_story-&gt;crafted the foundation upon which future innovations stand</s><r>subject_story-&gt;создали основу, на которой стоят будущие инновации</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.generalRules.rulesStrings.9"><s>subject_gerund-&gt;laying down the keystones of advancement</s><r>subject_gerund-&gt;закладывая краеугольные камни продвижения</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchClonogenicBiochemistry.label"><s>clonogenic biochemistry</s><r>клоногенная биохимия</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.description"><s>Unlock a single-use field device for collecting genes, backstories and skills from downed humanlike pawns and fresh humanlike corpses.</s><r>Разблокируйте одноразовое полевое устройство для сбора генов, предысторий и навыков у сбитых человекоподобных пешек и свежих человекоподобных трупов.</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.0"><s>subject-&gt;innovation's path</s><r>subject-&gt;путь инноваций</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.1"><s>subject_story-&gt;unveiled simple truths behind complex phenomena</s><r>subject_story-&gt;раскрыл простые истины, стоящие за сложными явлениями</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.10"><s>subject-&gt;seeds of tomorrow</s><r>subject-&gt;семена завтрашнего дня</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.11"><s>subject_story-&gt;planted ideas that would grow into transformative solutions</s><r>subject_story-&gt;посадил идеи, которые переросли в преобразующие решения</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.12"><s>subject_story-&gt;cultivated a garden of knowledge, ripe with potential</s><r>subject_story-&gt;возделывал сад знаний, полный потенциала</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.13"><s>subject_story-&gt;nurtured the roots of change with care and foresight</s><r>subject_story-&gt;заботливо и дальновидно взращивали корни перемен</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.14"><s>subject_gerund-&gt;sowing the future with today’s discoveries</s><r>subject_gerund-&gt;сея будущее с сегодняшними открытиями</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.15"><s>subject-&gt;the ripple of curiosity</s><r>subject-&gt;волна любопытства</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.16"><s>subject_story-&gt;set forth waves of inquiry that echoed through time</s><r>subject_story-&gt;излагать волны исследований, которые эхом отдавались во времени</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.17"><s>subject_story-&gt;dropped pebbles of innovation into the pond of knowledge</s><r>subject_story-&gt;бросил камешки инноваций в пруд знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.18"><s>subject_story-&gt;watched as one question led to another, expanding the circle of understanding</s><r>subject_story-&gt;наблюдал, как один вопрос влек за собой другой, расширяя круг понимания</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.19"><s>subject_gerund-&gt;casting stones to create waves of progress</s><r>subject_gerund-&gt;бросать камни для создания волн прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.2"><s>subject_story-&gt;simplified the intricate to make way for practical applications</s><r>subject_story-&gt;упростил сложную задачу, освободив место для практического применения</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.20"><s>subject-&gt;the alchemy of progress</s><r>subject-&gt;алхимия прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.21"><s>subject_story-&gt;merged disparate disciplines to unlock new realms of possibility</s><r>subject_story-&gt;объединили разрозненные дисциплины, чтобы открыть новые сферы возможностей</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.22"><s>subject_story-&gt;turned the impossible into the inevitable through sheer ingenuity</s><r>subject_story-&gt;превратил невозможное в неизбежное благодаря своей изобретательности</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.23"><s>subject_story-&gt;crafted solutions that reshaped the understanding of what's achievable</s><r>subject_story-&gt;разработанные решения, которые изменили понимание того, что достижимо</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.24"><s>subject_gerund-&gt;blending science and magic into the fabric of reality</s><r>subject_gerund-&gt;смешивание науки и магии в ткань реальности</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.25"><s>subject-&gt;the tapestry of discovery</s><r>subject-&gt;гобелен открытий</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.26"><s>subject_story-&gt;wove together threads of knowledge from the four corners of the world</s><r>subject_story-&gt;сплели воедино нити знаний из четырех уголков мира</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.27"><s>subject_story-&gt;revealed patterns in the chaos, charting paths to untold innovations</s><r>subject_story-&gt;выявил закономерности в хаосе, проложив пути к неисчислимым инновациям</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.28"><s>subject_story-&gt;embroidered the annals of history with tales of serendipitous breakthroughs</s><r>subject_story-&gt;украсили анналы истории рассказами о счастливых открытиях</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.29"><s>subject_gerund-&gt;weaving the future from the loom of the present</s><r>subject_gerund-&gt;плетение будущего на станке настоящего</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.3"><s>subject_story-&gt;harnessed basic principles to achieve remarkable feats</s><r>subject_story-&gt;использовал основные принципы для достижения выдающихся подвигов</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.30"><s>subject-&gt;the crucible of creation</s><r>subject-&gt;тигель творения</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.31"><s>subject_story-&gt;fused raw elements into the building blocks of tomorrow</s><r>subject_story-&gt;соединил необработанные элементы в строительные блоки завтрашнего дня</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.32"><s>subject_story-&gt;tempered the fires of creativity to forge unprecedented technologies</s><r>subject_story-&gt;умерил огонь творчества, чтобы создать беспрецедентные технологии</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.33"><s>subject_story-&gt;quenched the thirst for knowledge with the elixir of invention</s><r>subject_story-&gt;утолил жажду знаний эликсиром изобретательности</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.34"><s>subject_gerund-&gt;molding the raw materials of today into the artifacts of the future</s><r>subject_gerund-&gt;превращение сегодняшнего сырья в артефакты будущего</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.35"><s>subject-&gt;the beacon of enlightenment</s><r>subject-&gt;маяк просвещения</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.36"><s>subject_story-&gt;illuminated the dark corners of ignorance, guiding the way forward</s><r>subject_story-&gt;освещал темные уголки невежества, указывая путь вперед</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.37"><s>subject_story-&gt;cast light on the unknown, making the unseen visible to curious minds</s><r>subject_story-&gt;пролить свет на неизведанное, сделать невидимое видимым для любопытных умов</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.38"><s>subject_story-&gt;ignited the flames of curiosity, kindling a worldwide pursuit of understanding</s><r>subject_story-&gt;зажег пламя любопытства, разжигая стремление к пониманию во всем мире.</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.39"><s>subject_gerund-&gt;lighting the torches of progress and knowledge</s><r>subject_gerund-&gt;зажигая факелы прогресса и знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.4"><s>subject_gerund-&gt;streamlining the essence of discovery</s><r>subject_gerund-&gt;оптимизация сути открытия</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.40"><s>subject-&gt;the frontier of knowledge</s><r>subject-&gt;граница знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.41"><s>subject_story-&gt;crossed new horizons in the pursuit of understanding</s><r>subject_story-&gt;пересек новые горизонты в поисках понимания</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.42"><s>subject_story-&gt;challenged the status quo with groundbreaking theories</s><r>subject_story-&gt;бросил вызов статус-кво с помощью новаторских теорий</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.43"><s>subject_story-&gt;merged ancient wisdom with modern technology for innovative solutions</s><r>subject_story-&gt;объединили древнюю мудрость с современными технологиями для инновационных решений</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.44"><s>subject_gerund-&gt;pushing the boundaries of science and art</s><r>subject_gerund-&gt;расширяя границы науки и искусства</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.45"><s>subject-&gt;the essence of innovation</s><r>subject-&gt;суть инноваций</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.46"><s>subject_story-&gt;transformed everyday materials into extraordinary tools</s><r>subject_story-&gt;превратил повседневные материалы в необычные инструменты</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.47"><s>subject_story-&gt;paved the way for future generations with sustainable practices</s><r>subject_story-&gt;проложили путь будущим поколениям с помощью устойчивых методов</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.48"><s>subject_story-&gt;harnessed the power of nature to fuel new advancements</s><r>subject_story-&gt;использовали силу природы для стимулирования новых достижений</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.49"><s>subject_gerund-&gt;fostering an ecosystem of creativity and progress</s><r>subject_gerund-&gt;содействие развитию экосистемы творчества и прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.5"><s>subject-&gt;building blocks of progress</s><r>subject-&gt;строительные блоки прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.50"><s>subject-&gt;the architects of tomorrow</s><r>subject-&gt;архитекторы завтрашнего дня</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.51"><s>subject_story-&gt;built the foundations for a utopia where technology serves all</s><r>subject_story-&gt;заложил основы утопии, где технологии служат всем</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.52"><s>subject_story-&gt;envisioned a future where harmony between technology and nature thrives</s><r>subject_story-&gt;представлял будущее, в котором процветает гармония между технологиями и природой</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.53"><s>subject_story-&gt;crafted tools that empower humanity to reach its fullest potential</s><r>subject_story-&gt;созданные инструменты, которые позволяют человечеству полностью раскрыть свой потенциал</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.54"><s>subject_gerund-&gt;laying the keystones for future landscapes</s><r>subject_gerund-&gt;закладываем краеугольные камни для будущих пейзажей</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.55"><s>subject-&gt;exploratory leaps</s><r>subject-&gt;исследовательские прыжки</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.56"><s>subject_story-&gt;stepped boldly into uncharted territories of knowledge</s><r>subject_story-&gt;смело шагнул на неизведанные территории знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.57"><s>subject_story-&gt;bridged the gap between the known and the unknown</s><r>subject_story-&gt;преодолел разрыв между известным и неизвестным</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.58"><s>subject_story-&gt;ventured where curiosity dared to lead</s><r>subject_story-&gt;рискнул туда, где любопытство осмелилось привести</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.59"><s>subject_gerund-&gt;embarking on journeys of discovery</s><r>subject_gerund-&gt;отправляясь в путешествие открытий</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.6"><s>subject_story-&gt;laid the groundwork for monumental leaps forward</s><r>subject_story-&gt;заложил основу для монументального скачка вперед</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.60"><s>subject-&gt;the essence of ingenuity</s><r>subject-&gt;суть изобретательности</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.61"><s>subject_story-&gt;transformed challenges into opportunities for growth</s><r>subject_story-&gt;превратил проблемы в возможности для роста</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.62"><s>subject_story-&gt;applied creative thinking to overcome traditional obstacles</s><r>subject_story-&gt;применил творческое мышление для преодоления традиционных препятствий</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.63"><s>subject_story-&gt;crafted elegant solutions with a blend of art and science</s><r>subject_story-&gt;созданные элегантные решения, сочетающие искусство и науку</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.64"><s>subject_gerund-&gt;unlocking potential through innovation</s><r>subject_gerund-&gt;раскрытие потенциала через инновации</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.65"><s>subject-&gt;knowledge’s harvest</s><r>subject-&gt;урожай знаний</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.66"><s>subject_story-&gt;gathered insights as one reaps the fields at harvest</s><r>subject_story-&gt;собирал идеи, когда собираешь урожай на полях</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.67"><s>subject_story-&gt;cultivated a bounty of understanding from the seeds of inquiry</s><r>subject_story-&gt;вырастил щедрость понимания из семян исследования</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.68"><s>subject_story-&gt;shared the fruits of research with the world</s><r>subject_story-&gt;поделился плодами исследований со всем миром</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.69"><s>subject_gerund-&gt;reaping the rewards of relentless curiosity</s><r>subject_gerund-&gt;пожинать плоды неустанного любопытства</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.7"><s>subject_story-&gt;connected dots across disciplines to reveal new insights</s><r>subject_story-&gt;связали точки между дисциплинами, чтобы выявить новые идеи</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.70"><s>subject-&gt;the puzzle of progress</s><r>subject-&gt;загадка прогресса</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.71"><s>subject_story-&gt;assembled the pieces of mystery to reveal the big picture</s><r>subject_story-&gt;собрал кусочки тайны, чтобы раскрыть общую картину</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.72"><s>subject_story-&gt;matched theory with practice to solve longstanding puzzles</s><r>subject_story-&gt;сочетать теорию с практикой для решения давних загадок</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.73"><s>subject_story-&gt;uncovered hidden connections that unlocked new possibilities</s><r>subject_story-&gt;раскрыл скрытые связи, которые открыли новые возможности</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.74"><s>subject_gerund-&gt;piecing together the elements of advancement</s><r>subject_gerund-&gt;собираем воедино элементы продвижения</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.8"><s>subject_story-&gt;crafted the foundation upon which future innovations stand</s><r>subject_story-&gt;создали основу, на которой стоят будущие инновации</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.generalRules.rulesStrings.9"><s>subject_gerund-&gt;laying down the keystones of advancement</s><r>subject_gerund-&gt;закладывая краеугольные камни продвижения</r></e>
+  <e k="D" t="ResearchProjectDef" key="SCD_ResearchFieldDNA.label"><s>forensic genetic sampling</s><r>судебно-генетический отбор проб</r></e>
+  <e k="D" t="ResearchTabDef" key="SCD_Cloning.generalDescription"><s>From biogel synthesis to donor DNA collection and four-tank cloning.</s><r>От синтеза биогеля до сбора донорской ДНК и клонирования в четырех резервуарах.</r></e>
+  <e k="D" t="ResearchTabDef" key="SCD_Cloning.generalTitle"><s>Cloning research</s><r>Исследования клонирования</r></e>
+  <e k="D" t="ResearchTabDef" key="SCD_Cloning.label"><s>Nexave's Cloning</s><r>Клонирование Nexave</r></e>
+  <e k="D" t="ThingDef" key="SCD_CloneCenter.comps.2.fuelGizmoLabel"><s>Neutroamine tank</s><r>Резервуар с нейтроамином</r></e>
+  <e k="D" t="ThingDef" key="SCD_CloneCenter.comps.2.fuelLabel"><s>Neutroamine</s><r>Нейтроамин</r></e>
+  <e k="D" t="ThingDef" key="SCD_CloneCenter.description"><s>A four-tank clone center with a control console. Load up to four donors and request a start; haulers deliver clonogenic biogel and refill the neutroamine tank. Base cost: 100 biogel per clone. Repeating slots cost 50 extra per cycle; Flash Training and extra genes add their own fees. The machine requires electricity and neutroamine: its 100-unit reservoir consumes 10 units per active growth day, regardless of clone count. Growth pauses without power or neutroamine. Default growth: 7 powered days, adjustable in settings. Workers release clones onto the protected front platform. Donor age is used unless custom age is enabled.</s><r>Четырехтанковый клон-центр с пультом управления. Загрузите до четырех доноров и запросите старт; Самосвалы доставляют клоногенный биогель и пополняют резервуар с нейтроамином. Базовая стоимость: 100 биогелей за клон. Повторяющиеся слоты стоят дополнительно 50 за цикл; Flash Training и дополнительные гены добавляют свою плату. Машине требуется электричество и нейтроамин: ее резервуар на 100 единиц потребляет 10 единиц за день активного роста, независимо от количества клонов. Рост приостанавливается без питания или нейтроамина. Рост по умолчанию: 7 дней, регулируется в настройках. Рабочие выпускают клонов на защищенную переднюю платформу. Возраст донора используется, если не включен пользовательский возраст.</r></e>
+  <e k="D" t="ThingDef" key="SCD_CloneCenter.label"><s>clone center</s><r>центр клонов</r></e>
+  <e k="D" t="ThingDef" key="SCD_CloneCenterBody.label"><s>clone center body</s><r>тело центра клонирования</r></e>
+  <e k="D" t="ThingDef" key="SCD_CloneCenterLegacy.description"><s>A compact clone center preserved from an older save. Keeps its original footprint and biogel-only material rules, with electricity required. Build a new clone center to use the wide aligned tanks, protected platform and neutroamine reservoir.</s><r>Компактный центр клонирования, сохранившийся из более старого сохранения. Сохраняет свою первоначальную площадь и использует только биогель, требует электричества. Постройте новый центр клонирования, чтобы использовать широко расположенные резервуары, защищенную платформу и резервуар с нейтроамином.</r></e>
+  <e k="D" t="ThingDef" key="SCD_CloneCenterLegacy.label"><s>clone center (legacy layout)</s><r>центр клонирования (устаревший макет)</r></e>
+  <e k="D" t="ThingDef" key="SCD_CloneDNA.description"><s>A recorded donor sample. Stores genes, xenotype, appearance, traits, backstories, skills and passions. Load it directly into a clone center.</s><r>Зарегистрированный образец донора. Хранит гены, ксенотип, внешность, черты характера, предысторию, навыки и увлечения. Загрузите его прямо в центр клонирования.</r></e>
+  <e k="D" t="ThingDef" key="SCD_CloneDNA.label"><s>clone DNA</s><r>клонировать ДНК</r></e>
+  <e k="D" t="ThingDef" key="SCD_CloneIncubator.description"><s>Grows one healthy adult colonist from one clone DNA sample in the duration selected in mod settings. Select Load clone DNA, then choose a donor sample. A hauler loads it. Power cuts pause growth. No research or extra feedstock is required. The clone has a different name; skills and memories are not copied.</s><r>Выращивает одного здорового взрослого колониста из одного образца ДНК клона в течение времени, выбранного в настройках мода. Выберите «Загрузить клон ДНК», затем выберите образец донора. Грузовик загружает его. Отключения электроэнергии приостанавливают рост. Никаких исследований или дополнительного сырья не требуется. У клона другое имя; навыки и воспоминания не копируются.</r></e>
+  <e k="D" t="ThingDef" key="SCD_CloneIncubator.label"><s>clone incubator</s><r>инкубатор клонов</r></e>
+  <e k="D" t="ThingDef" key="SCD_ClonogenicBiogel.description"><s>A sterile culture medium supporting cell growth. Each clone needs 100 units, plus any selected upgrades or repeat-production surcharge.</s><r>Стерильная культуральная среда, поддерживающая рост клеток. Для каждого клона требуется 100 единиц плюс любые выбранные улучшения или доплата за повторное производство.</r></e>
+  <e k="D" t="ThingDef" key="SCD_ClonogenicBiogel.label"><s>clonogenic biogel</s><r>клоногенный биогель</r></e>
+  <e k="D" t="ThingDef" key="SCD_DNACollector.description"><s>A colonist enters the capsule. After one powered day, one DNA sample records donor genes, appearance, traits, backstories, skills and passions. No surgery or medicine is needed.</s><r>Колонист входит в капсулу. После одного дня работы один образец ДНК фиксирует гены донора, внешний вид, черты характера, предысторию, навыки и увлечения. Никакой операции или лекарств не требуется.</r></e>
+  <e k="D" t="ThingDef" key="SCD_DNACollector.label"><s>clone DNA collector</s><r>сборщик ДНК клонов</r></e>
+  <e k="D" t="ThingDef" key="SCD_FieldDNAExtractor.description"><s>A single-use device for fresh humanlike corpses and downed humanlike pawns. Select Collect target DNA and a target; a nearby suitable colonist collects the sample. The device becomes loaded, cannot collect again, and can be loaded directly into the clone center.</s><r>Одноразовое устройство для свежих человекоподобных трупов и сбитых человекоподобных пешек. Выберите «Собрать целевую ДНК» и «мишень»; Соседний подходящий колонист собирает образец. Устройство становится загруженным, не может собраться снова и его можно загрузить прямо в центр клонирования.</r></e>
+  <e k="D" t="ThingDef" key="SCD_FieldDNAExtractor.label"><s>field DNA extractor</s><r>полевой экстрактор ДНК</r></e>
+  <e k="D" t="ThingDef" key="SCD_LoadedFieldDNAExtractor.description"><s>A used field device storing donor genes, traits, backstories, skills and passions. Load it directly into a clone center without converting it to clone DNA. Normally consumed for one clone; repeat production preserves its donor record.</s><r>Бывшее в употреблении полевое устройство, хранящее донорские гены, черты характера, предысторию, навыки и увлечения. Загрузите его непосредственно в центр клонирования, не преобразуя в клонированную ДНК. Обычно расходуется на одного клона; повторное производство сохраняет информацию о донорах.</r></e>
+  <e k="D" t="ThingDef" key="SCD_LoadedFieldDNAExtractor.label"><s>loaded field DNA extractor</s><r>экстрактор ДНК с загруженным полем</r></e>
+  <e k="D" t="ThingDef" key="SCD_TemplateBank.description"><s>Legacy building retained for save compatibility. Not available for construction.</s><r>Старое здание сохранено для совместимости с сохранениями. Не доступен для строительства.</r></e>
+  <e k="D" t="ThingDef" key="SCD_TemplateBank.label"><s>legacy genetic template bank</s><r>устаревший банк генетических шаблонов</r></e>
+  <e k="D" t="ThingDef" key="SCD_TemplateDisk.description"><s>Legacy donor record retained for old-save migration. Replaced by direct donor DNA loading.</s><r>Унаследованная запись донора сохраняется для старой сохраненной миграции. Заменено прямой загрузкой донорской ДНК.</r></e>
+  <e k="D" t="ThingDef" key="SCD_TemplateDisk.label"><s>legacy genetic template disk</s><r>устаревший диск с генетическим шаблоном</r></e>
+  <e k="D" t="WorkGiverDef" key="SCD_AnalyzeDNA.gerund"><s>decoding clone DNA</s><r>расшифровка ДНК клона</r></e>
+  <e k="D" t="WorkGiverDef" key="SCD_AnalyzeDNA.label"><s>decode clone DNA</s><r>расшифровать ДНК клона</r></e>
+  <e k="D" t="WorkGiverDef" key="SCD_AnalyzeDNA.verb"><s>decode</s><r>декодировать</r></e>
+  <e k="D" t="WorkGiverDef" key="SCD_CloneSupplies.gerund"><s>operating clone center</s><r>действующий центр клонирования</r></e>
+  <e k="D" t="WorkGiverDef" key="SCD_CloneSupplies.label"><s>supply and open clone center</s><r>снабжение и открытый центр клонирования</r></e>
+  <e k="D" t="WorkGiverDef" key="SCD_CloneSupplies.verb"><s>operate</s><r>действовать</r></e>
+  <e k="D" t="WorkGiverDef" key="SCD_LoadCloneDNA.gerund"><s>loading clone DNA</s><r>загрузка ДНК клона</r></e>
+  <e k="D" t="WorkGiverDef" key="SCD_LoadCloneDNA.label"><s>load clone DNA</s><r>загрузить клон ДНК</r></e>
+  <e k="D" t="WorkGiverDef" key="SCD_LoadCloneDNA.verb"><s>load</s><r>нагрузка</r></e>
+  <e k="D" t="WorkGiverDef" key="SCD_LoadCopyDNA.gerund"><s>loading DNA</s><r>загрузка ДНК</r></e>
+  <e k="D" t="WorkGiverDef" key="SCD_LoadCopyDNA.label"><s>load DNA for duplication</s><r>загрузить ДНК для дублирования</r></e>
+  <e k="D" t="WorkGiverDef" key="SCD_LoadCopyDNA.verb"><s>load</s><r>нагрузка</r></e>
+  <e k="K" key="NC_AgeDonor"><s>Donor age</s><r>Возраст донора</r></e>
+  <e k="K" key="NC_AgeLabel"><s>Exit age: </s><r>Возраст выхода: </r></e>
+  <e k="K" key="NC_AgeLocked"><s>Age locked for this cycle</s><r>Возраст заблокирован для этого цикла</r></e>
+  <e k="K" key="NC_AgeReset"><s>Use donor age</s><r>Используйте возраст донора</r></e>
+  <e k="K" key="NC_CopyAction"><s>Duplicate DNA</s><r>Дубликат ДНК</r></e>
+  <e k="K" key="NC_CopyDesc"><s>Select a DNA sample to carry to this collector. One game day of powered processing produces a second sample.</s><r>Выберите образец ДНК, который нужно отнести этому коллекционеру. За один игровой день мощной обработки получается второй образец.</r></e>
+  <e k="K" key="NC_CopyHealth"><s>Copy Donor Effects</s><r>Копирование донорских эффектов</r></e>
+  <e k="K" key="NC_CopyHealthTip"><s>Copies effects recorded from a living donor. Diseases and injuries are also copied. Costs 50 extra biogel per clone per cycle.</s><r>Эффекты копий, записанные у живого донора. Также копируются болезни и травмы. Стоит 50 дополнительных биогелей за клон за цикл.</r></e>
+  <e k="K" key="NC_CopyNone"><s>No available DNA sample</s><r>Нет доступного образца ДНК</r></e>
+  <e k="K" key="NC_CopyProgress"><s>Duplicating DNA: </s><r>Дублирование ДНК: </r></e>
+  <e k="K" key="NC_CopyWaiting"><s>Waiting for DNA: </s><r>Жду ДНК: </r></e>
+  <e k="K" key="NC_DebugMaximum"><s>Maximum</s><r>Максимум</r></e>
+  <e k="K" key="NC_DebugSetBiogel"><s>DEV: Set clonogenic biogel</s><r>РАЗРАБОТЧИК: Установить клоногенный биогель</r></e>
+  <e k="K" key="NC_DebugSetBiogelDesc"><s>Set stored biogel to 0%, 25%, 50%, 75% or 100%. Maximum covers four base clones or the current batch cost, whichever is greater. Works without DNA and during growth. Neutroamine is unchanged. A requested batch consumes its biogel when it starts.</s><r>Установите хранимый биогель на 0%, 25%, 50%, 75% или 100%. Максимум включает четыре базовых клона или текущую стоимость партии, в зависимости от того, что больше. Работает без ДНК и во время роста. Нейтроамин не изменяется. Запрошенная партия расходует свой биогель при запуске.</r></e>
+  <e k="K" key="NC_DebugSetNeutroamine"><s>DEV: Set neutroamine</s><r>ДЕВ: Установить нейтроамин</r></e>
+  <e k="K" key="NC_DebugSetNeutroamineDesc"><s>Set only the neutroamine tank to 0%, 25%, 50%, 75% or 100%. Biogel is unchanged.</s><r>Установите только резервуар с нейтроамином на 0%, 25%, 50%, 75% или 100%. Биогель не меняется.</r></e>
+  <e k="K" key="NC_EarlyRelease"><s>Release early</s><r>Выпустить досрочно</r></e>
+  <e k="K" key="NC_EarlyReleaseAll"><s>Release all early</s><r>Выпустить все раньше</r></e>
+  <e k="K" key="NC_EarlyReleaseDesc"><s>After half the full duration, release unfinished clones at half their donor age.</s><r>По истечении половины полной продолжительности выпустите незаконченные клоны, достигшие половины возраста донора.</r></e>
+  <e k="K" key="NC_EarlyReleaseQueued"><s>Release queued</s><r>Выпуск поставлен в очередь</r></e>
+  <e k="K" key="NC_EarlyReleaseQueuedTip"><s>A hauler will release this clone early.</s><r>Грузовик выпустит этот клон раньше.</r></e>
+  <e k="K" key="NC_NeutroamineLevel"><s>Neutroamine tank: {0} (10 units per active growth day)</s><r>Резервуар с нейтроамином: {0} (10 единиц в день активного роста)</r></e>
+  <e k="K" key="NC_NoHealthRecord"><s>No donor effects recorded</s><r>Эффект донора не зафиксирован</r></e>
+  <e k="K" key="NC_NoNeutroamine"><s>Paused: neutroamine required to operate the machine.</s><r>Приостановлено: для работы машины требуется нейтроамин.</r></e>
+  <e k="K" key="NC_PipeBiogelIdle"><s>Biogel processor idle.</s><r>Процессор биогеля простаивает.</r></e>
+  <e k="K" key="NC_PreviewGenes"><s>Genes</s><r>Гены</r></e>
+  <e k="K" key="NC_PreviewProfile"><s>Profile</s><r>Профиль</r></e>
+  <e k="K" key="NC_PreviewRecordedSkills"><s>Clone DNA — recorded skills</s><r>Клонирование ДНК — записанные навыки</r></e>
+  <e k="K" key="NC_PreviewSkills"><s>Skills</s><r>Навыки</r></e>
+  <e k="K" key="NC_RecoveryDuration"><s>Post-incubation recovery: {0} game hours</s><r>Постинкубационное восстановление: {0} игровых часов.</r></e>
+  <e k="K" key="NC_RecoveryEnabled"><s>Clones emerge unconscious</s><r>Клоны теряют сознание</r></e>
+  <e k="K" key="NC_UI_000"><s>No template disk on this map.</s><r>На этой карте нет диска с шаблонами.</r></e>
+  <e k="K" key="NC_UI_001"><s>The DNA sample has no donor record.</s><r>Образец ДНК не имеет записей о донорах.</r></e>
+  <e k="K" key="NC_UI_002"><s>DNA loaded; waiting to start cloning.</s><r>ДНК загружена; ожидание начала клонирования.</r></e>
+  <e k="K" key="NC_UI_003"><s>
+Start requested: cloning begins automatically when DNA, clonogenic biogel and machine fuel are ready.</s><r>
+Запрос на запуск: клонирование начинается автоматически, когда ДНК, клоногенный биогель и машинное топливо готовы.</r></e>
+  <e k="K" key="NC_UI_004"><s>
+Load DNA, then press Start cloning.</s><r>
+Загрузите ДНК, затем нажмите «Начать клонирование».</r></e>
+  <e k="K" key="NC_UI_005"><s>
+Clones ready; a hauler will release them.</s><r>
+Клоны готовы; их выпустит самосвал.</r></e>
+  <e k="K" key="NC_UI_006"><s>
+Exit age: </s><r>
+Возраст выхода: </r></e>
+  <e k="K" key="NC_UI_007"><s>Donor age for each DNA</s><r>Возраст донора для каждой ДНК</r></e>
+  <e k="K" key="NC_UI_008"><s> powered days</s><r> дни работы</r></e>
+  <e k="K" key="NC_UI_009"><s>
+Template disk: </s><r>
+Диск с шаблонами: </r></e>
+  <e k="K" key="NC_UI_010"><s> / Repeat production: </s><r> / Повторное производство: </r></e>
+  <e k="K" key="NC_UI_011"><s>on</s><r>на</r></e>
+  <e k="K" key="NC_UI_012"><s>Load DNA / Slots</s><r>Загрузка ДНК/слотов</r></e>
+  <e k="K" key="NC_UI_013"><s>Preview each DNA sample or cancel an individual slot.</s><r>Просмотрите каждый образец ДНК или отмените отдельный слот.</r></e>
+  <e k="K" key="NC_UI_014"><s>Cancel start request</s><r>Отменить запрос на запуск</r></e>
+  <e k="K" key="NC_UI_015"><s>Start cloning</s><r>Начать клонирование</r></e>
+  <e k="K" key="NC_UI_016"><s>You can request a start while DNA and clonogenic biogel are being delivered. Cloning begins automatically when all selected samples and biogel are ready.</s><r>Вы можете запросить начало, пока доставляются ДНК и клоногенный биогель. Клонирование начинается автоматически, когда все выбранные образцы и биогель готовы.</r></e>
+  <e k="K" key="NC_UI_017"><s>Instantly fills the clonogenic biogel required by this center.</s><r>Мгновенно заполняет клоногенный биогель, необходимый этому центру.</r></e>
+  <e k="K" key="NC_UI_018"><s>Release ready clones</s><r>Выпуск готовых клонов</r></e>
+  <e k="K" key="NC_UI_019"><s>Select a healthy colonist who can walk.</s><r>Выберите здорового колониста, умеющего ходить.</r></e>
+  <e k="K" key="NC_UI_020"><s>Waiting for another donor.</s><r>Ждем еще одного донора.</r></e>
+  <e k="K" key="NC_UI_021"><s>The collector is currently unavailable.</s><r>Коллектор на данный момент недоступен.</r></e>
+  <e k="K" key="NC_UI_022"><s>Donor not found.</s><r>Донор не найден.</r></e>
+  <e k="K" key="NC_UI_023"><s>Could not store the DNA sample.</s><r>Не удалось сохранить образец ДНК.</r></e>
+  <e k="K" key="NC_UI_024"><s>Donor</s><r>Донор</r></e>
+  <e k="K" key="NC_UI_025"><s> for </s><r> для </r></e>
+  <e k="K" key="NC_UI_026"><s> DNA sample ready.</s><r> Образец ДНК готов.</r></e>
+  <e k="K" key="NC_UI_027"><s>Enter DNA collector</s><r>Войдите в сборщик ДНК</r></e>
+  <e k="K" key="NC_UI_028"><s>DEV: Finish DNA collection instantly</s><r>РАЗРАБОТЧИК: Немедленно завершить сбор ДНК.</r></e>
+  <e k="K" key="NC_UI_029"><s>Completes the current scan, produces DNA and safely releases the donor. Power is not required for this test command.</s><r>Завершает текущее сканирование, производит ДНК и безопасно освобождает донора. Для этой тестовой команды питание не требуется.</r></e>
+  <e k="K" key="NC_UI_030"><s>A living donor must enter the tank first.</s><r>Живой донор должен сначала войти в резервуар.</r></e>
+  <e k="K" key="NC_UI_031"><s>Cancel / release donor</s><r>Отменить/освободить донора</r></e>
+  <e k="K" key="NC_UI_032"><s>Safely releases the donor. Completed DNA samples are preserved.</s><r>Безопасно освобождает донора. Готовые образцы ДНК сохраняются.</r></e>
+  <e k="K" key="NC_UI_033"><s>Select donor</s><r>Выберите донора</r></e>
+  <e k="K" key="NC_UI_034"><s>The colonist enters the collector. After one powered day, a DNA sample records their genes, traits, backstories, skills and passions. Power loss pauses scanning.</s><r>Колонист входит в коллектор. После одного рабочего дня образец ДНК записывает их гены, черты характера, предысторию, навыки и увлечения. Потеря питания приостанавливает сканирование.</r></e>
+  <e k="K" key="NC_UI_035"><s>No suitable donor.</s><r>Нет подходящего донора.</r></e>
+  <e k="K" key="NC_UI_036"><s>DNA quantity: </s><r>Количество ДНК: </r></e>
+  <e k="K" key="NC_UI_037"><s>Donor: </s><r>Донор: </r></e>
+  <e k="K" key="NC_UI_038"><s>Waiting for donor: </s><r>Ждем донора: </r></e>
+  <e k="K" key="NC_UI_039"><s>Waiting for a safe exit.</s><r>Ожидание безопасного выхода.</r></e>
+  <e k="K" key="NC_UI_040"><s>Scan complete; waiting for a clear exit.</s><r>Сканирование завершено; ожидая четкого выхода.</r></e>
+  <e k="K" key="NC_UI_041"><s>Scan error: </s><r>Ошибка сканирования: </r></e>
+  <e k="K" key="NC_UI_042"><s>A donor custom passion mod or definition is missing: </s><r>Отсутствует мод или определение донорской страсти: </r></e>
+  <e k="K" key="NC_UI_043"><s>Per clone: </s><r>За клон: </r></e>
+  <e k="K" key="NC_UI_044"><s> biogel | Repeating slot: +50 | Training: </s><r> биогель | Повторяющийся слот: +50 | Обучение: </r></e>
+  <e k="K" key="NC_UI_045"><s>No genes found in a powered gene bank.</s><r>В действующем банке генов не обнаружено генов.</r></e>
+  <e k="K" key="NC_UI_046"><s>Tank light color</s><r>Танк светлый цвет</r></e>
+  <e k="K" key="NC_UI_047"><s>Choose the color of the surrounding light. No additional research required.</s><r>Выберите цвет окружающего света. Никаких дополнительных исследований не требуется.</r></e>
+  <e k="K" key="NC_UI_048"><s>Load DNA / Slots</s><r>Загрузка ДНК/слотов</r></e>
+  <e k="K" key="NC_UI_049"><s>Choose DNA, then request a start. Cloning starts automatically after loading. Loaded samples and the queue appear below.</s><r>Выберите ДНК и запросите старт. Клонирование начинается автоматически после загрузки. Загруженные образцы и очередь отображаются ниже.</r></e>
+  <e k="K" key="NC_UI_050"><s>Automatically fill empty slots</s><r>Автоматически заполнять пустые слоты</r></e>
+  <e k="K" key="NC_UI_051"><s>: empty</s><r>: пустой</r></e>
+  <e k="K" key="NC_UI_052"><s>Waiting for delivery</s><r>Ожидание доставки</r></e>
+  <e k="K" key="NC_UI_053"><s>Loaded · waiting</s><r>Загружено · ждём</r></e>
+  <e k="K" key="NC_UI_054"><s>Preview</s><r>Предварительный просмотр</r></e>
+  <e k="K" key="NC_UI_055"><s>Cancel / eject</s><r>Отменить/извлечь</r></e>
+  <e k="K" key="NC_UI_056"><s>No room to return the DNA sample.</s><r>Нет возможности вернуть образец ДНК.</r></e>
+  <e k="K" key="NC_UI_057"><s>Repeat when complete</s><r>Повторите, когда закончите</r></e>
+  <e k="K" key="NC_UI_058"><s>1: Copy donor name</s><r>1: Скопировать имя донора</r></e>
+  <e k="K" key="NC_UI_059"><s>2: Generate new name</s><r>2: Создать новое имя</r></e>
+  <e k="K" key="NC_UI_060"><s>2: Generate new name (race / xenotype)</s><r>2: Создать новое имя (раса / ксенотип)</r></e>
+  <e k="K" key="NC_UI_061"><s>DNA samples on this map</s><r>Образцы ДНК на этой карте</r></e>
+  <e k="K" key="NC_UI_062"><s>Load</s><r>Нагрузка</r></e>
+  <e k="K" key="NC_UI_063"><s>No loadable DNA. Collect DNA from other donors and load it here.</s><r>Нет загружаемой ДНК. Соберите ДНК других доноров и загрузите ее сюда.</r></e>
+  <e k="K" key="NC_UI_064"><s>Add genes from gene bank</s><r>Добавить гены из банка генов</r></e>
+  <e k="K" key="NC_UI_065"><s> decoded.</s><r> декодирован.</r></e>
+  <e k="K" key="NC_UI_066"><s>No record</s><r>Нет записи</r></e>
+  <e k="K" key="NC_UI_067"><s>No record (legacy DNA)</s><r>Нет записей (устаревшая ДНК)</r></e>
+  <e k="K" key="NC_UI_068"><s> years</s><r> годы</r></e>
+  <e k="K" key="NC_UI_069"><s> — DNA preview</s><r> — Предварительный просмотр ДНК</r></e>
+  <e k="K" key="NC_UI_070"><s>Full preview</s><r>Полный предварительный просмотр</r></e>
+  <e k="K" key="NC_UI_071"><s>Legacy clone DNA — no skill record</s><r>Унаследованная ДНК клона — нет записей о навыках</r></e>
+  <e k="K" key="NC_UI_072"><s>Age</s><r>Возраст</r></e>
+  <e k="K" key="NC_UI_073"><s>Female</s><r>Женский</r></e>
+  <e k="K" key="NC_UI_074"><s>Childhood</s><r>Детство</r></e>
+  <e k="K" key="NC_UI_075"><s>Adulthood</s><r>Взрослая жизнь</r></e>
+  <e k="K" key="NC_UI_076"><s>Traits</s><r>Функции</r></e>
+  <e k="K" key="NC_UI_077"><s> · Suppressed</s><r> · Подавлено</r></e>
+  <e k="K" key="NC_UI_078"><s>Recorded donor base skill levels and XP are copied.</s><r>Записанные базовые уровни навыков доноров и опыт копируются.</r></e>
+  <e k="K" key="NC_UI_079"><s>All base skills and XP start at zero.</s><r>Все базовые навыки и опыт начинаются с нуля.</r></e>
+  <e k="K" key="NC_UI_080"><s>
+Passions match the donor record.</s><r>
+Увлечения совпадают с послужным списком доноров.</r></e>
+  <e k="K" key="NC_UI_081"><s>
+Legacy DNA has no passion record; passions start at None.</s><r>
+Унаследованная ДНК не имеет страстных записей; страсти начинаются с «Нет».</r></e>
+  <e k="K" key="NC_UI_082"><s> Gene skill bonuses apply separately.</s><r> Бонусы генных навыков применяются отдельно.</r></e>
+  <e k="K" key="NC_UI_083"><s>Collect DNA from a fresh humanlike corpse or downed humanlike pawn. The single-use device becomes loaded and cannot collect again. Load it directly into the clone center.</s><r>Соберите ДНК свежего человекоподобного трупа или сбитой человекоподобной пешки. Одноразовое устройство загружается и не может снова собраться. Загрузите его прямо в центр клонирования.</r></e>
+  <e k="K" key="NC_UI_084"><s>Select a fresh humanlike corpse or a downed humanlike pawn.</s><r>Выберите свежий человекоподобный труп или сбитую человекоподобную пешку.</r></e>
+  <e k="K" key="NC_UI_085"><s>No available colonist can reach both the device and target and use their hands. Check reservations and paths.</s><r>Ни один доступный колонист не может дотянуться одновременно до устройства и цели и использовать руки. Проверьте бронирование и пути.</r></e>
+  <e k="K" key="NC_UI_086"><s>The colonist could not accept the DNA collection order.</s><r>Колонист не смог принять заказ на сбор ДНК.</r></e>
+  <e k="K" key="NC_UI_087"><s>DNA collected: </s><r>ДНК собрана: </r></e>
+  <e k="K" key="NC_UI_088"><s>Flash Training off; donor skills and passions are preserved.</s><r>Flash-тренинг выключен; навыки и увлечения доноров сохраняются.</r></e>
+  <e k="K" key="NC_UI_089"><s> / minor passion</s><r> / незначительная страсть</r></e>
+  <e k="K" key="NC_UI_090"><s> / major passion</s><r> / главная страсть</r></e>
+  <e k="K" key="NC_UI_091"><s>Optional training: 10 points total. Each +1 skill level costs 1 point; minor passion costs 1 and major passion costs 2. </s><r>Дополнительное обучение: всего 10 баллов. Каждый уровень навыка +1 стоит 1 очко; незначительная страсть стоит 1, а большая страсть стоит 2. </r></e>
+  <e k="K" key="NC_UI_092"><s>Default settings preserve the donor. Existing or custom donor passions are never reduced.</s><r>Настройки по умолчанию сохраняют донора. Страсти существующих или индивидуальных доноров никогда не уменьшаются.</r></e>
+  <e k="K" key="NC_UI_093"><s>Training points: </s><r>Точки обучения: </r></e>
+  <e k="K" key="NC_UI_094"><s> biogel / clone</s><r> биогель/клон</r></e>
+  <e k="K" key="NC_UI_095"><s>Minor</s><r>Незначительный</r></e>
+  <e k="K" key="NC_UI_096"><s>Major</s><r>Главный</r></e>
+  <e k="K" key="NC_UI_097"><s>Reset</s><r>Перезагрузить</r></e>
+  <e k="K" key="NC_UI_098"><s>Yellow</s><r>Желтый</r></e>
+  <e k="K" key="NC_UI_099"><s>Red</s><r>Красный</r></e>
+  <e k="K" key="NC_UI_100"><s>Green</s><r>Зеленый</r></e>
+  <e k="K" key="NC_UI_101"><s>Cloning duration: </s><r>Продолжительность клонирования: </r></e>
+  <e k="K" key="NC_UI_102"><s> days</s><r> дни</r></e>
+  <e k="K" key="NC_UI_103"><s>Donor display size: </s><r>Размер донорского дисплея: </r></e>
+  <e k="K" key="NC_UI_104"><s>Collector light radius: </s><r>Радиус света коллектора: </r></e>
+  <e k="K" key="NC_UI_105"><s>Clone tank color: </s><r>Цвет клона танка: </r></e>
+  <e k="K" key="NC_UI_106"><s>Clone exit age: </s><r>Возраст выхода клона: </r></e>
+  <e k="K" key="NC_UI_107"><s>Tank colors apply to the clone center. Available colors: blue, red, green and yellow.
+</s><r>Цвета резервуаров применяются к центру клонирования. Доступные цвета: синий, красный, зеленый и желтый.
+</r></e>
+  <e k="K" key="NC_UI_108"><s>Custom age off: clones use the biological age recorded in donor DNA. On: use the selected age.
+Duration and age settings apply to newly started batches.</s><r>Пользовательский возраст отключен: клоны используют биологический возраст, записанный в ДНК донора. Вкл.: использовать выбранный возраст.
+Настройки продолжительности и возраста применяются к вновь запускаемым пакетам.</r></e>
+  <e k="K" key="NC_UI_109"><s> genetic template disk</s><r> диск генетического шаблона</r></e>
+  <e k="K" key="NC_UI_110"><s>DNA preview</s><r>Предварительный просмотр ДНК</r></e>
+  <e k="K" key="NC_UI_111"><s>Reusable template · Batch: </s><r>Многоразовый шаблон · Пакет: </r></e>
+  <e k="K" key="NC_UI_112"><s>
+DNA decoding completed.</s><r>
+Декодирование ДНК завершено.</r></e>
+  <e k="K" key="NC_UI_113"><s>
+DNA decoding not transferred.</s><r>
+Расшифровка ДНК не передана.</r></e>
+  <e k="K" key="NC_UI_114"><s> ready.</s><r> готовый.</r></e>
+  <e k="K" key="NC_UI_115"><s>Prepare DNA template</s><r>Подготовьте шаблон ДНК</r></e>
+  <e k="K" key="NC_UI_116"><s>Converts a DNA sample into a reusable genetic template disk. A researcher carries the sample here.</s><r>Преобразует образец ДНК в многоразовый диск с генетическим шаблоном. Исследователь несет образец сюда.</r></e>
+  <e k="K" key="NC_UI_117"><s>Research the genetic template bank first.</s><r>Сначала изучите банк генетических шаблонов.</r></e>
+  <e k="K" key="NC_UI_118"><s>A selected DNA sample is waiting to be processed.</s><r>Выбранный образец ДНК ожидает обработки.</r></e>
+  <e k="K" key="NC_UI_119"><s>Cancel template processing</s><r>Отменить обработку шаблона</r></e>
+  <e k="K" key="NC_UI_120"><s>The DNA sample is preserved; the researcher drops it.</s><r>Образец ДНК сохраняется; исследователь бросает его.</r></e>
+  <e k="K" key="NC_UI_121"><s> (unavailable)</s><r> (недоступно)</r></e>
+  <e k="K" key="NC_UI_122"><s>No suitable DNA sample.</s><r>Нет подходящего образца ДНК.</r></e>
+  <e k="K" key="NC_UI_123"><s>Selected DNA: </s><r>Выбранная ДНК: </r></e>
+  <e k="K" key="NC_UI_124"><s>Preview donor genes, backstories, traits, skills and passions.</s><r>Просмотрите донорские гены, предысторию, черты характера, навыки и увлечения.</r></e>
+  <e k="K" key="NC_UI_125"><s> · loaded field DNA device</s><r> · загруженное полевое устройство ДНК</r></e>
+  <e k="K" key="NC_UI_126"><s>
+Slots: </s><r>
+Слоты: </r></e>
+  <e k="K" key="NC_UI_127"><s>
+Clonogenic biogel: </s><r>
+Клоногенный биогель: </r></e>
+  <e k="K" key="NC_UI_128"><s>
+Remaining: </s><r>
+Осталось: </r></e>
+  <e k="K" key="NC_UI_129"><s>
+Waiting for disk: </s><r>
+Ожидание диска: </r></e>
+  <e k="K" key="NC_UI_130"><s>DEV: Fill biogel</s><r>РАЗРАБОТЧИК: Заполните биогелем</r></e>
+  <e k="K" key="NC_UI_131"><s>Scanning: </s><r>Сканирование: </r></e>
+  <e k="K" key="NC_UI_132"><s> points | Genes: </s><r> очки | Гены: </r></e>
+  <e k="K" key="NC_UI_133"><s> (+100 biogel / clone)</s><r> (+100 биогель/клон)</r></e>
+  <e k="K" key="NC_UI_134"><s>Clear extra genes</s><r>Очистить лишние гены</r></e>
+  <e k="K" key="NC_UI_135"><s>Slot </s><r>Слот </r></e>
+  <e k="K" key="NC_UI_136"><s>Clonogenic biogel: </s><r>Клоногенный биогель: </r></e>
+  <e k="K" key="NC_UI_137"><s>None</s><r>Никто</r></e>
+  <e k="K" key="NC_UI_138"><s>Missing gene
+</s><r>Отсутствует ген
+</r></e>
+  <e k="K" key="NC_UI_139"><s>Race</s><r>Раса</r></e>
+  <e k="K" key="NC_UI_140"><s>Male</s><r>Мужской</r></e>
+  <e k="K" key="NC_UI_141"><s>Degree: </s><r>Степень: </r></e>
+  <e k="K" key="NC_UI_142"><s>Unknown passion</s><r>Неизвестная страсть</r></e>
+  <e k="K" key="NC_UI_143"><s> (missing mod)</s><r> (отсутствует мод)</r></e>
+  <e k="K" key="NC_UI_144"><s>Passion</s><r>Страсть</r></e>
+  <e k="K" key="NC_UI_145"><s>Collect target DNA</s><r>Собрать целевую ДНК</r></e>
+  <e k="K" key="NC_UI_146"><s> is collecting DNA.</s><r> собирает ДНК.</r></e>
+  <e k="K" key="NC_UI_147"><s> points)</s><r> баллы)</r></e>
+  <e k="K" key="NC_UI_148"><s>/10 | Extra cost: </s><r>/10 | Дополнительная стоимость: </r></e>
+  <e k="K" key="NC_UI_149"><s>Skill</s><r>Навык</r></e>
+  <e k="K" key="NC_UI_150"><s>Level bonus</s><r>Бонус уровня</r></e>
+  <e k="K" key="NC_UI_151"><s>Minimum passion</s><r>Минимум страсти</r></e>
+  <e k="K" key="NC_UI_152"><s>Blue</s><r>Синий</r></e>
+  <e k="K" key="NC_UI_153"><s> cells</s><r> клетки</r></e>
+  <e k="K" key="NC_UI_154"><s>Custom age (experimental)</s><r>Пользовательский возраст (экспериментальный)</r></e>
+  <e k="K" key="NC_UI_155"><s>stopped</s><r>остановился</r></e>
+  <e k="K" key="NC_UI_156"><s>clonogenic biogel</s><r>клоногенный биогель</r></e>
+  <e k="K" key="SCD_CancelCloning"><s>Cancel cloning</s><r>Отменить клонирование</r></e>
+  <e k="K" key="SCD_CancelCloningDesc"><s>Cancel this attempt and return the unconsumed DNA sample.</s><r>Отмените эту попытку и верните неиспользованный образец ДНК.</r></e>
+  <e k="K" key="SCD_CannotReturnDNA"><s>No room to return the DNA sample.</s><r>Нет возможности вернуть образец ДНК.</r></e>
+  <e k="K" key="SCD_CloneReady"><s>Clone {0} is ready.</s><r>Клон {0} готов.</r></e>
+  <e k="K" key="SCD_CloningError"><s>Cloning paused after an error. Check the log, then retry or cancel.</s><r>Клонирование приостановлено из-за ошибки. Проверьте журнал, затем повторите попытку или отмените.</r></e>
+  <e k="K" key="SCD_DNAExtracted"><s>Collected {0} clone DNA.</s><r>Собрана ДНК {0} клона.</r></e>
+  <e k="K" key="SCD_DebugBirth"><s>DEV: Instant clone birth</s><r>РАЗРАБОТЧИК: Мгновенное рождение клона</r></e>
+  <e k="K" key="SCD_DebugBirthDesc"><s>Finish the loaded DNA sample immediately, even without power. Requires a clear cell beside the incubator. Consumes the sample normally.</s><r>Немедленно завершите загруженный образец ДНК, даже без питания. Требуется прозрачная камера рядом с инкубатором. Потребляет образец нормально.</r></e>
+  <e k="K" key="SCD_Incubating"><s>Cloning {0}: {1}</s><r>Клонирование {0}: {1}</r></e>
+  <e k="K" key="SCD_InvalidDNA"><s>Invalid DNA or missing donor mod.</s><r>Неверная ДНК или отсутствует донорский мод.</r></e>
+  <e k="K" key="SCD_LoadSelectedDNA"><s>Load selected clone DNA</s><r>Загрузите выбранную ДНК клона</r></e>
+  <e k="K" key="SCD_NoDNAFound"><s>No clone DNA samples on this map.</s><r>На этой карте нет образцов ДНК клонов.</r></e>
+  <e k="K" key="SCD_NoPower"><s>Paused: no power.</s><r>Пауза: нет питания.</r></e>
+  <e k="K" key="SCD_OutputBlocked"><s>Ready: clear a walkable cell beside the incubator.</s><r>Готово: очистите проходную камеру рядом с инкубатором.</r></e>
+  <e k="K" key="SCD_RetryCloning"><s>Retry cloning</s><r>Повторить попытку клонирования</r></e>
+  <e k="K" key="SCD_RetryCloningDesc"><s>Resume the paused attempt after fixing its cause.</s><r>Возобновите приостановленную попытку после устранения ее причины.</r></e>
+  <e k="K" key="SCD_SelectDNA"><s>Load clone DNA</s><r>Загрузить клон ДНК</r></e>
+  <e k="K" key="SCD_SelectDNADesc"><s>Choose up to four samples. Haulers load them, then press Start cloning. Each sample grows one adult clone.</s><r>Выберите до четырех образцов. Грузчики загружают их, затем нажимают «Начать клонирование». В каждом образце выращивается один взрослый клон.</r></e>
+  <e k="K" key="SCD_SelectDNAHelp"><s>Select a DNA sample to begin.</s><r>Выберите образец ДНК, чтобы начать.</r></e>
+  <e k="K" key="SCD_WaitingForDNA"><s>Waiting for {0}.</s><r>Ожидание {0}.</r></e>
+</AutoTranslateCache>
