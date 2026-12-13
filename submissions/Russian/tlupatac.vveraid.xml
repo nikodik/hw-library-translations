@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="tlupatac.vveraid" name="VVE Raid" language="Russian" version="1">
+  <e k="D" t="Def_VVERaidPreset" key="VVERaid_Preset_RimThunderWW2.description"><s>Recreates WW2 raids with the RimThunder WW2 vehicles (Ardennes Assault, Cold Front, Western Green or Western Green - CE). One nation is assigned to each faction: Pirate = Germany, Outlander = Soviet Union, Empire = United States. Each nation's vehicles appear only for its faction. No camouflage patterns are used: every vehicle gets a plain solid paint job in the color of the army using it (Germany: grey, Soviet Union / United States: green), including unarmed vehicles of other nations. Vanilla Vehicles Expanded vehicles no longer appear in raids, and the &quot;Landing operation&quot; raid (which uses VVE boats) is disabled. Vehicles of sub-mods that are not installed are skipped.</s><r>Воссоздает рейды Второй мировой войны с помощью техники RimThunder WW2 (Арденнский штурм, Холодный фронт, Западный зеленый или Западный зеленый - CE). За каждой фракцией закреплена одна нация: Пират = Германия, Чужестранка = Советский Союз, Империя = США. Транспортные средства каждой нации появляются только для ее фракции. Никакой камуфляж не используется: каждая машина имеет однотонную сплошную окраску в цвет армии, которая ее использует (Германия: серый, Советский Союз / США: зеленый), включая невооруженные машины других стран. Стандартная техника. Расширенная техника больше не появляется в рейдах, а рейд «Десантная операция» (в котором используются лодки ВВЕ) отключен. Транспортные средства из неустановленных субмодов пропускаются.</r></e>
+  <e k="D" t="Def_VVERaidPreset" key="VVERaid_Preset_RimThunderWW2.label"><s>RimThunder: WW2 recreation</s><r>RimThunder: отдых во Второй мировой войне</r></e>
+  <e k="D" t="PawnsArrivalModeDef" key="VVERaid_EdgeWaterIn.description"><s>Assault forces arrive via water vehicles from the map's waterways or oceans, establishing a beachhead.</s><r>Штурмовые силы прибывают на водных транспортных средствах из водных путей или океанов карты, создавая плацдарм.</r></e>
+  <e k="D" t="PawnsArrivalModeDef" key="VVERaid_EdgeWaterIn.label"><s>waterfront drop-off</s><r>спуск на набережной</r></e>
+  <e k="D" t="PawnsArrivalModeDef" key="VVERaid_EdgeWaterIn.textEnemy"><s>They are arriving via water from nearby waterways.</s><r>Они прибывают по воде из близлежащих водных путей.</r></e>
+  <e k="D" t="PawnsArrivalModeDef" key="VVERaid_EdgeWaterIn.textFriendly"><s>They are arriving via water to assist you.</s><r>Они прибудут по воде, чтобы помочь вам.</r></e>
+  <e k="D" t="RaidStrategyDef" key="Landing_operation.arrivalTextEnemy"><s>It's an attack by landing forces!</s><r>Это атака десанта!</r></e>
+  <e k="D" t="RaidStrategyDef" key="Landing_operation.label"><s>Landing operation</s><r>Десантная операция</r></e>
+  <e k="D" t="RaidStrategyDef" key="Landing_operation.letterLabelEnemy"><s>Landing operation</s><r>Десантная операция</r></e>
+  <e k="K" key="VVERaid_SettingsCategory"><s>VVE Raid</s><r>ВВЭ Рейд</r></e>
+  <e k="K" key="VVERaid_UI_AddAmmoSet"><s>+ Add set</s><r>+ Добавить набор</r></e>
+  <e k="K" key="VVERaid_UI_AddColorSet"><s>+ Add color set</s><r>+ Добавить набор цветов</r></e>
+  <e k="K" key="VVERaid_UI_AddCustomValue"><s>Add &quot;{0}&quot; as a new value</s><r>Добавьте «{0}» в качестве нового значения.</r></e>
+  <e k="K" key="VVERaid_UI_AddFactionSettings"><s>+ Add faction settings</s><r>+ Добавить настройки фракции</r></e>
+  <e k="K" key="VVERaid_UI_AddItem"><s>+ Add</s><r>+ Добавить</r></e>
+  <e k="K" key="VVERaid_UI_AddPoint"><s>+ Add point</s><r>+ Добавить точку</r></e>
+  <e k="K" key="VVERaid_UI_AddRule"><s>+ Add rule</s><r>+ Добавить правило</r></e>
+  <e k="K" key="VVERaid_UI_AddStrategy"><s>+ Add to a raid strategy</s><r>+ Добавить в рейдовую стратегию</r></e>
+  <e k="K" key="VVERaid_UI_AddTagWeight"><s>+ Add entry</s><r>+ Добавить запись</r></e>
+  <e k="K" key="VVERaid_UI_AddVehicle"><s>+ Add vehicle</s><r>+ Добавить автомобиль</r></e>
+  <e k="K" key="VVERaid_UI_AllFactions"><s>All factions</s><r>Все фракции</r></e>
+  <e k="K" key="VVERaid_UI_AllFactionsTip"><s>If disabled, only the selected factions use these settings.</s><r>Если отключено, только выбранные фракции будут использовать эти настройки.</r></e>
+  <e k="K" key="VVERaid_UI_AmmoCE"><s>With Combat Extended</s><r>С расширенным боем</r></e>
+  <e k="K" key="VVERaid_UI_AmmoCount"><s>Amount</s><r>Количество</r></e>
+  <e k="K" key="VVERaid_UI_AmmoDefault"><s>Without Combat Extended</s><r>Без расширенного боя</r></e>
+  <e k="K" key="VVERaid_UI_AmmoNote"><s>Each set loads one randomly chosen item from its candidates, in the given amount. The list used depends on your mod environment.</s><r>Каждый набор загружает один случайно выбранный предмет из числа кандидатов в заданном количестве. Используемый список зависит от среды вашего мода.</r></e>
+  <e k="K" key="VVERaid_UI_AmmoOptions"><s>Candidates (one is chosen)</s><r>Кандидаты (один выбирается)</r></e>
+  <e k="K" key="VVERaid_UI_AmmoOptionsTip"><s>One of these items is chosen at random each time the vehicle spawns.</s><r>Один из этих предметов выбирается случайным образом каждый раз, когда появляется машина.</r></e>
+  <e k="K" key="VVERaid_UI_AmmoSection"><s>Loaded ammunition and items</s><r>Загруженные боеприпасы и предметы</r></e>
+  <e k="K" key="VVERaid_UI_AmmoSetN"><s>Set {0}</s><r>Установить {0}</r></e>
+  <e k="K" key="VVERaid_UI_AmmoVVESW"><s>With CE + VVE Secondary Weapons (added on top of the CE list)</s><r>С дополнительным оружием CE + VVE (добавлено вверху списка CE)</r></e>
+  <e k="K" key="VVERaid_UI_AnyArrivalMode"><s>any</s><r>любой</r></e>
+  <e k="K" key="VVERaid_UI_ArrivalModes"><s>Arrival modes</s><r>Режимы прибытия</r></e>
+  <e k="K" key="VVERaid_UI_ArrivalModesTip"><s>How the raid enters the map (walk in from the edge, drop pods, etc.).</s><r>Как рейд заходит на карту (заход с края, десантные капсулы и т.п.).</r></e>
+  <e k="K" key="VVERaid_UI_Brightness"><s>Brightness {0}</s><r>Яркость {0}</r></e>
+  <e k="K" key="VVERaid_UI_BudgetCurve"><s>Vehicle budget curve</s><r>Кривая бюджета автомобиля</r></e>
+  <e k="K" key="VVERaid_UI_ColorOne"><s>Color 1</s><r>Цвет 1</r></e>
+  <e k="K" key="VVERaid_UI_ColorSetN"><s>Color set {0}</s><r>Набор цветов {0}</r></e>
+  <e k="K" key="VVERaid_UI_ColorThree"><s>Color 3</s><r>Цвет 3</r></e>
+  <e k="K" key="VVERaid_UI_ColorTwo"><s>Color 2</s><r>Цвет 2</r></e>
+  <e k="K" key="VVERaid_UI_CombatPower"><s>Raid cost (points)</s><r>Стоимость рейда (очки)</r></e>
+  <e k="K" key="VVERaid_UI_CombatPowerTip"><s>Raid points spent to add this vehicle to a raid. The higher it is, the fewer infantry join the raid.</s><r>Рейдовые очки, потраченные на добавление этой машины в рейд. Чем он выше, тем меньше пехоты присоединяется к рейду.</r></e>
+  <e k="K" key="VVERaid_UI_CurveNote"><s>Share of the total raid points spent on vehicles, depending on the raid points. 0 = no vehicles, 1 = all points go to vehicles (no infantry except crews).</s><r>Доля от общего количества рейдовых очков, потраченная на технику, в зависимости от рейдовых очков. 0 = нет техники, 1 = все очки достаются технике (без пехоты, кроме экипажей).</r></e>
+  <e k="K" key="VVERaid_UI_CurveX"><s>Raid points</s><r>Рейдовые очки</r></e>
+  <e k="K" key="VVERaid_UI_CurveY"><s>Vehicle share (0-1)</s><r>Доля транспортного средства (0-1)</r></e>
+  <e k="K" key="VVERaid_UI_Delete"><s>Delete</s><r>Удалить</r></e>
+  <e k="K" key="VVERaid_UI_DeleteConfirm"><s>Delete this entry?</s><r>Удалить эту запись?</r></e>
+  <e k="K" key="VVERaid_UI_DetailHeader"><s>Detailed settings</s><r>Подробные настройки</r></e>
+  <e k="K" key="VVERaid_UI_DisableAll"><s>Disable all</s><r>Отключить все</r></e>
+  <e k="K" key="VVERaid_UI_DisableAllTip"><s>Disables every entry of this tab (useful to test a single entry: disable all, then enable only the one you want to check).</s><r>Отключает каждую запись на этой вкладке (полезно для проверки одной записи: отключите все, затем включите только ту, которую хотите проверить).</r></e>
+  <e k="K" key="VVERaid_UI_DiscardClose"><s>Discard changes</s><r>Отменить изменения</r></e>
+  <e k="K" key="VVERaid_UI_Duplicate"><s>Duplicate</s><r>Дублировать</r></e>
+  <e k="K" key="VVERaid_UI_EmptyCurveWarn"><s>The curve has no points, so no vehicles will appear.</s><r>Кривая не имеет точек, поэтому транспортные средства не появятся.</r></e>
+  <e k="K" key="VVERaid_UI_EnableAll"><s>Enable all</s><r>Включить все</r></e>
+  <e k="K" key="VVERaid_UI_EnableAllTip"><s>Enables every entry of this tab.</s><r>Включает каждую запись на этой вкладке.</r></e>
+  <e k="K" key="VVERaid_UI_Enabled"><s>Enabled</s><r>Включено</r></e>
+  <e k="K" key="VVERaid_UI_FactionSettingsNote"><s>Vehicles are added to a raid when the faction, raid strategy and arrival mode all match this setting. If several settings match, the first one is used (XML entries come before custom entries).</s><r>Транспортные средства добавляются в рейд, если фракция, стратегия рейда и режим прибытия соответствуют этому параметру. Если совпадают несколько настроек, используется первая (записи XML идут перед пользовательскими записями).</r></e>
+  <e k="K" key="VVERaid_UI_Factions"><s>Factions</s><r>Фракции</r></e>
+  <e k="K" key="VVERaid_UI_FactionsTip"><s>Factions that use this setting.</s><r>Фракции, использующие этот параметр.</r></e>
+  <e k="K" key="VVERaid_UI_FooterNote"><s>Closing this window saves the changes. They apply from the next raid.</s><r>Закрытие этого окна сохраняет изменения. Они применяются со следующего рейда.</r></e>
+  <e k="K" key="VVERaid_UI_ForcedUpgrades"><s>Forced upgrades</s><r>Принудительные обновления</r></e>
+  <e k="K" key="VVERaid_UI_ForcedUpgradesTip"><s>Upgrade nodes (keys) that are always unlocked when this vehicle spawns.</s><r>Узлы обновления (ключи), которые всегда разблокируются при появлении этого автомобиля.</r></e>
+  <e k="K" key="VVERaid_UI_GraphicRules"><s>Paint and camouflage rules</s><r>Правила окраски и камуфляжа</r></e>
+  <e k="K" key="VVERaid_UI_GraphicRulesNote"><s>Rules are checked from top to bottom; the first rule whose tags all match the vehicle is used. A rule without tags matches every vehicle, so put it last.</s><r>Правила проверяются сверху вниз; используется первое правило, все теги которого соответствуют транспортному средству. Правило без тегов соответствует каждому транспортному средству, поэтому ставьте его последним.</r></e>
+  <e k="K" key="VVERaid_UI_MinRaidPoints"><s>Minimum raid points</s><r>Минимальные рейдовые очки</r></e>
+  <e k="K" key="VVERaid_UI_MinRaidPointsTip"><s>This entry can only be chosen when the raid has at least this many points.</s><r>Эту запись можно выбрать только тогда, когда в рейде есть хотя бы такое количество очков.</r></e>
+  <e k="K" key="VVERaid_UI_Missing"><s>{0} (not loaded)</s><r>{0} (не загружено)</r></e>
+  <e k="K" key="VVERaid_UI_MoveDown"><s>Move down</s><r>Двигаться вниз</r></e>
+  <e k="K" key="VVERaid_UI_MoveUp"><s>Move up</s><r>Вверх</r></e>
+  <e k="K" key="VVERaid_UI_NewPresetName"><s>My preset</s><r>Мой пресет</r></e>
+  <e k="K" key="VVERaid_UI_NoArrivalWarn"><s>No arrival mode is selected, so this setting is never used.</s><r>Режим прибытия не выбран, поэтому этот параметр никогда не используется.</r></e>
+  <e k="K" key="VVERaid_UI_NoColorSetsNote"><s>No color set: the faction color is used.</s><r>Нет набора цветов: используется цвет фракции.</r></e>
+  <e k="K" key="VVERaid_UI_NoFactionsWarn"><s>No faction is selected, so this setting is never used.</s><r>Ни одна фракция не выбрана, поэтому этот параметр никогда не используется.</r></e>
+  <e k="K" key="VVERaid_UI_NoMatchWarn"><s>No enabled vehicle has all of these tags.</s><r>Ни один включенный автомобиль не имеет всех этих тегов.</r></e>
+  <e k="K" key="VVERaid_UI_NoStrategiesWarn"><s>No raid strategy is selected, so this setting is never used.</s><r>Стратегия рейда не выбрана, поэтому этот параметр никогда не используется.</r></e>
+  <e k="K" key="VVERaid_UI_NoTagsWarn"><s>This vehicle has no tags, so no faction setting can select it.</s><r>У этой машины нет меток, поэтому никакие настройки фракции не могут ее выбрать.</r></e>
+  <e k="K" key="VVERaid_UI_None"><s>(none)</s><r>(никто)</r></e>
+  <e k="K" key="VVERaid_UI_OpenEditor"><s>Open settings editor</s><r>Открыть редактор настроек</r></e>
+  <e k="K" key="VVERaid_UI_Patterns"><s>Patterns</s><r>Узоры</r></e>
+  <e k="K" key="VVERaid_UI_PatternsTip"><s>One of these patterns is chosen at random.</s><r>Один из этих шаблонов выбирается случайным образом.</r></e>
+  <e k="K" key="VVERaid_UI_PickFaction"><s>Select a faction (all installed mods)</s><r>Выбор фракции (все установленные моды)</r></e>
+  <e k="K" key="VVERaid_UI_PickStrategy"><s>Select a raid strategy</s><r>Выберите стратегию рейда</r></e>
+  <e k="K" key="VVERaid_UI_PickVehicle"><s>Select a vehicle (all installed mods)</s><r>Выберите транспортное средство (все установленные моды)</r></e>
+  <e k="K" key="VVERaid_UI_Preset"><s>Preset</s><r>Предустановка</r></e>
+  <e k="K" key="VVERaid_UI_PresetApplied"><s>Preset applied: {0}</s><r>Предустановка применена: {0}</r></e>
+  <e k="K" key="VVERaid_UI_PresetApply"><s>Apply</s><r>Применять</r></e>
+  <e k="K" key="VVERaid_UI_PresetApplyConfirm"><s>Replace the current settings with the preset &quot;{0}&quot;?
+
+Save the current settings as a preset first if you want to keep them.</s><r>Замените текущие настройки предустановкой «{0}»?
+
+Сначала сохраните текущие настройки как предустановку, если вы хотите их сохранить.</r></e>
+  <e k="K" key="VVERaid_UI_PresetCopy"><s>Copy</s><r>Копировать</r></e>
+  <e k="K" key="VVERaid_UI_PresetCopySuffix"><s>(copy)</s><r>(копия)</r></e>
+  <e k="K" key="VVERaid_UI_PresetDefault"><s>Default (XML)</s><r>По умолчанию (XML)</r></e>
+  <e k="K" key="VVERaid_UI_PresetDefaultDesc"><s>Uses only the settings of the XML files, without any changes.</s><r>Использует только настройки файлов XML, без каких-либо изменений.</r></e>
+  <e k="K" key="VVERaid_UI_PresetDelete"><s>Delete</s><r>Удалить</r></e>
+  <e k="K" key="VVERaid_UI_PresetDeleteConfirm"><s>Delete the preset &quot;{0}&quot;? (The current settings are not changed.)</s><r>Удалить пресет «{0}»? (Текущие настройки не изменяются.)</r></e>
+  <e k="K" key="VVERaid_UI_PresetModActive"><s>{0} (active)</s><r>{0} (активный)</r></e>
+  <e k="K" key="VVERaid_UI_PresetModInactive"><s>{0} (not active)</s><r>{0} (не активен)</r></e>
+  <e k="K" key="VVERaid_UI_PresetNameEmpty"><s>Enter a name.</s><r>Введите имя.</r></e>
+  <e k="K" key="VVERaid_UI_PresetNameTaken"><s>A preset with this name already exists.</s><r>Пресет с таким названием уже существует.</r></e>
+  <e k="K" key="VVERaid_UI_PresetNameTitle"><s>Preset name</s><r>Имя предустановки</r></e>
+  <e k="K" key="VVERaid_UI_PresetNoRelatedActive"><s>None of the related mods is active, so this preset has almost no effect.</s><r>Ни один из связанных модов не активен, поэтому данный пресет практически не оказывает никакого эффекта.</r></e>
+  <e k="K" key="VVERaid_UI_PresetOverwrite"><s>Overwrite with current</s><r>Перезаписать текущим</r></e>
+  <e k="K" key="VVERaid_UI_PresetOverwriteConfirm"><s>Overwrite the preset &quot;{0}&quot; with the current settings?</s><r>Заменить пресет «{0}» текущими настройками?</r></e>
+  <e k="K" key="VVERaid_UI_PresetRelatedMods"><s>Related mods:</s><r>Связанные моды:</r></e>
+  <e k="K" key="VVERaid_UI_PresetRename"><s>Rename</s><r>Переименовать</r></e>
+  <e k="K" key="VVERaid_UI_PresetSaveNew"><s>Save current as new</s><r>Сохранить текущий как новый</r></e>
+  <e k="K" key="VVERaid_UI_PresetSaved"><s>Preset saved: {0}</s><r>Предустановка сохранена: {0}</r></e>
+  <e k="K" key="VVERaid_UI_PresetStatusApplied"><s>Current settings: {0}</s><r>Текущие настройки: {0}</r></e>
+  <e k="K" key="VVERaid_UI_PresetStatusModified"><s>Current settings: {0} (changed afterwards)</s><r>Текущие настройки: {0} (впоследствии изменены)</r></e>
+  <e k="K" key="VVERaid_UI_PresetStatusUnknown"><s>Current settings: custom</s><r>Текущие настройки: пользовательские</r></e>
+  <e k="K" key="VVERaid_UI_PresetUserDesc"><s>Preset saved by you. Changed entries: {0} vehicles / {1} faction settings / {2} raid strategies</s><r>Предустановка сохранена вами. Изменены записи: {0} транспортные средства / {1} настройки фракций / {2} рейдовые стратегии.</r></e>
+  <e k="K" key="VVERaid_UI_PresetsHeader"><s>Presets</s><r>Пресеты</r></e>
+  <e k="K" key="VVERaid_UI_RaidStrategies"><s>Raid strategies</s><r>Рейдовые стратегии</r></e>
+  <e k="K" key="VVERaid_UI_RaidStrategiesTip"><s>Raid strategies (immediate attack, siege, etc.) in which vehicles can appear.</s><r>Рейдовые стратегии (немедленная атака, осада и т. д.), в которых может появиться техника.</r></e>
+  <e k="K" key="VVERaid_UI_RelationMode"><s>Applies to</s><r>Применяется к</r></e>
+  <e k="K" key="VVERaid_UI_RelationModeTip"><s>Whether this setting is used for hostile raids, for friendly reinforcements, or both.</s><r>Используется ли этот параметр для враждебных рейдов, для дружественных подкреплений или для того и другого.</r></e>
+  <e k="K" key="VVERaid_UI_Relation_All"><s>Hostile raids and reinforcements</s><r>Враждебные набеги и подкрепления</r></e>
+  <e k="K" key="VVERaid_UI_Relation_HostileOnly"><s>Hostile raids only</s><r>Только враждебные рейды</r></e>
+  <e k="K" key="VVERaid_UI_Relation_ReinforcementOnly"><s>Reinforcements only</s><r>Только подкрепления</r></e>
+  <e k="K" key="VVERaid_UI_Remove"><s>Remove</s><r>Удалять</r></e>
+  <e k="K" key="VVERaid_UI_ResetAll"><s>Reset all settings to defaults (XML)</s><r>Сброс всех настроек до значений по умолчанию (XML)</r></e>
+  <e k="K" key="VVERaid_UI_ResetAllConfirm"><s>Reset all VVE Raid settings to the XML defaults?
+
+Entries you created yourself will be removed. (Custom vehicles are kept hidden and disabled so that saves containing captured vehicles still load.)</s><r>Сбросить все настройки VVE Raid до значений XML по умолчанию?
+
+Записи, созданные вами самостоятельно, будут удалены. (Специальные транспортные средства остаются скрытыми и отключенными, поэтому сохранения, содержащие захваченные транспортные средства, по-прежнему загружаются.)</r></e>
+  <e k="K" key="VVERaid_UI_ResetToDefault"><s>Reset to default</s><r>Сбросить настройки по умолчанию</r></e>
+  <e k="K" key="VVERaid_UI_RuleN"><s>Rule {0}</s><r>Правило {0}</r></e>
+  <e k="K" key="VVERaid_UI_RuleTagsTip"><s>Leave empty to match every vehicle.</s><r>Оставьте пустым, чтобы соответствовать каждому транспортному средству.</r></e>
+  <e k="K" key="VVERaid_UI_SaveClose"><s>Save and close</s><r>Сохранить и закрыть</r></e>
+  <e k="K" key="VVERaid_UI_Search"><s>Search...</s><r>Поиск...</r></e>
+  <e k="K" key="VVERaid_UI_SelectEntry"><s>Select an entry from the list on the left to edit it.</s><r>Выберите запись из списка слева, чтобы отредактировать ее.</r></e>
+  <e k="K" key="VVERaid_UI_SettingsIntro"><s>You can edit every setting that VVE Raid reads from its XML files (vehicles, faction raid settings, raid strategy extensions).
+The original XML files are never modified; they are used as the defaults. Changes are shared by all saves and take effect from the next raid.</s><r>Вы можете редактировать все настройки, которые VVE Raid считывает из своих XML-файлов (транспортные средства, настройки фракционных рейдов, расширения стратегии рейдов).
+Исходные XML-файлы никогда не изменяются; они используются по умолчанию. Изменения распространяются на все сохранения и вступают в силу со следующего рейда.</r></e>
+  <e k="K" key="VVERaid_UI_SettingsSummary"><s>Customized entries: {0} vehicles / {1} faction settings / {2} raid strategies</s><r>Настраиваемые записи: {0} транспортные средства / {1} настройки фракций / {2} рейдовые стратегии.</r></e>
+  <e k="K" key="VVERaid_UI_StrategyArriveModes"><s>Arrival modes of this strategy: {0}</s><r>Режимы прибытия этой стратегии: {0}</r></e>
+  <e k="K" key="VVERaid_UI_StrategyFactionWarn"><s>Note: factions that are not listed here can no longer use this raid strategy at all.</s><r>Примечание: фракции, не перечисленные здесь, больше не могут использовать эту стратегию рейдов вообще.</r></e>
+  <e k="K" key="VVERaid_UI_StrategyMissingWarn"><s>This raid strategy is not loaded. The settings are kept but not used.</s><r>Эта рейдовая стратегия не загружена. Настройки сохраняются, но не используются.</r></e>
+  <e k="K" key="VVERaid_UI_StrategyNote"><s>When this raid strategy is used by an allowed faction, these settings take priority over the faction raid settings.</s><r>Когда эта стратегия рейда используется разрешенной фракцией, эти настройки имеют приоритет над настройками рейда фракции.</r></e>
+  <e k="K" key="VVERaid_UI_TabFactions"><s>Faction raid settings</s><r>Настройки фракционного рейда</r></e>
+  <e k="K" key="VVERaid_UI_TabStrategies"><s>Raid strategies</s><r>Рейдовые стратегии</r></e>
+  <e k="K" key="VVERaid_UI_TabVehicles"><s>Vehicles</s><r>Транспортные средства</r></e>
+  <e k="K" key="VVERaid_UI_TagHint_aerial"><s>Spawns airborne (Aerial Framework)</s><r>Появляется в воздухе (Воздушная структура).</r></e>
+  <e k="K" key="VVERaid_UI_TagHint_aerialheli"><s>Airborne helicopter AI</s><r>Воздушно-десантный вертолет ИИ</r></e>
+  <e k="K" key="VVERaid_UI_TagHint_aerialplane"><s>Airborne plane AI</s><r>Воздушно-десантный самолет ИИ</r></e>
+  <e k="K" key="VVERaid_UI_TagHint_boat"><s>Boat AI: lands infantry on the shore</s><r>Лодка AI: высаживает пехоту на берег</r></e>
+  <e k="K" key="VVERaid_UI_TagHint_car"><s>Transport AI: unloads infantry near enemies and picks them up when retreating</s><r>Транспортный ИИ: выгружает пехоту рядом с врагами и подбирает ее при отступлении.</r></e>
+  <e k="K" key="VVERaid_UI_TagHint_deploy"><s>Used with mortar: deploys before firing</s><r>Используется с минометом: развертывается перед стрельбой.</r></e>
+  <e k="K" key="VVERaid_UI_TagHint_droppod"><s>Drop pod: lands with infantry in drop-type raids</s><r>Десантная капсула: приземляется вместе с пехотой в рейдах десантного типа.</r></e>
+  <e k="K" key="VVERaid_UI_TagHint_helicopter"><s>Helicopter: lands with infantry in drop-type raids</s><r>Вертолет: приземляется вместе с пехотой в рейдах десантного типа.</r></e>
+  <e k="K" key="VVERaid_UI_TagHint_land"><s>Land vehicle</s><r>Наземное транспортное средство</r></e>
+  <e k="K" key="VVERaid_UI_TagHint_marine"><s>Spawns on water (together with no &quot;land&quot; tag)</s><r>Нерестится на воде (вместе без тега «земля»)</r></e>
+  <e k="K" key="VVERaid_UI_TagHint_mortar"><s>Mortar AI: does not fire for the first hour after arriving</s><r>Минометный ИИ: не стреляет в течение первого часа после прибытия</r></e>
+  <e k="K" key="VVERaid_UI_TagHint_spg"><s>Self-propelled gun: stops periodically to scan for targets</s><r>Самоходка: периодически останавливается для сканирования целей.</r></e>
+  <e k="K" key="VVERaid_UI_TagWeightN"><s>Entry {0}  (share {1} / {2} matching vehicles)</s><r>Запись {0} (доля {1}/{2} соответствующих транспортных средств)</r></e>
+  <e k="K" key="VVERaid_UI_TagWeights"><s>Vehicle selection weights</s><r>Вес выбора автомобиля</r></e>
+  <e k="K" key="VVERaid_UI_TagWeightsNote"><s>Each time a vehicle is bought, one of these entries is chosen by weight, then a random vehicle that has all of its tags is picked.</s><r>Каждый раз, когда покупается транспортное средство, одна из этих записей выбирается по весу, затем выбирается случайное транспортное средство, имеющее все его теги.</r></e>
+  <e k="K" key="VVERaid_UI_Tags"><s>Tags</s><r>Теги</r></e>
+  <e k="K" key="VVERaid_UI_TagsAnd"><s>Tags (all required)</s><r>Теги (все обязательные)</r></e>
+  <e k="K" key="VVERaid_UI_TagsTip"><s>Tags decide which AI the vehicle uses and which faction settings can select it.
+&quot;car&quot;, &quot;mortar&quot;, &quot;boat&quot;, &quot;spg&quot; etc. assign dedicated AIs; other vehicles use the standard tank AI. Tier tags (tier1 etc.) are used by the default spawn settings.</s><r>Теги определяют, какой ИИ использует транспортное средство и какие настройки фракции могут его выбрать. 
+ «автомобиль», «миномет», «лодка», «САУ» и т. д. назначают специальные ИИ; остальные машины используют стандартный ИИ танка. Теги уровня (tier1 и т. д.) используются в настройках спавна по умолчанию.</r></e>
+  <e k="K" key="VVERaid_UI_UnifyTheme"><s>Same colors within one raid</s><r>Одинаковые цвета в пределах одного рейда</r></e>
+  <e k="K" key="VVERaid_UI_UnifyThemeTip"><s>If enabled, all vehicles of the same raid use the same color set.</s><r>Если включено, вся техника одного рейда использует один и тот же набор цветов.</r></e>
+  <e k="K" key="VVERaid_UI_UseFactionColor"><s>Use faction color</s><r>Использовать цвет фракции</r></e>
+  <e k="K" key="VVERaid_UI_VehicleMissingWarn"><s>The mod that adds this vehicle is not loaded. The settings are kept, but this vehicle will not appear.</s><r>Мод, добавляющий данное транспортное средство, не загружен. Настройки сохраняются, но этот автомобиль не появится.</r></e>
+  <e k="K" key="VVERaid_UI_VehicleSource"><s>Vehicle: {0}  /  Added by: {1}</s><r>Транспортное средство: {0} / Добавил: {1}</r></e>
+  <e k="K" key="VVERaid_UI_Weight"><s>Weight</s><r>Масса</r></e>
+</AutoTranslateCache>
