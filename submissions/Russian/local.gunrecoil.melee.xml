@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="local.gunrecoil.melee" name="SQUISHY Melee" language="Russian" version="1">
+  <e k="K" key="SM_ArcScale"><s>Size of the weapon swings (1 = as written in the routines file; higher swings wider)</s><r>Размер взмахов оружия (1 = как написано в файле процедур; чем выше размах, тем шире)</r></e>
+  <e k="K" key="SM_Blocked"><s>Blocked!</s><r>Заблокировано!</r></e>
+  <e k="K" key="SM_BodyCoilManual"><s>Pre-Attack Body Coil</s><r>Катушка тела перед атакой</r></e>
+  <e k="K" key="SM_BodyCoilStrength"><s>Pre-Attack Body Coil</s><r>Катушка тела перед атакой</r></e>
+  <e k="K" key="SM_BodyRecoilManual"><s>Body Follow-Through</s><r>Последующий уход за телом</r></e>
+  <e k="K" key="SM_BodyRecoilStrength"><s>Body Follow-Through</s><r>Последующий уход за телом</r></e>
+  <e k="K" key="SM_BreathMotion"><s>Idle Breathing</s><r>Холостое дыхание</r></e>
+  <e k="K" key="SM_BreathMotionTip"><s>While waiting for the next move, the weapon and body sway gently as if breathing.</s><r>В ожидании следующего хода оружие и тело плавно покачиваются, как будто дыша.</r></e>
+  <e k="K" key="SM_ChainMotion"><s>Vary Attack Patterns (Randomly selects routines based on weapon cooldown)</s><r>Варьируйте шаблоны атак (процедуры выбираются случайным образом в зависимости от времени восстановления оружия)</r></e>
+  <e k="K" key="SM_ChainMotionTip"><s>Randomly selects from several attack routines, regardless of attack type. Each cooldown becomes one continuous sequence: the next move flows straight from the previous strike, such as a standing swing into a leap slash, a retreat, or a crouching leap. Hits always land at the correct moment. Disable to use basic swings only.</s><r>Случайным образом выбирает одну из нескольких процедур атаки, независимо от типа атаки. Каждое восстановление становится одной непрерывной последовательностью: следующий прием вытекает прямо из предыдущего удара, например, замах с места переходит в прыжковый удар, отступление или прыжок приседая. Удары всегда попадают в нужный момент. Отключите, чтобы использовать только базовые удары.</r></e>
+  <e k="K" key="SM_ComboMotion"><s>Multi-Hit (Multiple Swings per Attack)</s><r>Multi-Hit (несколько ударов за атаку)</r></e>
+  <e k="K" key="SM_ComboMotionTip"><s>Gameplay damage is applied once per attack, but the animation can perform two quick thrusts, two chops, or a swing followed by a return slash. The second hit continues with a dash in the same attack cycle. The target also staggers slightly with each hit. Disable to always perform a single hit.</s><r>Урон в игровом процессе наносится один раз за атаку, но анимация может выполнять два быстрых толчка, два рубящих удара или взмах с последующим ответным ударом. Второй удар продолжается рывком в том же цикле атаки. Цель также слегка шатается при каждом попадании. Отключите, чтобы всегда выполнять одиночный удар.</r></e>
+  <e k="K" key="SM_CompressLimit"><s>Short Cooldown Compression Limit (Lower = Faster)</s><r>Предел сжатия с коротким временем восстановления (ниже = быстрее)</r></e>
+  <e k="K" key="SM_CooldownMotion"><s>Squishy Follow-Through</s><r>Мягкое продолжение</r></e>
+  <e k="K" key="SM_CooldownMotionTip"><s>Body and head recoil control the full reaction to a hit, including the initial bend and follow-up wobble. 0 disables movement. Turn this off for a smooth return with no wobble. If time remains before the next attack, the weapon moves into its ready pose and the body coils before a quick pullback just before the attack. Attack speed and hit timing are unchanged.</s><r>Отдача тела и головы контролирует полную реакцию на удар, включая начальный изгиб и последующее покачивание. 0 отключает движение. Выключите эту функцию, чтобы обеспечить плавный возврат без колебаний. Если до следующей атаки остается время, оружие переходит в готовую позу, а тело сгибается перед быстрым откатом назад непосредственно перед атакой. Скорость атаки и время удара не изменились.</r></e>
+  <e k="K" key="SM_DashDistance"><s>Attack Dash Distance</s><r>Расстояние атаки</r></e>
+  <e k="K" key="SM_DashDistanceManual"><s>Attack Dash Distance (Adjust for 2-tile weapons)</s><r>Расстояние атаки рывком (скорректировано для двухклеточного оружия)</r></e>
+  <e k="K" key="SM_DebugLog"><s>Write attacks to the log (for finding what looks wrong)</s><r>Записывать атаки в журнал (чтобы найти то, что выглядит не так)</r></e>
+  <e k="K" key="SM_DebugLogTip"><s>At every attack, the routine played, the routine it leads into, how long the game really took from the attack before, and the time scale of the lead-in are written to the log. When a motion looks wrong, these lines show why. Keep it off otherwise.</s><r>При каждой атаке в журнал записываются выполняемая процедура, процедура, к которой она ведет, сколько времени действительно заняла игра после предыдущей атаки, а также временной масштаб вступления. Когда движение кажется неправильным, эти линии показывают, почему. В противном случае воздержитесь от этого.</r></e>
+  <e k="K" key="SM_DodgeMotion"><s>Opponent Dodge (Side Leap)</s><r>Уклонение противника (боковой прыжок)</r></e>
+  <e k="K" key="SM_DodgeMotionTip"><s>When an attack misses or is dodged, the target leaps sideways and lands.</s><r>Когда атака промахивается или от нее уклоняются, цель отпрыгивает в сторону и приземляется.</r></e>
+  <e k="K" key="SM_DuelSpacing"><s>Retreat Distance (Tiles, Max 0.45)</s><r>Расстояние отступления (плитки, макс. 0,45)</r></e>
+  <e k="K" key="SM_Enabled"><s>Enable All Melee Animations</s><r>Включить все анимации ближнего боя</r></e>
+  <e k="K" key="SM_FilterAll"><s>All</s><r>Все</r></e>
+  <e k="K" key="SM_FilterMelee"><s>Melee</s><r>Ближний бой</r></e>
+  <e k="K" key="SM_FilterRanged"><s>Ranged</s><r>Дальний бой</r></e>
+  <e k="K" key="SM_GlobalTitle"><s>Global Settings</s><r>Глобальные настройки</r></e>
+  <e k="K" key="SM_HeadRecoilManual"><s>Head Follow-Through</s><r>Руководитель</r></e>
+  <e k="K" key="SM_HeadRecoilStrength"><s>Head Follow-Through</s><r>Руководитель</r></e>
+  <e k="K" key="SM_HeightStrength"><s>Motion Height (Weapon Lift and Jump Height)</s><r>Высота движения (высота подъема оружия и высота прыжка)</r></e>
+  <e k="K" key="SM_HitMotion"><s>Squishy Hit Reaction (Compress → Stretch → Bounce)</s><r>Мягкая реакция на удар (Сжатие → Растяжение → Отскок)</r></e>
+  <e k="K" key="SM_HitMotionTip"><s>On taking damage, the body is pushed away from the attacker, compresses sharply, then stretches out before bouncing and returning to shape. Stronger hits cause bigger reactions. Melee reactions sync with the attacker's strike. Also reacts to gunfire.</s><r>При получении урона тело отталкивается от атакующего, резко сжимается, затем вытягивается, а затем подпрыгивает и возвращается в форму. Более сильные удары вызывают более сильную реакцию. Реакция ближнего боя синхронизируется с ударом атакующего. Также реагирует на стрельбу.</r></e>
+  <e k="K" key="SM_HitStop"><s>Hit Stop Duration</s><r>Длительность остановки удара</r></e>
+  <e k="K" key="SM_HitStrength"><s>Hit Reaction Strength</s><r>Сила реакции на попадание</r></e>
+  <e k="K" key="SM_HitTremble"><s>Combine Rapid Hits into One Tremble</s><r>Объедините быстрые удары в один трепет</r></e>
+  <e k="K" key="SM_HitTrembleTip"><s>Rapid hits combine into a capped tremble instead of stacking recoil. Impacts from opposite directions partially cancel each other. Disable to let each hit reaction stack as usual.</s><r>Быстрые удары сочетаются с ограниченной дрожью вместо накапливающейся отдачи. Удары с противоположных направлений частично нейтрализуют друг друга. Отключите, чтобы реакция каждого удара складывалась как обычно.</r></e>
+  <e k="K" key="SM_MeleeBodyLabel"><s>Strength</s><r>Сила</r></e>
+  <e k="K" key="SM_MeleeBodyManual"><s>Motion Strength (Off: 1.00)</s><r>Сила движения (Выкл.: 1,00)</r></e>
+  <e k="K" key="SM_MeleeDescription"><s>Squishy Melee does not affect combat balance. It only adds visual effects.</s><r>Squishy Melee не влияет на боевой баланс. Это только добавляет визуальные эффекты.</r></e>
+  <e k="K" key="SM_MeleeHint"><s>These settings apply only to this weapon. Disabled options use the global setting.</s><r>Эти настройки применяются только к этому оружию. Отключенные параметры используют глобальные настройки.</r></e>
+  <e k="K" key="SM_MeleeKind0"><s>Slash</s><r>Слэш</r></e>
+  <e k="K" key="SM_MeleeKind1"><s>Stab</s><r>Удар</r></e>
+  <e k="K" key="SM_MeleeKind2"><s>Chop</s><r>Нарезать</r></e>
+  <e k="K" key="SM_MeleeKind3"><s>Bite</s><r>Кусать</r></e>
+  <e k="K" key="SM_MeleeKindManual"><s>Set Swing Type (Off: Auto by attack tool's damage type)</s><r>Установить тип удара (Выкл.: Автоматически в зависимости от типа урона инструмента атаки)</r></e>
+  <e k="K" key="SM_MeleeMotion"><s>Squishy-Style Attacks</s><r>Атаки в мягком стиле</r></e>
+  <e k="K" key="SM_MeleeMotionTip"><s>Controls the attack itself. The pawn dashes forward and strikes at impact, then wobbles as the body springs back. The weapon follows an arc around the body. Slash, stab, chop, or bite is chosen automatically based on the weapon's damage type.</s><r>Контролирует саму атаку. Пешка бросается вперед и наносит удар, затем шатается, когда тело отскакивает назад. Оружие следует по дуге вокруг тела. Рубящий, колющий, рубящий или укус выбирается автоматически в зависимости от типа урона оружия.</r></e>
+  <e k="K" key="SM_MeleeStrength"><s>Attack Motion Strength</s><r>Сила атакующего движения</r></e>
+  <e k="K" key="SM_MeleeTitle"><s>[ SQUISHY MELEE ]</s><r>[ МЯГКИЙ БЛИЖНИЙ БЛИЖНИЙ ]</r></e>
+  <e k="K" key="SM_MissMotion"><s>Miss Stumble</s><r>Мисс Стамбл</r></e>
+  <e k="K" key="SM_MissMotionTip"><s>On a miss, the pawn overextends and stumbles to regain balance, without a hit stop. Disable to use the normal attack motion even when missing.</s><r>При промахе пешка слишком растягивается и спотыкается, чтобы восстановить равновесие, без остановки. Отключите, чтобы использовать обычное атакующее движение даже при промахе.</r></e>
+  <e k="K" key="SM_Pat0_0"><s>Single Slash</s><r>Одиночный слэш</r></e>
+  <e k="K" key="SM_Pat0_1"><s>Double Slash (Down, Then Up)</s><r>Двойной слэш (вниз, затем вверх)</r></e>
+  <e k="K" key="SM_Pat0_2"><s>Swing and Return Slash</s><r>Замах и возвратный удар</r></e>
+  <e k="K" key="SM_Pat0_3"><s>Quick Double Slash (Same Direction)</s><r>Быстрый двойной удар (в том же направлении)</r></e>
+  <e k="K" key="SM_Pat0_4"><s>Rising Slash (Low to High)</s><r>Восходящий удар (от низкого к высокому)</r></e>
+  <e k="K" key="SM_Pat0_5"><s>Leaping Slash</s><r>Прыгающий удар</r></e>
+  <e k="K" key="SM_Pat1_0"><s>Single Thrust</s><r>Одиночная тяга</r></e>
+  <e k="K" key="SM_Pat1_1"><s>Double Thrust</s><r>Двойной толчок</r></e>
+  <e k="K" key="SM_Pat1_2"><s>Quick Double Thrust</s><r>Быстрый двойной толчок</r></e>
+  <e k="K" key="SM_Pat1_3"><s>Thrust and Lunge (Deeper Second Hit)</s><r>Укол и выпад (более глубокий второй удар)</r></e>
+  <e k="K" key="SM_Pat1_4"><s>Low Lunge Thrust</s><r>Низкая тяга в выпаде</r></e>
+  <e k="K" key="SM_Pat1_5"><s>Leaping Thrust</s><r>Прыгающий выпад</r></e>
+  <e k="K" key="SM_Pat2_0"><s>Single Chop</s><r>Одиночный отбивной</r></e>
+  <e k="K" key="SM_Pat2_1"><s>Double Chop</s><r>Двойная отбивная</r></e>
+  <e k="K" key="SM_Pat2_2"><s>Chop and Sweep</s><r>Рубить и подметать</r></e>
+  <e k="K" key="SM_Pat2_3"><s>Leaping Chop</s><r>Прыгающий удар</r></e>
+  <e k="K" key="SM_Pat3_0"><s>Single Bite</s><r>Одиночный укус</r></e>
+  <e k="K" key="SM_Pat3_1"><s>Double Bite</s><r>Двойной укус</r></e>
+  <e k="K" key="SM_Pat3_2"><s>Bite and Shake</s><r>Укусить и встряхнуть</r></e>
+  <e k="K" key="SM_Pat3_3"><s>Leaping Pounce</s><r>Прыжок в прыжке</r></e>
+  <e k="K" key="SM_PatternHint"><s>If the cooldown is too short to finish the move, it switches to a single hit. Requires Multi-Hit to be enabled.</s><r>Если время восстановления слишком короткое для завершения приема, оно переключается на одиночный удар. Требуется, чтобы Multi-Hit был включен.</r></e>
+  <e k="K" key="SM_PatternManual"><s>Lock Attack Pattern (Off: Randomly choose single or multi-hit)</s><r>Блокировка шаблона атаки (Выкл.: случайный выбор одного или нескольких ударов)</r></e>
+  <e k="K" key="SM_PointAuto"><s>Adjust Thrust Tip Direction (Aims the weapon tip at the target)</s><r>Отрегулируйте направление наконечника тяги (нацеливает наконечник оружия на цель)</r></e>
+  <e k="K" key="SM_PointTrim"><s>Fine-Tune Thrust Tip Angle (Adjust per weapon)</s><r>Точная настройка угла наконечника тяги (регулируется для каждого оружия)</r></e>
+  <e k="K" key="SM_PointTrimManual"><s>Fine-Tune Thrust Tip Angle (Adjust angled thrust weapons manually)</s><r>Точная настройка угла наконечника тяги (регулировка наклона тяги оружия вручную)</r></e>
+  <e k="K" key="SM_PreviewDodge"><s>Dodge</s><r>Уклоняться</r></e>
+  <e k="K" key="SM_PreviewHint"><s>Preview: Select a colonist on the map, then click a button. Animations won't play while the game is paused in the large window; use Docked mode instead. Press Attack repeatedly to chain moves.</s><r>Предварительный просмотр: выберите колониста на карте, затем нажмите кнопку. Анимация не будет воспроизводиться, пока игра находится на паузе в большом окне; вместо этого используйте режим закрепления. Нажмите «Атака» несколько раз, чтобы объединить ходы.</r></e>
+  <e k="K" key="SM_PreviewHit"><s>Hit</s><r>Ударять</r></e>
+  <e k="K" key="SM_PreviewMiss"><s>Miss</s><r>Скучать</r></e>
+  <e k="K" key="SM_PreviewNoPawn"><s>Select a colonist on the map first.</s><r>Сначала выберите колониста на карте.</r></e>
+  <e k="K" key="SM_PreviewSection"><s>Preview</s><r>Предварительный просмотр</r></e>
+  <e k="K" key="SM_PreviewSwing"><s>Attack</s><r>Атака</r></e>
+  <e k="K" key="SM_RaceAttack"><s>Attack Strength</s><r>Сила атаки</r></e>
+  <e k="K" key="SM_RaceAttackTip"><s>Attack motion strength for this race. 100% uses the global value; 0% disables the motion.</s><r>Сила атакующего движения для этой расы. 100% использует глобальное значение; 0% отключает движение.</r></e>
+  <e k="K" key="SM_RaceBodyTypeAttackTip"><s>Attack strength multiplier for this body type, applied to race settings. 100% = unchanged.</s><r>Множитель силы атаки для этого типа телосложения, примененный к настройкам расы. 100% = без изменений.</r></e>
+  <e k="K" key="SM_RaceBodyTypeButton"><s>Body Type Settings</s><r>Настройки типа телосложения</r></e>
+  <e k="K" key="SM_RaceBodyTypeButtonTip"><s>Adjust human attack and hit reaction strength by body type.</s><r>Регулируйте человеческую атаку и силу реакции в соответствии с типом телосложения.</r></e>
+  <e k="K" key="SM_RaceBodyTypeHitTip"><s>Hit reaction multiplier for this body type, applied to race settings. 100% = unchanged.</s><r>Множитель реакции на попадание для этого типа телосложения, примененный к настройкам расы. 100% = без изменений.</r></e>
+  <e k="K" key="SM_RaceCategoryTip"><s>Click to expand or collapse this category. During a search, matching races are shown automatically.</s><r>Нажмите, чтобы развернуть или свернуть эту категорию. Во время поиска подходящие расы отображаются автоматически.</r></e>
+  <e k="K" key="SM_RaceCategory_Animals"><s>Animals</s><r>Животные</r></e>
+  <e k="K" key="SM_RaceCategory_Humanoids"><s>Humanoids</s><r>Гуманоиды</r></e>
+  <e k="K" key="SM_RaceCategory_Mechanoids"><s>Mechanoids</s><r>Механоиды</r></e>
+  <e k="K" key="SM_RaceCategory_Other"><s>Other</s><r>Другой</r></e>
+  <e k="K" key="SM_RaceEnabled"><s>Enable Motion</s><r>Включить движение</r></e>
+  <e k="K" key="SM_RaceEnabledTip"><s>Disable to turn off melee animations for this race.</s><r>Отключите, чтобы отключить анимацию ближнего боя для этой расы.</r></e>
+  <e k="K" key="SM_RaceHint"><s>Click a category to expand its race list. Search automatically expands matching categories. Race strength is a multiplier of global settings; 100% is the default and maximum. Human body types use an additional 70–130% multiplier.</s><r>Щелкните категорию, чтобы развернуть список рас. Поиск автоматически расширяет соответствующие категории. Сила расы — это множитель глобальных условий; 100% — это значение по умолчанию и максимум. Типы человеческого телосложения используют дополнительный множитель 70–130%.</r></e>
+  <e k="K" key="SM_RaceHit"><s>Hit Reaction Strength</s><r>Сила реакции на попадание</r></e>
+  <e k="K" key="SM_RaceHitTip"><s>Hit reaction strength for this race. 100% uses the global value; 0% disables the motion.</s><r>Повысьте силу реакции в этой гонке. 100% использует глобальное значение; 0% отключает движение.</r></e>
+  <e k="K" key="SM_RaceName"><s>Race</s><r>Раса</r></e>
+  <e k="K" key="SM_RaceNameTip"><s>Race to configure. Search by race name or Def name.</s><r>Гонка за настройкой. Поиск по названию расы или имени по умолчанию.</r></e>
+  <e k="K" key="SM_RaceSearch"><s>Search Races</s><r>Поиск гонок</r></e>
+  <e k="K" key="SM_RaceWalk"><s>Walking</s><r>Прогулка</r></e>
+  <e k="K" key="SM_RaceWalkTip"><s>Enable walking motion for this race.</s><r>Включите ходьбу для этой гонки.</r></e>
+  <e k="K" key="SM_RangedGlobalTitle"><s>Ranged Weapon Melee Settings</s><r>Настройки оружия дальнего боя</r></e>
+  <e k="K" key="SM_RangedGlobalTooltip"><s>These global melee settings apply only to ranged weapons' melee attacks.</s><r>Эти глобальные настройки ближнего боя применяются только к атакам ближнего боя дальнобойным оружием.</r></e>
+  <e k="K" key="SM_RangedMeleeSettings"><s>Ranged Weapon Melee Motion</s><r>Оружие дальнего боя. Движение в ближнем бою.</r></e>
+  <e k="K" key="SM_RangedWeaponTitle"><s>{0} Melee Settings</s><r>{0} Настройки ближнего боя</r></e>
+  <e k="K" key="SM_ReadyPoseSpeed"><s>Next Attack Prep Speed</s><r>Скорость подготовки к следующей атаке</r></e>
+  <e k="K" key="SM_ReadyPoseSpeedManual"><s>Next Attack Prep Speed</s><r>Скорость подготовки к следующей атаке</r></e>
+  <e k="K" key="SM_ReadyPoseSpeedTip"><s>0.00 is the slowest, 1.00 is normal, and 2.00 is twice as fast. Arrival time is limited when little time remains before the next attack.</s><r>0,00 — самый медленный, 1,00 — нормальный, 2,00 — в два раза быстрее. Время прибытия ограничено, когда до следующей атаки остается мало времени.</r></e>
+  <e k="K" key="SM_RecoilStrengthTip"><s>0 = no follow-through, 1.00 = XML default strength, 2.00 = twice that strength. Does not affect the attack's main hit motion.</s><r>0 = нет продолжения, 1,00 = сила XML по умолчанию, 2,00 = удвоенная сила. Не влияет на основное ударное движение атаки.</r></e>
+  <e k="K" key="SM_ResetAuto"><s>Reset to Auto</s><r>Сброс в режим Авто</r></e>
+  <e k="K" key="SM_ResetGlobalDefaults"><s>Reset All Global Settings</s><r>Сбросить все глобальные настройки</r></e>
+  <e k="K" key="SM_ResetShort"><s>Reset</s><r>Перезагрузить</r></e>
+  <e k="K" key="SM_RoutineWeightsHint"><s>Chance for each routine. 0 disables it, 1 is normal, and 2 makes it twice as common. The left 0 button disables a routine; the right button restores its default.</s><r>Шанс для каждой процедуры. 0 отключает его, 1 — нормально, а 2 — в два раза чаще. Левая кнопка 0 отключает процедуру; правая кнопка восстанавливает настройки по умолчанию.</r></e>
+  <e k="K" key="SM_Routine_back_thrust"><s>Retreating Thrust</s><r>Отступающий удар</r></e>
+  <e k="K" key="SM_Routine_classic"><s>Basic Swing</s><r>Базовый свинг</r></e>
+  <e k="K" key="SM_Routine_crouch_dash"><s>Forward Slash</s><r>Слэш вперед</r></e>
+  <e k="K" key="SM_Routine_head_butt"><s>Body Slam</s><r>Удар телом</r></e>
+  <e k="K" key="SM_Routine_jab_lunge"><s>Aim and Lunge</s><r>Целься и выпад</r></e>
+  <e k="K" key="SM_Routine_leap_slam"><s>Leaping Chop</s><r>Прыгающий удар</r></e>
+  <e k="K" key="SM_Routine_leap_slash"><s>Leaping Slash</s><r>Прыгающий удар</r></e>
+  <e k="K" key="SM_Routine_overhead"><s>Overhead Chop</s><r>Чоп над головой</r></e>
+  <e k="K" key="SM_Routine_pounce"><s>Leaping Body Slam</s><r>Удар телом в прыжке</r></e>
+  <e k="K" key="SM_Routine_quick_thrust"><s>Quick Thrust</s><r>Быстрый толчок</r></e>
+  <e k="K" key="SM_Routine_retreat_swing"><s>Retreat and Slash</s><r>Отступление и удар</r></e>
+  <e k="K" key="SM_Routine_rise_chop"><s>Delayed Chop</s><r>Отложенный отбивной</r></e>
+  <e k="K" key="SM_Routine_rising_cut"><s>Rising Slash</s><r>Восходящий удар</r></e>
+  <e k="K" key="SM_Routine_snap"><s>Short swing (for short cooldowns)</s><r>Короткий замах (для коротких кулдаунов)</r></e>
+  <e k="K" key="SM_Routine_sweep"><s>Wide Swing</s><r>Широкие качели</r></e>
+  <e k="K" key="SM_Routine_swing_dash"><s>Feint and Forward Slash</s><r>Финт и удар вперед</r></e>
+  <e k="K" key="SM_SecAttack"><s>[ Attack Motion ]</s><r>[Атакующее движение]</r></e>
+  <e k="K" key="SM_SecCommon"><s>[ General ]</s><r>[ Общий ]</r></e>
+  <e k="K" key="SM_SecCooldown"><s>[ Cooldown · Idle Motion ]</s><r>[Перезарядка · Холостой ход]</r></e>
+  <e k="K" key="SM_SecHit"><s>[ Hit Reaction ]</s><r>[Реакция на попадание]</r></e>
+  <e k="K" key="SM_SecMiss"><s>[ Misses · Dodging ]</s><r>[ Промахи · Уклонение ]</r></e>
+  <e k="K" key="SM_SecRecoil"><s>[ Recoil Strength ]</s><r>[Сила отдачи]</r></e>
+  <e k="K" key="SM_SecRoutines"><s>[ Attack Patterns ]</s><r>[Схемы атак]</r></e>
+  <e k="K" key="SM_SecSpacing"><s>[ Duel Spacing ]</s><r>[Дуэльный интервал]</r></e>
+  <e k="K" key="SM_SecStyle"><s>[ Style ]</s><r>[ Стиль ]</r></e>
+  <e k="K" key="SM_SettingsHint"><s>Per-weapon settings (swing style, strength, and attack patterns) are in the SQUISHY window's Melee Motion tab when a melee weapon is selected. The options below can be toggled individually; only enabled motions will play.</s><r>Настройки для каждого оружия (стиль удара, сила и схема атаки) находятся на вкладке «Движение ближнего боя» в окне SQUISHY, когда выбрано оружие ближнего боя. Приведенные ниже параметры можно переключать индивидуально; будут воспроизводиться только включенные движения.</r></e>
+  <e k="K" key="SM_ShieldAdvancedHint"><s>Add world X/Z offsets for individual directions only if needed. Existing saved direction-specific values are also applied here.</s><r>Добавляйте мировые смещения X/Z для отдельных направлений только при необходимости. Здесь также применяются существующие сохраненные значения, специфичные для направления.</r></e>
+  <e k="K" key="SM_ShieldBlockMul"><s>Damage Taken While Blocking (0% = None)</s><r>Урон, полученный при блокировании (0% = нет)</r></e>
+  <e k="K" key="SM_ShieldBodyFat"><s>Fat</s><r>Толстый</r></e>
+  <e k="K" key="SM_ShieldBodyFemale"><s>Female</s><r>Женский</r></e>
+  <e k="K" key="SM_ShieldBodyHulk"><s>Hulk</s><r>Халк</r></e>
+  <e k="K" key="SM_ShieldBodyMale"><s>Male</s><r>Мужской</r></e>
+  <e k="K" key="SM_ShieldBodyThin"><s>Thin</s><r>Тонкий</r></e>
+  <e k="K" key="SM_ShieldChance"><s>Shield Move Chance (Per Attack)</s><r>Шанс перемещения щита (за атаку)</r></e>
+  <e k="K" key="SM_ShieldEast"><s>East (adjust while the pawn is facing east)</s><r>Восток (поправляйтесь, пока пешка смотрит на восток)</r></e>
+  <e k="K" key="SM_ShieldFollow"><s>Shield Follow (Follow Body)</s><r>Следование за щитом (Следовать за телом)</r></e>
+  <e k="K" key="SM_ShieldFollowTip"><s>When enabled, VEF shields follow the pawn's duel position and combat movements. When disabled, shields stay at their default VEF position.</s><r>При включении щиты ВЭФ отслеживают положение пешки в дуэли и ее боевые движения. При отключении щиты остаются в положении VEF по умолчанию.</r></e>
+  <e k="K" key="SM_ShieldForward"><s>Vertical offset relative to shield</s><r>Вертикальное смещение относительно экрана</r></e>
+  <e k="K" key="SM_ShieldGuard"><s>Actual Blocking (Block Melee Attacks During Shield Moves)</s><r>Фактическое блокирование (блокирование атак ближнего боя во время движений щитом)</r></e>
+  <e k="K" key="SM_ShieldGuardTip"><s>While a shield move plays, melee attacks from the current opponent are blocked by the amount below. Disable for animation only, with no gameplay effect. Does not block ranged attacks.</s><r>Во время действия щита атаки ближнего боя текущего противника блокируются на указанное ниже количество. Отключить только для анимации, без эффекта игрового процесса. Не блокирует дальние атаки.</r></e>
+  <e k="K" key="SM_ShieldHideAdvanced"><s>Body-Type &amp; Direction Fine Adjustment</s><r>Точная регулировка типа корпуса и направления</r></e>
+  <e k="K" key="SM_ShieldHorizontal"><s>Horizontal</s><r>Горизонтальный</r></e>
+  <e k="K" key="SM_ShieldKind1"><s>Block</s><r>Блокировать</r></e>
+  <e k="K" key="SM_ShieldKind2"><s>Shove</s><r>Толчок</r></e>
+  <e k="K" key="SM_ShieldKind3"><s>Block and Shove</s><r>Блокировать и толкать</r></e>
+  <e k="K" key="SM_ShieldMotion"><s>Shield Moves (Use Shield Instead of Weapon)</s><r>Движения щитом (используйте щит вместо оружия)</r></e>
+  <e k="K" key="SM_ShieldMotionKind"><s>Shield Move Types</s><r>Типы движений щитом</r></e>
+  <e k="K" key="SM_ShieldMotionKindTip"><s>One selected move is chosen at random. Selecting all three works like Auto and randomly uses any of them.</s><r>Один выбранный ход выбирается случайным образом. Выбор всех трех работает как «Авто» и использует любой из них случайным образом.</r></e>
+  <e k="K" key="SM_ShieldMotionTip"><s>When attacking, shield users may raise their shield to block, shove with it, or block and shove instead of using the main weapon. The attack still deals its normal damage.</s><r>При атаке пользователи щита могут поднять свой щит, чтобы блокировать, толкать его или блокировать и толкать вместо использования основного оружия. Атака по-прежнему наносит обычный урон.</r></e>
+  <e k="K" key="SM_ShieldNorth"><s>North (adjust while the pawn is facing north)</s><r>Север (корректируйте положение, пока пешка смотрит на север)</r></e>
+  <e k="K" key="SM_ShieldOffsetsHint"><s>Adjust the shield's side and forward/back position. The same reference is used in every facing direction. Each offset can be adjusted ±0.50 tiles from its XML default.</s><r>Отрегулируйте боковое и переднее/заднее положение щитка. Одна и та же ссылка используется во всех направлениях. Каждое смещение можно отрегулировать на ±0,50 ячейки от значения по умолчанию в XML.</r></e>
+  <e k="K" key="SM_ShieldPositionTitle"><s>Adjust {0} Position</s><r>Отрегулируйте положение {0}</r></e>
+  <e k="K" key="SM_ShieldReflect"><s>Damage Reflected to Attacker</s><r>Урон, отраженный атакующему</r></e>
+  <e k="K" key="SM_ShieldShowAdvanced"><s>Body-Type &amp; Direction Fine Adjustment</s><r>Точная регулировка типа корпуса и направления</r></e>
+  <e k="K" key="SM_ShieldSide"><s>Horizontal offset relative to shield</s><r>Горизонтальное смещение относительно экрана</r></e>
+  <e k="K" key="SM_ShieldSouth"><s>South (adjust while the pawn is facing south)</s><r>Юг (поправляйтесь, пока пешка смотрит на юг)</r></e>
+  <e k="K" key="SM_ShieldStrength"><s>Shield Move Strength</s><r>Сила движения щитом</r></e>
+  <e k="K" key="SM_ShieldVertical"><s>Vertical</s><r>Вертикальный</r></e>
+  <e k="K" key="SM_ShieldWest"><s>West (adjust while the pawn is facing west)</s><r>Запад (поправляйтесь, пока пешка смотрит на запад)</r></e>
+  <e k="K" key="SM_ShiverMotion"><s>Idle Weapon Tremble</s><r>Дрожь бездействующего оружия</r></e>
+  <e k="K" key="SM_ShiverMotionTip"><s>While waiting for the next move, the weapon and body tremble. Can only be enabled with either this or Breathing, not both.</s><r>В ожидании следующего хода оружие и тело дрожат. Можно включить только с помощью этого или «Дыхания», но не обоих.</r></e>
+  <e k="K" key="SM_SmearTrail"><s>Fast Swing Trail</s><r>Маршрут быстрого поворота</r></e>
+  <e k="K" key="SM_SmearTrailTip"><s>A brief, blurred trail appears along the weapon's path during fast swings. Not shown during slow moves.</s><r>Короткий размытый след появляется на пути оружия во время быстрых взмахов. Не отображается во время медленных движений.</r></e>
+  <e k="K" key="SM_SpacingMotion"><s>Duel Spacing (Keep Fighters Apart)</s><r>Расстояние между дуэлями (Держите бойцов отдельно)</r></e>
+  <e k="K" key="SM_SpacingMotionTip"><s>With one-tile melee weapons, fighters can appear to overlap. During melee, each pawn is drawn slightly toward the opposite edge of its tile. Actual positions and weapon range are unchanged; only the draw position moves.</s><r>При использовании оружия ближнего боя, состоящего из одной клетки, бойцы могут перекрывать друг друга. Во время ближнего боя каждая пешка слегка притягивается к противоположному краю своей плитки. Фактические позиции и дальность действия оружия не изменились; перемещается только позиция рисования.</r></e>
+  <e k="K" key="SM_StepMotion"><s>Classic Animation (30 FPS)</s><r>Классическая анимация (30 кадров в секунду)</r></e>
+  <e k="K" key="SM_StepMotionTip"><s>Changes melee and hit poses every 2 ticks. Disable for smooth, per-tick motion. Does not affect gun recoil.</s><r>Меняет позы ближнего боя и удара каждые 2 тика. Отключите для плавного, потактового движения. Не влияет на отдачу оружия.</r></e>
+  <e k="K" key="SM_SwitchDocked"><s>Switch UI · Docked</s><r>Переключить пользовательский интерфейс · Закреплено</r></e>
+  <e k="K" key="SM_SwitchTip"><s>Docked mode: the list stays on the left and details on the right, leaving the center of the map clear for gameplay. Click again to return to the single large window.</s><r>Режим закрепления: список остается слева, а детали — справа, оставляя центр карты свободным для игрового процесса. Нажмите еще раз, чтобы вернуться к одному большому окну.</r></e>
+  <e k="K" key="SM_SwitchUnified"><s>Switch UI · Unified</s><r>Переключить пользовательский интерфейс · Единый</r></e>
+  <e k="K" key="SM_TabHands"><s>Hands (SMYH)</s><r>Руки (СМЫХ)</r></e>
+  <e k="K" key="SM_TabHandsShort"><s>Hands (SMYH)</s><r>Руки (СМЫХ)</r></e>
+  <e k="K" key="SM_TabMelee"><s>Melee Motion</s><r>Движение в ближнем бою</r></e>
+  <e k="K" key="SM_TabRaces"><s>Race Settings</s><r>Настройки гонки</r></e>
+  <e k="K" key="SM_UseGlobalSettings"><s>Global</s><r>Глобальный</r></e>
+  <e k="K" key="SM_WeaponReach"><s>Weapon Position (Left: Closer / Right: Farther)</s><r>Положение оружия (слева: ближе / справа: дальше)</r></e>
+  <e k="K" key="SM_WeaponReachManual"><s>Weapon Position (Adjust Body-to-Weapon Gap)</s><r>Положение оружия (регулировка расстояния между телом и оружием)</r></e>
+  <e k="K" key="SM_WeaponRecoilManual"><s>Weapon Follow-Through</s><r>Проверка оружия</r></e>
+  <e k="K" key="SM_WeaponRecoilStrength"><s>Weapon Follow-Through</s><r>Проверка оружия</r></e>
+  <e k="K" key="SM_WeaponRoutinesHint"><s>Attack routine chances. Dimmed options use global settings; custom values appear in blue. The 0 button disables a routine for this weapon only. Use Global to follow global settings.</s><r>Атакуйте обычные моменты. Затемненные параметры используют глобальные настройки; пользовательские значения отображаются синим цветом. Кнопка 0 отключает процедуру только для этого оружия. Используйте Global, чтобы следовать глобальным настройкам.</r></e>
+  <e k="K" key="SM_WeaponSettingsHeader"><s>{0} Settings</s><r>{0} Настройки</r></e>
+  <e k="K" key="SM_WeaponSettingsWithShieldsHeader"><s>{0} · {1} Settings</s><r>{0} · {1} Настройки</r></e>
+  <e k="K" key="SM_WeaponTitle"><s>This Weapon</s><r>Это оружие</r></e>
+</AutoTranslateCache>
