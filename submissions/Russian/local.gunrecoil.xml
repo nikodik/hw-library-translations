@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="local.gunrecoil" name="SQUISHY Ranged" language="Russian" version="1">
+  <e k="D" t="MainButtonDef" key="GunRecoil.description"><s>GR_MainButtonDescription</s><r>GR_MainButtonDescription</r></e>
+  <e k="D" t="MainButtonDef" key="GunRecoil.label"><s>GR_MainButtonLabel</s><r>GR_MainButtonLabel</r></e>
+  <e k="K" key="GR_AllMods"><s>All Mods</s><r>Все моды</r></e>
+  <e k="K" key="GR_Auto"><s>Auto</s><r>Авто</r></e>
+  <e k="K" key="GR_BodyLabel"><s>Body Recoil (0 = None)</s><r>Отдача тела (0 = нет)</r></e>
+  <e k="K" key="GR_BodyManual"><s>Body Recoil (scales with Kick) - Auto: {0}</s><r>Отдача тела (увеличивается с помощью удара ногой) — Авто: {0}</r></e>
+  <e k="K" key="GR_BodyMotionSettings"><s>Body Motion &amp; Burst</s><r>Движение тела и взрыв</r></e>
+  <e k="K" key="GR_BodyRecoilGroup"><s>Body Recoil</s><r>Отдача тела</r></e>
+  <e k="K" key="GR_BodyRecoilTip"><s>Adjusts body movement, head recoil, and residual motion.
+Body Recoil Strength controls the multiplier applied to the transferred force.</s><r>Регулирует движение тела, отдачу головы и остаточное движение.
+Сила отдачи тела управляет множителем, применяемым к передаваемой силе.</r></e>
+  <e k="K" key="GR_CasingEffectsEnabled"><s>Enable Casing Ejection for {0}</s><r>Включить выброс гильзы для {0}</r></e>
+  <e k="K" key="GR_CasingFlipHorizontal"><s>Flip casing texture horizontally</s><r>Отразить текстуру корпуса по горизонтали</r></e>
+  <e k="K" key="GR_CasingGlobalSettings"><s>Global Settings</s><r>Глобальные настройки</r></e>
+  <e k="K" key="GR_CasingLifetime"><s>Casing Lifetime: {0}s</s><r>Срок службы корпуса: {0}s</r></e>
+  <e k="K" key="GR_CasingLimit"><s>Map-wide casing limit: {0}</s><r>Максимальное количество регистров на всей карте: {0}</r></e>
+  <e k="K" key="GR_CasingOffsetHorizontal"><s>Casing horizontal position: {0}</s><r>Горизонтальное положение корпуса: {0}</r></e>
+  <e k="K" key="GR_CasingOffsetVertical"><s>Casing vertical position: {0}</s><r>Вертикальное положение корпуса: {0}</r></e>
+  <e k="K" key="GR_CasingPreviewHint"><s>Scroll over a casing to rotate it · Scroll elsewhere to zoom the weapon</s><r>Прокрутите корпус, чтобы повернуть его. · Прокрутите в другом месте, чтобы приблизить оружие.</r></e>
+  <e k="K" key="GR_CasingPreviewTitle"><s>Casing ejection preview - {0}</s><r>Предварительный просмотр выброса гильзы - {0}</r></e>
+  <e k="K" key="GR_CasingRotation"><s>Casing rotation: {0}°</s><r>Вращение корпуса: {0}°</r></e>
+  <e k="K" key="GR_CasingSize"><s>Casing size (0=default): {0}</s><r>Размер корпуса (0=по умолчанию): {0}</r></e>
+  <e k="K" key="GR_CasingTypeLabel"><s>Select casing type</s><r>Выберите тип корпуса</r></e>
+  <e k="K" key="GR_CasingTypeName"><s>Casing {0}</s><r>Корпус {0}</r></e>
+  <e k="K" key="GR_CasingWeaponSettings"><s>Per-weapon Settings</s><r>Настройки для каждого оружия</r></e>
+  <e k="K" key="GR_CasingZoomIn"><s>Zoom preview in 20%</s><r>Увеличение предварительного просмотра в 20%</r></e>
+  <e k="K" key="GR_CasingZoomOut"><s>Zoom preview out 20%</s><r>Уменьшить предварительный просмотр на 20 %</r></e>
+  <e k="K" key="GR_ClassButton"><s>Weapon Class: {0} ({1})  ▼</s><r>Класс оружия: {0} ({1}) ▼</r></e>
+  <e k="K" key="GR_ClassSource"><s>Class: {0}   Source: {1}</s><r>Класс: {0} Источник: {1}</r></e>
+  <e k="K" key="GR_CustomClassCancel"><s>Cancel</s><r>Отмена</r></e>
+  <e k="K" key="GR_CustomClassCreateHeading"><s>Create Class from Current Settings</s><r>Создать класс из текущих настроек</r></e>
+  <e k="K" key="GR_CustomClassCurrent"><s>Current Class: {0}</s><r>Текущий класс: {0}</r></e>
+  <e k="K" key="GR_CustomClassDelete"><s>Delete</s><r>Удалить</r></e>
+  <e k="K" key="GR_CustomClassDeleteConfirm"><s>Delete custom class '{0}'? Weapons using it will revert to automatic classification.</s><r>Удалить пользовательский класс «{0}»? Оружие, использующее его, вернется к автоматической классификации.</r></e>
+  <e k="K" key="GR_CustomClassDeleted"><s>Custom class deleted.</s><r>Пользовательский класс удален.</r></e>
+  <e k="K" key="GR_CustomClassErrorEmpty"><s>Enter a class name.</s><r>Введите имя класса.</r></e>
+  <e k="K" key="GR_CustomClassErrorExists"><s>A class with that name already exists.</s><r>Класс с таким именем уже существует.</r></e>
+  <e k="K" key="GR_CustomClassHint"><s>Apply saved classes from the Weapon Class menu above. Creating and managing classes are separate actions.</s><r>Примените сохраненные классы из меню «Класс оружия» выше. Создание классов и управление ими — это отдельные действия.</r></e>
+  <e k="K" key="GR_CustomClassManageShort"><s>Manage</s><r>Управлять</r></e>
+  <e k="K" key="GR_CustomClassManagement"><s>Custom Classes</s><r>Пользовательские классы</r></e>
+  <e k="K" key="GR_CustomClassManagerEmpty"><s>No custom classes saved.</s><r>Пользовательские классы не сохранены.</r></e>
+  <e k="K" key="GR_CustomClassName"><s>Class Name</s><r>Имя класса</r></e>
+  <e k="K" key="GR_CustomClassOverwrite"><s>Overwrite</s><r>Перезаписать</r></e>
+  <e k="K" key="GR_CustomClassOverwriteConfirm"><s>Overwrite custom class '{0}' with the current settings?</s><r>Заменить пользовательский класс «{0}» текущими настройками?</r></e>
+  <e k="K" key="GR_CustomClassRename"><s>Rename</s><r>Переименовать</r></e>
+  <e k="K" key="GR_CustomClassRenameConfirm"><s>Save Name</s><r>Сохранить имя</r></e>
+  <e k="K" key="GR_CustomClassRenamed"><s>Custom class renamed.</s><r>Пользовательский класс переименован.</r></e>
+  <e k="K" key="GR_CustomClassSave"><s>Save as New Class</s><r>Сохранить как новый класс</r></e>
+  <e k="K" key="GR_CustomClassSaveShort"><s>Save Class</s><r>Сохранить класс</r></e>
+  <e k="K" key="GR_CustomClassSaved"><s>Custom class saved.</s><r>Пользовательский класс сохранен.</r></e>
+  <e k="K" key="GR_CustomClassSelected"><s>Selected Class: {0}</s><r>Выбранный класс: {0}</r></e>
+  <e k="K" key="GR_CustomClassTip"><s>Save this weapon's recoil and melee motion settings as a reusable class.</s><r>Сохраните настройки отдачи и движения в ближнем бою этого оружия как класс многократного использования.</r></e>
+  <e k="K" key="GR_DefaultStyle"><s>Default body recoil style (overridable per weapon)</s><r>Стиль отдачи корпуса по умолчанию (переопределяемый для каждого оружия)</r></e>
+  <e k="K" key="GR_DockedAutoSelectTip"><s>Click a pawn to auto-select their primary weapon.</s><r>Нажмите на пешку, чтобы автоматически выбрать ее основное оружие.</r></e>
+  <e k="K" key="GR_Edit_Behind"><s>Draw Behind Weapon</s><r>Нарисовать оружие сзади</r></e>
+  <e k="K" key="GR_Edit_ConnectFailed"><s>SMYH connection failed: {0}</s><r>Соединение SMYH не удалось: {0}</r></e>
+  <e k="K" key="GR_Edit_ConnectFailedShort"><s>SMYH Connection Failed</s><r>Соединение SMYH не удалось</r></e>
+  <e k="K" key="GR_Edit_Dirty"><s>Unsaved Changes - Click Save to apply (hand sizes apply immediately)</s><r>Несохраненные изменения — нажмите «Сохранить», чтобы применить (размеры рук применяются немедленно)</r></e>
+  <e k="K" key="GR_Edit_ForwardBack"><s>Up / Down</s><r>Вверх/Вниз</r></e>
+  <e k="K" key="GR_Edit_LeftRight"><s>Left / Right</s><r>Левый/Правый</r></e>
+  <e k="K" key="GR_Edit_Main"><s>Main Hand</s><r>Основная рука</r></e>
+  <e k="K" key="GR_Edit_MainSize"><s>Main Hand Size</s><r>Размер основной руки</r></e>
+  <e k="K" key="GR_Edit_NoPreview"><s>Weapon preview unavailable.</s><r>Предварительный просмотр оружия недоступен.</r></e>
+  <e k="K" key="GR_Edit_NoSettings"><s>SMYH settings object not found.</s><r>Объект настроек SMYH не найден.</r></e>
+  <e k="K" key="GR_Edit_NoStructure"><s>SMYH per-weapon hand settings structure not found.</s><r>Структура настроек рук SMYH для каждого оружия не найдена.</r></e>
+  <e k="K" key="GR_Edit_NotLoaded"><s>Show Me Your Hands is not loaded.</s><r>«Покажи мне свои руки» не загружается.</r></e>
+  <e k="K" key="GR_Edit_Off"><s>Off Hand</s><r>Off Hand</r></e>
+  <e k="K" key="GR_Edit_OffSize"><s>Off Hand Size</s><r>Размер руки</r></e>
+  <e k="K" key="GR_Edit_PreviewHint"><s>Drag with left-click to move hands · Scroll over a hand to rotate (Shift: 5x speed)</s><r>Перетащите левую кнопку мыши, чтобы переместить руки. · Прокрутите руку, чтобы повернуть ее (Shift: скорость 5x).</r></e>
+  <e k="K" key="GR_Edit_PreviewTitle"><s>Preview</s><r>Предварительный просмотр</r></e>
+  <e k="K" key="GR_Edit_Reset"><s>Reset Weapon Settings</s><r>Сбросить настройки оружия</r></e>
+  <e k="K" key="GR_Edit_ResetStyle"><s>Reset this style's hand settings</s><r>Сбросить настройки руки этого стиля</r></e>
+  <e k="K" key="GR_Edit_ResetVariant"><s>Reset variant hand position</s><r>Сбросить вариант положения руки</r></e>
+  <e k="K" key="GR_Edit_Rotation"><s>Rotation</s><r>Вращение</r></e>
+  <e k="K" key="GR_Edit_Save"><s>Save Positions</s><r>Сохранить позиции</r></e>
+  <e k="K" key="GR_Edit_SaveSuccess"><s>Hand positions saved.</s><r>Положения рук сохранены.</r></e>
+  <e k="K" key="GR_Edit_Show"><s>Show</s><r>Показывать</r></e>
+  <e k="K" key="GR_Edit_SizeManual"><s>{0} Manual (Default: 1.00)</s><r>{0} Ручной (по умолчанию: 1,00)</r></e>
+  <e k="K" key="GR_Edit_SizeValue"><s>{0} Scale: {1}</s><r>{0} Масштаб: {1}</r></e>
+  <e k="K" key="GR_Edit_StyleDefault"><s>Default style</s><r>Стиль по умолчанию</r></e>
+  <e k="K" key="GR_Edit_StyleSelect"><s>Style: {0}</s><r>Стиль: {0}</r></e>
+  <e k="K" key="GR_Edit_Title"><s>SMYH Hand Settings - {0}</s><r>Настройки руки SMYH - {0}</r></e>
+  <e k="K" key="GR_Edit_VariantOption"><s>Graphic {0}</s><r>Графика {0}</r></e>
+  <e k="K" key="GR_Edit_VariantSelect"><s>Variant: {0}</s><r>Вариант: {0}</r></e>
+  <e k="K" key="GR_Fire1"><s>Per Shot</s><r>За выстрел</r></e>
+  <e k="K" key="GR_Fire2"><s>Jitter</s><r>Джиттер</r></e>
+  <e k="K" key="GR_FireManual"><s>Shot Motion - Auto: Jitter under 6 ticks; otherwise Per Shot</s><r>Движение при съемке — Авто: дрожание менее 6 тактов; в противном случае за выстрел</r></e>
+  <e k="K" key="GR_Hand_Active"><s>Hand Size Link: Active</s><r>Ссылка на размер руки: активна</r></e>
+  <e k="K" key="GR_Hand_BadArgs"><s>Hand Size Link Failed: Unexpected drawMainHand/drawOffHand arguments.</s><r>Ошибка связи с размером руки: неожиданные аргументы drawMainHand/drawOffHand.</r></e>
+  <e k="K" key="GR_Hand_Error"><s>Hand Size Link Error: {0}</s><r>Ошибка ссылки на размер руки: {0}</r></e>
+  <e k="K" key="GR_Hand_NoClasses"><s>Hand Size Link Failed: SMYH HandDrawer/Main/Mod classes not found.</s><r>Ошибка ссылки на размер руки: классы SMYH HandDrawer/Main/Mod не найдены.</r></e>
+  <e k="K" key="GR_Hand_NoMembers"><s>Hand Size Link Failed: Required members not found ({0})</s><r>Ошибка ссылки на размер руки: необходимые участники не найдены ({0})</r></e>
+  <e k="K" key="GR_Hand_NoSmyh"><s>Hand Size Link: SMYH Not Found</s><r>Ссылка на размер руки: SMYH не найден</r></e>
+  <e k="K" key="GR_Hand_NotTried"><s>Hand Size Link: Not Tried</s><r>Ссылка на размер руки: не пробовала</r></e>
+  <e k="K" key="GR_HeadLabel"><s>Head Recoil (0 = None)</s><r>Отдача головы (0 = нет)</r></e>
+  <e k="K" key="GR_HeadManual"><s>Head Recoil - Auto: {0}</s><r>Отдача головы — Авто: {0}</r></e>
+  <e k="K" key="GR_HeavyAutoSelectTip"><s>Click a heavy weapon to select it automatically.</s><r>Нажмите на тяжелое оружие, чтобы выбрать его автоматически.</r></e>
+  <e k="K" key="GR_HeavyCustomClassManagement"><s>Heavy Custom Classes</s><r>Тяжелые пользовательские классы</r></e>
+  <e k="K" key="GR_HeavyDefaultStyle"><s>Default body recoil style (operator pawn recoil)</s><r>Стиль отдачи корпуса по умолчанию (отдача пешки оператора)</r></e>
+  <e k="K" key="GR_HeavyHandsTitle"><s>SMYH per-weapon hand settings</s><r>SMYH настройки рук для каждого оружия</r></e>
+  <e k="K" key="GR_HeavyHandsToggle"><s>Use hands for this heavy weapon</s><r>Используйте руки для этого тяжелого оружия</r></e>
+  <e k="K" key="GR_HeavyWeaponRecoilGroup"><s>Heavy Weapons Recoil Settings</s><r>Настройки отдачи тяжелого оружия</r></e>
+  <e k="K" key="GR_HeavyWeaponRecoilTip"><s>Adjusts the recoil of the heavy weapon and the force transferred to its operator.</s><r>Регулирует отдачу тяжелого оружия и силу, передаваемую его оператору.</r></e>
+  <e k="K" key="GR_HolsterAllEnable"><s>Enable All Holsters</s><r>Включить все кобуры</r></e>
+  <e k="K" key="GR_HolsterApplyPreset"><s>Apply</s><r>Применять</r></e>
+  <e k="K" key="GR_HolsterApplyPresetLabel"><s>Apply ▼</s><r>Подать заявку ▼</r></e>
+  <e k="K" key="GR_HolsterBodyFat"><s>Fat</s><r>Толстый</r></e>
+  <e k="K" key="GR_HolsterBodyFemale"><s>Female</s><r>Женский</r></e>
+  <e k="K" key="GR_HolsterBodyHulk"><s>Hulk</s><r>Халк</r></e>
+  <e k="K" key="GR_HolsterBodyMale"><s>Male</s><r>Мужской</r></e>
+  <e k="K" key="GR_HolsterBodyThin"><s>Thin</s><r>Тонкий</r></e>
+  <e k="K" key="GR_HolsterBodyTypeCopied"><s>Copied the holster position values for the {0} body type.</s><r>Скопированы значения положения кобуры для типа кузова {0}.</r></e>
+  <e k="K" key="GR_HolsterBodyTypePasted"><s>Pasted the holster position values for the {0} body type.</s><r>Вставлены значения положения кобуры для типа телосложения {0}.</r></e>
+  <e k="K" key="GR_HolsterBodyTypesUpdated"><s>The holster position values for {0} of this body type have been applied to other body types whose values have not yet been saved.</s><r>Значения положения кобуры для {0} этого типа кузова были применены к другим типам кузова, значения которых еще не сохранены.</r></e>
+  <e k="K" key="GR_HolsterCancel"><s>Cancel</s><r>Отмена</r></e>
+  <e k="K" key="GR_HolsterClassPresetUpdated"><s>All five body-type holster positions for {0} are now the latest default for its ranged weapon class.</s><r>Все пять положений кобуры для {0} теперь являются последними значениями по умолчанию для этого класса оружия дальнего боя.</r></e>
+  <e k="K" key="GR_HolsterCopyBodyType"><s>Copy</s><r>Копировать</r></e>
+  <e k="K" key="GR_HolsterDeletePreset"><s>Delete</s><r>Удалить</r></e>
+  <e k="K" key="GR_HolsterDeletePresetConfirm"><s>Delete the '{0}' preset?</s><r>Удалить пресет «{0}»?</r></e>
+  <e k="K" key="GR_HolsterDummyBody"><s>Dummy</s><r>Дурачок</r></e>
+  <e k="K" key="GR_HolsterEnableAll"><s>Enable All</s><r>Включить все</r></e>
+  <e k="K" key="GR_HolsterEnableChecked"><s>Enable Per Weapon</s><r>Включить для каждого оружия</r></e>
+  <e k="K" key="GR_HolsterFlipTexture"><s>Flip Horizontally</s><r>Перевернуть по горизонтали</r></e>
+  <e k="K" key="GR_HolsterIndoors"><s>Show Indoors</s><r>Показать в помещении</r></e>
+  <e k="K" key="GR_HolsterLayerBack"><s>Draw Layer: Behind Pawn</s><r>Слой рисования: За пешкой</r></e>
+  <e k="K" key="GR_HolsterLayerFront"><s>Draw Layer: In Front of Pawn</s><r>Слой рисования: перед пешкой</r></e>
+  <e k="K" key="GR_HolsterManagePresets"><s>Manage</s><r>Управлять</r></e>
+  <e k="K" key="GR_HolsterMeleeGroup"><s>Melee Weapons</s><r>Холодное оружие</r></e>
+  <e k="K" key="GR_HolsterNoBodyType"><s>No body type information</s><r>Нет информации о типе телосложения</r></e>
+  <e k="K" key="GR_HolsterNoBodyTypePawns"><s>No colonists with this body type.</s><r>Нет колонистов с таким типом телосложения.</r></e>
+  <e k="K" key="GR_HolsterNoPresets"><s>No saved presets.</s><r>Нет сохраненных пресетов.</r></e>
+  <e k="K" key="GR_HolsterPasteBodyType"><s>Paste</s><r>Вставить</r></e>
+  <e k="K" key="GR_HolsterPersonalPreset"><s>Personal</s><r>Персональный</r></e>
+  <e k="K" key="GR_HolsterPortraitUnavailable"><s>Unable to load colonist portrait.</s><r>Невозможно загрузить портрет колониста.</r></e>
+  <e k="K" key="GR_HolsterPositionSaved"><s>Holster positions saved.</s><r>Позиции кобуры сохранены.</r></e>
+  <e k="K" key="GR_HolsterPresetApplied"><s>Holster position {0} applied</s><r>Положение кобуры {0} применено</r></e>
+  <e k="K" key="GR_HolsterPresetBow"><s>Bow</s><r>Поклон</r></e>
+  <e k="K" key="GR_HolsterPresetButton"><s>Weapon Type: {0}</s><r>Тип оружия: {0}</r></e>
+  <e k="K" key="GR_HolsterPresetChargeRifle"><s>ChargeRifle</s><r>ЗарядВинтовка</r></e>
+  <e k="K" key="GR_HolsterPresetCrossBow"><s>Crossbow</s><r>Арбалет</r></e>
+  <e k="K" key="GR_HolsterPresetLongBow"><s>LongBow</s><r>Длинный Лук</r></e>
+  <e k="K" key="GR_HolsterPresetMinigun"><s>Minigun</s><r>Миниган</r></e>
+  <e k="K" key="GR_HolsterPresetNameEmpty"><s>Enter a preset name.</s><r>Введите имя предустановки.</r></e>
+  <e k="K" key="GR_HolsterPresetNameExists"><s>A preset with this name already exists.</s><r>Пресет с таким названием уже существует.</r></e>
+  <e k="K" key="GR_HolsterPresetOneHandBack"><s>One-Hand · Back</s><r>Одной рукой · Назад</r></e>
+  <e k="K" key="GR_HolsterPresetOneHandWaist"><s>One-Hand · Waist</s><r>Одной рукой · Талия</r></e>
+  <e k="K" key="GR_HolsterPresetPistol"><s>Pistol</s><r>Пистолет</r></e>
+  <e k="K" key="GR_HolsterPresetRangedOther"><s>RangedOther</s><r>Дальнего бояДругое</r></e>
+  <e k="K" key="GR_HolsterPresetRifle"><s>Rifle</s><r>Винтовка</r></e>
+  <e k="K" key="GR_HolsterPresetSMG"><s>SMG</s><r>ППМ</r></e>
+  <e k="K" key="GR_HolsterPresetSaved"><s>Holster preset saved.</s><r>Настройки кобуры сохранены.</r></e>
+  <e k="K" key="GR_HolsterPresetSettingsTitle"><s>[Holster Preset Settings]</s><r>[Предустановленные настройки кобуры]</r></e>
+  <e k="K" key="GR_HolsterPresetShieldBack"><s>Shield · Back</s><r>Щит · Спина</r></e>
+  <e k="K" key="GR_HolsterPresetShotgun"><s>Shotgun</s><r>Дробовик</r></e>
+  <e k="K" key="GR_HolsterPresetSniperRifle"><s>SniperRifle</s><r>СнайперВинтовка</r></e>
+  <e k="K" key="GR_HolsterPresetSpearBack"><s>Spear · Back</s><r>Копье · Назад</r></e>
+  <e k="K" key="GR_HolsterPresetThrown"><s>Thrown</s><r>Брошенный</r></e>
+  <e k="K" key="GR_HolsterPresetTwoHandBack"><s>Two-Hand · Back</s><r>Двуручное · Назад</r></e>
+  <e k="K" key="GR_HolsterPresetsHeader"><s>[Custom Presets]</s><r>[Пользовательские настройки]</r></e>
+  <e k="K" key="GR_HolsterRangedGroup"><s>Ranged Weapons</s><r>Оружие дальнего боя</r></e>
+  <e k="K" key="GR_HolsterRenameConfirm"><s>Confirm</s><r>Подтверждать</r></e>
+  <e k="K" key="GR_HolsterRenamePreset"><s>Rename</s><r>Переименовать</r></e>
+  <e k="K" key="GR_HolsterResetPose"><s>Reset Position</s><r>Сбросить позицию</r></e>
+  <e k="K" key="GR_HolsterSaveBodyType"><s>Save</s><r>Сохранять</r></e>
+  <e k="K" key="GR_HolsterSavePreset"><s>Save</s><r>Сохранять</r></e>
+  <e k="K" key="GR_HolsterSavePresetHeading"><s>Save Holster Preset</s><r>Сохранить предустановку кобуры</r></e>
+  <e k="K" key="GR_HolsterSelectItem"><s>Select a weapon or shield to edit.</s><r>Выберите оружие или щит для редактирования.</r></e>
+  <e k="K" key="GR_HolsterSelectPreset"><s>Select Preset</s><r>Выберите предустановку</r></e>
+  <e k="K" key="GR_HolsterSelectWeapon"><s>Select a weapon to edit.</s><r>Выберите оружие для редактирования.</r></e>
+  <e k="K" key="GR_HolsterSettingsTitle"><s>[Holster Settings]</s><r>[Настройки кобуры]</r></e>
+  <e k="K" key="GR_HolsterTargetAllPawns"><s>All Pawns</s><r>Все пешки</r></e>
+  <e k="K" key="GR_HolsterTargetColonists"><s>Colonists Only</s><r>Только колонисты</r></e>
+  <e k="K" key="GR_HolsterUseDummyBody"><s>Use Dummy</s><r>Используйте манекен</r></e>
+  <e k="K" key="GR_HolsterUseGlobalOptions"><s>Use Global Settings</s><r>Использовать глобальные настройки</r></e>
+  <e k="K" key="GR_HolsterWeaponEnabled"><s>Enable {0}</s><r>Включить {0}</r></e>
+  <e k="K" key="GR_HolsterWeaponInertia"><s>Enable Holster Item Inertia (Adds Sway While Walking)</s><r>Включить инерцию предметов в кобуре (добавляет раскачивание при ходьбе)</r></e>
+  <e k="K" key="GR_HolsterWeaponOptions"><s>Per-Weapon Settings</s><r>Настройки для каждого оружия</r></e>
+  <e k="K" key="GR_HolsterWeaponSettingsHeader"><s>[Per-Weapon Settings]</s><r>[Настройки для каждого оружия]</r></e>
+  <e k="K" key="GR_HumanBodyTypeButton"><s>Body Types</s><r>Типы телосложения</r></e>
+  <e k="K" key="GR_HumanBodyTypeFat"><s>Fat</s><r>Толстый</r></e>
+  <e k="K" key="GR_HumanBodyTypeFemale"><s>Female</s><r>Женский</r></e>
+  <e k="K" key="GR_HumanBodyTypeHulk"><s>Hulk</s><r>Халк</r></e>
+  <e k="K" key="GR_HumanBodyTypeMale"><s>Male</s><r>Мужской</r></e>
+  <e k="K" key="GR_HumanBodyTypeOnly"><s>Per Body Type</s><r>По типу телосложения</r></e>
+  <e k="K" key="GR_HumanBodyTypeThin"><s>Thin</s><r>Тонкий</r></e>
+  <e k="K" key="GR_KickLabel"><s>Weapon Pushback (0 = None)</s><r>Отпор оружия (0 = нет)</r></e>
+  <e k="K" key="GR_KickManual"><s>Kick - Auto: {0}</s><r>Удар — Авто: {0}</r></e>
+  <e k="K" key="GR_MainButtonOption"><s>Show button on main toolbar</s><r>Показать кнопку на главной панели инструментов</r></e>
+  <e k="K" key="GR_Manual"><s>Manual</s><r>Руководство</r></e>
+  <e k="K" key="GR_ModEnabled"><s>Enable Mod</s><r>Включить мод</r></e>
+  <e k="K" key="GR_No"><s>No</s><r>Нет</r></e>
+  <e k="K" key="GR_NoTemplate"><s>Class ({0}) uses bow or throwing animations, so body recoil templates do not apply. Manual values below only affect the recoil spring.</s><r>Класс ({0}) использует анимацию лука или метания, поэтому шаблоны отдачи тела не применяются. Указанные ниже ручные значения влияют только на возвратную пружину.</r></e>
+  <e k="K" key="GR_OpenHint"><s>Opens in a separate, resizable window. Drag to move or resize the corners.</s><r>Открывается в отдельном окне с изменяемым размером. Перетащите, чтобы переместить или изменить размер углов.</r></e>
+  <e k="K" key="GR_OpenWindow"><s>Open Settings</s><r>Открыть настройки</r></e>
+  <e k="K" key="GR_PawnColBody"><s>Body</s><r>Тело</r></e>
+  <e k="K" key="GR_PawnColEnabled"><s>Enabled</s><r>Включено</r></e>
+  <e k="K" key="GR_PawnColRace"><s>Race</s><r>Раса</r></e>
+  <e k="K" key="GR_PawnColRecoil"><s>Apply Recoil</s><r>Применить отдачу</r></e>
+  <e k="K" key="GR_PawnColUse"><s>Use</s><r>Использовать</r></e>
+  <e k="K" key="GR_PawnColWalk"><s>Walk</s><r>Ходить</r></e>
+  <e k="K" key="GR_PawnColWeapon"><s>Weapon</s><r>Оружие</r></e>
+  <e k="K" key="GR_PawnExclusionHint"><s>Click a category to expand its races. Search expands matching categories. Recoil and walking animations can be enabled separately. Weapon and body recoil multipliers can also be adjusted separately.</s><r>Щелкните категорию, чтобы развернуть ее расы. Поиск расширяет соответствующие категории. Анимацию отдачи и ходьбы можно включить отдельно. Множители отдачи оружия и корпуса также можно регулировать отдельно.</r></e>
+  <e k="K" key="GR_PawnExclusionSearch"><s>Search Races</s><r>Поиск гонок</r></e>
+  <e k="K" key="GR_PawnExclusions"><s>Excluded Races: {0}  ▼</s><r>Исключенные расы: {0} ▼</r></e>
+  <e k="K" key="GR_PawnRaceCategory_Animals"><s>Animals</s><r>Животные</r></e>
+  <e k="K" key="GR_PawnRaceCategory_Humanoids"><s>Humanoids</s><r>Гуманоиды</r></e>
+  <e k="K" key="GR_PawnRaceCategory_Mechanoids"><s>Mechanoids</s><r>Механоиды</r></e>
+  <e k="K" key="GR_PawnRaceCategory_Other"><s>Other</s><r>Другой</r></e>
+  <e k="K" key="GR_PosXLabel"><s>Weapon X Position</s><r>Позиция оружия X</r></e>
+  <e k="K" key="GR_PosXManual"><s>Weapon X Position - Auto: {0}</s><r>Позиция оружия X — авто: {0}</r></e>
+  <e k="K" key="GR_PosYEastLabel"><s>Adjust Gun Y Position (while the pawn is facing East)</s><r>Отрегулируйте положение пушки по оси Y (пока пешка смотрит на восток)</r></e>
+  <e k="K" key="GR_PosYManual"><s>Weapon Y Position - Auto: {0}</s><r>Позиция оружия по оси Y — авто: {0}</r></e>
+  <e k="K" key="GR_PosYNorthLabel"><s>Adjust Gun Y Position (while the pawn is facing North)</s><r>Отрегулируйте положение орудия по оси Y (пока пешка смотрит на север)</r></e>
+  <e k="K" key="GR_PosYSouthLabel"><s>Adjust Gun Y Position (while the pawn is facing South)</s><r>Отрегулируйте положение пушки по оси Y (пока пешка смотрит на юг)</r></e>
+  <e k="K" key="GR_PosYWestLabel"><s>Adjust Gun Y Position (while the pawn is facing West)</s><r>Отрегулируйте положение орудия по оси Y (пока пешка смотрит на запад)</r></e>
+  <e k="K" key="GR_PosYZero"><s>Reset to 0</s><r>Сбросить до 0</r></e>
+  <e k="K" key="GR_RangedEnabled"><s>Enable Ranged Recoil</s><r>Включить дальнюю отдачу</r></e>
+  <e k="K" key="GR_RecoilGlobalSettings"><s>Global Settings</s><r>Глобальные настройки</r></e>
+  <e k="K" key="GR_RecoilPerWeaponSettings"><s>Per-Weapon Settings</s><r>Настройки для каждого оружия</r></e>
+  <e k="K" key="GR_RecoilWeaponSettingsHeader"><s>{0} Settings</s><r>{0} Настройки</r></e>
+  <e k="K" key="GR_ResetAuto"><s>Reset to Auto</s><r>Сброс в режим Авто</r></e>
+  <e k="K" key="GR_ResidualLabel"><s>Residual Recoil (0 = None)</s><r>Остаточная отдача (0 = нет)</r></e>
+  <e k="K" key="GR_ResidualManual"><s>Residual Recoil (Sniper) - Auto: {0}</s><r>Остаточная отдача (Снайпер) — Авто: {0}</r></e>
+  <e k="K" key="GR_RiseLabel"><s>Muzzle Rise (0 = None)</s><r>Подъем дульного среза (0 = нет)</r></e>
+  <e k="K" key="GR_RiseManual"><s>Rise - Auto: {0}°</s><r>Подъем — Авто: {0}°</r></e>
+  <e k="K" key="GR_RotationLabel"><s>Weapon Rotation</s><r>Вращение оружия</r></e>
+  <e k="K" key="GR_RotationManual"><s>Weapon Rotation - Auto: 0°</s><r>Поворот оружия — Авто: 0°</r></e>
+  <e k="K" key="GR_SelectHint"><s>Select a weapon on the left.
+Green = custom values, White = automatic values.</s><r>Выберите оружие слева.
+Зеленый = пользовательские значения, Белый = автоматические значения.</r></e>
+  <e k="K" key="GR_SelectLeft"><s>Select a weapon from the left panel.</s><r>Выберите оружие на левой панели.</r></e>
+  <e k="K" key="GR_ShootingSkillRecoilOption"><s>Reduce Recoil with Shooting Skill</s><r>Уменьшите отдачу с помощью навыка стрельбы</r></e>
+  <e k="K" key="GR_ShootingSkillRecoilTip"><s>Starting at level 11, weapon and body recoil decrease by 4% per level, up to 40% at level 20. A fun progression bonus for your pawns.</s><r>Начиная с 11 уровня, отдача оружия и тела уменьшается на 4% за уровень и до 40% на 20 уровне. Забавный бонус развития для ваших пешек.</r></e>
+  <e k="K" key="GR_Smyh_DiscoverError"><s>SMYH Discovery Error: {0}</s><r>Ошибка обнаружения SMYH: {0}</r></e>
+  <e k="K" key="GR_Smyh_MissingDrawMethod"><s>drawWeaponOptions method</s><r>метод drawWeaponOptions</r></e>
+  <e k="K" key="GR_Smyh_MissingModClass"><s>ShowMeYourHandsMod class</s><r>Класс ShowMeYourHandsMod</r></e>
+  <e k="K" key="GR_Smyh_MissingSelectedDef"><s>SelectedDef property</s><r>Свойство SelectedDef</r></e>
+  <e k="K" key="GR_Smyh_NotFound"><s>Not found: {0}</s><r>Не найдено: {0}</r></e>
+  <e k="K" key="GR_Smyh_NotLoaded"><s>Show Me Your Hands is not loaded.</s><r>«Покажи мне свои руки» не загружается.</r></e>
+  <e k="K" key="GR_Smyh_RelatedMethods"><s>Related methods in SMYH Mod class: {0}</s><r>Связанные методы в классе SMYH Mod: {0}</r></e>
+  <e k="K" key="GR_Smyh_RuntimeError"><s>Stopped due to a runtime error (check the log).
+Error: {0}</s><r>Остановлено из-за ошибки выполнения (проверьте журнал).
+Ошибка: {0}</r></e>
+  <e k="K" key="GR_Smyh_Summary"><s>SMYH Package: {0} | Mod Class: {1} | HandDrawer: {2} | Main: {3}</s><r>Пакет СМИХ: {0} | Класс мода: {1} | HandDrawer: {2} | Основной: {3}</r></e>
+  <e k="K" key="GR_SourceButton"><s>Weapon Source: {0}  ▼</s><r>Источник оружия: {0} ▼</r></e>
+  <e k="K" key="GR_Stats"><s>Shots: {0} | Interval: {1} ticks | Aim: {2}s | Cooldown: {3} ticks</s><r>Выстрелы: {0} | Интервал: {1} тик | Цель: {2}с | Время восстановления: {3} тиков.</r></e>
+  <e k="K" key="GR_Style0"><s>Standard</s><r>Стандартный</r></e>
+  <e k="K" key="GR_Style1"><s>Exag. A</s><r>Пример. А</r></e>
+  <e k="K" key="GR_Style2"><s>Exag. B</s><r>Бывший. Б</r></e>
+  <e k="K" key="GR_Style3"><s>Tactical</s><r>Тактический</r></e>
+  <e k="K" key="GR_StyleManual"><s>Body Style - Auto: {0} (Default)</s><r>Тип кузова — Авто: {0} (по умолчанию).</r></e>
+  <e k="K" key="GR_StyleTip1"><s>Exaggerated A: Compression-based recoil</s><r>Преувеличенный A: отдача, основанная на сжатии.</r></e>
+  <e k="K" key="GR_StyleTip2"><s>Exaggerated B: Stretch-based recoil</s><r>Преувеличенная B: отдача, основанная на растяжении.</r></e>
+  <e k="K" key="GR_StyleTip3"><s>Tactical: Subtle, controlled recoil</s><r>Тактика: тонкая, контролируемая отдача.</r></e>
+  <e k="K" key="GR_SwitchDocked"><s>Docked Layout</s><r>Закрепленный макет</r></e>
+  <e k="K" key="GR_SwitchTip"><s>Docked Layout: The weapon list stays on the left and details on the right, leaving the center free for gameplay. Click again to return to the unified window.</s><r>Закрепленный макет: список оружия остается слева, а детали — справа, оставляя центр свободным для игрового процесса. Нажмите еще раз, чтобы вернуться в единое окно.</r></e>
+  <e k="K" key="GR_SwitchUnified"><s>Unified Layout</s><r>Единый макет</r></e>
+  <e k="K" key="GR_TabCasings"><s>Casing Settings</s><r>Настройки корпуса</r></e>
+  <e k="K" key="GR_TabCombat"><s>Combat</s><r>Бой</r></e>
+  <e k="K" key="GR_TabHands"><s>Hands (SMYH)</s><r>Руки (СМЫХ)</r></e>
+  <e k="K" key="GR_TabHandsShort"><s>Hands (SMYH)</s><r>Руки (СМЫХ)</r></e>
+  <e k="K" key="GR_TabHolster"><s>Holster</s><r>Кобура</r></e>
+  <e k="K" key="GR_TabMuzzleFlash"><s>Muzzle Flash</s><r>Дульная вспышка</r></e>
+  <e k="K" key="GR_TabPawnExclusions"><s>Race Settings</s><r>Настройки гонки</r></e>
+  <e k="K" key="GR_TabRecoil"><s>Recoil Settings</s><r>Настройки отдачи</r></e>
+  <e k="K" key="GR_TitleDrag"><s>SQUISHY</s><r>Мягкий</r></e>
+  <e k="K" key="GR_TurretEnabled"><s>Enable turret and mounted gun recoil</s><r>Включить отдачу башни и установленного орудия.</r></e>
+  <e k="K" key="GR_TurretFlashFollow"><s>Turret muzzle flash follows recoil (needs Muzzle Flash)</s><r>Дульная вспышка башни следует за отдачей (требуется дульная вспышка)</r></e>
+  <e k="K" key="GR_TurretOperatorBody"><s>Pass recoil to the pawn manning a turret</s><r>Передайте отдачу пешке, укомплектовывающей турель.</r></e>
+  <e k="K" key="GR_TurretTabNA"><s>This tab does not apply to turrets.</s><r>Эта вкладка не распространяется на турели.</r></e>
+  <e k="K" key="GR_WalkAnimationEnabled"><s>Enable Walk Animation</s><r>Включить анимацию ходьбы</r></e>
+  <e k="K" key="GR_WeaponCategoryHeavy"><s>Heavy</s><r>Тяжелый</r></e>
+  <e k="K" key="GR_WeaponCategoryMelee"><s>Melee</s><r>Ближний бой</r></e>
+  <e k="K" key="GR_WeaponCategoryRanged"><s>Ranged</s><r>Дальний бой</r></e>
+  <e k="K" key="GR_WeaponPositionSettings"><s>Weapon Position</s><r>Позиция оружия</r></e>
+  <e k="K" key="GR_WeaponRecoilGroup"><s>Weapon Recoil</s><r>Отдача оружия</r></e>
+  <e k="K" key="GR_WeaponRecoilTip"><s>Adjusts weapon pushback and muzzle rise.
+Kick determines how much force is transferred to the body.</s><r>Регулирует отдачу оружия и подъем дульного среза.
+Удар определяет, какая сила передается на тело.</r></e>
+  <e k="K" key="GR_WindowModeHint"><s>Default Window Layout</s><r>Макет окна по умолчанию</r></e>
+  <e k="K" key="GR_Yes"><s>Yes</s><r>Да</r></e>
+</AutoTranslateCache>
