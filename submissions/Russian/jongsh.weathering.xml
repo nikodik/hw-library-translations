@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="jongsh.weathering" name="Weathering" language="Russian" version="1">
+  <e k="D" t="JobDef" key="Weathering_RestoreAppearance.reportString"><s>restoring the appearance of TargetA.</s><r>восстанавливая внешний вид TargetA.</r></e>
+  <e k="D" t="KeyBindingDef" key="Weathering_RestoreAppearance.label"><s>restore appearance</s><r>восстановить внешний вид</r></e>
+  <e k="D" t="ScenPartDef" key="Weathering_StartWeathering.label"><s>player building weathering</s><r>выветривание здания игрока</r></e>
+  <e k="D" t="WorkGiverDef" key="Weathering_RestoreAppearance.gerund"><s>restoring</s><r>восстановление</r></e>
+  <e k="D" t="WorkGiverDef" key="Weathering_RestoreAppearance.label"><s>restore the appearance of buildings</s><r>восстановить внешний вид зданий</r></e>
+  <e k="D" t="WorkGiverDef" key="Weathering_RestoreAppearance.verb"><s>restore</s><r>восстановить</r></e>
+  <e k="K" key="WX_AutoHome"><s>Home area</s><r>Домашняя территория</r></e>
+  <e k="K" key="WX_AutoHomeTip"><s>Buildings inside the home area.</s><r>Постройки внутри придомовой территории.</r></e>
+  <e k="K" key="WX_AutoOff"><s>Off</s><r>Выключенный</r></e>
+  <e k="K" key="WX_AutoOffTip"><s>Nothing is restored automatically.</s><r>Ничего не восстанавливается автоматически.</r></e>
+  <e k="K" key="WX_AutoRestore"><s>Automatic restoration</s><r>Автоматическое восстановление</r></e>
+  <e k="K" key="WX_AutoRestoreTip"><s>Colonists who clean restore colony buildings, floors and bridges weathered past the threshold by themselves. No mark is shown on them, and up to 60 wait at a time on a map. To leave one out, take it out of the area or leave it out of weathering. Soot is not included. Needs the order above.</s><r>Колонисты, занимающиеся уборкой, восстанавливают здания колонии, полы и мосты, выветрившиеся за порог сами. На них не отображается никаких отметок, а на карте одновременно может находиться до 60 ожидающих. Чтобы оставить один из них, вынесите его из этого места или оставьте от атмосферных воздействий. Сажа в комплект не входит. Нужен заказ выше.</r></e>
+  <e k="K" key="WX_AutoThreshold"><s>Restoration threshold</s><r>Порог восстановления</r></e>
+  <e k="K" key="WX_AutoThresholdTip"><s>A building is restored once its heaviest mark (moss, ivy, stains, rust or sand dust) reaches this amount. Soot is not counted.</s><r>Здание восстанавливается, как только его самые тяжелые следы (мох, плющ, пятна, ржавчина или песчаная пыль) достигают этого количества. Сажа не в счет.</r></e>
+  <e k="K" key="WX_AutoZone"><s>Restore zone</s><r>Восстановить зону</r></e>
+  <e k="K" key="WX_AutoZoneTip"><s>Buildings inside the restore zone. Its two tools appear in the Zone tab.</s><r>Здания внутри зоны восстановления. Два его инструмента появляются на вкладке «Зона».</r></e>
+  <e k="K" key="WX_CacheAuto"><s>Automatic disk cache limit</s><r>Автоматическое ограничение кэша диска</r></e>
+  <e k="K" key="WX_CacheAutoTip"><s>Sets the disk cache limit by the free space on the drive: 128 MB with less than 10 GB free, 512 MB with less than 50 GB, 1 GB above that.</s><r>Устанавливает ограничение дискового кэша по свободному пространству на диске: 128 МБ при свободном менее 10 ГБ, 512 МБ при менее 50 ГБ, 1 ГБ и выше.</r></e>
+  <e k="K" key="WX_CacheLimit"><s>Disk cache limit (MB)</s><r>Ограничение дискового кэша (МБ)</r></e>
+  <e k="K" key="WX_CacheLimitTip"><s>How much disk space the saved weathering textures of furniture and other things may take. Past it, the textures used longest ago are deleted and made again when needed; those the current game uses are never deleted. {0} to {1} MB. Floors and walls are not counted.</s><r>Сколько места на диске могут занимать сохраненные текстуры везеринга мебели и других вещей. После этого текстуры, использованные раньше всего, удаляются и создаются заново при необходимости; те, которые используются в текущей игре, никогда не удаляются. от {0} до {1} МБ. Полы и стены не в счет.</r></e>
+  <e k="K" key="WX_CacheMb"><s>{0} MB (automatic)</s><r>{0} МБ (автоматически)</r></e>
+  <e k="K" key="WX_CacheMbUsed"><s>{0} MB is used</s><r>{0} МБ используется</r></e>
+  <e k="K" key="WX_Cap"><s>Weathering cap</s><r>Защита от атмосферных воздействий</r></e>
+  <e k="K" key="WX_CapTip"><s>The most weathering anything can reach. Indoors things weather more slowly: stains and rust at a quarter of the speed, moss and ivy only on soil. A roof with no walls around it counts as outdoors; only moss and ivy grow a little slower there. Ruins weather the same everywhere. 0% keeps everything clean.</s><r>Максимум выветривания, которого только можно достичь. В помещении вещи выветриваются медленнее: пятна и ржавчина на четверти скорости, мох и плющ только на почве. Крыша без стен вокруг нее считается открытой; только мох и плющ там растут немного медленнее. Руины везде одинаковы. 0% сохраняет все в чистоте.</r></e>
+  <e k="K" key="WX_ColumnAmount"><s>Amount</s><r>Количество</r></e>
+  <e k="K" key="WX_ColumnAmountTip"><s>How much of a thing the marks cover. 100% is the normal amount.</s><r>Как много всего покрывают отметки. 100% — это нормальная сумма.</r></e>
+  <e k="K" key="WX_ColumnDensity"><s>Density</s><r>Плотность</r></e>
+  <e k="K" key="WX_ColumnDensityTip"><s>How strongly the marks cover what lies under them. Lower it to make them fainter.</s><r>Насколько сильно знаки закрывают то, что находится под ними. Уменьшите его, чтобы сделать их тусклее.</r></e>
+  <e k="K" key="WX_ColumnVivid"><s>Saturation</s><r>Насыщенность</r></e>
+  <e k="K" key="WX_ColumnVividTip"><s>How vivid the colour of the marks is. At 0% they are grey.</s><r>Насколько яркий цвет отметин. При 0% они серые.</r></e>
+  <e k="K" key="WX_Days"><s>{0} days</s><r>{0} дней</r></e>
+  <e k="K" key="WX_DaysToFull"><s>Time to full weathering</s><r>Время полного выветривания</r></e>
+  <e k="K" key="WX_DaysToFullTip"><s>How old a building must be to reach its most weathering.</s><r>Сколько лет должно быть зданию, чтобы оно достигло наибольшего выветривания.</r></e>
+  <e k="K" key="WX_DaysYears"><s>{0} days ({1} years)</s><r>{0} дней ({1} лет)</r></e>
+  <e k="K" key="WX_DebugCache"><s>Map cache: {0} MB</s><r>Кэш карты: {0} МБ</r></e>
+  <e k="K" key="WX_DebugClearCache"><s>Clear map cache</s><r>Очистить кэш карты</r></e>
+  <e k="K" key="WX_DebugClearCacheTip"><s>Deletes the stored outline maps and builds them again. Weathering on furniture reappears over a few seconds.</s><r>Удаляет сохраненные контурные карты и строит их заново. Потертости на мебели появляются снова через несколько секунд.</r></e>
+  <e k="K" key="WX_DebugCopy"><s>Copy information</s><r>Копировать информацию</r></e>
+  <e k="K" key="WX_DebugCopyTip"><s>Copies the information above to the clipboard. Please include it in bug reports.</s><r>Копирует приведенную выше информацию в буфер обмена. Пожалуйста, включите это в отчеты об ошибках.</r></e>
+  <e k="K" key="WX_DebugMaps"><s>Outline maps: {0} ready, {1} in progress, {2} failed</s><r>Контурные карты: {0} готово, {1} в процессе, {2} не удалось.</r></e>
+  <e k="K" key="WX_DebugMissing"><s>Missing</s><r>Отсутствующий</r></e>
+  <e k="K" key="WX_DebugOk"><s>OK</s><r>ХОРОШО</r></e>
+  <e k="K" key="WX_DebugRedraw"><s>Redraw everything</s><r>Перерисовать все</r></e>
+  <e k="K" key="WX_DebugRedrawTip"><s>Works out all weathering again and redraws it.</s><r>Снова прорабатывает все везеринги и перерисовывает их.</r></e>
+  <e k="K" key="WX_DebugShader"><s>Shader: {0}</s><r>Шейдер: {0}</r></e>
+  <e k="K" key="WX_DebugToolsNote"><s>Use these when weathering looks wrong. Nothing here changes your save.</s><r>Используйте их, когда погода выглядит неправильно. Ничто здесь не меняет ваше сохранение.</r></e>
+  <e k="K" key="WX_DebugVersion"><s>Version: {0}</s><r>Версия: {0}</r></e>
+  <e k="K" key="WX_Dust"><s>Sand dust</s><r>Песчаная пыль</r></e>
+  <e k="K" key="WX_DustStyle"><s>Sand dust texture</s><r>Текстура песчаной пыли</r></e>
+  <e k="K" key="WX_DustStyleGrainy"><s>Grainy</s><r>Зернистый</r></e>
+  <e k="K" key="WX_DustStyleGrainyTip"><s>Fine, distinct grains. Rougher and drier.</s><r>Мелкие, отчетливые зерна. Грубее и суше.</r></e>
+  <e k="K" key="WX_DustStyleSoft"><s>Soft</s><r>Мягкий</r></e>
+  <e k="K" key="WX_DustStyleSoftTip"><s>The grains blend into a soft mottle. Closer to the game's own art.</s><r>Зерна сливаются в мягкую крапинку. Ближе к собственному искусству игры.</r></e>
+  <e k="K" key="WX_DustStyleTip"><s>How sand dust on furniture, doors and turrets is drawn. Walls and floors are not affected.</s><r>Как рисуется песчаная пыль на мебели, дверях и башенках. Стены и полы не затронуты.</r></e>
+  <e k="K" key="WX_DustTip"><s>In hot, dry places sand dust settles where moss would grow elsewhere. More of it after a sandstorm.</s><r>В жарких и сухих местах песчаная пыль оседает там, где в других местах мог бы расти мох. Больше всего после песчаной бури.</r></e>
+  <e k="K" key="WX_EffectBeauty"><s>Weathered buildings are less beautiful</s><r>Обветренные здания менее красивы</r></e>
+  <e k="K" key="WX_EffectBeautyTip"><s>The strongest of a building's moss, stains and rust takes up to half of its beauty and up to 3 points more at 100% strength. Walls take half of that. Rooms count it when their stats are next worked out. Restart to apply.</s><r>Самый сильный мох, пятна и ржавчина здания отнимают до половины его красоты и до 3 очков больше при 100% прочности. Стены занимают половину этой суммы. Комнаты учитывают это, когда их статистика в следующий раз будет рассчитана. Перезапустите, чтобы применить.</r></e>
+  <e k="K" key="WX_EffectBench"><s>Rusty workbenches work slower</s><r>Ржавые верстаки работают медленнее</r></e>
+  <e k="K" key="WX_EffectBenchTip"><s>A workbench loses work speed with its rust: at full rust and 100% strength, 25%. Restoring its appearance brings the speed back. Restart to apply.</s><r>Верстак теряет скорость работы из-за ржавчины: при полной ржавчине и 100% прочности - 25%. Восстановление внешнего вида возвращает скорость. Перезапустите, чтобы применить.</r></e>
+  <e k="K" key="WX_EffectClean"><s>Stained and mossy buildings are less clean</s><r>Запятнанные и замшелые здания менее чистые.</r></e>
+  <e k="K" key="WX_EffectCleanTip"><s>A building's stains and moss lower its cleanliness by up to 2 at 100% strength (walls by up to 1), which counts toward the room's cleanliness. Restart to apply.</s><r>Пятна и мох в здании снижают его чистоту до 2 при 100% прочности (стены до 1), что учитывается в чистоте помещения. Перезапустите, чтобы применить.</r></e>
+  <e k="K" key="WX_EffectDoor"><s>Rusty doors open slower</s><r>Ржавые двери открываются медленнее</r></e>
+  <e k="K" key="WX_EffectDoorTip"><s>A door loses opening speed with its rust: at full rust and 100% strength, 40%. Restoring its appearance brings the speed back. Lowers performance. Restart to apply.</s><r>Дверь теряет скорость открытия из-за ржавчины: при полной ржавчине и 100% прочности - 40%. Восстановление внешнего вида возвращает скорость. Снижает производительность. Перезапустите, чтобы применить.</r></e>
+  <e k="K" key="WX_EffectDoorWarning"><s>Lowers performance. Takes effect after restarting the game.</s><r>Снижает производительность. Вступает в силу после перезапуска игры.</r></e>
+  <e k="K" key="WX_EffectLine"><s>Weathering</s><r>Выветривание</r></e>
+  <e k="K" key="WX_EffectStrength"><s>Strength</s><r>Сила</r></e>
+  <e k="K" key="WX_EffectStrengthTip"><s>How strong the effect above is. 100% is the value in its description. Counts at once.</s><r>Насколько силен вышеописанный эффект. 100% — это значение в его описании. Считает сразу.</r></e>
+  <e k="K" key="WX_EffectsNote"><s>Off, Weathering only draws and changes nothing in the game. Each effect below changes one of the game's stats for weathered buildings. Switching one on or off takes effect after restarting the game; its strength counts at once.</s><r>Выключено, Везеринг только рисует и ничего не меняет в игре. Каждый приведенный ниже эффект меняет одну из игровых характеристик обветренных зданий. Включение или выключение одного из них вступает в силу после перезапуска игры; его сила имеет значение сразу.</r></e>
+  <e k="K" key="WX_Enabled"><s>Draw weathering</s><r>Рисовать выветривание</r></e>
+  <e k="K" key="WX_EnabledTip"><s>Off: nothing is drawn. Your game is not changed either way.</s><r>Выкл: ничего не рисуется. Ваша игра в любом случае не изменится.</r></e>
+  <e k="K" key="WX_ExcludeClear"><s>Turn all on</s><r>Включить все</r></e>
+  <e k="K" key="WX_ExcludeCount"><s>{0} turned off</s><r>{0} выключено</r></e>
+  <e k="K" key="WX_ExcludeDefaults"><s>Back to defaults</s><r>Вернуться к настройкам по умолчанию</r></e>
+  <e k="K" key="WX_ExcludeDefaultsTip"><s>Turns off the buildings that are off by default, and turns every other building and floor on.</s><r>Отключает здания, которые отключены по умолчанию, и включает все остальные здания и этажи.</r></e>
+  <e k="K" key="WX_ExcludeFloor"><s>Floor</s><r>Пол</r></e>
+  <e k="K" key="WX_ExcludeFloorTip"><s>A kind of floor. Turned off, no weathering is drawn on this floor. Buildings standing on it keep theirs.</s><r>Что-то вроде пола. Выключено, на этом этаже не рисуется везеринг. Стоящие на нем здания сохраняют свое.</r></e>
+  <e k="K" key="WX_ExcludeGroupHint"><s>Turns weathering off, or back on, for every building and floor of this mod (with a search: those it finds).</s><r>Отключает или снова включает везеринг для каждого здания и этажа этого мода (с поиском: те, которые находит).</r></e>
+  <e k="K" key="WX_ExcludeHow"><s>Each line is a mod. A green tick: weathering is drawn. A red cross: it is not. Click a mod's mark to turn all of its buildings off or on; click the line to open it and choose buildings one by one. On a building's line, pick how its moss and ivy lie. Floors come after the buildings. It counts at once.</s><r>Каждая строка является модом. Зеленая галочка: рисуется везеринг. Красный крест: это не так. Нажмите на метку мода, чтобы включить или выключить все его здания; щелкните линию, чтобы открыть ее, и выбирайте здания одно за другим. На линии здания выберите, как лежат его мох и плющ. Этажи идут после зданий. Это засчитывается сразу.</r></e>
+  <e k="K" key="WX_ExcludeMissing"><s>Changed, but not in this game (mod not loaded)</s><r>Изменено, но не в этой игре (мод не загружен)</r></e>
+  <e k="K" key="WX_ExcludeNoMod"><s>No mod named</s><r>Мод не назван</r></e>
+  <e k="K" key="WX_ExcludeNote"><s>Weathering is drawn on every building and floor that is ticked. Turn off a building or floor whose weathering looks wrong, such as one from another mod.</s><r>Везеринг нарисован на каждом отмеченном здании и этаже. Отключите здание или этаж, погодные условия которого выглядят неправильно, например, из другого мода.</r></e>
+  <e k="K" key="WX_ExcludeNothing"><s>Nothing matches.</s><r>Ничего не совпадает.</r></e>
+  <e k="K" key="WX_ExcludeOnlyChosen"><s>Only those changed</s><r>Только те изменились</r></e>
+  <e k="K" key="WX_ExcludeOpen"><s>Choose buildings and floors</s><r>Выбирайте здания и этажи</r></e>
+  <e k="K" key="WX_ExcludeOpenTip"><s>Opens the list of mods whose buildings and floors Weathering draws on. Turn off a whole mod, or open it and turn off single buildings and floors; it counts at once. The list is kept in the mod's settings, not in your save, and &quot;Reset to defaults&quot; leaves it alone.</s><r>Открывает список модов, чьи здания и полы основаны на Weathering. Выключите мод целиком или откройте его и отключите отдельные здания и этажи; это засчитывается сразу. Список хранится в настройках мода, а не в вашем сохранении, и «Сброс к настройкам по умолчанию» оставляет его в покое.</r></e>
+  <e k="K" key="WX_ExcludePreset"><s>Off by default</s><r>Выключено по умолчанию</r></e>
+  <e k="K" key="WX_ExcludePresetTip"><s>Off by default: in the world of the game this would not weather (it lives, something tends it, or it has only just appeared). Click the line to turn weathering on for it.</s><r>По умолчанию выключено: в мире игры это не выветрилось бы (живет, что-то к нему стремится или оно только-только появилось). Нажмите на линию, чтобы включить для нее везеринг.</r></e>
+  <e k="K" key="WX_ExcludeSearch"><s>Search</s><r>Поиск</r></e>
+  <e k="K" key="WX_ExcludeTitle"><s>Buildings and floors that weather</s><r>Здания и полы, устойчивые к атмосферным воздействиям</r></e>
+  <e k="K" key="WX_ExperimentalNote"><s>Weathering on things that are not buildings. Still being tried out: the look may change. These cannot be restored; moving one starts it afresh.</s><r>Выветривание объектов, не являющихся зданиями. Еще тестируется: внешний вид может измениться. Их невозможно восстановить; перемещение человека запускает его заново.</r></e>
+  <e k="K" key="WX_ExperimentalPlayNote"><s>Still being tried out. How these work may change.</s><r>Все еще проходит испытания. Как они работают, может измениться.</r></e>
+  <e k="K" key="WX_FloorOthers"><s>Floor weathering (others)</s><r>Везеринг полов (другие)</r></e>
+  <e k="K" key="WX_FloorOthersTip"><s>Draws the weathering that spreads from the walls of ruins and other factions onto the floor around them.</s><r>Рисует выветривание, распространяющееся со стен руин и других фракций на пол вокруг них.</r></e>
+  <e k="K" key="WX_FloorOwned"><s>Floor weathering (player-owned)</s><r>Везеринг пола (принадлежит игроку)</r></e>
+  <e k="K" key="WX_FloorOwnedTip"><s>Draws the weathering that spreads from player-owned walls onto the floor around them. A floor weathers from the day it was laid, so a new floor starts clean. Floors can be restored with Restore Appearance.
+
+Bridges weather regardless of this setting and can be restored directly.</s><r>Рисует атмосферные воздействия, которые распространяются со стен, принадлежащих игрокам, на пол вокруг них. Пол подвергается атмосферным воздействиям со дня его укладки, поэтому новый пол начинается с чистоты. Полы можно восстановить с помощью функции «Восстановить внешний вид».
+
+Мосты изменяют погоду независимо от этой настройки и могут быть восстановлены напрямую.</r></e>
+  <e k="K" key="WX_FreshStart"><s>Starting buildings count as new</s><r>Стартовые постройки считаются новыми.</r></e>
+  <e k="K" key="WX_FreshStartTip"><s>Buildings you already own when a game starts, such as a scenario's gravship or base, count as built on the first day instead of fully weathered. From then on they weather like anything you build. Buildings you claim after the game has started are not included. Overrides a scenario's &quot;player building weathering&quot;.</s><r>Здания, которыми вы уже владеете на момент начала игры, например, гравитационный корабль или база сценария, считаются построенными в первый день, а не полностью разрушенными. С этого момента они выдерживают такую ​​же погоду, как и все, что вы строите. Здания, на которые вы претендуете после начала игры, не включаются. Переопределяет сценарий «выветривания зданий игрока».</r></e>
+  <e k="K" key="WX_HideFar"><s>Hide furniture weathering when zoomed out</s><r>Скрыть обветривание мебели при уменьшении масштаба</r></e>
+  <e k="K" key="WX_HideFarFrom"><s>from zoom {0}</s><r>из масштаба {0}</r></e>
+  <e k="K" key="WX_HideFarNever"><s>never</s><r>никогда</r></e>
+  <e k="K" key="WX_HideFarTip"><s>From this zoom outward the weathering of furniture, equipment, doors and turrets is not drawn; walls, floors and bridges keep theirs. Seen from far away those marks are a few pixels wide, but every kind of furniture costs a draw call in every map section, which lowers the frame rate in large bases. The game's furthest zoom is 60; camera mods go further. All the way right: never hidden.</s><r>При таком увеличении не прорисовывается выветривание мебели, оборудования, дверей и башен; стены, полы и мосты сохраняют свое. Если смотреть издалека, эти отметки имеют ширину в несколько пикселей, но каждый вид мебели требует вызова отрисовки в каждом разделе карты, что снижает частоту кадров на больших базах. Самый дальний зум в игре — 60; Модификации камеры идут дальше. Все правильно: никогда не скрывается.</r></e>
+  <e k="K" key="WX_IndoorSpeed"><s>Indoor weathering speed</s><r>Скорость выветривания в помещении</r></e>
+  <e k="K" key="WX_IndoorSpeedTip"><s>How fast things weather indoors (where the game shows Indoors), on top of the overall speed. 100% is the normal speed (already slower than outdoors), 0% stops weathering indoors. Soot is not affected.</s><r>Насколько быстро все меняется в помещении (где в игре показано «В помещении»), помимо общей скорости. 100% — это нормальная скорость (уже медленнее, чем на улице), 0% останавливает выветривание в помещении. Сажа не влияет.</r></e>
+  <e k="K" key="WX_Ivy"><s>Ivy</s><r>Айви</r></e>
+  <e k="K" key="WX_IvyTip"><s>Grows where moss grows. It starts along the edges and spreads over the top as it grows. Its colour shifts a little with the climate.</s><r>Растет там, где растет мох. Он начинается по краям и по мере роста распространяется сверху. Его цвет немного меняется в зависимости от климата.</r></e>
+  <e k="K" key="WX_KindFabric"><s>Fabric</s><r>Ткань</r></e>
+  <e k="K" key="WX_KindFabricTip"><s>Cloth, wool and other textiles.</s><r>Ткань, шерсть и другие текстильные изделия.</r></e>
+  <e k="K" key="WX_KindLeather"><s>Leather</s><r>Кожа</r></e>
+  <e k="K" key="WX_KindLeatherTip"><s>Every kind of leather.</s><r>Любой вид кожи.</r></e>
+  <e k="K" key="WX_KindMetal"><s>Other metal</s><r>Другой металл</r></e>
+  <e k="K" key="WX_KindMetalTip"><s>Gold, silver, plasteel, uranium and the like.</s><r>Золото, серебро, пласталь, уран и тому подобное.</r></e>
+  <e k="K" key="WX_KindRustingMetal"><s>Metal that rusts</s><r>Металл, который ржавеет</r></e>
+  <e k="K" key="WX_KindRustingMetalTip"><s>Steel, and what other mods say rusts.</s><r>Сталь, и то, что говорят другие моды, ржавеет.</r></e>
+  <e k="K" key="WX_KindStone"><s>Stone</s><r>Камень</r></e>
+  <e k="K" key="WX_KindStoneTip"><s>Stone blocks and jade.</s><r>Каменные блоки и нефрит.</r></e>
+  <e k="K" key="WX_KindWood"><s>Wood</s><r>Древесина</r></e>
+  <e k="K" key="WX_KindWoodTip"><s>Things made of wood.</s><r>Вещи из дерева.</r></e>
+  <e k="K" key="WX_LookInside"><s>Inside too</s><r>Внутри тоже</r></e>
+  <e k="K" key="WX_LookInsideTip"><s>As moss and ivy grow on this building they spread over the inside of its picture.</s><r>По мере того, как мох и плющ растут на этом здании, они распространяются по всей его внутренней части.</r></e>
+  <e k="K" key="WX_LookOutline"><s>Outline only</s><r>Только контур</r></e>
+  <e k="K" key="WX_LookOutlineTip"><s>Moss and ivy stay along the outline of this building. For buildings where marks on the inside look wrong, such as water or fire. Sand dust is not affected.</s><r>Мох и плющ остаются по контуру этого здания. Для зданий, где отметки внутри выглядят неправильно, например вода или огонь. Песчаная пыль не влияет.</r></e>
+  <e k="K" key="WX_LooseBones"><s>Desiccated corpses</s><r>Высушенные трупы</r></e>
+  <e k="K" key="WX_LooseBonesTip"><s>Corpses that have dried to bones get moss, stains and sand dust, drawn over their clothes. Stripping or moving a corpse starts it afresh.</s><r>На трупах, высохших до костей, одежда покрывается мхом, пятнами и песчаной пылью. Раздевание или перемещение трупа запускает его заново.</r></e>
+  <e k="K" key="WX_LooseChunks"><s>Stone chunks and slag chunks</s><r>Каменные куски и куски шлака</r></e>
+  <e k="K" key="WX_LooseChunksTip"><s>Chunks lying on the map weather where they lie. Stone chunks get moss, stains and sand dust; slag also rusts. A chunk that is hauled starts afresh.</s><r>Куски лежат на карте погоды, где они лежат. На каменных кусках появляется мох, пятна и песчаная пыль; шлак тоже ржавеет. Вытащенный кусок начинается заново.</r></e>
+  <e k="K" key="WX_MarkStyle"><s>Mark style</s><r>Отметить стиль</r></e>
+  <e k="K" key="WX_MarkStyleA"><s>Outline</s><r>Контур</r></e>
+  <e k="K" key="WX_MarkStyleATip"><s>Marks follow the outline. The original look.</s><r>Метки следуют контуру. Оригинальный вид.</r></e>
+  <e k="K" key="WX_MarkStyleB"><s>Surface</s><r>Поверхность</r></e>
+  <e k="K" key="WX_MarkStyleBTip"><s>Marks gather in the seams and spread over the surfaces. Dirt runs down from upper edges, and soot settles as a soft film.</s><r>Следы собираются в швах и растекаются по поверхностям. Грязь стекает с верхних краев, а сажа оседает мягкой пленкой.</r></e>
+  <e k="K" key="WX_MarkStyleTip"><s>How stains, rust and soot on furniture, doors and turrets are drawn. Walls and floors are not affected.</s><r>Как рисуются пятна, ржавчина и копоть на мебели, дверях и башенках. Стены и полы не затронуты.</r></e>
+  <e k="K" key="WX_MaterialsNote"><s>A thing follows its main material; one built without a choice of material follows what goes into it. 100% is the plain speed.</s><r>Вещь следует своему основному материалу; тот, который построен без выбора материала, следует тому, что в него входит. 100% — это обычная скорость.</r></e>
+  <e k="K" key="WX_MaterialsNoteTip"><s>100% is the plain speed. Above it the marks come faster, to the same end. Below it they come to that much less.</s><r>100% — это обычная скорость. Над ним метки идут быстрее, к тому же концу. Ниже этого уровня они доходят до этого гораздо меньше.</r></e>
+  <e k="K" key="WX_MaterialsReset"><s>Reset materials to defaults</s><r>Сбросить материалы к настройкам по умолчанию</r></e>
+  <e k="K" key="WX_Moss"><s>Moss</s><r>Мох</r></e>
+  <e k="K" key="WX_MossTip"><s>Grows on the outer edges of walls in wet, mild places.</s><r>Растет по внешним краям стен во влажных, мягких местах.</r></e>
+  <e k="K" key="WX_OutdoorSpeed"><s>Outdoor weathering speed</s><r>Скорость выветривания на открытом воздухе</r></e>
+  <e k="K" key="WX_OutdoorSpeedTip"><s>How fast things weather outdoors (no roof, or a roof with no walls around it), on top of the overall speed. 100% is the normal speed, 0% stops weathering outdoors. Soot is not affected.</s><r>Насколько быстро вещи выветриваются на открытом воздухе (без крыши или крыши без стен вокруг нее), помимо общей скорости. 100 % — это нормальная скорость, 0  % предотвращает выветривание на открытом воздухе. Сажа не влияет.</r></e>
+  <e k="K" key="WX_PlaceIndoor"><s>Indoors</s><r>В помещении</r></e>
+  <e k="K" key="WX_PlaceIndoorTip"><s>Surfaces under a roof in a place the game shows as Indoors.</s><r>Появляется под крышей в месте, которое в игре указано как «В помещении».</r></e>
+  <e k="K" key="WX_PlaceOutdoor"><s>Outdoors</s><r>На открытом воздухе</r></e>
+  <e k="K" key="WX_PlaceOutdoorTip"><s>Surfaces with no roof above them, or under a roof with no walls around it.</s><r>Поверхности без крыши над ними или под крышей без стен вокруг нее.</r></e>
+  <e k="K" key="WX_PlacePlayer"><s>Player-owned</s><r>Принадлежит игроку</r></e>
+  <e k="K" key="WX_PlacePlayerTip"><s>Buildings of your colony, and bridges on your own maps. Off: only ruins and other factions' buildings weather.</s><r>Здания вашей колонии и мосты на ваших собственных картах. Выключено: погодным условиям подлежат только руины и постройки других фракций.</r></e>
+  <e k="K" key="WX_PlaceSpace"><s>Space</s><r>Космос</r></e>
+  <e k="K" key="WX_PlaceSpaceTip"><s>Maps without air: orbit, asteroids, space stations. Off: nothing weathers on those maps.</s><r>Карты без воздуха: орбита, астероиды, космические станции. Выкл.: на этих картах ничего не меняется.</r></e>
+  <e k="K" key="WX_PlaceUnderground"><s>Underground</s><r>Метро</r></e>
+  <e k="K" key="WX_PlaceUndergroundTip"><s>Underground maps: caves, ancient stockpiles, insect lairs. Those maps are indoors throughout, so Indoors has to be on as well.</s><r>Карты подземелья: пещеры, древние склады, логова насекомых. Эти карты повсюду находятся в помещении, поэтому режим «В помещении» тоже должен быть включен.</r></e>
+  <e k="K" key="WX_Places"><s>Weathering applies to</s><r>Выветривание относится к</r></e>
+  <e k="K" key="WX_PlacesTip"><s>A surface weathers only if every switch that applies to it is on: Outdoors or Indoors as the game tells them apart, Space or Underground by the map it is on, and Player-owned by who owns the building. With only Outdoors on, nothing weathers indoors, in space or underground.</s><r>Поверхность подвержена атмосферным воздействиям только в том случае, если все применимые к ней переключатели включены: «На открытом воздухе» или «В помещении», как их различает игра, «Космос» или «Подземелье» в зависимости от карты, на которой она находится, и «Принадлежит игроку» тому, кто владеет зданием. Если включена функция «Только на открытом воздухе», ничто не будет подвержено атмосферным воздействиям в помещении, в космосе или под землей.</r></e>
+  <e k="K" key="WX_Preload"><s>Preload weathering textures</s><r>Предварительная загрузка текстур везеринга</r></e>
+  <e k="K" key="WX_PreloadTip"><s>Prepares every weathering texture of a map on the loading screen when the map is loaded or made. Loading takes longer, and every mark is in place when play begins. Off: loading is shorter, and the marks appear over the first seconds of play, starting with what is in view. Applies from the next load.</s><r>Подготавливает каждую текстуру выветривания карты на экране загрузки, когда карта загружается или создается. Загрузка занимает больше времени, и к началу игры все отметки остаются на своих местах. Выкл.: загрузка короче, а отметки появляются в течение первых секунд игры, начиная с того, что находится в поле зрения. Применяется со следующей загрузки.</r></e>
+  <e k="K" key="WX_Preparing"><s>Preparing weathering</s><r>Подготовка к везерингу</r></e>
+  <e k="K" key="WX_Reset"><s>Reset to defaults</s><r>Сбросить настройки по умолчанию</r></e>
+  <e k="K" key="WX_ResetMap"><s>Reset weathering on this map</s><r>Сбросить погодные условия на этой карте</r></e>
+  <e k="K" key="WX_ResetMapAll"><s>Everything</s><r>Все</r></e>
+  <e k="K" key="WX_ResetMapAllTip"><s>Resets the weathering of every building on the current map, including ruins and other factions' buildings.</s><r>Сбрасывает состояние всех зданий на текущей карте, включая руины и здания других фракций.</r></e>
+  <e k="K" key="WX_ResetMapConfirmAll"><s>Reset the weathering of every building on this map, including ruins and other factions' buildings?
+
+This cannot be undone.</s><r>Сбросить состояние всех зданий на этой карте, включая руины и здания других фракций?
+
+Это нельзя отменить.</r></e>
+  <e k="K" key="WX_ResetMapConfirmOwned"><s>Reset the weathering of all player-owned buildings on this map?
+
+This cannot be undone.</s><r>Сбросить данные об атмосферном воздействии всех принадлежащих игроку зданий на этой карте?
+
+Это нельзя отменить.</r></e>
+  <e k="K" key="WX_ResetMapDone"><s>Weathering reset: {0} buildings and cells.</s><r>Сброс выветривания: {0} зданий и клеток.</r></e>
+  <e k="K" key="WX_ResetMapNoMap"><s>Resetting weathering is only available while a map is open.</s><r>Сброс погодных условий доступен только при открытой карте.</r></e>
+  <e k="K" key="WX_ResetMapNote"><s>Removes all weathering on the current map. Weathering then starts over as usual. This cannot be undone.</s><r>Удаляет все выветривания на текущей карте. Затем выветривание начинается как обычно. Это невозможно отменить.</r></e>
+  <e k="K" key="WX_ResetMapOwned"><s>Player-owned only</s><r>Только принадлежит игроку</r></e>
+  <e k="K" key="WX_ResetMapOwnedTip"><s>Resets the weathering of your colony's buildings on the current map.</s><r>Сбрасывает данные об атмосферных воздействиях зданий вашей колонии на текущей карте.</r></e>
+  <e k="K" key="WX_RestoreAppearance"><s>Restore appearance</s><r>Восстановить внешний вид</r></e>
+  <e k="K" key="WX_RestoreAppearanceDesc"><s>Have colonists who clean take the moss, stains, rust and dust off weathered buildings. Only buildings, floors and bridges that show weathering can be marked. The floor around a restored wall is cleared with it, and so is what stands under a restored bridge. Weathering grows back with time.</s><r>Попросите колонистов, которые занимаются уборкой, убрать мох, пятна, ржавчину и пыль с обветренных зданий. Отмечать можно только здания, этажи и мосты, на которых видны следы выветривания. Им расчищен пол вокруг отреставрированной стены, а также то, что стоит под восстановленным мостом. Выветривание со временем возобновляется.</r></e>
+  <e k="K" key="WX_RestoreGizmo"><s>Restore Appearance button on selected buildings</s><r>Кнопка «Восстановить внешний вид» на выбранных зданиях</r></e>
+  <e k="K" key="WX_RestoreGizmoTip"><s>Shows the Restore Appearance order as a button on a selected building that shows weathering, like Deconstruct. With several selected, one click marks them all. Off: the order is only in the Orders tab. Needs the order above.</s><r>Показывает порядок восстановления внешнего вида в виде кнопки на выбранном здании, на которой показано разрушение, например «Разобрать». Если выбрано несколько, их все можно отметить одним щелчком мыши. Выключено: заказ находится только во вкладке «Заказы». Нужен заказ выше.</r></e>
+  <e k="K" key="WX_RestoreNothing"><s>Nothing here shows weathering.</s><r>Ничто здесь не указывает на выветривание.</r></e>
+  <e k="K" key="WX_RestoreOrder"><s>Restore Appearance order</s><r>Восстановить порядок внешнего вида</r></e>
+  <e k="K" key="WX_RestoreOrderTip"><s>Adds the Restore Appearance order to the Orders tab. Colonists who clean take the weathering off the buildings, floors and bridges you mark; it grows back with time. Off: the order is hidden and no one works on it. What was restored stays restored.</s><r>Добавляет заказ «Восстановить внешний вид» на вкладку «Заказы». Колонисты, занимающиеся уборкой, удаляют старение со зданий, полов и мостов, которые вы отмечаете; со временем он отрастает снова. Выключено: заказ скрыт и по нему никто не работает. То, что было восстановлено, остаётся восстановленным.</r></e>
+  <e k="K" key="WX_RestoreZoneClear"><s>Clear restore zone</s><r>Очистить зону восстановления</r></e>
+  <e k="K" key="WX_RestoreZoneClearDesc"><s>Removes a restore zone. Buildings and floors here are no longer restored automatically; Restore Appearance orders you placed yourself stay.</s><r>Удаляет зону восстановления. Здания и этажи здесь больше не восстанавливаются автоматически; Заказы на восстановление внешнего вида, которые вы разместили сами, остаются.</r></e>
+  <e k="K" key="WX_RestoreZoneExpand"><s>Expand restore zone</s><r>Расширить зону восстановления</r></e>
+  <e k="K" key="WX_RestoreZoneExpandDesc"><s>Colonists who clean restore the colony buildings, floors and bridges in the restore zone by themselves once those have weathered past the threshold in the mod settings.</s><r>Колонисты, которые проводят уборку, самостоятельно восстанавливают здания колонии, полы и мосты в зоне восстановления, как только они преодолеют порог, указанный в настройках мода.</r></e>
+  <e k="K" key="WX_RimTalk"><s>Tell RimTalk how weathered rooms are</s><r>Расскажите RimTalk, насколько обветрены комнаты</r></e>
+  <e k="K" key="WX_RimTalkTip"><s>With RimTalk active, a short phrase about the weathering of a colonist's room (moss-covered, rust-streaked and so on) is added to what RimTalk knows of their surroundings, so they may mention it. Does nothing without RimTalk. Restart to apply.</s><r>При активном RimTalk к тому, что RimTalk знает об их окружении, добавляется короткая фраза об атмосферных воздействиях в комнате колониста (покрытая мхом, ржавчиной и т. д.), чтобы они могли упомянуть об этом. Ничего не делает без RimTalk. Перезапустите, чтобы применить.</r></e>
+  <e k="K" key="WX_Rust"><s>Rust</s><r>Ржавчина</r></e>
+  <e k="K" key="WX_RustTip"><s>On things made of steel. More of it after rain.</s><r>О вещах из стали. Больше всего после дождя.</r></e>
+  <e k="K" key="WX_ScenStartWeathering"><s>Buildings owned at the start are {0} weathered.</s><r>Здания, принадлежавшие на старте, имеют {0} износ.</r></e>
+  <e k="K" key="WX_ScenStartWeatheringTip"><s>How weathered the buildings you own at the start of the game are. 100% is fully weathered, the same as without this part. 0% is newly built. They weather on from there. The mod option &quot;Starting buildings count as new&quot; overrides this with 0%.</s><r>Насколько изношены здания, которыми вы владеете в начале игры. 100% полностью выветривается, как и без этой детали. 0% новостройки. Они выдерживают оттуда. Опция мода «Начальные здания считаются новыми» переопределяет это значение на 0%.</r></e>
+  <e k="K" key="WX_SectionDebugInfo"><s>Information</s><r>Информация</r></e>
+  <e k="K" key="WX_SectionDebugTools"><s>Tools</s><r>Инструменты</r></e>
+  <e k="K" key="WX_SectionEffectDoor"><s>Gameplay effect: doors (costs frame rate)</s><r>Геймплейный эффект: двери (стоит частота кадров)</r></e>
+  <e k="K" key="WX_SectionEffects"><s>Gameplay effects</s><r>Эффекты игрового процесса</r></e>
+  <e k="K" key="WX_SectionExclude"><s>Buildings that weather</s><r>Здания, которые выдерживают погоду</r></e>
+  <e k="K" key="WX_SectionExperimental"><s>Experimental</s><r>Экспериментальный</r></e>
+  <e k="K" key="WX_SectionExperimentalPlay"><s>Experimental gameplay features</s><r>Экспериментальные особенности игрового процесса</r></e>
+  <e k="K" key="WX_SectionFactions"><s>Other factions</s><r>Другие фракции</r></e>
+  <e k="K" key="WX_SectionGeneral"><s>General</s><r>Общий</r></e>
+  <e k="K" key="WX_SectionLoading"><s>Loading</s><r>Загрузка</r></e>
+  <e k="K" key="WX_SectionLook"><s>Appearance</s><r>Появление</r></e>
+  <e k="K" key="WX_SectionMarks"><s>Marks</s><r>Знаки</r></e>
+  <e k="K" key="WX_SectionMaterials"><s>By material</s><r>По материалу</r></e>
+  <e k="K" key="WX_SectionMods"><s>Other mods</s><r>Другие моды</r></e>
+  <e k="K" key="WX_SectionOrders"><s>Orders</s><r>Заказы</r></e>
+  <e k="K" key="WX_SectionPlaces"><s>Conditions</s><r>Условия</r></e>
+  <e k="K" key="WX_SectionTrials"><s>Trials</s><r>Испытания</r></e>
+  <e k="K" key="WX_SettingsTitle"><s>Weathering</s><r>Выветривание</r></e>
+  <e k="K" key="WX_SettlementMax"><s>Oldest settlement</s><r>Старейшее поселение</r></e>
+  <e k="K" key="WX_SettlementMaxTip"><s>The other end of the range. Each settlement keeps its own age: it comes from the map, not from a die roll.</s><r>Другой конец диапазона. Каждое поселение сохраняет свой возраст: он определяется с карты, а не из броска кубика.</r></e>
+  <e k="K" key="WX_SettlementMin"><s>Youngest settlement</s><r>Самое молодое поселение</r></e>
+  <e k="K" key="WX_SettlementMinTip"><s>How old the buildings of another faction's settlement are when you first see its map. Each settlement gets an age between this and the oldest. Their weathering stops at low caps, so only ages under about 15 days look different.</s><r>Сколько лет зданиям поселения другой фракции, когда вы впервые видите его карту. Каждое поселение имеет возраст между этим и самым старым. Их выветривание прекращается при низких температурах, поэтому только возраст менее 15 дней выглядит по-другому.</r></e>
+  <e k="K" key="WX_SoftMarks"><s>Soft marks (trial)</s><r>Мягкие отметки (пробная)</r></e>
+  <e k="K" key="WX_SoftMarksTip"><s>Draws stains, rust, soot and moss with softer edges and tones, closer to the game's own art. Sand dust and ivy are not affected. A trial that may change.</s><r>Рисует пятна, ржавчину, сажу и мох с более мягкими краями и тонами, ближе к художественному оформлению игры. Песчаная пыль и плющ не поражаются. Суд, который может измениться.</r></e>
+  <e k="K" key="WX_Soot"><s>Soot</s><r>Сажа</r></e>
+  <e k="K" key="WX_SootTip"><s>Around torches, campfires and stoves, and where a fire has burned. It does not ask who owns a building.</s><r>Вокруг факелов, костров и печей и там, где горел огонь. Он не спрашивает, кому принадлежит здание.</r></e>
+  <e k="K" key="WX_Stain"><s>Stains</s><r>Пятна</r></e>
+  <e k="K" key="WX_StainTip"><s>Dark marks along the edges of old walls.</s><r>Темные следы по краям старых стен.</r></e>
+  <e k="K" key="WX_TabAdvanced"><s>Advanced</s><r>Передовой</r></e>
+  <e k="K" key="WX_TabEffects"><s>Effects</s><r>Эффекты</r></e>
+  <e k="K" key="WX_TabGeneral"><s>General</s><r>Общий</r></e>
+  <e k="K" key="WX_TabRestore"><s>Restoration</s><r>Реставрация</r></e>
+  <e k="K" key="WX_TabWeathering"><s>Weathering</s><r>Выветривание</r></e>
+  <e k="K" key="WX_TrialsNote"><s>Still being tried out. These may change or be removed in a later version.</s><r>Все еще проходит испытания. Они могут быть изменены или удалены в более поздней версии.</r></e>
+  <e k="K" key="WX_UpdateDays"><s>Update every</s><r>Обновляйте каждые</r></e>
+  <e k="K" key="WX_UpdateDaysTip"><s>Weathering grows only at these moments. Fire and damage clear it at once; it comes back at the next update.</s><r>Выветривание усиливается только в эти моменты. Огонь и урон мгновенно уничтожают его; он вернется при следующем обновлении.</r></e>
+  <e k="K" key="WX_UseUpkeep"><s>Workbenches in use weather less</s><r>Верстаки используются реже</r></e>
+  <e k="K" key="WX_UseUpkeepTip"><s>While a colonist works at a workbench, its weathering goes back. A bench used often stays clean; one used seldom weathers more slowly. Mechanoids do not count. A bench that came with the map follows this once it has been restored. Shows from the next update.</s><r>Пока колонист работает за верстаком, его выветривание возвращается вспять. Используемая скамейка часто остается чистой; используемый редко выветривается медленнее. Механоиды не в счет. Скамейка, которая идет вместе с картой, следует за ней после восстановления. Показывает из следующего обновления.</r></e>
+</AutoTranslateCache>
