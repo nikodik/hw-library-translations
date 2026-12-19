@@ -1,0 +1,495 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="lazyfridaystudio.uirethemed.wildlife" name="[LFS] UI Rethemed - Wildlife" language="Russian" version="1">
+  <e k="D" t="AnimalCompDef" key="UIRethemedWildlife_VEFUntameable.untameableTip"><s>Can't be tamed: Vanilla Expanded turns it on its tamer or sends it back to the wild once tamed. (You can allow it in the Vanilla Expanded Framework's animal settings.)</s><r>Невозможно приручить: Vanilla Expanded превращает его в укротителя или отправляет обратно в дикую природу после приручения. (Вы можете разрешить это в настройках животных Vanilla Expanded Framework.)</r></e>
+  <e k="D" t="AnimalCompDef" key="UIRethemedWildlife_VEFUntameableOld.untameableTip"><s>Can't be tamed: Vanilla Expanded turns it on its tamer or sends it back to the wild once tamed.</s><r>Невозможно приручить: Vanilla Expanded превращает его в укротителя или отправляет обратно в дикую природу после приручения.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.0.description"><s>An animal that never turns on anyone: its threat's tag, slot and rail, and its header in the details.</s><r>Животное, которое никогда ни на кого не нападает: бирка, прорезь и направляющая его угрозы, а также голова в деталях.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.1.description"><s>An animal that may turn on its hunter: its threat's tag, slot and rail, and its header in the details.</s><r>Животное, которое может наброситься на своего охотника: бирка, слот и направляющая его угрозы, а также его голова в деталях.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.10.description"><s>What's easy or well: low wildness, a taming skill your tamers have, good health, the most trainable, what an animal gives once tamed.</s><r>Что легко и хорошо: низкая дикость, навыки приручения, которыми обладают ваши укротители, хорошее здоровье, легко обучаемость, то, что дает животное после приручения.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.11.description"><s>What's middling: a taming skill only some of a kind need, health that's getting low, a sick animal, the chance it turns on its tamer.</s><r>Что посредственно: навык приручения нужен лишь некоторым, здоровье становится низким, больное животное, вероятность того, что оно нападет на своего укротителя.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.12.description"><s>What's hard or dangerous: high wildness, a taming skill none of your tamers have, poor health, combat power past Dangerous, a predator, manhunters.</s><r>Что сложно или опасно: высокая дикость, навык приручения, которого нет ни у одного из ваших укротителей, слабое здоровье, боевая мощь мимо Опасного, хищник, охотники на людей.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.13.description"><s>Plain facts with no good or bad to them: body size, speed, combat power below Dangerous, training between the least and the most, a pregnancy.</s><r>Простые факты, в которых нет ничего хорошего или плохого: размер тела, скорость, боевая мощь ниже опасного, тренировки между минимумом и максимумом, беременность.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.14.description"><s>The best there is: a colonist's Animals or Shooting skill from 15 in Who's picker. From 10 it's good, from 5 information.</s><r>Лучшее, что есть: навыки колониста «Животные» или «Стрельба» из 15 уровня в списке «Кто». С 10 хорошо, с 5 информация.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.15.description"><s>Text and icons in the good colour.</s><r>Текст и иконки хорошего цвета.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.15.group"><s>Level text</s><r>Текст уровня</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.16.description"><s>Text and icons in the low colour.</s><r>Текст и значки темного цвета.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.16.group"><s>Level text</s><r>Текст уровня</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.17.description"><s>Text and icons in the bad colour.</s><r>Текст и значки плохого цвета.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.17.group"><s>Level text</s><r>Текст уровня</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.18.description"><s>Text and icons in the information colour.</s><r>Текст и значки информационного цвета.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.18.group"><s>Level text</s><r>Текст уровня</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.19.description"><s>An animal not yet grown.</s><r>Животное еще не выросло.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.2.description"><s>An animal likely to turn on its hunter: its threat's tag, slot and rail, and its header in the details. Leather wears it too, wherever a hunt's yield shows.</s><r>Животное, которое может напасть на своего охотника: бирка, паз и направляющая его угрозы, а также его голова в деталях. Кожа тоже носит его, где бы ни была показана результативность охоты.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.20.description"><s>An animal nearing its life expectancy, between the low and bad colours.</s><r>Животное, приближающееся к своей продолжительности жизни, между тусклым и плохим окрасом.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.21.description"><s>Marked for hunting: its box, the glow on its row and the summary's count.</s><r>Маркировка для охоты: коробка, свечение на ряду и счетчик сводки.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.22.description"><s>Marked for taming: its box, the glow on its row and the summary's count.</s><r>Помечены для приручения: его рамка, свечение в строке и счетчик сводки.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.23.description"><s>Meat wherever a hunt's yield shows: its slot in the details and the summary.</s><r>Мясо везде, где показана добыча охоты: его место в деталях и кратком описании.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.24.description"><s>How much meat, wherever a hunt's yield shows.</s><r>Сколько мяса, где бы ни показала добыча охоты.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.24.label"><s>meat amounts</s><r>количество мяса</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.3.description"><s>An animal strong enough to kill: its threat's tag, slot and rail, and its header in the details.</s><r>Животное, достаточно сильное, чтобы его убить: его бирка угрозы, прорезь и направляющая, а также его голова в деталях.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.4.description"><s>Wild men and women: their tag, slot and rail, and their header in the details. Vanilla's colour for a wild person's name, deepened to the theme's strength.</s><r>Дикие мужчины и женщины: их бирка, прорезь и направляющая, а также заголовок в деталях. Цвет ванили для имени дикого человека, усиленный силой темы.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.4.label"><s>wild people</s><r>дикие люди</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.5.description"><s>Text and icons in the passive colour: the threat's name, and its icon on a tag.</s><r>Текст и значки пассивного цвета: название угрозы и ее значок на теге.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.5.group"><s>Threat text</s><r>Текст угрозы</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.6.description"><s>Text and icons in the wary colour: the threat's name, its icon on a tag, and its revenge chance.</s><r>Текст и значки тревожного цвета: название угрозы, ее значок на метке и шанс мести.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.6.group"><s>Threat text</s><r>Текст угрозы</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.7.description"><s>Text and icons in the aggressive colour: the threat's name, its icon on a tag, its revenge chance, and leather amounts.</s><r>Текст и значки агрессивного цвета: название угрозы, ее значок на метке, шанс мести и количество кожи.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.7.group"><s>Threat text</s><r>Текст угрозы</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.8.description"><s>Text and icons in the dangerous colour: the threat's name, its icon on a tag, and its revenge chance.</s><r>Текст и значки опасного цвета: название угрозы, ее значок на метке и шанс мести.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.8.group"><s>Threat text</s><r>Текст угрозы</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.9.description"><s>Text and icons in wild people's colour.</s><r>Текст и значки цвета диких людей.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.9.group"><s>Threat text</s><r>Текст угрозы</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.colors.9.label"><s>wild people</s><r>дикие люди</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.description"><s>The Wildlife tab: its title bar, panels, list and details, and the threats' colours.</s><r>Вкладка «Дикая природа»: строка заголовка, панели, список и подробные сведения, а также цвета угроз.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.label"><s>wildlife</s><r>дикая природа</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.patterns.0.description"><s>The pattern on the Wildlife tab's title bar, in the window or, in compact mode, on the block over it.</s><r>Узор в строке заголовка вкладки «Дикая природа», в окне или, в компактном режиме, на блоке над ним.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.patterns.0.label"><s>title bar</s><r>строка заголовка</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.patterns.1.description"><s>The pattern on the details' header, the band in the threat's colour behind the kind's picture, name and chips.</s><r>Узор на шапке детали, полоса цвета угрозы за изображением вида, названием и фишками.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedWildlife_Theme.patterns.1.label"><s>details header</s><r>заголовок подробностей</r></e>
+  <e k="K" key="UIRethemedWildlife_Age_Expectancy"><s>Life expectancy</s><r>Ожидаемая продолжительность жизни</r></e>
+  <e k="K" key="UIRethemedWildlife_Age_ExpectancyTip"><s>How long one of its kind can expect to live. Its age turns from green through yellow and orange to red as it nears and passes this, and each birthday past it is more likely to bring an age-related condition.</s><r>Как долго может рассчитывать прожить представитель его вида. По мере приближения и прохождения его возраст меняется с зеленого через желтый и оранжевый на красный, и каждый прошедший день рождения с большей вероятностью вызывает возрастное заболевание.</r></e>
+  <e k="K" key="UIRethemedWildlife_Age_Oldest"><s>Oldest</s><r>Самый старый</r></e>
+  <e k="K" key="UIRethemedWildlife_Age_Row"><s>Age</s><r>Возраст</r></e>
+  <e k="K" key="UIRethemedWildlife_Age_YoungCount"><s>{0} young</s><r>{0} молодой</r></e>
+  <e k="K" key="UIRethemedWildlife_Age_Youngest"><s>Youngest</s><r>Самый младший</r></e>
+  <e k="K" key="UIRethemedWildlife_AnimalCount"><s>{0} animals</s><r>{0} животные</r></e>
+  <e k="K" key="UIRethemedWildlife_AnimalRowPickedTip"><s>Click to clear the selection: Ctrl drops just this one, Shift adds a run. Double-click to go to it, right-click for more.</s><r>Нажмите, чтобы очистить выделение: Ctrl удаляет только этот, Shift добавляет прогон. Дважды щелкните, чтобы перейти к нему, щелкните правой кнопкой мыши, чтобы увидеть больше.</r></e>
+  <e k="K" key="UIRethemedWildlife_AnimalRowTip"><s>Click to select just it: Ctrl adds or drops one, Shift adds a run. Drag over others to select them too. Double-click to go to it, right-click for more.</s><r>Нажмите, чтобы выбрать только его: Ctrl добавляет или удаляет один, Shift добавляет прогон. Перетащите другие, чтобы выбрать их. Дважды щелкните, чтобы перейти к нему, щелкните правой кнопкой мыши, чтобы увидеть больше.</r></e>
+  <e k="K" key="UIRethemedWildlife_Animals"><s>Animals</s><r>Животные</r></e>
+  <e k="K" key="UIRethemedWildlife_BatchCantHunt"><s>None of those selected can be hunted.</s><r>Ни на кого из выбранных нельзя охотиться.</r></e>
+  <e k="K" key="UIRethemedWildlife_BatchCantTame"><s>None of those selected can be tamed.</s><r>Ни один из выбранных не может быть приручен.</r></e>
+  <e k="K" key="UIRethemedWildlife_BatchChanges"><s>Batch changes</s><r>Пакетные изменения</r></e>
+  <e k="K" key="UIRethemedWildlife_BatchFoldedTip"><s>Click to open a row that sets the hunt and tame boxes for everyone selected.</s><r>Нажмите, чтобы открыть строку, в которой установлены поля охоты и приручения для всех выбранных.</r></e>
+  <e k="K" key="UIRethemedWildlife_BatchHuntSome"><s>{0} can't be hunted, so they stay as they are.</s><r>На {0} нельзя охотиться, поэтому они остаются такими, какие есть.</r></e>
+  <e k="K" key="UIRethemedWildlife_BatchHuntTip"><s>{0} of the {1} selected that can be hunted are marked. Click to mark or unmark them all.</s><r>{0} из {1} выбранных, за которыми можно охотиться, отмечены. Нажмите, чтобы отметить или снять пометку со всех.</r></e>
+  <e k="K" key="UIRethemedWildlife_BatchMixedTip"><s>Those selected differ here.</s><r>Здесь выбранные отличаются.</r></e>
+  <e k="K" key="UIRethemedWildlife_BatchNonePicked"><s>Select animals to change them together</s><r>Выбирайте животных, чтобы менять их вместе</r></e>
+  <e k="K" key="UIRethemedWildlife_BatchOffTip"><s>Click to give each animal a checkbox and put Batch changes under the list, to mark many animals together.</s><r>Щелкните, чтобы установить флажок для каждого животного, и поместите Пакетные изменения под списком, чтобы отметить несколько животных вместе.</r></e>
+  <e k="K" key="UIRethemedWildlife_BatchOnTip"><s>Each animal has a checkbox to select it, and Batch changes under the list marks those selected together. Click to turn it off.</s><r>У каждого животного есть флажок для его выбора, а пакетные изменения под списком отмечают те, которые выбраны вместе. Нажмите, чтобы выключить его.</r></e>
+  <e k="K" key="UIRethemedWildlife_BatchOpenTip"><s>Click to fold the row away. The buttons still change those selected.</s><r>Нажмите, чтобы свернуть строку. Кнопки по-прежнему меняют выбранные.</r></e>
+  <e k="K" key="UIRethemedWildlife_BatchPicked"><s>{0} selected</s><r>{0} выбрано</r></e>
+  <e k="K" key="UIRethemedWildlife_BatchRow"><s>Set for all {0}</s><r>Набор для всех {0}</r></e>
+  <e k="K" key="UIRethemedWildlife_BatchRowKindsTip"><s>Click a hunt or tame box here to mark or unmark every animal selected. They're of several kinds, so the other cells show what they share, or a dash where they differ.</s><r>Нажмите здесь на поле охоты или приручения, чтобы отметить или снять пометку с каждого выбранного животного. Они бывают нескольких видов, поэтому в других ячейках показано то, что у них общее, или прочерк, где они различаются.</r></e>
+  <e k="K" key="UIRethemedWildlife_BatchRowTip"><s>Click a hunt or tame box here to mark or unmark every animal selected. The other cells show what their kind's card says of just them.</s><r>Нажмите здесь на поле охоты или приручения, чтобы отметить или снять пометку с каждого выбранного животного. Остальные ячейки показывают то, что говорит карта их вида только о них.</r></e>
+  <e k="K" key="UIRethemedWildlife_BatchTameSome"><s>{0} can't be tamed, so they stay as they are.</s><r>{0} невозможно приручить, поэтому они остаются такими, какие есть.</r></e>
+  <e k="K" key="UIRethemedWildlife_BatchTameTip"><s>{0} of the {1} selected that can be tamed are marked. Click to mark or unmark them all.</s><r>{0} из {1} выбранных, которых можно приручить, отмечены. Нажмите, чтобы отметить или снять пометку со всех.</r></e>
+  <e k="K" key="UIRethemedWildlife_Batch_Clear"><s>Clear marks ({0})</s><r>Четкие отметки ({0})</r></e>
+  <e k="K" key="UIRethemedWildlife_Batch_ClearConfirm"><s>Clear the hunting and taming marks on {0} animals? The marks you set on them will be lost.</s><r>Удалить следы охоты и приручения с {0} животных? Отметки, которые вы на них установили, будут потеряны.</r></e>
+  <e k="K" key="UIRethemedWildlife_Batch_ClearNone"><s>None of those selected are marked.</s><r>Ни один из выбранных не отмечен.</r></e>
+  <e k="K" key="UIRethemedWildlife_Batch_ClearTip"><s>Stops hunting and taming those selected. Marked now: {0}.</s><r>Прекращает охоту и приручение выбранных. Сейчас отмечено: {0}.</r></e>
+  <e k="K" key="UIRethemedWildlife_Batch_Hunt"><s>Hunt ({0})</s><r>Охота ({0})</r></e>
+  <e k="K" key="UIRethemedWildlife_Batch_HuntDone"><s>Every animal selected that can be hunted is marked already.</s><r>Каждое выбранное животное, на которое можно охотиться, уже отмечено.</r></e>
+  <e k="K" key="UIRethemedWildlife_Batch_HuntTip"><s>Marks those selected for hunting. Not marked yet: {0}.</s><r>Отмечает выбранных для охоты. Еще не отмечено: {0}.</r></e>
+  <e k="K" key="UIRethemedWildlife_Batch_Tame"><s>Tame ({0})</s><r>Прирученный ({0})</r></e>
+  <e k="K" key="UIRethemedWildlife_Batch_TameDone"><s>Every animal selected that can be tamed is marked already.</s><r>Каждое выбранное животное, которое можно приручить, уже отмечено.</r></e>
+  <e k="K" key="UIRethemedWildlife_Batch_TameTip"><s>Marks those selected for taming, where they can be tamed. Not marked yet: {0}.</s><r>Отмечает выбранных для приручения, где их можно приручить. Еще не отмечено: {0}.</r></e>
+  <e k="K" key="UIRethemedWildlife_CantHunt"><s>Can't be hunted.</s><r>На охоту нельзя.</r></e>
+  <e k="K" key="UIRethemedWildlife_CantTame"><s>Can't be tamed.</s><r>Невозможно приручить.</r></e>
+  <e k="K" key="UIRethemedWildlife_CantTameShort"><s>Can't tame</s><r>Не могу приручить</r></e>
+  <e k="K" key="UIRethemedWildlife_CardAny"><s>Any</s><r>Любой</r></e>
+  <e k="K" key="UIRethemedWildlife_CardAnyTip"><s>Has at least one of these.</s><r>Имеет хотя бы один из них.</r></e>
+  <e k="K" key="UIRethemedWildlife_CardMoreTitle"><s>{0} more</s><r>{0} ещё</r></e>
+  <e k="K" key="UIRethemedWildlife_CardSummary"><s>{0} of {1}</s><r>{0} из {1}</r></e>
+  <e k="K" key="UIRethemedWildlife_Card_Age"><s>Age</s><r>Возраст</r></e>
+  <e k="K" key="UIRethemedWildlife_Card_Butcher"><s>Butchered, each</s><r>Зарезанный, каждый</r></e>
+  <e k="K" key="UIRethemedWildlife_Card_ButcherAll"><s>Butchered, all</s><r>Зарезано, все</r></e>
+  <e k="K" key="UIRethemedWildlife_Card_Danger"><s>Danger</s><r>Опасность</r></e>
+  <e k="K" key="UIRethemedWildlife_Card_Picked"><s>Selected</s><r>Выбрано</r></e>
+  <e k="K" key="UIRethemedWildlife_Card_Tamed"><s>Once tamed</s><r>Однажды прирученный</r></e>
+  <e k="K" key="UIRethemedWildlife_Card_Who"><s>Hunting and taming</s><r>Охота и приручение</r></e>
+  <e k="K" key="UIRethemedWildlife_ClearPicked"><s>Clear selection</s><r>Очистить выбор</r></e>
+  <e k="K" key="UIRethemedWildlife_ClearPickedTip"><s>Select no animals.</s><r>Не выбирайте животных.</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_Age"><s>Age</s><r>Возраст</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_AgeRangeTip"><s>The youngest is {0}, the oldest {1}.</s><r>Самый младший — {0}, самый старший — {1}.</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_AgeTip"><s>How old each animal is. The kind's card shows the youngest and the oldest.</s><r>Сколько лет каждому животному. На карте рода изображены самый младший и самый старший.</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_Animal"><s>Animal</s><r>Животное</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_AnimalTip"><s>The kind of animal, how many are shown, and their sexes, young, pregnancies and whether they hunt.</s><r>Вид животных, сколько показано, и их пол, молодняк, беременность и охотятся ли они.</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_BodySize"><s>Body size</s><r>Размер тела</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_BodySizeTip"><s>How big a grown one is next to a human (1). A young animal shows its own size on its row.</s><r>Насколько велик взрослый человек рядом с человеком (1). Молодое животное показывает на своем ряду свой размер.</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_CardTip"><s>{0}, a tag for each one an animal has. Green helps and yellow hurts. The kind's card shows how many have each.</s><r>{0}, метка для каждого животного. Зеленый помогает, а желтый вредит. Карта рода показывает, сколько их у каждого.</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_CombatPower"><s>Combat power</s><r>Боевая мощь</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_CombatPowerTip"><s>How strong it is in a fight: red from where an animal that fights back counts as Dangerous.</s><r>Насколько он силен в бою: красный, откуда животное, которое сопротивляется, считается опасным.</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_Handling"><s>Taming skill</s><r>Навык приручения</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_HandlingBest"><s>Your best tamer on this map has Animals {0}.</s><r>Ваш лучший укротитель на этой карте — Животные {0}.</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_HandlingNoTamer"><s>No colonist on this map does Handling work.</s><r>Ни один колонист на этой карте не занимается Обработкой.</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_HandlingTip"><s>The Animals skill a colonist needs to tame or train it: green when your best tamer has it, yellow when they have it for only some of the kind, red when for none.</s><r>Навык «Животные», необходимый колонисту для приручения или обучения: зеленый, когда он есть у вашего лучшего укротителя, желтый, когда он есть только для некоторых из них, красный, когда его нет.</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_Health"><s>Health</s><r>Здоровье</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_HealthAverageTip"><s>Their health on average.</s><r>Их здоровье в среднем.</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_HealthTip"><s>How healthy each animal is. The kind's card shows them on average.</s><r>Насколько здорово каждое животное. Карта рода показывает их в среднем.</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_HuntTip"><s>Hunt. Click a kind's box to mark (or unmark) all of it shown. Hold and drag down the boxes to mark or unmark each one you pass.</s><r>Хант. Щелкните поле типа, чтобы отметить (или снять пометку) все отображаемые виды. Удерживайте и перетаскивайте поля вниз, чтобы отметить или снять пометку с каждого из них, мимо которого вы проходите.</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_Leather"><s>Leather</s><r>Кожа</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_LeatherTip"><s>Leather from one, butchered (the total for all shown below).</s><r>Кожа от одного, разделанная (общее количество за все показано ниже).</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_Meat"><s>Meat</s><r>Мясо</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_MeatTip"><s>Meat from one, butchered (the total for all shown below).</s><r>Мясо от одного, разделанное (общее количество для всех показано ниже).</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_Products"><s>Products</s><r>Продукты</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_ProductsTip"><s>What it gives alive once tamed (milk, wool, eggs and the like), and what that's all worth a day.</s><r>Что он дает живым после приручения (молоко, шерсть, яйца и тому подобное), и сколько все это стоит в день.</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_Sex"><s>Sex</s><r>Секс</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_SexCountTip"><s>{0} male, {1} female.</s><r>{0} мужчина, {1} женщина.</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_SexTip"><s>Male or female. A kind's card counts each.</s><r>Мужчина или женщина. Карта рода имеет значение каждая.</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_Speed"><s>Speed</s><r>Скорость</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_SpeedTip"><s>How fast a grown one moves. An animal slower or faster than that (young, hurt) shows its own speed on its row.</s><r>Как быстро движется взрослый человек. Животное, которое медленнее или быстрее этого (молодое, больное), показывает свою скорость на своем ряду.</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_TameChance"><s>Tame chance</s><r>Приручить шанс</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_TameChanceTip"><s>The chance each attempt to tame it succeeds, with your best tamer for it. It's that tamer's own chance, lowered for a wilder animal.</s><r>Шанс, что каждая попытка приручить его окажется успешной, если для этого подойдет ваш лучший укротитель. Это собственный шанс укротителя, заниженный для более дикого животного.</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_TameTip"><s>Tame. Click a kind's box to mark (or unmark) all of it shown. Hold and drag down the boxes to mark or unmark each one you pass.</s><r>Приручить. Щелкните поле типа, чтобы отметить (или снять пометку) все отображаемые виды. Удерживайте и перетаскивайте поля вниз, чтобы отметить или снять пометку с каждого из них, мимо которого вы проходите.</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_Threat"><s>Threat</s><r>Угроза</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_ThreatTip"><s>How much trouble it is to hunt: a green leaf for Passive, a yellow eye for Wary, an orange warning sign for Aggressive, a red skull for Dangerous. Beside it, the sword is the chance it turns on its hunter when harmed, and the hand the chance it turns on its tamer when a taming fails; each shows only when there is a chance.</s><r>Сколько хлопот охотиться: зеленый лист для Пассивного, желтый глаз для Осторожного, оранжевый предупреждающий знак для Агрессивного, красный череп для Опасного. Помимо этого, меч — это шанс, что он обратится против своего охотника, когда ему причинят вред, а рука — это шанс, что он обратится против своего укротителя, если приручение не удалось; каждый показывает только тогда, когда есть шанс.</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_Trainability"><s>Training</s><r>Обучение</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_TrainabilityTip"><s>How far it can be trained once tamed: none, intermediate or advanced, or a level a mod adds.</s><r>Насколько его можно обучить после приручения: нет, средний или продвинутый, или уровень, который добавляет мод.</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_Value"><s>Value</s><r>Ценить</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_ValueTip"><s>What one is worth butchered, in silver: its meat, leather and anything else it drops (the total for all shown on the right). The bar compares it with the best paying animal shown.</s><r>Чего стоит зарезать, в серебре: его мясо, кожу и все остальное, что с него выпадет (общее количество показано справа). Индикатор сравнивает его с показанным самым высокооплачиваемым животным.</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_Wildness"><s>Wildness</s><r>Дикость</r></e>
+  <e k="K" key="UIRethemedWildlife_Col_WildnessTip"><s>How hard it is to tame and train, green for easy through to red. Faint where it can't be tamed.</s><r>Как сложно приручить и тренировать: от зеленого к легкому, к красному. Слабеет там, где его невозможно приручить.</r></e>
+  <e k="K" key="UIRethemedWildlife_Columns"><s>Columns</s><r>Столбцы</r></e>
+  <e k="K" key="UIRethemedWildlife_ColumnsHint"><s>The animal list's columns, left to right after the animal's name. Drag a row by its handle, or use the arrows, to move a column; the eye shows or hides it. The list starts with the columns it has always had, and the rest are here to add. Changes show in the tab at once.</s><r>Столбцы списка животных слева направо после названия животного. Перетащите строку за ее маркер или используйте стрелки для перемещения столбца; глаз показывает или скрывает это. Список начинается со столбцов, которые у него всегда были, а остальные можно добавить. Изменения сразу отображаются на вкладке.</r></e>
+  <e k="K" key="UIRethemedWildlife_ColumnsPageTip"><s>The animal list's columns: which show, and in what order.</s><r>Столбцы списка животных: какие показаны и в каком порядке.</r></e>
+  <e k="K" key="UIRethemedWildlife_Details"><s>Details</s><r>Подробности</r></e>
+  <e k="K" key="UIRethemedWildlife_DetailsLayoutHint"><s>The details' parts, after the header with the kind's name and threat, which always shows: top to bottom in the column at the side, left to right in the strip at the top. Drag a row by its handle, or use the arrows, to move a part; the eye shows or hides it. In the strip the description sits in the header, under the picture, wherever it is here. Changes show in the tab at once.</s><r>Детали после заголовка с названием вида и угрозой, которые всегда отображаются: сверху вниз в столбце сбоку, слева направо в полосе вверху. Перетащите строку за ее маркер или используйте стрелки, чтобы переместить часть; глаз показывает или скрывает это. В стрипе описание находится в шапке, под картинкой, где бы оно ни было здесь. Изменения сразу отображаются на вкладке.</r></e>
+  <e k="K" key="UIRethemedWildlife_DetailsPageTip"><s>The details' parts: which show, and in what order.</s><r>Детали: какие показаны и в каком порядке.</r></e>
+  <e k="K" key="UIRethemedWildlife_EntryCount"><s>{0} x{1}</s><r>{0} х{1}</r></e>
+  <e k="K" key="UIRethemedWildlife_EntryHave"><s>{0} of these {1} have it.</s><r>Он есть у {0} из {1}.</r></e>
+  <e k="K" key="UIRethemedWildlife_Every"><s>{0} every {1} days</s><r>{0} каждые {1} дня</r></e>
+  <e k="K" key="UIRethemedWildlife_FilterGroupOn"><s>{0} on</s><r>{0} вкл.</r></e>
+  <e k="K" key="UIRethemedWildlife_FilterGroupOnTip"><s>{0} of its filters are on.</s><r>{0} его фильтров включены.</r></e>
+  <e k="K" key="UIRethemedWildlife_FilterGroupTip"><s>Click to fold or open. It stays that way.</s><r>Нажмите, чтобы свернуть или открыть. Так и останется.</r></e>
+  <e k="K" key="UIRethemedWildlife_Filters"><s>Filters</s><r>Фильтры</r></e>
+  <e k="K" key="UIRethemedWildlife_FoldedFiltersTip"><s>{0} of {1} animals shown. Click to open</s><r>Показаны {0} из {1} животных. Нажмите, чтобы открыть</r></e>
+  <e k="K" key="UIRethemedWildlife_Gauge_Revenge"><s>Revenge</s><r>Месть</r></e>
+  <e k="K" key="UIRethemedWildlife_Gauge_TameRevenge"><s>Tame fail</s><r>Приручить провал</r></e>
+  <e k="K" key="UIRethemedWildlife_GivesLine"><s>{0} ({1} each): {2}</s><r>{0} ({1} каждый): {2}</r></e>
+  <e k="K" key="UIRethemedWildlife_GivesNone"><s>No animal on this map gives any.</s><r>Ни одно животное на этой карте ничего не дает.</r></e>
+  <e k="K" key="UIRethemedWildlife_Gives_Eggs"><s>Eggs</s><r>Яйца</r></e>
+  <e k="K" key="UIRethemedWildlife_Gives_EggsTip"><s>Lays eggs once tamed.</s><r>Откладывает яйца после приручения.</r></e>
+  <e k="K" key="UIRethemedWildlife_Gives_Ivory"><s>Tusks &amp; horns</s><r>Бивни и рога</r></e>
+  <e k="K" key="UIRethemedWildlife_Gives_IvoryTip"><s>Drops something extra when butchered, such as tusks or a horn.</s><r>При разделке падает что-то дополнительное, например, клыки или рог.</r></e>
+  <e k="K" key="UIRethemedWildlife_Gives_Leather"><s>Leather</s><r>Кожа</r></e>
+  <e k="K" key="UIRethemedWildlife_Gives_LeatherTip"><s>Drops leather or fur when butchered.</s><r>При разделке падает кожа или мех.</r></e>
+  <e k="K" key="UIRethemedWildlife_Gives_Milk"><s>Milk</s><r>Молоко</r></e>
+  <e k="K" key="UIRethemedWildlife_Gives_MilkTip"><s>Can be milked once tamed.</s><r>После приручения можно доить.</r></e>
+  <e k="K" key="UIRethemedWildlife_Gives_Other"><s>Other</s><r>Другой</r></e>
+  <e k="K" key="UIRethemedWildlife_Gives_OtherTip"><s>Gives something else once tamed, such as a boomalope's chemfuel.</s><r>После приручения дает что-то еще, например, химическое топливо бумалопа.</r></e>
+  <e k="K" key="UIRethemedWildlife_Gives_Wool"><s>Wool</s><r>Шерсть</r></e>
+  <e k="K" key="UIRethemedWildlife_Gives_WoolTip"><s>Can be shorn for wool once tamed.</s><r>После приручения можно стричь ради шерсти.</r></e>
+  <e k="K" key="UIRethemedWildlife_Group_Gives"><s>Yields</s><r>Урожайность</r></e>
+  <e k="K" key="UIRethemedWildlife_Group_Marked"><s>Marked</s><r>Отмечено</r></e>
+  <e k="K" key="UIRethemedWildlife_Group_Sex"><s>Sex</s><r>Секс</r></e>
+  <e k="K" key="UIRethemedWildlife_Group_TameSkill"><s>Animals skill to tame</s><r>Умение животных приручать</r></e>
+  <e k="K" key="UIRethemedWildlife_Group_Threat"><s>Threat</s><r>Угроза</r></e>
+  <e k="K" key="UIRethemedWildlife_Group_Training"><s>Training</s><r>Обучение</r></e>
+  <e k="K" key="UIRethemedWildlife_Group_Traits"><s>Traits</s><r>Функции</r></e>
+  <e k="K" key="UIRethemedWildlife_Grouped"><s>Group by kind</s><r>Группировать по виду</r></e>
+  <e k="K" key="UIRethemedWildlife_GroupedOffTip"><s>One long list of every animal. Click to group them under a card for each kind.</s><r>Один длинный список каждого животного. Нажмите, чтобы сгруппировать их под карточкой для каждого вида.</r></e>
+  <e k="K" key="UIRethemedWildlife_GroupedOnTip"><s>The animals sit under a card for each kind. Click for one long list of every animal.</s><r>Животные сидят под карточкой каждого вида. Нажмите, чтобы увидеть длинный список каждого животного.</r></e>
+  <e k="K" key="UIRethemedWildlife_HandlingLimit"><s>At most</s><r>Максимум</r></e>
+  <e k="K" key="UIRethemedWildlife_HandlingLimitTip"><s>Show only animals needing no more than this Animals skill to tame. Wilder animals need more.</s><r>Показывайте только животных, для приручения которых требуется не больше, чем этот навык «Животные». Диким животным нужно больше.</r></e>
+  <e k="K" key="UIRethemedWildlife_Health"><s>Health: {0}</s><r>Здоровье: {0}</r></e>
+  <e k="K" key="UIRethemedWildlife_Help"><s>Help</s><r>Помощь</r></e>
+  <e k="K" key="UIRethemedWildlife_HelpTip"><s>Every click, key and mark in the tab, explained.</s><r>Каждый щелчок, клавиша и отметка на вкладке объяснены.</r></e>
+  <e k="K" key="UIRethemedWildlife_HelpTitle"><s>Wildlife tab help</s><r>Справка по вкладке «Дикая природа»</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_AgeTag"><s>Age tag</s><r>Возрастной тег</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_AgeTagDoes"><s>Where it is in its life, from teal while young to red past its life expectancy. Hover for more.</s><r>Где он находится в своей жизни: от бирюзового в молодости до красного после ожидаемой продолжительности жизни. Наведите указатель мыши, чтобы увидеть больше.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_BatchAsk"><s>Clear marks for several</s><r>Четкие отметки для нескольких</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_BatchAskDoes"><s>Asks first.</s><r>Спрашивает первым.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_BatchClear"><s>Reset button</s><r>Кнопка сброса</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_BatchClearDoes"><s>Clears the selection.</s><r>Очищает выбор.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_BatchDash"><s>Dash in its row</s><r>Дэш в своем ряду</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_BatchDashDoes"><s>Those selected differ there, as they're of several kinds.</s><r>Здесь выбранные различаются, поскольку они бывают нескольких видов.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_BatchFold"><s>Click its heading</s><r>Нажмите на его заголовок</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_BatchFoldDoes"><s>Folds the row away, or opens it.</s><r>Складывает строку или открывает ее.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_BatchHeading"><s>Its heading's buttons</s><r>Кнопки его заголовка</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_BatchHeadingDoes"><s>Choose who may tame or hunt those selected, mark them to hunt or tame, or clear their marks.</s><r>Выбирайте, кто может приручать или охотиться на выбранных, отмечайте их для охоты или приручения или стирайте их метки.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_BatchOwn"><s>An animal's own boxes</s><r>Собственные ящики животного</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_BatchOwnDoes"><s>Only ever change that animal.</s><r>Только когда-нибудь меняйте это животное.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_BatchPartial"><s>Box partly lit</s><r>Коробка частично освещена</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_BatchPartialDoes"><s>Some of those selected are marked, but not all.</s><r>Некоторые из выбранных отмечены, но не все.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_BatchPickAll"><s>Select all</s><r>Выбрать все</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_BatchPickAllDoes"><s>With none selected, selects every animal shown. Filter the list first to choose which.</s><r>Если ничего не выбрано, выбирается каждое отображаемое животное. Сначала отфильтруйте список, чтобы выбрать какой.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_BatchRow"><s>Its row's boxes</s><r>Коробки его ряда</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_BatchRowDoes"><s>Mark or unmark every animal selected that can be hunted or tamed.</s><r>Отметьте или снимите отметку с каждого выбранного животного, на которого можно охотиться или приручить.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_BatchSwitch"><s>Switch by the list's name</s><r>Переключение по названию списка</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_BatchSwitchDoes"><s>Turns the checkboxes and Batch changes on or off.</s><r>Включает или выключает флажки и пакетные изменения.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_CardCorners"><s>Gallery card corners</s><r>Уголки карточки галереи</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_CardCornersDoes"><s>Its sex at the top left. Its threat and pregnancy at the top right.</s><r>Секс вверху слева. Его угроза и беременность вверху справа.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_Chances"><s>Sword and hand by a threat</s><r>Меч и рука от угрозы</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_ChancesDoes"><s>The sword is the chance it turns on its hunter when harmed. The hand is the chance it turns on its tamer when a taming fails.</s><r>Меч — это шанс, что он обратится против своего охотника, если ему причинят вред. Рука — это шанс, что он нападет на своего укротителя, если приручение не удалось.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_Controls"><s>Clicks and keys</s><r>Щелчки и клавиши</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_Details"><s>Details</s><r>Подробности</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_DetailsDoes"><s>Show the animals selected, else the kind clicked last.</s><r>Покажите выбранных животных, иначе тот вид, который был выбран последним.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_FilterGroups"><s>Click a filter group's heading</s><r>Щелкните заголовок группы фильтров.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_FilterGroupsDoes"><s>Folds it away, or opens it. A green count says how many of its filters are on.</s><r>Складывает или открывает. Зеленый счетчик показывает, сколько фильтров включено.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_Filters"><s>Filter chips</s><r>Фильтрующие чипы</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_FiltersDoes"><s>Show only the animals that match. Any chip in a group lets an animal through, and it must get through every group.</s><r>Покажите только подходящих животных. Любая фишка в группе пропускает животное, и оно должно пройти через каждую группу.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_Fold"><s>Arrow on a panel's title bar</s><r>Стрелка в строке заголовка панели</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_FoldDoes"><s>Folds the filters or details to a strip, giving the list their width.</s><r>Складывает фильтры или детали в полосу, придавая списку ширину.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_FoldTip"><s>Click to fold or open.</s><r>Нажмите, чтобы свернуть или открыть.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_Gear"><s>Gear</s><r>Механизм</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_GearDoes"><s>Opens the settings: size, Batch changes, the details and the columns.</s><r>Открывает настройки: размер, Пакетные изменения, детали и столбцы.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_Glow"><s>Glow at the right end</s><r>Свечение в правом конце</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_GlowDoes"><s>Red is marked for hunting, blue for taming. With both on a kind, it's split in two.</s><r>Красный цвет обозначает охоту, синий — приручение. Оба на виду, он разделен на две части.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_GroupSwitch"><s>Rows button by the list's name</s><r>Кнопка строк возле названия списка</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_GroupSwitchDoes"><s>Groups the animals under a card for each kind, or puts them in one long list.</s><r>Группирует животных под карточкой для каждого вида или помещает их в один длинный список.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_HeadClick"><s>Click a heading</s><r>Щелкните заголовок</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_HeadClickDoes"><s>Sorts the kinds by it, most first, or names from A. Click again to reverse it.</s><r>Сортирует типы по нему, по началу большинства или по именам из A. Щелкните еще раз, чтобы отменить сортировку.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_HuntBox"><s>Hunt box</s><r>Охотничий ящик</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_HuntBoxDoes"><s>Marks it to be hunted, or unmarks it. Drag down the boxes to do the same to each one you pass.</s><r>Отмечает объект для охоты или снимает его. Перетащите ящики вниз, чтобы сделать то же самое с каждым, мимо которого вы проходите.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_InfoButton"><s>i at the row's end</s><r>я в конце ряда</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_InfoButtonDoes"><s>Opens its info card.</s><r>Открывает свою информационную карточку.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_KindBoxes"><s>Hunt or tame box on a kind</s><r>Охота или приручение коробочки на виду</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_KindBoxesDoes"><s>Marks or unmarks every one of it shown. Drag down the boxes to do the same to each kind you pass.</s><r>Отмечает или снимает отметку с каждого отображаемого элемента. Перетащите коробки вниз, чтобы сделать то же самое с каждым видом, который вы проходите.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_KindCheck"><s>Check at its name's end</s><r>Проверьте конец имени</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_KindCheckDoes"><s>Selects every one of it shown, or drops them if they all are.</s><r>Выбирает все отображаемые элементы или удаляет их, если они все есть.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_KindClick"><s>Click a kind</s><r>Нажмите на вид</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_KindClickDoes"><s>Lists its animals one by one, or folds them away. While no one's selected, the details show it.</s><r>Перечисляет своих животных по одному или складывает их. Хотя никто не выбран, детали показывают это.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_KindCount"><s>Number on its picture</s><r>Номер на картинке</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_KindCountDoes"><s>How many of it are shown.</s><r>Сколько всего этого показано.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_KindLit"><s>Lit card</s><r>Горящая карта</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_KindLitDoes"><s>Every one of it shown is selected. A green outline means some are.</s><r>Каждый из показанных элементов выбран. Зеленый контур означает, что некоторые из них есть.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_KindRedGlow"><s>Red glow round its picture</s><r>Красное свечение вокруг изображения</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_KindRedGlowDoes"><s>Some of it is manhunting.</s><r>Отчасти это охота на людей.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_KindTally"><s>Small icons under its name</s><r>Маленькие значки под названием</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_KindTallyDoes"><s>How many are young and pregnant, and what's on other mods' cards. A red mark means it's a predator. Male and female show here while the Sex column is hidden.</s><r>Сколько молодых и беременных и что на карточках других модов. Красная отметка означает, что это хищник. Здесь показаны мужчины и женщины, а столбец «Пол» скрыт.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_KindTotals"><s>&quot;all&quot; under a number</s><r>«все» под номером</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_KindTotalsDoes"><s>The total for every one of it shown.</s><r>Сумма для каждого из них показана.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_Limits"><s>Max revenge, Animals skill</s><r>Макс месть, Умение животных</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_LimitsDoes"><s>Show only animals up to that chance of turning on their hunter, or needing up to that skill to tame.</s><r>Покажите только животных, у которых есть шанс напасть на своего охотника или которым требуется этот навык для приручения.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_Manhunting"><s>Red outline and MANHUNTING</s><r>Красный контур и ОХОТА</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_ManhuntingDoes"><s>It's hunting your colonists right now.</s><r>Он сейчас охотится на ваших колонистов.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_Marks"><s>What you see</s><r>Что ты видишь</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_OwnValue"><s>A number on an animal's row</s><r>Число в ряду животных</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_OwnValueDoes"><s>Only where it differs from its kind's, such as a young one's size.</s><r>Только там, где он отличается от себе подобных, например, размером детеныша.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_PageAnimals"><s>Animals</s><r>Животные</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_PageBatch"><s>Batch changes</s><r>Пакетные изменения</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_PageGeneral"><s>General</s><r>Общий</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_PageKinds"><s>Kinds</s><r>Виды</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_Panels"><s>Panels</s><r>Панели</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_RowClick"><s>Click an animal</s><r>Нажмите на животное</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_RowClickBatch"><s>Click an animal</s><r>Нажмите на животное</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_RowClickBatchDoes"><s>Selects just it, and shows it in the details. Clicking a selected one clears the selection.</s><r>Выделяет только его и показывает в деталях. Щелчок по выбранному очищает выбор.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_RowClickDoes"><s>Selects just it, and shows it in the details.</s><r>Выделяет только его и показывает в деталях.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_RowCtrl"><s>Ctrl + click</s><r>Ctrl + щелчок</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_RowCtrlDoes"><s>Adds it to the selection, or takes it out.</s><r>Добавляет его в выделение или удаляет.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_RowDouble"><s>Double-click</s><r>Дважды щелкните</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_RowDoubleDoes"><s>Goes to it on the map.</s><r>Идет к нему по карте.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_RowDrag"><s>Drag over animals</s><r>Перетащите животных</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_RowDragDoes"><s>Selects them all. Hold Ctrl to add them to the selection. Near the list's top or bottom, it scrolls.</s><r>Выбирает их всех. Удерживайте Ctrl, чтобы добавить их к выделению. В верхней или нижней части списка он прокручивается.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_RowRight"><s>Right-click</s><r>Щелкните правой кнопкой мыши</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_RowRightDoes"><s>Opens its menu: go to it, open its info card, or choose who tames or hunts it.</s><r>Открывает его меню: зайдите к нему, откройте его информационную карточку или выберите, кто его приручает или охотится.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_RowShift"><s>Shift + click</s><r>Shift + щелчок</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_RowShiftDoes"><s>Selects every animal from the last one you clicked. A folded kind's animals are passed over.</s><r>Выбирает каждое животное из последнего, на которое вы щелкнули. Животные складчатого вида обойдены вниманием.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_RowTick"><s>Checkbox at the start</s><r>Флажок в начале</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_RowTickDoes"><s>Selects it. Drag down to select several, or use the heading's to select every animal shown.</s><r>Выбирает его. Перетащите вниз, чтобы выбрать несколько, или используйте заголовок, чтобы выбрать каждое показанное животное.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_Search"><s>Search</s><r>Поиск</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_SearchDoes"><s>Finds animals by kind, by what they give, such as leather or wool, and by what's on their cards.</s><r>Находит животных по виду, по тому, что они дают, например, по коже или шерсти, и по тому, что у них на карточках.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_SlotColour"><s>Slot colour</s><r>Цвет слота</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_SlotColourDoes"><s>How much trouble it is to hunt. As it comes, green is passive, yellow wary, orange aggressive and red dangerous. Wild people are purple.</s><r>Сколько хлопот охотиться. Зеленый цвет пассивен, желтый насторожен, оранжевый агрессивен, а красный опасен. Дикие люди фиолетового цвета.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_Sorting"><s>Sorting and search</s><r>Сортировка и поиск</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_Tags"><s>Tags after the name</s><r>Теги после имени</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_TagsDoes"><s>Hurt, pregnant, sick, and who may tame or hunt it. Traits from other mods have a column of their own. Hover one to see more.</s><r>Обиженный, беременный, больной и тот, кто может его приручить или охотиться. Черты из других модов имеют отдельный столбец. Наведите курсор на один, чтобы увидеть больше.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_TameBox"><s>Tame box</s><r>Ручная коробка</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_TameBoxDoes"><s>Marks it to be tamed, or unmarks it. Marking it one way clears the other.</s><r>Помечает его для приручения или снимает пометку. Отметка одного пути очищает другой.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_TameChance"><s>Tame chance column</s><r>Колонка «Приручить шанс»</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_TameChanceDoes"><s>Each attempt's chance with your best tamer for it. Hover to see who and why.</s><r>Шанс каждой попытки с вашим лучшим укротителем. Наведите курсор, чтобы узнать, кто и почему.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_TraitChips"><s>Trait and card chips</s><r>Черты и чипы карт</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_TraitChipsDoes"><s>Click once for animals with it, again for those without it, and again to stop.</s><r>Нажмите один раз для животных с ним, еще раз для животных без него и еще раз, чтобы остановиться.</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_View"><s>List and gallery buttons</s><r>Кнопки списка и галереи</r></e>
+  <e k="K" key="UIRethemedWildlife_Help_ViewDoes"><s>Show the animals as rows or as picture cards.</s><r>Покажите животных рядами или карточками с картинками.</r></e>
+  <e k="K" key="UIRethemedWildlife_HuntBoxOneTip"><s>Mark this animal to be hunted, or click again to unmark it. Hold and drag over other hunt boxes to do the same to each.</s><r>Отметьте это животное для охоты или щелкните еще раз, чтобы снять с него пометку. Удерживайте и перетаскивайте другие ящики для охоты, чтобы сделать то же самое с каждым.</r></e>
+  <e k="K" key="UIRethemedWildlife_HuntBoxTip"><s>{0} of {1} marked for hunting. Click to mark or unmark them all. Hold and drag over other hunt boxes to do the same to each.</s><r>{0} из {1} отмечены для охоты. Нажмите, чтобы отметить или снять пометку со всех. Удерживайте и перетаскивайте другие ящики для охоты, чтобы сделать то же самое с каждым.</r></e>
+  <e k="K" key="UIRethemedWildlife_Hurt"><s>Hurt {0}</s><r>Больно {0}</r></e>
+  <e k="K" key="UIRethemedWildlife_HurtTip"><s>Injured or ill. A hurt animal is easier to bring down, but its damaged parts can give less when butchered.</s><r>Раненый или больной. Раненое животное легче убить, но его поврежденные части при разделке могут принести меньше пользы.</r></e>
+  <e k="K" key="UIRethemedWildlife_InfoCard"><s>Info</s><r>Информация</r></e>
+  <e k="K" key="UIRethemedWildlife_InfoCardTip"><s>Open the info card for {0}.</s><r>Откройте информационную карточку {0}.</r></e>
+  <e k="K" key="UIRethemedWildlife_KindRowTip"><s>Click to list {0} one by one, and to see their details while no one's selected.</s><r>Нажмите, чтобы перечислить {0} один за другим и просмотреть их детали, пока никто не выбран.</r></e>
+  <e k="K" key="UIRethemedWildlife_Locate"><s>Go to on the map</s><r>Перейти на карту</r></e>
+  <e k="K" key="UIRethemedWildlife_Manhunting"><s>{0} manhunting</s><r>{0} охота на людей</r></e>
+  <e k="K" key="UIRethemedWildlife_ManhuntingTag"><s>MANHUNTING</s><r>ОХОТА</r></e>
+  <e k="K" key="UIRethemedWildlife_Mark_Hunting"><s>Hunting</s><r>Охота</r></e>
+  <e k="K" key="UIRethemedWildlife_Mark_HuntingTip"><s>Marked for hunting.</s><r>Отмечено для охоты.</r></e>
+  <e k="K" key="UIRethemedWildlife_Mark_Taming"><s>Taming</s><r>Укрощение</r></e>
+  <e k="K" key="UIRethemedWildlife_Mark_TamingTip"><s>Marked for taming.</s><r>Отмечен для приручения.</r></e>
+  <e k="K" key="UIRethemedWildlife_Mark_Unmarked"><s>Unmarked</s><r>Без пометки</r></e>
+  <e k="K" key="UIRethemedWildlife_Mark_UnmarkedTip"><s>Not marked for hunting or taming.</s><r>Не отмечен для охоты и приручения.</r></e>
+  <e k="K" key="UIRethemedWildlife_ModName"><s>UI Rethemed - Wildlife</s><r>Обновление пользовательского интерфейса — дикая природа</r></e>
+  <e k="K" key="UIRethemedWildlife_NoAnimals"><s>No wild animals in sight on this map.</s><r>На этой карте диких животных не видно.</r></e>
+  <e k="K" key="UIRethemedWildlife_NoneShown"><s>No animals match the filters.</s><r>Ни одно животное не соответствует фильтрам.</r></e>
+  <e k="K" key="UIRethemedWildlife_OpenSettingsTip"><s>The tab's size, Batch changes, the details and the columns.</s><r>Размер вкладки, пакетные изменения, сведения и столбцы.</r></e>
+  <e k="K" key="UIRethemedWildlife_Part_Age"><s>Age</s><r>Возраст</r></e>
+  <e k="K" key="UIRethemedWildlife_Part_AgeTip"><s>How old they are, and how long one can expect to live.</s><r>Сколько им лет и как долго можно рассчитывать прожить.</r></e>
+  <e k="K" key="UIRethemedWildlife_Part_Butcher"><s>Butchered</s><r>Зарезанный</r></e>
+  <e k="K" key="UIRethemedWildlife_Part_ButcherTip"><s>What one gives butchered and what it's worth, and all of them together.</s><r>Что дают разделанного и сколько оно стоит, и все вместе.</r></e>
+  <e k="K" key="UIRethemedWildlife_Part_Cards"><s>Cards from other mods</s><r>Карты из других модов</r></e>
+  <e k="K" key="UIRethemedWildlife_Part_CardsTip"><s>What the animals have on the cards other mods add (traits and the like), and how many have each.</s><r>Что у животных на картах добавляют другие моды (черты и тому подобное), и сколько их у каждого.</r></e>
+  <e k="K" key="UIRethemedWildlife_Part_Danger"><s>Danger</s><r>Опасность</r></e>
+  <e k="K" key="UIRethemedWildlife_Part_DangerTip"><s>Its combat power, body size and speed, and whether it hunts.</s><r>Его боевая мощь, размер тела и скорость, а также то, охотится ли он.</r></e>
+  <e k="K" key="UIRethemedWildlife_Part_Description"><s>Description</s><r>Описание</r></e>
+  <e k="K" key="UIRethemedWildlife_Part_DescriptionTip"><s>The kind's description: on a card of its own in the column, under the picture in the strip.</s><r>Описание вида: на отдельной карточке в столбике, под картинкой в ​​полоске.</r></e>
+  <e k="K" key="UIRethemedWildlife_Part_Revenge"><s>Revenge chances</s><r>Шансы на месть</r></e>
+  <e k="K" key="UIRethemedWildlife_Part_RevengeTip"><s>How likely it is to turn on its hunter when harmed, and on its tamer when a taming fails, as two gauges.</s><r>Насколько вероятно, что он включит своего охотника, когда ему причинят вред, и своего укротителя, когда приручение не удастся, как два датчика.</r></e>
+  <e k="K" key="UIRethemedWildlife_Part_Tamed"><s>Once tamed</s><r>Однажды прирученный</r></e>
+  <e k="K" key="UIRethemedWildlife_Part_TamedTip"><s>Its wildness, the Animals skill taming takes, how far it can be trained and what it gives alive.</s><r>Его дикость, навыки приручения животных, насколько далеко его можно обучить и что он дает живым.</r></e>
+  <e k="K" key="UIRethemedWildlife_Part_Who"><s>Hunting and taming</s><r>Охота и приручение</r></e>
+  <e k="K" key="UIRethemedWildlife_Part_WhoTip"><s>Who may tame or hunt them.</s><r>Кто может их приручить или охотиться.</r></e>
+  <e k="K" key="UIRethemedWildlife_PerDay"><s>{0}/day</s><r>{0}/день</r></e>
+  <e k="K" key="UIRethemedWildlife_PickAll"><s>Select all</s><r>Выбрать все</r></e>
+  <e k="K" key="UIRethemedWildlife_PickAllShown"><s>Select all {0}</s><r>Выбрать все {0}</r></e>
+  <e k="K" key="UIRethemedWildlife_PickAllShownTip"><s>Select every animal shown, to change them all at once. The filters choose which.</s><r>Выберите каждое показанное животное, чтобы изменить их все одновременно. Фильтры выбирают что.</r></e>
+  <e k="K" key="UIRethemedWildlife_PickAllTick"><s>Select every animal shown</s><r>Выберите каждое показанное животное</r></e>
+  <e k="K" key="UIRethemedWildlife_PickAllTickTip"><s>Select every animal shown, or none if they all are.</s><r>Выберите каждое показанное животное или ни одного, если они все.</r></e>
+  <e k="K" key="UIRethemedWildlife_PickAllTip"><s>Select every one of this kind shown, to change them in Batch changes. Click again to drop them.</s><r>Выберите каждый показанный тип, чтобы изменить их в пакетных изменениях. Нажмите еще раз, чтобы удалить их.</r></e>
+  <e k="K" key="UIRethemedWildlife_PickKind"><s>Click an animal or a kind in the list to see its details.</s><r>Нажмите на животное или вид в списке, чтобы просмотреть подробную информацию о нем.</r></e>
+  <e k="K" key="UIRethemedWildlife_PickTick"><s>Select</s><r>Выбирать</r></e>
+  <e k="K" key="UIRethemedWildlife_PickTickTip"><s>Select to change with the others selected, in Batch changes under the list. Shift-click selects a run. Drag down the checkboxes to select many.</s><r>Выберите, чтобы изменить параметры вместе с остальными выбранными, в разделе «Пакетные изменения» под списком. Shift-щелчок выбирает прогон. Перетащите флажки вниз, чтобы выбрать много.</r></e>
+  <e k="K" key="UIRethemedWildlife_PickedCount"><s>{0} selected</s><r>{0} выбрано</r></e>
+  <e k="K" key="UIRethemedWildlife_PickedKinds"><s>{0} kinds</s><r>{0} виды</r></e>
+  <e k="K" key="UIRethemedWildlife_ProductLineTip"><s>{0}, worth {1} each harvest.</s><r>{0}, стоимостью {1} за каждый урожай.</r></e>
+  <e k="K" key="UIRethemedWildlife_Reset"><s>Reset</s><r>Перезагрузить</r></e>
+  <e k="K" key="UIRethemedWildlife_ResetColumns"><s>Reset columns</s><r>Сбросить столбцы</r></e>
+  <e k="K" key="UIRethemedWildlife_ResetColumnsConfirm"><s>Put the columns back as they come? The order you set and the columns you showed or hid will be lost.</s><r>Вернуть колонки обратно в том виде, в котором они пришли? Установленный вами порядок и отображаемые или скрытые столбцы будут потеряны.</r></e>
+  <e k="K" key="UIRethemedWildlife_ResetColumnsNothing"><s>The columns are already as they come.</s><r>Колонки уже такие, какие есть.</r></e>
+  <e k="K" key="UIRethemedWildlife_ResetColumnsTip"><s>Puts the columns back in their usual order, with only the usual ones showing.</s><r>Возвращает столбцы в их обычный порядок, отображая только обычные.</r></e>
+  <e k="K" key="UIRethemedWildlife_ResetDetails"><s>Reset details</s><r>Сбросить данные</r></e>
+  <e k="K" key="UIRethemedWildlife_ResetDetailsConfirm"><s>Put the details' parts back as they come? The order you set and the parts you hid will be lost.</s><r>Вернуть детали обратно в том виде, в котором они пришли? Установленный вами порядок и спрятанные части будут потеряны.</r></e>
+  <e k="K" key="UIRethemedWildlife_ResetDetailsNothing"><s>The details' parts are already as they come.</s><r>Детали уже такие, какие они есть.</r></e>
+  <e k="K" key="UIRethemedWildlife_ResetDetailsTip"><s>Puts the details' parts back as they come: in their usual order, with revenge, cards, danger, age and who hidden.</s><r>Возвращает детали в том виде, в каком они есть: в их обычном порядке, с местью, картами, опасностью, возрастом и тем, кто спрятан.</r></e>
+  <e k="K" key="UIRethemedWildlife_ResetTip"><s>Clear the search and every filter.</s><r>Очистите поиск и все фильтры.</r></e>
+  <e k="K" key="UIRethemedWildlife_RevengeAny"><s>Any</s><r>Любой</r></e>
+  <e k="K" key="UIRethemedWildlife_RevengeDifficulty"><s>Difficulty: {0}</s><r>Сложность: {0}</r></e>
+  <e k="K" key="UIRethemedWildlife_RevengeHarmedNote"><s>Up to three times as likely when the attacker is close, and less likely against a stealthy hunter. Rolled each time it's hurt, so slow, hard-hitting weapons set it off less often.</s><r>В три раза выше вероятность, когда атакующий находится близко, и менее вероятно против скрытного охотника. Перекатывается каждый раз, когда ему больно, поэтому медленное и мощное оружие вызывает его реже.</r></e>
+  <e k="K" key="UIRethemedWildlife_RevengeLimit"><s>Max revenge</s><r>Макс месть</r></e>
+  <e k="K" key="UIRethemedWildlife_RevengeLimitTip"><s>Show only animals no more likely than this to turn on their hunter when harmed. Pick 25%, then Select all and Hunt in Batch changes, to hunt everything that rarely fights back.</s><r>Покажите только животных, которые не с большей вероятностью нападут на своего охотника, если им причинят вред. Выберите 25%, затем «Выбрать все» и «Охота в пакетном режиме», чтобы охотиться на все, что редко сопротивляется.</r></e>
+  <e k="K" key="UIRethemedWildlife_RevengeTamedNote"><s>Rolled each time a tamer tries and fails.</s><r>Бросается каждый раз, когда укротитель пытается и терпит неудачу.</r></e>
+  <e k="K" key="UIRethemedWildlife_SearchFound"><s>{0} found</s><r>{0} найдено</r></e>
+  <e k="K" key="UIRethemedWildlife_SearchHint"><s>Search animals, leather, wool...</s><r>Поиск животных, кожи, шерсти...</r></e>
+  <e k="K" key="UIRethemedWildlife_Settings_BatchChangesTip"><s>A checkbox on each animal to select it, and the Batch changes section under the list, to mark those selected together. Turned off, both go.</s><r>Флажок для каждого животного, чтобы выбрать его, и раздел «Пакетные изменения» под списком, чтобы отметить выбранные вместе. Выключил, оба идут.</r></e>
+  <e k="K" key="UIRethemedWildlife_Settings_Details"><s>Details</s><r>Подробности</r></e>
+  <e k="K" key="UIRethemedWildlife_Settings_DetailsAbove"><s>Details at the top</s><r>Подробности вверху</r></e>
+  <e k="K" key="UIRethemedWildlife_Settings_DetailsAboveTip"><s>Shows the details as a strip along the top of the tab, laid out from left to right, in place of a column beside the list. The list gets its width.</s><r>Показывает сведения в виде полосы в верхней части вкладки, расположенной слева направо, вместо столбца рядом со списком. Список получает свою ширину.</r></e>
+  <e k="K" key="UIRethemedWildlife_Settings_DetailsCompact"><s>Compact mode</s><r>Компактный режим</r></e>
+  <e k="K" key="UIRethemedWildlife_Settings_DetailsCompactTip"><s>Makes the title bar and the details one block, only as wide as the details need, standing on the filters and the list, so the map shows beside it. Off, the strip runs across the whole tab, its cards stretched to fill it.</s><r>Объединяет строку заголовка и подробную информацию в один блок, шириной ровно столько, сколько требуется для подробной информации, размещается на фильтрах и в списке, поэтому карта отображается рядом с ним. Выключено: полоса проходит по всей вкладке, а карточки растягиваются, заполняя ее.</r></e>
+  <e k="K" key="UIRethemedWildlife_Settings_DetailsFold"><s>Only while hovering or clicked</s><r>Только при наведении или нажатии</r></e>
+  <e k="K" key="UIRethemedWildlife_Settings_DetailsFoldSummary"><s>{0}, on hover</s><r>{0}, при наведении</r></e>
+  <e k="K" key="UIRethemedWildlife_Settings_DetailsFoldTip"><s>The details show the kind or animal under the mouse. With nothing under it, they keep showing the kind whose card you clicked open, or the animals you selected. With nothing clicked, they close, and the tab gives up their room so more of the map shows. The list doesn't move as they come and go, and they stay while the mouse is on them.</s><r>Детали показывают вид или животное, находящееся под мышкой. Под ним ничего нет, и они продолжают показывать тот вид, карточку которого вы открыли, или животных, которых вы выбрали. Если ничего не нажимать, они закрываются, и вкладка освобождает место, поэтому отображается большая часть карты. Список не перемещается по мере того, как они приходят и уходят, и остаются, пока на них находится курсор мыши.</r></e>
+  <e k="K" key="UIRethemedWildlife_Settings_DetailsHeightName"><s>Strip height</s><r>Высота полосы</r></e>
+  <e k="K" key="UIRethemedWildlife_Settings_DetailsHeightTip"><s>How tall the details strip is. It gives way where the window is too short to keep room for the list under it.</s><r>Насколько высока полоса деталей. Он уступает место там, где окно слишком короткое, чтобы под ним оставалось место для списка.</r></e>
+  <e k="K" key="UIRethemedWildlife_Settings_DetailsSide"><s>At the side</s><r>В стороне</r></e>
+  <e k="K" key="UIRethemedWildlife_Settings_DetailsTop"><s>At the top</s><r>Наверху</r></e>
+  <e k="K" key="UIRethemedWildlife_Settings_DetailsTopCompact"><s>At the top, compact</s><r>Вверху компактный</r></e>
+  <e k="K" key="UIRethemedWildlife_Settings_FitToAnimals"><s>Height fits the animals</s><r>Высота подходит животным.</r></e>
+  <e k="K" key="UIRethemedWildlife_Settings_FitToAnimalsTip"><s>Make the Wildlife tab only as tall as its animals need. It sits on the bottom bar, grows upwards as animals come and shrinks as they go. The height above is the most it grows to, and past that the list scrolls.
+
+Searching, filtering and folding kinds don't change its height, so nothing moves under the mouse.</s><r>Сделайте вкладку «Дикая природа» настолько высокой, насколько это необходимо животным. Он сидит на нижней перекладине, растет вверх по мере приближения животных и сжимается по мере их ухода. Высота выше — это максимальная высота, до которой он растет, и далее список прокручивается.
+
+Поиск, фильтрация и свертывание не меняют его высоту, поэтому под курсором мыши ничего не перемещается.</r></e>
+  <e k="K" key="UIRethemedWildlife_Settings_GroupedTip"><s>Put the animals under a card for each kind. Turned off, they're one long list, each row with its kind and its own values.</s><r>Поместите животных под карточку каждого вида. В выключенном состоянии они представляют собой один длинный список, каждая строка которого имеет свой тип и свои значения.</r></e>
+  <e k="K" key="UIRethemedWildlife_Settings_List"><s>List</s><r>Список</r></e>
+  <e k="K" key="UIRethemedWildlife_Settings_Pixels"><s>{0} px</s><r>{0} пикселей</r></e>
+  <e k="K" key="UIRethemedWildlife_Settings_ResetSize"><s>Reset window size</s><r>Сбросить размер окна</r></e>
+  <e k="K" key="UIRethemedWildlife_Settings_ResetSizeConfirm"><s>Put the Wildlife tab back to its size as it comes? The width and height you set will be lost.</s><r>Вернуть вкладку «Дикая природа» в прежний размер? Установленные вами ширина и высота будут потеряны.</r></e>
+  <e k="K" key="UIRethemedWildlife_Settings_ResetSizeNothing"><s>The Wildlife tab is already its size as it comes.</s><r>Вкладка «Дикая природа» уже имеет свой размер.</r></e>
+  <e k="K" key="UIRethemedWildlife_Settings_ResetSizeTip"><s>Puts the Wildlife tab back as it comes: fit to the screen's width, at its usual height.</s><r>Возвращает вкладку «Дикая природа» в исходное состояние: по ширине экрана, на обычной высоте.</r></e>
+  <e k="K" key="UIRethemedWildlife_Settings_WildlifeTab"><s>Wildlife tab</s><r>Вкладка «Дикая природа»</r></e>
+  <e k="K" key="UIRethemedWildlife_Settings_WildlifeTabTip"><s>Replaces the Wildlife tab's table with a bigger themed window: filters, the animals grouped by kind with what each is worth and how dangerous it is, details on the kind or the animals selected, and Batch changes to mark many at once. Untick to get vanilla's table back.</s><r>Заменяет таблицу на вкладке «Дикая природа» большим тематическим окном: фильтры, животные сгруппированы по видам, их ценность и степень опасности, подробные сведения о выбранных видах или животных, а также пакетная обработка, позволяющая отметить сразу несколько животных. Снимите флажок, чтобы вернуть стол Ванили.</r></e>
+  <e k="K" key="UIRethemedWildlife_Settings_Window"><s>Window</s><r>Окно</r></e>
+  <e k="K" key="UIRethemedWildlife_Settings_WindowFitSummary"><s>{0} × fits animals</s><r>{0} × подходит животным</r></e>
+  <e k="K" key="UIRethemedWildlife_Sex_Female"><s>Female</s><r>Женский</r></e>
+  <e k="K" key="UIRethemedWildlife_Sex_FemaleTip"><s>Show female animals.</s><r>Покажите самок животных.</r></e>
+  <e k="K" key="UIRethemedWildlife_Sex_Male"><s>Male</s><r>Мужской</r></e>
+  <e k="K" key="UIRethemedWildlife_Sex_MaleTip"><s>Show male animals.</s><r>Покажите животных мужского пола.</r></e>
+  <e k="K" key="UIRethemedWildlife_ShownCount"><s>{0} shown</s><r>{0} показано</r></e>
+  <e k="K" key="UIRethemedWildlife_ShownOf"><s>Showing {0} of {1}</s><r>Показаны {0} из {1}</r></e>
+  <e k="K" key="UIRethemedWildlife_SortTip"><s>Click to sort by this; click again to reverse.</s><r>Нажмите, чтобы отсортировать по этому значению; щелкните еще раз, чтобы повернуть вспять.</r></e>
+  <e k="K" key="UIRethemedWildlife_Stat_BodySize"><s>Body size</s><r>Размер тела</r></e>
+  <e k="K" key="UIRethemedWildlife_Stat_BodySizeTip"><s>How big it is next to a human (1). Bigger animals give more meat and leather, and take longer to bring down.</s><r>Насколько он велик по сравнению с человеком (1). Более крупные животные дают больше мяса и кожи, и на их добычу уходит больше времени.</r></e>
+  <e k="K" key="UIRethemedWildlife_Stat_CombatPower"><s>Combat power</s><r>Боевая мощь</r></e>
+  <e k="K" key="UIRethemedWildlife_Stat_CombatPowerTip"><s>How strong it is in a fight. From {0} up, an animal that fights back counts as Dangerous.</s><r>Насколько он силен в бою. Начиная с {0} и выше, животное, которое сопротивляется, считается опасным.</r></e>
+  <e k="K" key="UIRethemedWildlife_Stat_EachAllPickedTip"><s>{0} from one | {1} from all {2} selected.</s><r>{0} от одного | {1} из всех выбранных {2}.</r></e>
+  <e k="K" key="UIRethemedWildlife_Stat_EachAllShownTip"><s>{0} from one | {1} from all {2} shown.</s><r>{0} от одного | {1} из всех показанных {2}.</r></e>
+  <e k="K" key="UIRethemedWildlife_Stat_Handling"><s>Handling needed</s><r>Требуется обработка</r></e>
+  <e k="K" key="UIRethemedWildlife_Stat_HandlingTip"><s>The Animals skill a colonist needs to tame or train it.</s><r>Навык «Животные» необходим колонисту, чтобы приручить или обучить его.</r></e>
+  <e k="K" key="UIRethemedWildlife_Stat_PickedValueTip"><s>What all of those selected would be worth butchered, if the butcher wastes nothing.</s><r>Чего стоило бы зарезать всех выбранных, если бы мясник ничего не терял.</r></e>
+  <e k="K" key="UIRethemedWildlife_Stat_PickedYieldTip"><s>All of it from the animals selected, added up whichever kind it is.</s><r>Все это от выбранных животных, сложенное в зависимости от вида.</r></e>
+  <e k="K" key="UIRethemedWildlife_Stat_Predator"><s>Predator</s><r>Хищник</r></e>
+  <e k="K" key="UIRethemedWildlife_Stat_PredatorTip"><s>Predators hunt other animals, and may hunt small or weak colonists when hungry.</s><r>Хищники охотятся на других животных и могут охотиться на маленьких или слабых колонистов, когда они голодны.</r></e>
+  <e k="K" key="UIRethemedWildlife_Stat_Revenge"><s>Revenge when harmed</s><r>Месть, когда причинили вред</r></e>
+  <e k="K" key="UIRethemedWildlife_Stat_SpeedTip"><s>How fast it moves. A fast animal is hard to catch if it flees, and closes in quickly if it turns.</s><r>Как быстро оно движется. Быстрое животное трудно поймать, если оно убегает, и оно быстро приближается, если поворачивается.</r></e>
+  <e k="K" key="UIRethemedWildlife_Stat_TameRevenge"><s>Revenge on failed taming</s><r>Месть за неудачное приручение</r></e>
+  <e k="K" key="UIRethemedWildlife_Stat_TrainabilityTip"><s>What it can be trained to do once tamed.</s><r>Чему его можно научить после приручения.</r></e>
+  <e k="K" key="UIRethemedWildlife_TabName"><s>Wildlife tab</s><r>Вкладка «Дикая природа»</r></e>
+  <e k="K" key="UIRethemedWildlife_TabPart"><s>The Wildlife tab</s><r>Вкладка «Дикая природа»</r></e>
+  <e k="K" key="UIRethemedWildlife_TagHuntingTip"><s>Animals marked for hunting.</s><r>Животные, отмеченные для охоты.</r></e>
+  <e k="K" key="UIRethemedWildlife_TagLeatherTip"><s>Leather the animals marked for hunting will give.</s><r>Кожу отдадут животные, отмеченные для охоты.</r></e>
+  <e k="K" key="UIRethemedWildlife_TagManhuntingTip"><s>Animals hunting your colonists right now. Tick &quot;Manhunting&quot; under Traits to see only them.</s><r>Животные прямо сейчас охотятся на ваших колонистов. Отметьте «Охота на людей» в разделе «Черты», чтобы увидеть только их.</r></e>
+  <e k="K" key="UIRethemedWildlife_TagMeatTip"><s>Meat the animals marked for hunting will give.</s><r>Мясо дадут животные, отмеченные для охоты.</r></e>
+  <e k="K" key="UIRethemedWildlife_TagSilverTip"><s>What the animals marked for hunting are worth butchered, in silver.</s><r>Какие животные, отмеченные для охоты, стоят зарезанных, в серебре.</r></e>
+  <e k="K" key="UIRethemedWildlife_TagTamingTip"><s>Animals marked for taming.</s><r>Животные отмечены для приручения.</r></e>
+  <e k="K" key="UIRethemedWildlife_TameBoxOneTip"><s>Mark this animal to be tamed, or click again to unmark it. Hold and drag over other tame boxes to do the same to each.</s><r>Отметьте это животное для приручения или щелкните еще раз, чтобы снять с него пометку. Удерживайте и перетаскивайте другие ручные коробки, чтобы сделать то же самое с каждым.</r></e>
+  <e k="K" key="UIRethemedWildlife_TameBoxTip"><s>{0} of {1} marked for taming. Click to mark or unmark them all. Hold and drag over other tame boxes to do the same to each.</s><r>{0} из {1} отмечены для приручения. Нажмите, чтобы отметить или снять пометку со всех. Удерживайте и перетаскивайте другие ручные коробки, чтобы сделать то же самое с каждым.</r></e>
+  <e k="K" key="UIRethemedWildlife_Tame_Best"><s>{0} ({1} {2}) is your best tamer for it.</s><r>{0} ({1} {2}) — ваш лучший укротитель.</r></e>
+  <e k="K" key="UIRethemedWildlife_Tame_Bonded"><s>Bonded to {0}: {1}</s><r>Привязан к {0}: {1}</r></e>
+  <e k="K" key="UIRethemedWildlife_Tame_Fails"><s>A failed attempt has a {0} chance it turns on them.</s><r>Неудачная попытка имеет шанс {0}, что она обернется против них.</r></e>
+  <e k="K" key="UIRethemedWildlife_Tame_Inspired"><s>{0} is inspired to tame, so it can't fail.</s><r>{0} стремится приручить, поэтому он не может потерпеть неудачу.</r></e>
+  <e k="K" key="UIRethemedWildlife_Tame_NeedsSkill"><s>It needs {0} {1} to tame. None of your tamers has it.</s><r>Для приручения ему нужно {0} {1}. Ни у кого из ваших укротителей его нет.</r></e>
+  <e k="K" key="UIRethemedWildlife_Tame_Own"><s>{0}'s own tame chance: {1}</s><r>Шанс приручения {0}: {1}</r></e>
+  <e k="K" key="UIRethemedWildlife_Tame_Prisoner"><s>In a prison cell: {0}</s><r>В тюремной камере: {0}</r></e>
+  <e k="K" key="UIRethemedWildlife_Tame_Range"><s>From {0} to {1} each attempt, each with your best tamer for it. Hover an animal for who and why.</s><r>От {0} до {1} каждая попытка, для каждой используется лучший укротитель. Наведите животное на кого и почему.</r></e>
+  <e k="K" key="UIRethemedWildlife_Tame_Venerated"><s>Venerated by their ideoligion: {0}</s><r>Почитаются своей идеологией: {0}</r></e>
+  <e k="K" key="UIRethemedWildlife_Tame_WhoRules"><s>Who may tame it rules out every tamer who could.</s><r>Тот, кто может его приручить, исключает каждого укротителя, который мог бы это сделать.</r></e>
+  <e k="K" key="UIRethemedWildlife_Tame_Wildness"><s>Wildness {0}: {1}</s><r>Дикость {0}: {1}</r></e>
+  <e k="K" key="UIRethemedWildlife_TamersCan"><s>Your tamers can (best {0})</s><r>Ваши укротители могут (лучше всего {0})</r></e>
+  <e k="K" key="UIRethemedWildlife_TamersCanNone"><s>Your tamers can (none)</s><r>Ваши укротители могут (нет)</r></e>
+  <e k="K" key="UIRethemedWildlife_TamersCanTip"><s>Show only animals your best tamer on this map has the Animals skill to tame: the colonists who do Handling work, and the highest Animals skill among them.</s><r>Покажите на этой карте только животных, ваш лучший укротитель обладает навыком «Животные» для приручения: колонисты, которые выполняют работу по обращению с животными, и самый высокий среди них навык «Животные».</r></e>
+  <e k="K" key="UIRethemedWildlife_Threat_Aggressive"><s>Aggressive</s><r>Агрессивный</r></e>
+  <e k="K" key="UIRethemedWildlife_Threat_AggressiveTip"><s>Fights back more than {0} of the time when harmed, but isn't strong. Send armed hunters.</s><r>Дает отпор более {0} случаев, когда ему причиняют вред, но не силен. Отправьте вооруженных охотников.</r></e>
+  <e k="K" key="UIRethemedWildlife_Threat_Dangerous"><s>Dangerous</s><r>Опасный</r></e>
+  <e k="K" key="UIRethemedWildlife_Threat_DangerousTip"><s>Can fight back and is strong (combat power {1} or more). It can maim or kill a hunter.</s><r>Может дать отпор и силён (боевая мощь {1} или больше). Оно может покалечить или убить охотника.</r></e>
+  <e k="K" key="UIRethemedWildlife_Threat_Passive"><s>Passive</s><r>Пассивный</r></e>
+  <e k="K" key="UIRethemedWildlife_Threat_PassiveTip"><s>Never fights back when hunted and isn't a predator. Safe to hunt.</s><r>Никогда не сопротивляется, когда на него охотятся, и не является хищником. Безопасно охотиться.</r></e>
+  <e k="K" key="UIRethemedWildlife_Threat_Wary"><s>Wary</s><r>Осторожный</r></e>
+  <e k="K" key="UIRethemedWildlife_Threat_WaryTip"><s>Fights back at most {0} of the time when harmed (or is a predator), and isn't strong. Usually safe to hunt.</s><r>Когда ему причиняют вред (или он является хищником), он сопротивляется максимум в {0} случаях и не силен. Обычно охота безопасна.</r></e>
+  <e k="K" key="UIRethemedWildlife_Threat_WildPerson"><s>Wild people</s><r>Дикие люди</r></e>
+  <e k="K" key="UIRethemedWildlife_Threat_WildPersonTip"><s>A person living wild, not an animal. Taming one invites them to join your colony; hunting one kills a person, and your colonists may not take that well.</s><r>Человек, живущий в дикой природе, а не животное. Приручение одного из них приглашает его присоединиться к вашей колонии; охота убивает человека, и ваши колонисты могут это не воспринять хорошо.</r></e>
+  <e k="K" key="UIRethemedWildlife_Title"><s>Wildlife</s><r>Дикая природа</r></e>
+  <e k="K" key="UIRethemedWildlife_Total"><s>all {0}</s><r>все {0}</r></e>
+  <e k="K" key="UIRethemedWildlife_TrainingTip"><s>Show only animals that can be trained up to {0} once tamed. Advanced training is what lets you release an animal to attack, for an animal combat squad.</s><r>Показывайте только животных, которых можно обучить до {0} после приручения. Повышение квалификации – это то, что позволяет вам отпустить животное в атаку для боевого отряда животных.</r></e>
+  <e k="K" key="UIRethemedWildlife_TraitCycleTip"><s>Click to show only animals with this, again to show only animals without it, and again to stop filtering.</s><r>Нажмите, чтобы показать только животных с этим элементом, еще раз, чтобы показать только животных без него, и еще раз, чтобы прекратить фильтрацию.</r></e>
+  <e k="K" key="UIRethemedWildlife_Trait_Manhunting"><s>Manhunting</s><r>Охота на людей</r></e>
+  <e k="K" key="UIRethemedWildlife_Trait_ManhuntingTip"><s>Attacking colonists right now.</s><r>Нападение на колонистов прямо сейчас.</r></e>
+  <e k="K" key="UIRethemedWildlife_Trait_Predator"><s>Predator</s><r>Хищник</r></e>
+  <e k="K" key="UIRethemedWildlife_Trait_PredatorTip"><s>Hunts other animals, and may hunt small or weak colonists when hungry.</s><r>Охотится на других животных и может охотиться на маленьких или слабых колонистов, когда голоден.</r></e>
+  <e k="K" key="UIRethemedWildlife_Trait_Pregnant"><s>Pregnant</s><r>Беременная</r></e>
+  <e k="K" key="UIRethemedWildlife_Trait_PregnantTip"><s>Carrying young.</s><r>Носит молодняк.</r></e>
+  <e k="K" key="UIRethemedWildlife_Trait_Sick"><s>Sick</s><r>Больной</r></e>
+  <e k="K" key="UIRethemedWildlife_Trait_SickTip"><s>Has an illness.</s><r>Имеет болезнь.</r></e>
+  <e k="K" key="UIRethemedWildlife_Trait_Tameable"><s>Tameable</s><r>Приручаемый</r></e>
+  <e k="K" key="UIRethemedWildlife_Trait_TameableTip"><s>Can be marked for taming.</s><r>Можно пометить для приручения.</r></e>
+  <e k="K" key="UIRethemedWildlife_Trait_Young"><s>Young</s><r>Молодой</r></e>
+  <e k="K" key="UIRethemedWildlife_Trait_YoungTip"><s>Not fully grown, so it gives less meat and leather.</s><r>Не полностью выращенный, поэтому дает меньше мяса и кожи.</r></e>
+  <e k="K" key="UIRethemedWildlife_ValueTip"><s>About {0} when butchered, if the butcher wastes nothing. Hunting with guns and explosives can spoil some of it.</s><r>Около {0} при разделке, если мясник ничего не теряет. Охота с оружием и взрывчаткой может многое испортить.</r></e>
+  <e k="K" key="UIRethemedWildlife_View_Gallery"><s>Gallery</s><r>Галерея</r></e>
+  <e k="K" key="UIRethemedWildlife_View_GalleryTip"><s>Show the animals as a gallery of picture cards under their kind. The filters, sorting, details and marking many at once work the same.</s><r>Покажите животных в виде галереи карточек с их видами. Фильтры, сортировка, детализация и маркировка многих сразу работают одинаково.</r></e>
+  <e k="K" key="UIRethemedWildlife_View_List"><s>List</s><r>Список</r></e>
+  <e k="K" key="UIRethemedWildlife_View_ListTip"><s>Show the animals as a list, a row each under their kind, with columns for their threat, what they give and what they're worth.</s><r>Покажите животных в виде списка, построчно каждое под своим видом, со столбцами, обозначающими их угрозу, то, что они дают и сколько они стоят.</r></e>
+  <e k="K" key="UIRethemedWildlife_Who_Anyone"><s>Anyone</s><r>Любой</r></e>
+  <e k="K" key="UIRethemedWildlife_Who_AnyoneNote"><s>Whoever is free</s><r>Тот, кто свободен</r></e>
+  <e k="K" key="UIRethemedWildlife_Who_AnyoneTip"><s>Any colonist who tames or hunts may do it, as the game does without this mod.</s><r>Любой колонист, который приручает или охотится, может это сделать, как и игра без этого мода.</r></e>
+  <e k="K" key="UIRethemedWildlife_Who_Button"><s>Who: {0}</s><r>Кто: {0}</r></e>
+  <e k="K" key="UIRethemedWildlife_Who_ButtonTip"><s>Choose who may tame or hunt these animals: anyone, anyone with at least a skill, or one colonist, as a workbench bill's worker setting. Nobody else takes the job, even while the one chosen is downed or drafted; if they die or leave the colony, it goes back to anyone.</s><r>Выберите, кто может приручать или охотиться на этих животных: кто угодно, кто угодно, обладающий хотя бы навыками, или один колонист в качестве рабочего в рабочем счете. Никто другой не берётся за эту работу, даже если выбранный сбит или призван в армию; если они умрут или покинут колонию, они вернутся кому угодно.</r></e>
+  <e k="K" key="UIRethemedWildlife_Who_ButtonTitle"><s>Who tames or hunts</s><r>Кто приручает или охотится</r></e>
+  <e k="K" key="UIRethemedWildlife_Who_ColonistCant"><s>{0} can't tame or hunt.</s><r>{0} нельзя приручить или охотиться.</r></e>
+  <e k="K" key="UIRethemedWildlife_Who_ColonistTip"><s>Only {0} may tame or hunt these animals. Nobody else takes the job while {0} is downed or drafted; if {0} dies or leaves the colony, it goes back to anyone.</s><r>Только {0} может приручать или охотиться на этих животных. Никто другой не приступит к работе, пока {0} сбит или призван; если {0} умрет или покинет колонию, он вернется к кому угодно.</r></e>
+  <e k="K" key="UIRethemedWildlife_Who_Colonists"><s>Colonists</s><r>Колонисты</r></e>
+  <e k="K" key="UIRethemedWildlife_Who_ForMany"><s>Who for {0} animals</s><r>Кто за {0} животных</r></e>
+  <e k="K" key="UIRethemedWildlife_Who_ForOne"><s>Who for {0}</s><r>Кому за {0}</r></e>
+  <e k="K" key="UIRethemedWildlife_Who_Menu"><s>Who tames or hunts...</s><r>Кто приручает или охотится...</r></e>
+  <e k="K" key="UIRethemedWildlife_Who_Mixed"><s>Mixed</s><r>Смешанный</r></e>
+  <e k="K" key="UIRethemedWildlife_Who_NeedsSkill"><s>Needs {0} {1} (set in the Wildlife tab)</s><r>Требуется {0} {1} (устанавливается на вкладке «Дикая природа»)</r></e>
+  <e k="K" key="UIRethemedWildlife_Who_NoColonists"><s>No colonists on this map.</s><r>На этой карте нет колонистов.</r></e>
+  <e k="K" key="UIRethemedWildlife_Who_OnlyWorker"><s>Only {0} may (set in the Wildlife tab)</s><r>Только {0} может (устанавливается на вкладке «Дикая природа»)</r></e>
+  <e k="K" key="UIRethemedWildlife_Who_Row"><s>Who may</s><r>Кто может</r></e>
+  <e k="K" key="UIRethemedWildlife_Who_RowTip"><s>Who may tame or hunt these animals. Set it with Who in Batch changes, for the animals selected.</s><r>Кто может приручать или охотиться на этих животных. Установите его с помощью параметра «Кто в пакетных изменениях» для выбранных животных.</r></e>
+  <e k="K" key="UIRethemedWildlife_Who_Skill"><s>Skill {0} or more</s><r>Навык {0} или больше</r></e>
+  <e k="K" key="UIRethemedWildlife_Who_SkillNote"><s>{0} can tame, {1} can hunt</s><r>{0} может приручать, {1} может охотиться</r></e>
+  <e k="K" key="UIRethemedWildlife_Who_SkillShort"><s>Skill {0}+</s><r>Навык {0}+</r></e>
+  <e k="K" key="UIRethemedWildlife_Who_SkillTip"><s>Only a colonist with at least {0} in the skill may do it: {1} to tame, {2} to hunt.</s><r>Это может сделать только колонист с навыком не ниже {0}: {1} для приручения, {2} для охоты.</r></e>
+  <e k="K" key="UIRethemedWildlife_Who_Skills"><s>At least this skill</s><r>По крайней мере, этот навык</r></e>
+  <e k="K" key="UIRethemedWildlife_Who_TagTip"><s>Only {0} may tame or hunt it. Change it with Who in Batch changes, or right-click the row.</s><r>Только {0} может приручить его или охотиться на него. Измените его с помощью «Кто в пакетных изменениях» или щелкните строку правой кнопкой мыши.</r></e>
+  <e k="K" key="UIRethemedWildlife_YieldTip"><s>{0}: about {1} when butchered, worth {2}.</s><r>{0}: около {1} при разделке, стоимость {2}.</r></e>
+</AutoTranslateCache>
