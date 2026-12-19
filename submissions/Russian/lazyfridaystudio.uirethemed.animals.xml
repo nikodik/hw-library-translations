@@ -1,0 +1,454 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="lazyfridaystudio.uirethemed.animals" name="[LFS] UI Rethemed - Animals" language="Russian" version="1">
+  <e k="D" t="ModThemeDef" key="UIRethemedAnimals_Theme.colors.0.description"><s>An animal doing well: the slot and rail of its row and group, a level that's high, wool or milk ready to gather, being in a pen, and medical care with medicine.</s><r>Животное чувствует себя хорошо: слот и направляющая его ряда и группы, высокий уровень, шерсть или молоко готовы к сбору, нахождение в загоне и медицинская помощь с лекарствами.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedAnimals_Theme.colors.1.description"><s>Worth a look: a hurt animal's slot and rail, a level that's middling, wool or milk still growing, being out of a pen, and medical care without medicine.</s><r>Стоит посмотреть: гнездо и поручни раненого животного, средний уровень, шерсть или молоко все еще растут, выход из загона и медицинская помощь без лекарств.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedAnimals_Theme.colors.2.description"><s>Something wrong: a level run low, and no medical care at all.</s><r>Что-то не так: уровень низкий, а медицинской помощи нет вообще.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedAnimals_Theme.colors.3.description"><s>Marked for slaughter or next to go over an auto-slaughter limit: the glow on its row, its slot and rail, its tags, its tick and its filter, and counts over a limit.</s><r>Помечен для убоя или следующего за превышением предела автоматического убоя: свечение в его строке, его слоте и направляющей, его тегах, его галочке и его фильтре, а также количество сверх лимита.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedAnimals_Theme.colors.4.description"><s>Marked to be released to the wild, and the orders that can't be undone (release, sterilize): the glow on its row, its tag, its tick and its filter.</s><r>Помечены для выпуска на волю, а также приказы, которые нельзя отменить (выпустить, стерилизовать): свечение в строке, тег, галочка и фильтр.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedAnimals_Theme.colors.5.description"><s>Health wherever it shows: its square and bar in the details and on a gallery card, and its sort.</s><r>Здоровье, где бы оно ни проявлялось: его квадрат и полоса в деталях и на карточке галереи, и его сорт.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedAnimals_Theme.colors.5.group"><s>What each level is</s><r>Что представляет собой каждый уровень</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedAnimals_Theme.colors.6.description"><s>Food wherever it shows: its square and bar in the details and on a gallery card, what the herd eats, and its sort.</s><r>Еда, где бы она ни была изображена: ее квадрат и полоска в деталях и на карточке-галерее, чем питается стадо, и ее сорт.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedAnimals_Theme.colors.6.group"><s>What each level is</s><r>Что представляет собой каждый уровень</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedAnimals_Theme.colors.7.description"><s>Rest's square and bar in the details.</s><r>Площадь отдыха и бар в деталях.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedAnimals_Theme.colors.7.group"><s>What each level is</s><r>Что представляет собой каждый уровень</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedAnimals_Theme.colors.8.description"><s>Something an animal has learned, in its training card in the details.</s><r>Что-то, чему животное научилось, подробно описано в его тренировочной карте.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedAnimals_Theme.colors.9.description"><s>Something an animal is being taught but hasn't learned yet, in its training card in the details.</s><r>Что-то, чему животное учат, но чему оно еще не научилось, подробно описано в его тренировочной карточке.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedAnimals_Theme.colors.9.label"><s>being taught</s><r>учат</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedAnimals_Theme.description"><s>The Animals tab: its title bar, panels, table and details, its themed windows, and the colours that say how an animal is doing.</s><r>Вкладка «Животные»: строка заголовка, панели, таблица и подробные сведения, тематические окна и цвета, показывающие, как ведет себя животное.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedAnimals_Theme.label"><s>animals</s><r>животные</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedAnimals_Theme.patterns.0.description"><s>The pattern on the Animals tab's title bar.</s><r>Узор в строке заголовка вкладки «Животные».</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedAnimals_Theme.patterns.0.label"><s>title bar</s><r>строка заголовка</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedAnimals_Theme.patterns.1.description"><s>The pattern on the details' header, the band behind the animal's picture, name and tags, and on the rename window's.</s><r>Узор на заголовке сведений, полоса за изображением животного, именем и метками, а также в окне переименования.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedAnimals_Theme.patterns.1.label"><s>details header</s><r>заголовок подробностей</r></e>
+  <e k="K" key="UIRethemedAnimals_Age"><s>Age</s><r>Возраст</r></e>
+  <e k="K" key="UIRethemedAnimals_AlertHandler"><s>Handler can't train</s><r>Хэндлер не может тренироваться</r></e>
+  <e k="K" key="UIRethemedAnimals_AlertHandlerTip"><s>These animals have a handler who can't train them now, so no one will until that's sorted or the handler changes:
+
+{0}</s><r>У этих животных есть дрессировщик, который не может их обучать сейчас, поэтому никто не будет этого делать, пока это не будет решено или пока дрессировщик не изменится:
+
+{0}</r></e>
+  <e k="K" key="UIRethemedAnimals_AnimalCount"><s>{0} animals</s><r>{0} животные</r></e>
+  <e k="K" key="UIRethemedAnimals_Animals"><s>Animals</s><r>Животные</r></e>
+  <e k="K" key="UIRethemedAnimals_Anyone"><s>Anyone</s><r>Любой</r></e>
+  <e k="K" key="UIRethemedAnimals_AnyoneNote"><s>Anyone with Handling on trains them</s><r>Любой, у кого есть Хэндлинг, тренирует их.</r></e>
+  <e k="K" key="UIRethemedAnimals_AnyoneTip"><s>Anyone with Handling on can train it.</s><r>Любой, у кого есть Handling, может его тренировать.</r></e>
+  <e k="K" key="UIRethemedAnimals_AreaTip"><s>Click to choose where this animal is kept.</s><r>Нажмите, чтобы выбрать, где содержится это животное.</r></e>
+  <e k="K" key="UIRethemedAnimals_Ascending"><s>Ascending</s><r>Восходящий</r></e>
+  <e k="K" key="UIRethemedAnimals_AutoSlaughterTip"><s>Set how many of each animal to keep. Any over the limit are slaughtered.</s><r>Установите, сколько каждого животного нужно оставить. Всех, кто превышает лимит, забивают.</r></e>
+  <e k="K" key="UIRethemedAnimals_BatchAreaTip"><s>Click to pick one area for all of them.</s><r>Нажмите, чтобы выбрать одну область для всех.</r></e>
+  <e k="K" key="UIRethemedAnimals_BatchAverageTip"><s>The average of the {0} selected.</s><r>Среднее значение выбранных {0}.</r></e>
+  <e k="K" key="UIRethemedAnimals_BatchChanges"><s>Batch changes</s><r>Пакетные изменения</r></e>
+  <e k="K" key="UIRethemedAnimals_BatchFoldedTip"><s>Click to open a row that sets training, medical care and the area for everyone selected.</s><r>Нажмите, чтобы открыть строку, в которой указаны обучение, медицинское обслуживание и территория для каждого выбранного.</r></e>
+  <e k="K" key="UIRethemedAnimals_BatchMedicalTip"><s>Click to pick one medical care for all of them.</s><r>Нажмите, чтобы выбрать одно медицинское обслуживание для всех.</r></e>
+  <e k="K" key="UIRethemedAnimals_BatchMixedTip"><s>Those selected differ.</s><r>Выбранные отличаются.</r></e>
+  <e k="K" key="UIRethemedAnimals_BatchNonePicked"><s>Select animals to change them together</s><r>Выбирайте животных, чтобы менять их вместе</r></e>
+  <e k="K" key="UIRethemedAnimals_BatchOffTip"><s>Click to give each animal a checkbox and put Batch changes under the list, to change many animals together.</s><r>Щелкните, чтобы установить флажок для каждого животного, и поместите Пакетные изменения под списком, чтобы изменить несколько животных одновременно.</r></e>
+  <e k="K" key="UIRethemedAnimals_BatchOnTip"><s>Each animal has a checkbox to select it, and Batch changes under the list changes those selected together. Click to turn it off.</s><r>У каждого животного есть флажок для его выбора, а пакетные изменения под списком изменяют выбранные вместе. Нажмите, чтобы выключить его.</r></e>
+  <e k="K" key="UIRethemedAnimals_BatchOpenTip"><s>Click to fold the row away. The buttons still change those selected.</s><r>Нажмите, чтобы свернуть строку. Кнопки по-прежнему меняют выбранные.</r></e>
+  <e k="K" key="UIRethemedAnimals_BatchOrderSome"><s>{0} selected can't have it, so they stay as they are.</s><r>Выбранные {0} не могут иметь его, поэтому они остаются такими, какие есть.</r></e>
+  <e k="K" key="UIRethemedAnimals_BatchOrderTip"><s>It's on for {0} of the {1} selected who can have it. Click to set it for all of them.</s><r>Он доступен для {0} из {1} выбранных, которые могут его получить. Нажмите, чтобы установить его для всех.</r></e>
+  <e k="K" key="UIRethemedAnimals_BatchPicked"><s>{0} selected</s><r>{0} выбрано</r></e>
+  <e k="K" key="UIRethemedAnimals_BatchRow"><s>Set for all {0}</s><r>Набор для всех {0}</r></e>
+  <e k="K" key="UIRethemedAnimals_BatchRowTip"><s>Change a training or order checkbox, the medical care or the area here as you would an animal's, and it's set for everyone selected who can have it. The other cells show what they share, or a dash where they differ.</s><r>Измените здесь флажок обучения или заказа, медицинское обслуживание или территорию, как если бы вы это сделали с животным, и он будет установлен для всех выбранных, кто может его получить. В других ячейках указано, что у них общего, или прочерчено там, где они различаются.</r></e>
+  <e k="K" key="UIRethemedAnimals_BatchTickSome"><s>{0} selected can't learn it, so they stay as they are.</s><r>{0} выбранные не могут его выучить, поэтому они остаются такими, какие есть.</r></e>
+  <e k="K" key="UIRethemedAnimals_BatchTickTip"><s>{0} of {1} selected who can learn it are being taught it. Click to set it for all of them.</s><r>{0} из {1} выбранных, которые могут этому научиться, обучаются этому. Нажмите, чтобы установить его для всех.</r></e>
+  <e k="K" key="UIRethemedAnimals_Bulk_Area"><s>Area</s><r>Область</r></e>
+  <e k="K" key="UIRethemedAnimals_Bulk_AreaTip"><s>Keep these animals to one area. Penned animals aren't changed.</s><r>Держите этих животных в одном месте. Животные в загоне не меняются.</r></e>
+  <e k="K" key="UIRethemedAnimals_Bulk_Handler"><s>Handler</s><r>Обработчик</r></e>
+  <e k="K" key="UIRethemedAnimals_Bulk_HandlerTip"><s>Choose who alone trains these animals, or let anyone.</s><r>Выбирайте, кто один дрессирует этих животных, или пусть кто угодно.</r></e>
+  <e k="K" key="UIRethemedAnimals_Bulk_Master"><s>Master</s><r>Владелец</r></e>
+  <e k="K" key="UIRethemedAnimals_Bulk_MasterTip"><s>Give these animals a master. Only those who've learned obedience are changed, and only with a colonist who can handle them.</s><r>Отдайте этим животным хозяина. Меняют только тех, кто научился послушанию, и только с колонистом, который с ними справится.</r></e>
+  <e k="K" key="UIRethemedAnimals_Bulk_Medical"><s>Medical care</s><r>Медицинская помощь</r></e>
+  <e k="K" key="UIRethemedAnimals_Bulk_MedicalTip"><s>Set the medical care these animals get.</s><r>Установите медицинскую помощь, которую получают эти животные.</r></e>
+  <e k="K" key="UIRethemedAnimals_Bulk_Orders"><s>Training and orders</s><r>Обучение и заказы</r></e>
+  <e k="K" key="UIRethemedAnimals_Bulk_OrdersTip"><s>Turn a tick on or off for all of these animals, from training to slaughter.</s><r>Включите или выключите галочку для всех этих животных, от дрессировки до убоя.</r></e>
+  <e k="K" key="UIRethemedAnimals_CantBeMaster"><s>This colonist can't handle any of these animals.</s><r>Этот колонист не может справиться ни с одним из этих животных.</r></e>
+  <e k="K" key="UIRethemedAnimals_CardBad"><s>Bad</s><r>Плохой</r></e>
+  <e k="K" key="UIRethemedAnimals_CardGood"><s>Good</s><r>Хороший</r></e>
+  <e k="K" key="UIRethemedAnimals_CardMoreTitle"><s>{0} more</s><r>{0} ещё</r></e>
+  <e k="K" key="UIRethemedAnimals_Card_Bonds"><s>Bonds</s><r>Облигации</r></e>
+  <e k="K" key="UIRethemedAnimals_Card_Condition"><s>Condition</s><r>Состояние</r></e>
+  <e k="K" key="UIRethemedAnimals_Card_Orders"><s>Care and orders</s><r>Уход и порядки</r></e>
+  <e k="K" key="UIRethemedAnimals_Card_Production"><s>Production</s><r>Производство</r></e>
+  <e k="K" key="UIRethemedAnimals_Card_Training"><s>Training</s><r>Обучение</r></e>
+  <e k="K" key="UIRethemedAnimals_Card_Worth"><s>Upkeep and worth</s><r>Содержание и ценность</r></e>
+  <e k="K" key="UIRethemedAnimals_ClearLimit"><s>Remove this limit</s><r>Удалить это ограничение</r></e>
+  <e k="K" key="UIRethemedAnimals_ClearLimits"><s>Clear limits</s><r>Четкие ограничения</r></e>
+  <e k="K" key="UIRethemedAnimals_ClearLimitsConfirm"><s>Remove every auto-slaughter limit on this map?</s><r>Убрать все ограничения на автоматическое убийство на этой карте?</r></e>
+  <e k="K" key="UIRethemedAnimals_ClearLimitsTip"><s>Remove every limit on this map.</s><r>Уберите все ограничения на этой карте.</r></e>
+  <e k="K" key="UIRethemedAnimals_ClearPicked"><s>Clear selection</s><r>Очистить выбор</r></e>
+  <e k="K" key="UIRethemedAnimals_ClearPickedTip"><s>Select no animals.</s><r>Не выбирайте животных.</r></e>
+  <e k="K" key="UIRethemedAnimals_Col_Food"><s>Food</s><r>Еда</r></e>
+  <e k="K" key="UIRethemedAnimals_Col_FoodTip"><s>How full each animal is.</s><r>Насколько сыто каждое животное.</r></e>
+  <e k="K" key="UIRethemedAnimals_Col_Handler"><s>Handler</s><r>Обработчик</r></e>
+  <e k="K" key="UIRethemedAnimals_Col_HandlerTip"><s>Who trains each animal. Set it in the details or with Batch changes.</s><r>Кто дрессирует каждое животное. Задайте его в деталях или с помощью Пакетных изменений.</r></e>
+  <e k="K" key="UIRethemedAnimals_Col_Handling"><s>Handling</s><r>Умение обращаться</r></e>
+  <e k="K" key="UIRethemedAnimals_Col_HandlingTip"><s>The Animals skill each kind takes to tame, train and handle. It's green while someone here has that skill. Grouped by species, it's on the species' card.</s><r>Навыки животных каждого вида необходимы для приручения, дрессировки и обращения с ними. Зеленый, пока у кого-то здесь есть этот навык. Сгруппированные по видам, они указаны на карте вида.</r></e>
+  <e k="K" key="UIRethemedAnimals_Col_Health"><s>Health</s><r>Здоровье</r></e>
+  <e k="K" key="UIRethemedAnimals_Col_HealthTip"><s>How close each animal is to full health.</s><r>Насколько близко каждое животное к полному здоровью.</r></e>
+  <e k="K" key="UIRethemedAnimals_Col_Orders"><s>Orders</s><r>Заказы</r></e>
+  <e k="K" key="UIRethemedAnimals_Col_OrdersTip"><s>A checkbox for each order, such as following its master, slaughter or release: lit while it's on. Click one to turn it on or off, or hold and drag down the column to set it for every animal you pass.</s><r>Флажок для каждого заказа, например, следовать за его хозяином, убоем или выпуском: горит, пока он включен. Нажмите один из них, чтобы включить или выключить его, или удерживайте и перетащите столбец вниз, чтобы установить его для каждого животного, мимо которого вы проходите.</r></e>
+  <e k="K" key="UIRethemedAnimals_Col_Product"><s>Production</s><r>Производство</r></e>
+  <e k="K" key="UIRethemedAnimals_Col_ProductTip"><s>How close wool or milk is to ready, or the next egg.</s><r>Насколько близка к готовности шерсть или молоко или следующее яйцо.</r></e>
+  <e k="K" key="UIRethemedAnimals_Col_Trainability"><s>Trainability</s><r>Обучаемость</r></e>
+  <e k="K" key="UIRethemedAnimals_Col_TrainabilityTip"><s>How much each kind can learn. Grouped by species, it's on the species' card.</s><r>Сколькому может научиться каждый вид. Сгруппированные по видам, они указаны на карте вида.</r></e>
+  <e k="K" key="UIRethemedAnimals_Col_Training"><s>Training</s><r>Обучение</r></e>
+  <e k="K" key="UIRethemedAnimals_Col_TrainingTip"><s>A tick for each thing an animal can be taught: lit while it's being taught, its progress along the foot, and bright once learned. Click one to turn it on or off, or hold and drag down the column to set it for every animal you pass.</s><r>Галочка для каждого предмета, которому можно научить животное: горит во время обучения, его продвижения по лапе и яркая после обучения. Нажмите один из них, чтобы включить или выключить его, или удерживайте и перетащите столбец вниз, чтобы установить его для каждого животного, мимо которого вы проходите.</r></e>
+  <e k="K" key="UIRethemedAnimals_Columns"><s>Columns</s><r>Столбцы</r></e>
+  <e k="K" key="UIRethemedAnimals_ColumnsHint"><s>Every column of the table, in order, with the ones mods add. Drag them into order or hide the ones you don't use; the sort menu can still sort by a hidden one. Production leaves itself out while no animal here makes anything.</s><r>Каждый столбец таблицы по порядку, с добавлением модов. Перетащите их по порядку или скройте те, которые вы не используете; меню сортировки все еще может сортироваться по скрытому. Производство не учитывает себя, а ни одно животное здесь ничего не производит.</r></e>
+  <e k="K" key="UIRethemedAnimals_ColumnsPageTip"><s>The table's columns: which show, and in what order.</s><r>Столбцы таблицы: какие отображаются и в каком порядке.</r></e>
+  <e k="K" key="UIRethemedAnimals_ConfirmOrder"><s>{0}: {1} animals. Are you sure?</s><r>{0}: {1} животные. Вы уверены?</r></e>
+  <e k="K" key="UIRethemedAnimals_Descending"><s>Descending</s><r>По убыванию</r></e>
+  <e k="K" key="UIRethemedAnimals_Details"><s>Details</s><r>Подробности</r></e>
+  <e k="K" key="UIRethemedAnimals_DetailsLayoutHint"><s>The details' parts, after the band with the animal's picture and name, which always shows: top to bottom in the column at the side, left to right in the strip at the top. Drag a row by its handle, or use the arrows, to move a part; the eye shows or hides it. Changes show in the tab at once.</s><r>Части деталей после полосы с изображением и названием животного, которые всегда отображаются: сверху вниз в столбце сбоку, слева направо в полосе вверху. Перетащите строку за ее маркер или используйте стрелки, чтобы переместить часть; глаз показывает или скрывает это. Изменения сразу отображаются на вкладке.</r></e>
+  <e k="K" key="UIRethemedAnimals_DetailsPageTip"><s>The details' parts: which show, and in what order.</s><r>Детали: какие показаны и в каком порядке.</r></e>
+  <e k="K" key="UIRethemedAnimals_FilterGroupOn"><s>{0} on</s><r>{0} вкл.</r></e>
+  <e k="K" key="UIRethemedAnimals_FilterGroupOnTip"><s>{0} of its filters are on.</s><r>{0} его фильтров включены.</r></e>
+  <e k="K" key="UIRethemedAnimals_FilterGroupTip"><s>Click to fold or open. It stays that way.</s><r>Нажмите, чтобы свернуть или открыть. Так и останется.</r></e>
+  <e k="K" key="UIRethemedAnimals_Filters"><s>Filters</s><r>Фильтры</r></e>
+  <e k="K" key="UIRethemedAnimals_FoldedFiltersTip"><s>{0} of {1} animals shown. Click to open</s><r>Показаны {0} из {1} животных. Нажмите, чтобы открыть</r></e>
+  <e k="K" key="UIRethemedAnimals_FollowDrafted"><s>Follow when drafted</s><r>Подписаться, когда будет составлен</r></e>
+  <e k="K" key="UIRethemedAnimals_FollowFieldwork"><s>Follow on field work</s><r>Следите за полевой работой</r></e>
+  <e k="K" key="UIRethemedAnimals_Going"><s>Going</s><r>Идущий</r></e>
+  <e k="K" key="UIRethemedAnimals_GoingList"><s>Next to go: {0}</s><r>Дальше: {0}</r></e>
+  <e k="K" key="UIRethemedAnimals_GoingTip"><s>How many are over a limit, so will be slaughtered when a handler is free.</s><r>Сколько из них превысило лимит, столько и будет забито, когда проводник освободится.</r></e>
+  <e k="K" key="UIRethemedAnimals_GroupAverageTip"><s>The average of the {0} animals in this group.</s><r>Среднее значение {0} животных в этой группе.</r></e>
+  <e k="K" key="UIRethemedAnimals_GroupBy"><s>Group by</s><r>Группировать по</r></e>
+  <e k="K" key="UIRethemedAnimals_GroupByTip"><s>Choose what the list's groups are.</s><r>Выберите группы списка.</r></e>
+  <e k="K" key="UIRethemedAnimals_GroupBy_Area"><s>Area</s><r>Область</r></e>
+  <e k="K" key="UIRethemedAnimals_GroupBy_Master"><s>Master</s><r>Владелец</r></e>
+  <e k="K" key="UIRethemedAnimals_GroupBy_None"><s>No groups</s><r>Нет групп</r></e>
+  <e k="K" key="UIRethemedAnimals_GroupBy_Species"><s>Species</s><r>Разновидность</r></e>
+  <e k="K" key="UIRethemedAnimals_GroupBy_Stage"><s>Life stage</s><r>Жизненный этап</r></e>
+  <e k="K" key="UIRethemedAnimals_GroupMixedTip"><s>The animals in this group differ.</s><r>Животные этой группы отличаются.</r></e>
+  <e k="K" key="UIRethemedAnimals_GroupOrderSome"><s>{0} in this group can't have it, so they stay as they are.</s><r>{0} в этой группе не может быть, поэтому они остаются такими, какие есть.</r></e>
+  <e k="K" key="UIRethemedAnimals_GroupOrderTip"><s>It's on for {0} of the {1} in this group who can have it. Click to set it for all of them.</s><r>Он включен для {0} из {1} в этой группе, у которых он может быть. Нажмите, чтобы установить его для всех.</r></e>
+  <e k="K" key="UIRethemedAnimals_GroupRowTip"><s>Click to fold or open this group.</s><r>Нажмите, чтобы свернуть или открыть эту группу.</r></e>
+  <e k="K" key="UIRethemedAnimals_GroupTickSome"><s>{0} in this group can't learn it, so they stay as they are.</s><r>{0} в этой группе не могут этому научиться, поэтому остаются такими, какие есть.</r></e>
+  <e k="K" key="UIRethemedAnimals_GroupTickTip"><s>{0} of {1} in this group who can learn it are being taught it. Click to set it for all of them.</s><r>{0} из {1} в этой группе, которые могут этому научиться, обучаются этому. Нажмите, чтобы установить его для всех.</r></e>
+  <e k="K" key="UIRethemedAnimals_Group_Age"><s>Age</s><r>Возраст</r></e>
+  <e k="K" key="UIRethemedAnimals_Group_Areas"><s>Kept in</s><r>Хранится в</r></e>
+  <e k="K" key="UIRethemedAnimals_Group_Kinds"><s>Animals</s><r>Животные</r></e>
+  <e k="K" key="UIRethemedAnimals_Group_Orders"><s>Orders</s><r>Заказы</r></e>
+  <e k="K" key="UIRethemedAnimals_Group_Sex"><s>Sex</s><r>Секс</r></e>
+  <e k="K" key="UIRethemedAnimals_Group_Traits"><s>Traits</s><r>Функции</r></e>
+  <e k="K" key="UIRethemedAnimals_Handler"><s>Handler</s><r>Обработчик</r></e>
+  <e k="K" key="UIRethemedAnimals_HandlerAway"><s>{0} isn't on this map.</s><r>{0} нет на этой карте.</r></e>
+  <e k="K" key="UIRethemedAnimals_HandlerClickTip"><s>Click to choose who trains it.</s><r>Нажмите, чтобы выбрать, кто его тренирует.</r></e>
+  <e k="K" key="UIRethemedAnimals_HandlerDisabled"><s>{0} can never handle animals.</s><r>{0} никогда не умеет обращаться с животными.</r></e>
+  <e k="K" key="UIRethemedAnimals_HandlerGone"><s>{0}, who trained {1}, is gone. Anyone can train it again.</s><r>{0}, который тренировал {1}, больше нет. Любой может тренировать его снова.</r></e>
+  <e k="K" key="UIRethemedAnimals_HandlerNotAssigned"><s>{0} doesn't have Handling on in the Work tab.</s><r>{0} не имеет параметра «Обработка» на вкладке «Работа».</r></e>
+  <e k="K" key="UIRethemedAnimals_HandlerNote"><s>{0} {1} · trains {2}</s><r>{0} {1} · поезда {2}</r></e>
+  <e k="K" key="UIRethemedAnimals_HandlerTip"><s>Only {0} trains it, so its bond and the work go to them. Ordering someone else to train it still works.</s><r>Только {0} тренирует его, поэтому его связь и работа достаются им. Приказать кому-то обучать его все еще работает.</r></e>
+  <e k="K" key="UIRethemedAnimals_HandlerTooLow"><s>{0} has Animals {1}, and it takes {2}.</s><r>В {0} есть Животные {1}, а требуется {2}.</r></e>
+  <e k="K" key="UIRethemedAnimals_HandlerTooLowSome"><s>{0} lacks the Animals skill for {1} of these {2}.</s><r>{0} не хватает навыка «Животные» для {1} из этих {2}.</r></e>
+  <e k="K" key="UIRethemedAnimals_HandlingBest"><s>Your best handler, {0}, has {1}.</s><r>У вашего лучшего хэндлера {0} есть {1}.</r></e>
+  <e k="K" key="UIRethemedAnimals_HandlingNone"><s>No colonist here can handle animals.</s><r>Ни один колонист здесь не умеет обращаться с животными.</r></e>
+  <e k="K" key="UIRethemedAnimals_HandlingShort"><s>Your best handler, {0}, has only {1}.</s><r>У вашего лучшего хендлера {0} есть только {1}.</r></e>
+  <e k="K" key="UIRethemedAnimals_HandlingTip"><s>It takes Animals {0} to handle. Its wildness is {1}.</s><r>Чтобы справиться, требуются Животные {0}. Его дикость равна {1}.</r></e>
+  <e k="K" key="UIRethemedAnimals_HealthTip"><s>How close this animal is to full health.</s><r>Насколько близко это животное к полному здоровью.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help"><s>Help</s><r>Помощь</r></e>
+  <e k="K" key="UIRethemedAnimals_HelpTip"><s>Every click, key and mark in the tab, explained.</s><r>Каждый щелчок, клавиша и отметка на вкладке объяснены.</r></e>
+  <e k="K" key="UIRethemedAnimals_HelpTitle"><s>Animals tab help</s><r>Справка по вкладке «Животные»</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_AgeTag"><s>Age tag</s><r>Возрастной тег</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_AgeTagDoes"><s>Where it is in its life, from teal while young to red past its life expectancy. Hover for more.</s><r>Где он находится в своей жизни: от бирюзового в молодости до красного после ожидаемой продолжительности жизни. Наведите указатель мыши, чтобы увидеть больше.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_AreaCell"><s>Area</s><r>Область</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_AreaCellDoes"><s>Picks where it may go. Hover to see the area on the map.</s><r>Выбирает, куда это может пойти. Наведите курсор, чтобы увидеть местность на карте.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_BatchAsk"><s>Slaughter or release for several</s><r>Убой или выпуск нескольких</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_BatchAskDoes"><s>Asks first, as it can't be undone.</s><r>Спрашивает первым, так как это нельзя отменить.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_BatchClear"><s>Reset button</s><r>Кнопка сброса</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_BatchClearDoes"><s>Clears the selection.</s><r>Очищает выбор.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_BatchDash"><s>Dash in its row</s><r>Дэш в своем ряду</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_BatchDashDoes"><s>Those selected differ there.</s><r>Там выбранные отличаются.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_BatchFold"><s>Click its heading</s><r>Нажмите на его заголовок</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_BatchFoldDoes"><s>Folds the row away, or opens it.</s><r>Складывает строку или открывает ее.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_BatchHeading"><s>Its heading's buttons</s><r>Кнопки его заголовка</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_BatchHeadingDoes"><s>Set the area, master, handler, medical care, or training and orders for everyone selected.</s><r>Установите территорию, мастера, хендлера, медицинское обслуживание или обучение и заказы для всех выбранных.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_BatchNotch"><s>Notch on a checkbox</s><r>Вырез на флажке</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_BatchNotchDoes"><s>Some of those selected have it, but not all.</s><r>У некоторых из отобранных оно есть, но не у всех.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_BatchOwn"><s>An animal's own controls</s><r>Собственный контроль животного</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_BatchOwnDoes"><s>Only ever change that animal.</s><r>Только когда-нибудь меняйте это животное.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_BatchPickAll"><s>Select all</s><r>Выбрать все</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_BatchPickAllDoes"><s>With none selected, selects every animal shown.</s><r>Если ничего не выбрано, выбирается каждое отображаемое животное.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_BatchRow"><s>Its row</s><r>Его ряд</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_BatchRowDoes"><s>Sets a training or order checkbox, the medical care or the area for everyone selected who can have it.</s><r>Устанавливает флажок обучения или заказа, медицинское обслуживание или территорию для всех выбранных, кто может его получить.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_BatchSwitch"><s>Switch by the list's name</s><r>Переключение по названию списка</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_BatchSwitchDoes"><s>Turns the checkboxes and Batch changes on or off.</s><r>Включает или выключает флажки и пакетные изменения.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_CardCorners"><s>Gallery card corners</s><r>Уголки карточки галереи</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_CardCornersDoes"><s>Its sex at the top left. Pregnant and bonded at the top right.</s><r>Секс вверху слева. Беременная и связанная в правом верхнем углу.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_Controls"><s>Clicks and keys</s><r>Щелчки и клавиши</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_FilterGroups"><s>Click a filter group's heading</s><r>Щелкните заголовок группы фильтров.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_FilterGroupsDoes"><s>Folds it away, or opens it. A green count says how many of its filters are on.</s><r>Складывает или открывает. Зеленый счетчик показывает, сколько фильтров включено.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_Filters"><s>Filter chips</s><r>Фильтрующие чипы</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_FiltersDoes"><s>Show only the animals that match. Any chip in a group lets an animal through, and it must get through every group.</s><r>Покажите только подходящих животных. Любая фишка в группе пропускает животное, и оно должно пройти через каждую группу.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_Fold"><s>Arrow on a panel's title bar</s><r>Стрелка в строке заголовка панели</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_FoldDoes"><s>Folds the filters or details to a strip, giving the table their width.</s><r>Складывает фильтры или детали в полоску, придавая таблице их ширину.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_FoldTip"><s>Click to fold or open.</s><r>Нажмите, чтобы свернуть или открыть.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_Gear"><s>Gear</s><r>Механизм</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_GearDoes"><s>Opens the settings: size, panels, groups, columns and the details' parts.</s><r>Открывает настройки: размер, панели, группы, столбцы и части деталей.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_Glow"><s>Glow at the right end</s><r>Свечение в правом конце</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_GlowDoes"><s>Marked for slaughter, or to be released. With both, it's split in two.</s><r>Отмечено для убоя или освобождения. В обоих случаях он разделен на две части.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_GroupArea"><s>An area's group</s><r>Группа областей</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_GroupAreaDoes"><s>Wears the area's colour.</s><r>Носит цвет местности.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_GroupBy"><s>Group by, in the sort menu</s><r>Группировать по в меню сортировки</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_GroupByDoes"><s>Groups the animals by species, area, master or life stage, or not at all.</s><r>Группирует животных по видам, ареалу, хозяину или жизненному этапу или не группирует вообще.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_GroupCheck"><s>Check at its name's end</s><r>Проверьте конец имени</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_GroupCheckDoes"><s>Selects every animal in it, or drops them if they all are.</s><r>Выбирает каждое животное в нем или удаляет их, если они все есть.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_GroupClick"><s>Click a group</s><r>Щелкните группу</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_GroupClickDoes"><s>Folds it away, or opens it. It stays that way.</s><r>Складывает или открывает. Так и останется.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_GroupControls"><s>Checkboxes and buttons on a group</s><r>Флажки и кнопки в группе</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_GroupControlsDoes"><s>Set training, orders, medical care or the area for every animal in the group.</s><r>Установите обучение, порядок, медицинское обслуживание или территорию для каждого животного в группе.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_GroupCount"><s>Number on its picture</s><r>Номер на картинке</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_GroupCountDoes"><s>How many animals it holds.</s><r>Сколько животных в нем содержится.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_GroupKind"><s>Handling and Trainability</s><r>Управляемость и обучаемость</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_GroupKindDoes"><s>What's the same for every animal of a kind, once on its species' card. Show these columns in the settings' column editor.</s><r>Что одинаково для каждого животного одного вида, однажды занесенного на карту его вида. Покажите эти столбцы в редакторе столбцов настроек.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_GroupLevels"><s>Numbers in its columns</s><r>Числа в его столбцах</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_GroupLevelsDoes"><s>The average of its animals.</s><r>Среднее среди животных.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_GroupLit"><s>Lit card</s><r>Горящая карта</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_GroupLitDoes"><s>Every animal in it is selected. A green outline means some are.</s><r>Каждое животное в нем выбрано. Зеленый контур означает, что некоторые из них есть.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_GroupTally"><s>Small icons under its name</s><r>Маленькие значки под названием</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_GroupTallyDoes"><s>How many are male, female, young, pregnant and bonded.</s><r>Сколько мужчин, женщин, молодых, беременных и связанных.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_HandlerPick"><s>Handler, in the details</s><r>Хендлер, в деталях</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_HandlerPickDoes"><s>Picks the one colonist who trains it. Others won't, unless you order them to.</s><r>Выбирает одного колониста, который его обучает. Другие не будут этого делать, если вы им не прикажете.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_HandlerRed"><s>Handler in red</s><r>Хэндлер в красном</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_HandlerRedDoes"><s>Its handler can't train it now. Hover to see why. An alert lists them too.</s><r>Его обработчик сейчас не может его обучить. Наведите курсор, чтобы узнать, почему. В оповещении они тоже перечислены.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_HeadClick"><s>Click a heading</s><r>Щелкните заголовок</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_HeadClickDoes"><s>Sorts by it, most first, or names from A. Click again to reverse it, and a third time to reset.</s><r>Сортировка по нему, по началу или по именам из A. Нажмите еще раз, чтобы отменить сортировку, и третий раз, чтобы сбросить.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_HeadRight"><s>Right-click a heading</s><r>Щелкните правой кнопкой мыши заголовок</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_HeadRightDoes"><s>Sorts the other way round first.</s><r>Сначала сортируется наоборот.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_Levels"><s>Numbers over bars</s><r>Числа над полосами</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_LevelsDoes"><s>Health and food: green when fine, then yellow and red. Production turns green when it's ready.</s><r>Здоровье и еда: зеленый, когда все в порядке, затем желтый и красный. Производство становится зеленым, когда оно готово.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_Marks"><s>What you see</s><r>Что ты видишь</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_MedicalCell"><s>Medical care icon</s><r>Значок медицинской помощи</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_MedicalCellDoes"><s>Picks the medical care it gets.</s><r>Выбирает медицинскую помощь, которую получает.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_NextToGo"><s>Next to go tag</s><r>Следующий тег</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_NextToGoDoes"><s>Over an auto-slaughter limit. It's slaughtered when a handler is free.</s><r>Превышение лимита автоубоя. Его забивают, когда проводник свободен.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_OrderSterile"><s>Sterile mark under Orders</s><r>Стерильная отметка под Заказами</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_OrderSterileDoes"><s>It's sterile already, so it has no checkbox to sterilize it.</s><r>Он уже стерилен, поэтому у него нет флажка для его стерилизации.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_OrderTick"><s>Order checkbox</s><r>Флажок заказа</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_OrderTickDoes"><s>Turns an order on or off, such as slaughter or release. Drag down a column of them to set it for every animal you pass.</s><r>Включает или отключает приказ, например забой или выпуск. Перетащите столбец из них вниз, чтобы установить его для каждого животного, мимо которого вы проходите.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_PageAnimals"><s>Animals</s><r>Животные</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_PageBatch"><s>Batch changes</s><r>Пакетные изменения</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_PageGeneral"><s>General</s><r>Общий</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_PageGroups"><s>Groups</s><r>Группы</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_Panels"><s>Panels</s><r>Панели</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_RowClick"><s>Click an animal</s><r>Нажмите на животное</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_RowClickBatch"><s>Click an animal</s><r>Нажмите на животное</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_RowClickBatchDoes"><s>Selects just it, and shows it in the details. Clicking a selected one clears the selection.</s><r>Выделяет только его и показывает в деталях. Щелчок по выбранному очищает выбор.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_RowClickDoes"><s>Selects just it, and shows it in the details.</s><r>Выделяет только его и показывает в деталях.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_RowCtrl"><s>Ctrl + click</s><r>Ctrl + щелчок</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_RowCtrlDoes"><s>Adds it to the selection, or takes it out.</s><r>Добавляет его в выделение или удаляет.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_RowDouble"><s>Double-click</s><r>Дважды щелкните</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_RowDoubleDoes"><s>Goes to it on the map.</s><r>Идет к нему по карте.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_RowDrag"><s>Drag over animals</s><r>Перетащите животных</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_RowDragDoes"><s>Selects them all. Hold Ctrl to add them to the selection. Near the list's top or bottom, it scrolls.</s><r>Выбирает их всех. Удерживайте Ctrl, чтобы добавить их к выделению. В верхней или нижней части списка он прокручивается.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_RowRight"><s>Right-click</s><r>Щелкните правой кнопкой мыши</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_RowRightDoes"><s>Opens its menu: go to it, rename it, or open its info card.</s><r>Открывает его меню: перейдите к нему, переименуйте его или откройте его информационную карточку.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_RowShift"><s>Shift + click</s><r>Shift + щелчок</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_RowShiftDoes"><s>Selects every animal from the last one you clicked.</s><r>Выбирает каждое животное из последнего, на которое вы щелкнули.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_RowTick"><s>Checkbox at the start</s><r>Флажок в начале</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_RowTickDoes"><s>Selects it. Drag down to select several, or use the heading's to select every animal shown.</s><r>Выбирает его. Перетащите вниз, чтобы выбрать несколько, или используйте заголовок, чтобы выбрать каждое показанное животное.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_Search"><s>Search</s><r>Поиск</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_SearchDoes"><s>Finds animals by name, kind, master, area or trait.</s><r>Находит животных по имени, виду, хозяину, местности или признаку.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_SlotColour"><s>Slot colour</s><r>Цвет слота</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_SlotColourDoes"><s>Green is doing well, yellow is hurt, and red is marked to go.</s><r>У зеленого все хорошо, у желтого болит, а красный готов уйти.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_SortMenu"><s>Sort button</s><r>Кнопка сортировки</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_SortMenuDoes"><s>Sorts by any column, hidden ones too, picks which way round, and what to group by.</s><r>Сортирует по любому столбцу, в том числе скрытому, выбирает, в каком направлении и по чему группировать.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_Sorting"><s>Sorting and search</s><r>Сортировка и поиск</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_Tags"><s>Trait tags</s><r>Теги черт</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_TagsDoes"><s>Traits and the like, from other mods, in a column of their own. Green helps and yellow hurts. Hover one to see what it does.</s><r>Черты и тому подобное из других модов в отдельной колонке. Зеленый помогает, а желтый вредит. Наведите курсор на один из них, чтобы увидеть, что он делает.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_TrainFaint"><s>Faint training icon</s><r>Слабый значок тренировки</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_TrainFaintDoes"><s>Being taught, not learned yet. The bar along its foot is how far along.</s><r>Учат, но еще не научились. Планка вдоль ее подножия - это насколько далеко.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_TrainTick"><s>Training checkbox</s><r>Флажок «Обучение»</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_TrainTickDoes"><s>Teaches it, or stops. Drag down a column of them to set it for every animal you pass.</s><r>Учит этому или прекращает. Перетащите столбец из них вниз, чтобы установить его для каждого животного, мимо которого вы проходите.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_TraitChips"><s>Trait chips</s><r>Чип-линия</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_TraitChipsDoes"><s>Click once for animals with it, again for those without it, and again to stop.</s><r>Нажмите один раз для животных с ним, еще раз для животных без него и еще раз, чтобы остановиться.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_View"><s>Table and gallery buttons</s><r>Кнопки таблицы и галереи</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_ViewDoes"><s>Show the animals as rows or as picture cards.</s><r>Покажите животных рядами или карточками с картинками.</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_Windows"><s>Auto-slaughter, Manage areas</s><r>Автозабой, Управление территориями</r></e>
+  <e k="K" key="UIRethemedAnimals_Help_WindowsDoes"><s>Open the game's windows, in the theme.</s><r>Откройте окна игры, в теме.</r></e>
+  <e k="K" key="UIRethemedAnimals_InfoCard"><s>Info card</s><r>Информационная карта</r></e>
+  <e k="K" key="UIRethemedAnimals_InfoCardTip"><s>Open the game's info card for this animal.</s><r>Откройте информационную карточку игры для этого животного.</r></e>
+  <e k="K" key="UIRethemedAnimals_KindTip"><s>Show only {0}, so the buttons under the list act on all of them.</s><r>Показывать только {0}, чтобы кнопки под списком действовали на все из них.</r></e>
+  <e k="K" key="UIRethemedAnimals_Locate"><s>Go to on the map</s><r>Перейти на карту</r></e>
+  <e k="K" key="UIRethemedAnimals_LocateTip"><s>Close this tab and go to this animal on the map.</s><r>Закройте эту вкладку и перейдите к этому животному на карте.</r></e>
+  <e k="K" key="UIRethemedAnimals_ManageAreasTip"><s>Make, rename, recolour and remove the areas you can keep animals to.</s><r>Создавайте, переименовывайте, перекрашивайте и удаляйте места, где вы можете держать животных.</r></e>
+  <e k="K" key="UIRethemedAnimals_Mark_Culled"><s>Next to go</s><r>Дальше идти</r></e>
+  <e k="K" key="UIRethemedAnimals_Mark_CulledTip"><s>Over an auto-slaughter limit: a handler will slaughter this animal when free.</s><r>Превышение лимита автоматического убоя: проводник зарежет это животное, когда оно будет освобождено.</r></e>
+  <e k="K" key="UIRethemedAnimals_Mark_Release"><s>Release</s><r>Выпускать</r></e>
+  <e k="K" key="UIRethemedAnimals_Mark_ReleaseTip"><s>Marked to be released to the wild.</s><r>Отмечен для выпуска в дикую природу.</r></e>
+  <e k="K" key="UIRethemedAnimals_Mark_Slaughter"><s>Slaughter</s><r>Убой</r></e>
+  <e k="K" key="UIRethemedAnimals_Mark_SlaughterTip"><s>Marked for slaughter.</s><r>Отмечено для убоя.</r></e>
+  <e k="K" key="UIRethemedAnimals_Mark_Unmarked"><s>No orders</s><r>Нет заказов</r></e>
+  <e k="K" key="UIRethemedAnimals_Mark_UnmarkedTip"><s>Not marked for anything, and under every auto-slaughter limit.</s><r>Ничем не отмечены и под каждым лимитом автоубоя.</r></e>
+  <e k="K" key="UIRethemedAnimals_MasterNoneNote"><s>Follows no one</s><r>Никого не следует</r></e>
+  <e k="K" key="UIRethemedAnimals_MasterNote"><s>{0} {1} · master of {2}</s><r>{0} {1} · мастер {2}</r></e>
+  <e k="K" key="UIRethemedAnimals_MasterSome"><s>Can handle {0} of these {1} animals. The others stay as they are.</s><r>Может справиться с {0} из этих {1} животных. Остальные остаются такими, как есть.</r></e>
+  <e k="K" key="UIRethemedAnimals_MasterTip"><s>Click to choose who this animal follows.</s><r>Нажмите, чтобы выбрать, за кем следует это животное.</r></e>
+  <e k="K" key="UIRethemedAnimals_MedicalTip"><s>Click to choose the medical care this animal gets.</s><r>Нажмите, чтобы выбрать медицинскую помощь, которую получит это животное.</r></e>
+  <e k="K" key="UIRethemedAnimals_MenuAnimals"><s>{0} animals</s><r>{0} животные</r></e>
+  <e k="K" key="UIRethemedAnimals_Menu_CareLevel"><s>Care level</s><r>Уровень ухода</r></e>
+  <e k="K" key="UIRethemedAnimals_Menu_Colonists"><s>Colonists</s><r>Колонисты</r></e>
+  <e k="K" key="UIRethemedAnimals_Menu_Mixed"><s>Mixed</s><r>Смешанный</r></e>
+  <e k="K" key="UIRethemedAnimals_Menu_Obedient"><s>{0} of {1} obedient</s><r>{0} из {1} послушный</r></e>
+  <e k="K" key="UIRethemedAnimals_Menu_Orders"><s>Orders</s><r>Заказы</r></e>
+  <e k="K" key="UIRethemedAnimals_Menu_Training"><s>Training</s><r>Обучение</r></e>
+  <e k="K" key="UIRethemedAnimals_ModName"><s>UI Rethemed - Animals</s><r>Обновленный интерфейс — Животные</r></e>
+  <e k="K" key="UIRethemedAnimals_Name"><s>Name</s><r>Имя</r></e>
+  <e k="K" key="UIRethemedAnimals_NextToGo"><s>Next to go</s><r>Дальше идти</r></e>
+  <e k="K" key="UIRethemedAnimals_NoAnimals"><s>The colony has no animals here yet.</s><r>В колонии пока животных нет.</r></e>
+  <e k="K" key="UIRethemedAnimals_NoHandlerAnimals"><s>None of these animals can be trained.</s><r>Ни одно из этих животных не подлежит дрессировке.</r></e>
+  <e k="K" key="UIRethemedAnimals_NoLimitsShown"><s>Nothing to show. Turn off &quot;Only animals you have&quot; or search for one.</s><r>Нечего показывать. Отключите параметр «Только животные, которые у вас есть» или найдите его.</r></e>
+  <e k="K" key="UIRethemedAnimals_NoLimitsTip"><s>No limits are set on this map.</s><r>На этой карте не установлены ограничения.</r></e>
+  <e k="K" key="UIRethemedAnimals_NoMaster"><s>No master</s><r>Нет мастера</r></e>
+  <e k="K" key="UIRethemedAnimals_NoOrder"><s>None of these animals can have this.</s><r>Ни у одного из этих животных такого быть не может.</r></e>
+  <e k="K" key="UIRethemedAnimals_NoTrainedAnimals"><s>None of these animals have learned obedience.</s><r>Ни одно из этих животных не научилось послушанию.</r></e>
+  <e k="K" key="UIRethemedAnimals_NoneShown"><s>No animals match these filters.</s><r>Ни одно животное не соответствует этим фильтрам.</r></e>
+  <e k="K" key="UIRethemedAnimals_NotHandler"><s>{1} is {0}'s handler</s><r>{1} — обработчик {0}</r></e>
+  <e k="K" key="UIRethemedAnimals_OneAnimal"><s>1 animal</s><r>1 животное</r></e>
+  <e k="K" key="UIRethemedAnimals_OnlyOwned"><s>Only animals you have</s><r>Только животные у тебя есть</r></e>
+  <e k="K" key="UIRethemedAnimals_OnlyOwnedTip"><s>List only the animals the colony has here or has limits set for. A search still finds every animal.</s><r>Перечислите только животных, которые есть в колонии или для которых установлены ограничения. Поиски все еще находят каждое животное.</r></e>
+  <e k="K" key="UIRethemedAnimals_OpenSettingsTip"><s>Size the Animals tab, choose its panels and where its details go, and its columns.</s><r>Измените размер вкладки «Животные», выберите ее панели, расположение ее деталей и столбцы.</r></e>
+  <e k="K" key="UIRethemedAnimals_Part_Bonds"><s>Bonds</s><r>Облигации</r></e>
+  <e k="K" key="UIRethemedAnimals_Part_BondsTip"><s>The colonists it's bonded to.</s><r>Колонисты, с которыми он связан.</r></e>
+  <e k="K" key="UIRethemedAnimals_Part_Cards"><s>Cards from other mods</s><r>Карты из других модов</r></e>
+  <e k="K" key="UIRethemedAnimals_Part_CardsTip"><s>What other mods show about an animal, such as its traits, a card for each.</s><r>Что другие моды показывают о животном, например его черты, карта для каждого.</r></e>
+  <e k="K" key="UIRethemedAnimals_Part_Condition"><s>Condition</s><r>Состояние</r></e>
+  <e k="K" key="UIRethemedAnimals_Part_ConditionTip"><s>Its age, health, food and rest.</s><r>Это возраст, здоровье, питание и отдых.</r></e>
+  <e k="K" key="UIRethemedAnimals_Part_Orders"><s>Care and orders</s><r>Уход и порядки</r></e>
+  <e k="K" key="UIRethemedAnimals_Part_OrdersTip"><s>Its medical care, its master and every order the table has a tick for.</s><r>Своё медицинское обслуживание, свой хозяин и каждый заказ, которому стоит стол, отмечен галочкой.</r></e>
+  <e k="K" key="UIRethemedAnimals_Part_Production"><s>Production</s><r>Производство</r></e>
+  <e k="K" key="UIRethemedAnimals_Part_ProductionTip"><s>The wool, milk or eggs it makes, and how far on they are.</s><r>Шерсть, молоко или яйца, которые он производит, и насколько далеко они продвинулись.</r></e>
+  <e k="K" key="UIRethemedAnimals_Part_Training"><s>Training</s><r>Обучение</r></e>
+  <e k="K" key="UIRethemedAnimals_Part_TrainingTip"><s>Everything it can be taught, with a tick for each and its steps.</s><r>Всему, чему его можно научить, с галочкой для каждого и его шагов.</r></e>
+  <e k="K" key="UIRethemedAnimals_Part_Worth"><s>Upkeep and worth</s><r>Содержание и ценность</r></e>
+  <e k="K" key="UIRethemedAnimals_Part_WorthTip"><s>What it eats in a day, what it's worth and how wild it is.</s><r>Что он ест за день, сколько стоит и насколько он дикий.</r></e>
+  <e k="K" key="UIRethemedAnimals_PenAnimals"><s>Pen animals</s><r>Животные в загоне</r></e>
+  <e k="K" key="UIRethemedAnimals_PenAnimalsTip"><s>Farm animals, handled with rope and kept in pens. Areas don't apply to them.</s><r>Сельскохозяйственные животные, которых обрабатывают веревками и содержат в загонах. Районы к ним не относятся.</r></e>
+  <e k="K" key="UIRethemedAnimals_PickAll"><s>Select all {0}</s><r>Выбрать все {0}</r></e>
+  <e k="K" key="UIRethemedAnimals_PickAllTick"><s>Select every animal shown</s><r>Выберите каждое показанное животное</r></e>
+  <e k="K" key="UIRethemedAnimals_PickAllTickTip"><s>Select every animal shown, or none if they all are.</s><r>Выберите каждое показанное животное или ни одного, если они все.</r></e>
+  <e k="K" key="UIRethemedAnimals_PickAllTip"><s>Select every animal shown, to change them all at once.</s><r>Выберите каждое показанное животное, чтобы изменить их все одновременно.</r></e>
+  <e k="K" key="UIRethemedAnimals_PickAnimal"><s>Pick an animal to see more.</s><r>Выберите животное, чтобы увидеть больше.</r></e>
+  <e k="K" key="UIRethemedAnimals_PickGroup"><s>Select all of these</s><r>Выберите все это</r></e>
+  <e k="K" key="UIRethemedAnimals_PickGroupTip"><s>Select every animal in this group, to change them together. Click again to drop them.</s><r>Выберите каждое животное в этой группе, чтобы изменить их вместе. Нажмите еще раз, чтобы удалить их.</r></e>
+  <e k="K" key="UIRethemedAnimals_PickTick"><s>Select</s><r>Выбирать</r></e>
+  <e k="K" key="UIRethemedAnimals_PickTickTip"><s>Select to change with the others selected, in Batch changes under the list. Shift-click selects a run. Drag down the checkboxes to select many.</s><r>Выберите, чтобы изменить параметры вместе с остальными выбранными, в разделе «Пакетные изменения» под списком. Shift-щелчок выбирает прогон. Перетащите флажки вниз, чтобы выбрать много.</r></e>
+  <e k="K" key="UIRethemedAnimals_RandomizeTip"><s>Pick a new name at random.</s><r>Выберите новое имя наугад.</r></e>
+  <e k="K" key="UIRethemedAnimals_Rename"><s>Rename</s><r>Переименовать</r></e>
+  <e k="K" key="UIRethemedAnimals_RenameTip"><s>Give this animal a new name.</s><r>Дайте этому животному новое имя.</r></e>
+  <e k="K" key="UIRethemedAnimals_Reset"><s>Clear filters</s><r>Очистить фильтры</r></e>
+  <e k="K" key="UIRethemedAnimals_ResetColumns"><s>Reset columns</s><r>Сбросить столбцы</r></e>
+  <e k="K" key="UIRethemedAnimals_ResetColumnsConfirm"><s>Put every column back where the game has it, and show them all?</s><r>Вернуть все столбцы туда, где они есть в игре, и показать их всем?</r></e>
+  <e k="K" key="UIRethemedAnimals_ResetColumnsNothing"><s>The columns are already as the game has them.</s><r>Столбцы уже такие, какие есть в игре.</r></e>
+  <e k="K" key="UIRethemedAnimals_ResetColumnsTip"><s>Put every column back where the game has it, and show them all.</s><r>Верните каждый столбец туда, где он есть в игре, и покажите им все.</r></e>
+  <e k="K" key="UIRethemedAnimals_ResetDetails"><s>Reset details</s><r>Сбросить данные</r></e>
+  <e k="K" key="UIRethemedAnimals_ResetDetailsConfirm"><s>Put the details' parts back in their usual order, and show them all?</s><r>Расставить детали деталей в обычном порядке и показать их всем?</r></e>
+  <e k="K" key="UIRethemedAnimals_ResetDetailsNothing"><s>The details' parts are already as they come.</s><r>Детали уже такие, какие они есть.</r></e>
+  <e k="K" key="UIRethemedAnimals_ResetDetailsTip"><s>Put the details' parts back in their usual order, and show them all.</s><r>Расположите детали деталей в обычном порядке и покажите их все.</r></e>
+  <e k="K" key="UIRethemedAnimals_ResetTip"><s>Show every animal again.</s><r>Покажите каждое животное еще раз.</r></e>
+  <e k="K" key="UIRethemedAnimals_RowPickedTip"><s>Click to clear the selection: Ctrl drops just this one, Shift adds a run. Double-click to go to it, right-click for more.</s><r>Нажмите, чтобы очистить выделение: Ctrl удаляет только этот, Shift добавляет прогон. Дважды щелкните, чтобы перейти к нему, щелкните правой кнопкой мыши, чтобы увидеть больше.</r></e>
+  <e k="K" key="UIRethemedAnimals_RowTip"><s>Click to select just it: Ctrl adds or drops one, Shift adds a run. Drag over others to select them too. Double-click to go to it, right-click for more.</s><r>Нажмите, чтобы выбрать только его: Ctrl добавляет или удаляет один, Shift добавляет прогон. Перетащите другие, чтобы выбрать их. Дважды щелкните, чтобы перейти к нему, щелкните правой кнопкой мыши, чтобы увидеть больше.</r></e>
+  <e k="K" key="UIRethemedAnimals_Search"><s>Search</s><r>Поиск</r></e>
+  <e k="K" key="UIRethemedAnimals_SearchFound"><s>{0} found</s><r>{0} найдено</r></e>
+  <e k="K" key="UIRethemedAnimals_SearchHint"><s>Search animals...</s><r>Найдите животных...</r></e>
+  <e k="K" key="UIRethemedAnimals_SearchTip"><s>Looks through each animal's name, kind, master and area. Every word must match.</s><r>Просматривает имя, вид, хозяина и территорию каждого животного. Каждое слово должно совпадать.</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_AnimalsTab"><s>Animals tab</s><r>Вкладка «Животные»</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_AnimalsTabTip"><s>Show the themed Animals tab in place of the game's.</s><r>Покажите тематическую вкладку «Животные» вместо игры.</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_BatchChangesTip"><s>A checkbox on each animal to select it, and the Batch changes section under the list, to change those selected together. Turned off, both go.</s><r>Флажок для каждого животного, чтобы выбрать его, и раздел «Пакетные изменения» под списком, чтобы изменить выбранные вместе. Выключил, оба идут.</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_Details"><s>Details</s><r>Подробности</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_DetailsAbove"><s>Details at the top</s><r>Подробности вверху</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_DetailsAboveTip"><s>Shows the details as a strip along the top of the tab, laid out from left to right, in place of a column beside the table. The table gets its width.</s><r>Показывает подробные сведения в виде полосы в верхней части вкладки, расположенной слева направо, вместо столбца рядом с таблицей. Таблица получает свою ширину.</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_DetailsCard"><s>Details</s><r>Подробности</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_DetailsCompact"><s>Compact mode</s><r>Компактный режим</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_DetailsCompactTip"><s>Makes the title bar and the details one block, only as wide as the details need, standing on the filters and the table, so the map shows beside it. Off, the strip runs across the whole tab, its cards stretched to fill it.</s><r>Объединяет строку заголовка и подробную информацию в один блок, шириной ровно столько, сколько требуется для подробной информации, размещается на фильтрах и в таблице, поэтому карта отображается рядом с ним. Выключено: полоса проходит по всей вкладке, а карточки растягиваются, заполняя ее.</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_DetailsFold"><s>Only while hovering or picked</s><r>Только при наведении или выборе</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_DetailsFoldSummary"><s>{0}, on hover</s><r>{0}, при наведении</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_DetailsFoldTip"><s>The details show the animal under the mouse. With none under it, they keep showing the animal you picked last; with none picked, they close, and the tab gives up their room so more of the map shows. The table doesn't move as they come and go, and they stay while the mouse is on them.</s><r>Детали показывают животное под мышкой. Если под ним ничего нет, они продолжают показывать животное, которое вы выбрали последним; если ничего не выбрано, они закрываются, и вкладка освобождает свое место, поэтому отображается большая часть карты. Стол не двигается, когда они приходят и уходят, и остаются, пока на них находится мышь.</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_DetailsHeightName"><s>Strip height</s><r>Высота полосы</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_DetailsHeightTip"><s>How tall the details strip is. It gives way where the window is too short to keep room for the table under it.</s><r>Насколько высока полоса деталей. Он уступает место там, где окно слишком короткое, чтобы под ним можно было разместить стол.</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_DetailsSide"><s>At the side</s><r>В стороне</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_DetailsTip"><s>Show the picked animal's details on the right. The arrow on their title bar folds them to a strip, and they leave themselves off when the window is too narrow.</s><r>Покажите информацию о выбранном животном справа. Стрелка в строке заголовка сворачивает их в полоску, и они отключаются, когда окно становится слишком узким.</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_DetailsTop"><s>At the top</s><r>Наверху</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_DetailsTopCompact"><s>At the top, compact</s><r>Вверху компактный</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_Filters"><s>Filters</s><r>Фильтры</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_FiltersTip"><s>Show the filters on the left. The arrow on their title bar folds them to a strip, and they leave themselves off when the window is too narrow.</s><r>Показать фильтры слева. Стрелка в строке заголовка сворачивает их в полоску, и они отключаются, когда окно становится слишком узким.</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_FitToAnimals"><s>Height fits the animals</s><r>Высота подходит животным.</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_FitToAnimalsTip"><s>Make the Animals tab only as tall as its animals need, as the game's own is. It sits on the bottom bar, grows upwards as animals join and shrinks as they leave. The height above is the most it grows to, and past that the list scrolls.
+
+Searching, filtering and folding groups don't change its height, so nothing moves under the mouse.</s><r>Сделайте вкладку «Животные» настолько высокой, насколько это необходимо животным, как и в игре. Он расположен на нижней панели, растет вверх, когда животные присоединяются, и сжимается, когда они уходят. Высота выше — это максимальная высота, до которой он растет, и далее список прокручивается.
+
+Поиск, фильтрация и свертывание групп не меняют его высоту, поэтому ничто не перемещается под курсором мыши.</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_GroupControls"><s>Controls on group cards</s><r>Элементы управления на групповых карточках</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_GroupControlsTip"><s>Put the training and order checkboxes, the medical care and the area on each group's card, to set them for every animal in the group. Grouped by species, that's every animal of a kind.</s><r>Поставьте флажки «Обучение и заказ», «Медицинская помощь» и «Зона» на карточке каждой группы, чтобы установить их для каждого животного в группе. Сгруппированные по видам, это все животные своего рода.</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_Grouped"><s>Group the animals</s><r>Сгруппируйте животных</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_GroupedTip"><s>Put the animals under a card for each species, area, master or life stage, picked in the sort menu. Each card folds with a click. Turn it off for one long list of every animal, as in the game's own tab.</s><r>Поместите животных под карту каждого вида, территории, хозяина или жизненного этапа, выбранных в меню сортировки. Каждая карточка складывается одним щелчком. Отключите его, чтобы получить один длинный список каждого животного, как на вкладке игры.</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_List"><s>List</s><r>Список</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_Opacity"><s>Background opacity</s><r>Непрозрачность фона</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_OpacityTip"><s>How solid the window, its title bar and its panels are. Lower it to see the map through them; the rows, cards, buttons, text and icons stay solid. At 0% only those show.</s><r>Насколько прочно окно, его строка заголовка и панели. Опустите его, чтобы увидеть сквозь них карту; строки, карточки, кнопки, текст и значки остаются неизменными. При 0% отображаются только они.</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_OtherMods"><s>Other mods patch the game's Manage Areas, Auto-slaughter or rename window: {0}. The themed windows stay on, so anything they add there may not show in them. Turn the themed windows off to see the game's own.</s><r>Другие моды исправляют окно управления областями игры, автоматического убийства или переименования: {0}. Тематические окна остаются включенными, поэтому все, что они там добавляют, может в них не отображаться. Выключите тематические окна, чтобы увидеть собственную версию игры.</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_Panels"><s>Panels</s><r>Панели</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_Parts"><s>What to theme</s><r>Что темы</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_PartsHint"><s>Each can be switched back to the game's own.</s><r>Каждый из них может быть переключен обратно на собственный вариант игры.</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_PartsSummary"><s>{0} of {1}</s><r>{0} из {1}</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_Pixels"><s>{0} px</s><r>{0} пикселей</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_Replaced"><s>{0} has its own Animals window, so the themed tab stays out of its way.</s><r>{0} имеет собственное окно «Животные», поэтому тематическая вкладка не мешает.</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_ResetSize"><s>Reset window size</s><r>Сбросить размер окна</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_ResetSizeConfirm"><s>Put the Animals tab back to its usual size? The width and height you set will be lost.</s><r>Вернуть вкладку «Животные» к ее обычному размеру? Установленные вами ширина и высота будут потеряны.</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_ResetSizeNothing"><s>The window is already its usual size.</s><r>Окно уже привычного размера.</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_ResetSizeTip"><s>Puts the Animals tab back to its usual width and height, not fit to the screen.</s><r>Возвращает вкладку «Животные» ее обычную ширину и высоту, а не размер экрана.</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_ThemedWindows"><s>Themed windows</s><r>Тематические окна</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_ThemedWindowsTip"><s>Show the Manage Areas, Auto-slaughter and rename windows in the theme. Turn it off to see the game's own, with anything other mods add to them.</s><r>Отображение окон «Управление областями», «Автозакрытие» и «Переименование» в теме. Выключите его, чтобы увидеть саму игру и все, что к ней добавляют другие моды.</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_Window"><s>Window</s><r>Окно</r></e>
+  <e k="K" key="UIRethemedAnimals_Settings_WindowFitSummary"><s>{0} × fits animals</s><r>{0} × подходит животным</r></e>
+  <e k="K" key="UIRethemedAnimals_Sex_Female"><s>Female</s><r>Женский</r></e>
+  <e k="K" key="UIRethemedAnimals_Sex_Male"><s>Male</s><r>Мужской</r></e>
+  <e k="K" key="UIRethemedAnimals_ShownOf"><s>{0} of {1} shown</s><r>показано {0} из {1}</r></e>
+  <e k="K" key="UIRethemedAnimals_SlaughterSearchHint"><s>Search all animals...</s><r>Обыскать всех животных...</r></e>
+  <e k="K" key="UIRethemedAnimals_SortButtonTip"><s>Sorted by {0}, {1}. Grouped by {2}.</s><r>Сортировка по {0}, {1}. Сгруппировано по {2}.</r></e>
+  <e k="K" key="UIRethemedAnimals_SortDefault"><s>Default</s><r>По умолчанию</r></e>
+  <e k="K" key="UIRethemedAnimals_SortMenu"><s>Sort and group</s><r>Сортировка и группировка</r></e>
+  <e k="K" key="UIRethemedAnimals_SortMenuPart"><s>The Animals tab's sort menu</s><r>Меню сортировки на вкладке «Животные»</r></e>
+  <e k="K" key="UIRethemedAnimals_SortMore"><s>More columns</s><r>Больше столбцов</r></e>
+  <e k="K" key="UIRethemedAnimals_SortMoreHint"><s>Find a column...</s><r>Найдите столбец...</r></e>
+  <e k="K" key="UIRethemedAnimals_SortTip"><s>Click to sort by this column, again to reverse it, and again to go back to the usual order.</s><r>Нажмите, чтобы отсортировать по этому столбцу, еще раз, чтобы изменить его, и еще раз, чтобы вернуться к обычному порядку.</r></e>
+  <e k="K" key="UIRethemedAnimals_Stage_Adult"><s>Adult</s><r>Взрослый</r></e>
+  <e k="K" key="UIRethemedAnimals_Stage_AdultTip"><s>Old enough to breed.</s><r>Достаточно взрослый, чтобы размножаться.</r></e>
+  <e k="K" key="UIRethemedAnimals_Stage_Young"><s>Young</s><r>Молодой</r></e>
+  <e k="K" key="UIRethemedAnimals_Stage_YoungTip"><s>Not old enough to breed.</s><r>Недостаточно взрослый для размножения.</r></e>
+  <e k="K" key="UIRethemedAnimals_Stat_Animals"><s>Animals</s><r>Животные</r></e>
+  <e k="K" key="UIRethemedAnimals_Stat_AnimalsTip"><s>How many animals the colony has on this map.</s><r>Сколько животных в колонии указано на этой карте.</r></e>
+  <e k="K" key="UIRethemedAnimals_Stat_BondedTip"><s>How many are bonded to a colonist.</s><r>Сколько из них связаны с колонистами.</r></e>
+  <e k="K" key="UIRethemedAnimals_Stat_Nutrition"><s>Nutrition a day</s><r>Питание в день</r></e>
+  <e k="K" key="UIRethemedAnimals_Stat_NutritionOne"><s>Nutrition a day</s><r>Питание в день</r></e>
+  <e k="K" key="UIRethemedAnimals_Stat_NutritionOneTip"><s>How much nutrition this animal eats in a day at its current hunger rate.</s><r>Сколько питательных веществ это животное съедает за день при нынешнем уровне голода.</r></e>
+  <e k="K" key="UIRethemedAnimals_Stat_NutritionTip"><s>How much nutrition the whole herd eats in a day at their current hunger rate. One pack of hay or kibble is 0.05 per piece; a meal is 0.9.</s><r>Сколько питательных веществ все стадо съедает за день при нынешнем уровне голода. Одна пачка сена или корма — 0,05 за штуку; обед 0,9.</r></e>
+  <e k="K" key="UIRethemedAnimals_Stat_PregnantTip"><s>How many are pregnant.</s><r>Сколько беременных.</r></e>
+  <e k="K" key="UIRethemedAnimals_Stat_ToGo"><s>To be slaughtered</s><r>Быть убитым</r></e>
+  <e k="K" key="UIRethemedAnimals_Stat_ToGoTip"><s>{0} marked for slaughter, and {1} over an auto-slaughter limit.</s><r>{0} отмечено для убоя, и {1} превышение предела автоматического убоя.</r></e>
+  <e k="K" key="UIRethemedAnimals_Stat_TrainedTip"><s>How many have learned obedience, so can have a master.</s><r>Сколько научилось послушанию, столько может иметь и господин.</r></e>
+  <e k="K" key="UIRethemedAnimals_Stat_Value"><s>Herd value</s><r>Стоимость стада</r></e>
+  <e k="K" key="UIRethemedAnimals_Stat_ValueOne"><s>Market value</s><r>Рыночная стоимость</r></e>
+  <e k="K" key="UIRethemedAnimals_Stat_ValueOneTip"><s>What this animal is worth.</s><r>Чего стоит это животное.</r></e>
+  <e k="K" key="UIRethemedAnimals_Stat_ValueTip"><s>What every animal on this map is worth together, in silver.</s><r>Сколько стоит каждое животное на этой карте вместе взятое, в серебре.</r></e>
+  <e k="K" key="UIRethemedAnimals_TabName"><s>Animals tab</s><r>Вкладка «Животные»</r></e>
+  <e k="K" key="UIRethemedAnimals_TabPart"><s>The Animals tab</s><r>Вкладка «Животные»</r></e>
+  <e k="K" key="UIRethemedAnimals_Title"><s>Animals</s><r>Животные</r></e>
+  <e k="K" key="UIRethemedAnimals_TrainSteps"><s>Trained {0} of {1} steps.</s><r>Выполнено {0} из {1} шагов.</r></e>
+  <e k="K" key="UIRethemedAnimals_TraitCycleTip"><s>Click to show only these, again to hide them, and again to stop filtering.</s><r>Нажмите, чтобы отобразить только их, еще раз, чтобы скрыть их, и еще раз, чтобы прекратить фильтрацию.</r></e>
+  <e k="K" key="UIRethemedAnimals_Trait_Bonded"><s>Bonded</s><r>Связанный</r></e>
+  <e k="K" key="UIRethemedAnimals_Trait_BondedTip"><s>Bonded to a colonist.</s><r>Привязан к колонисту.</r></e>
+  <e k="K" key="UIRethemedAnimals_Trait_Hurt"><s>Hurt</s><r>Повредить</r></e>
+  <e k="K" key="UIRethemedAnimals_Trait_HurtTip"><s>Below full health, or needing tending.</s><r>Здоровье ниже полного или нуждается в уходе.</r></e>
+  <e k="K" key="UIRethemedAnimals_Trait_Pregnant"><s>Pregnant</s><r>Беременная</r></e>
+  <e k="K" key="UIRethemedAnimals_Trait_PregnantTip"><s>Carrying young, as far as anyone can tell.</s><r>Насколько можно судить, вынашивает детенышей.</r></e>
+  <e k="K" key="UIRethemedAnimals_Trait_Sterile"><s>Sterile</s><r>Стерильный</r></e>
+  <e k="K" key="UIRethemedAnimals_Trait_SterileTip"><s>Can't have young.</s><r>Нельзя иметь молодых.</r></e>
+  <e k="K" key="UIRethemedAnimals_Trait_Trained"><s>Obedient</s><r>Покорный</r></e>
+  <e k="K" key="UIRethemedAnimals_Trait_TrainedTip"><s>Has learned obedience, so can have a master.</s><r>Научился послушанию, поэтому может стать хозяином.</r></e>
+  <e k="K" key="UIRethemedAnimals_View_Gallery"><s>Gallery</s><r>Галерея</r></e>
+  <e k="K" key="UIRethemedAnimals_View_GalleryTip"><s>Show the animals as a gallery of picture cards. The filters, sorting, details and changing many at once work the same.</s><r>Покажите животных в виде галереи карточек с картинками. Фильтры, сортировка, детализация и изменение многих одновременно работают одинаково.</r></e>
+  <e k="K" key="UIRethemedAnimals_View_Table"><s>Table</s><r>Стол</r></e>
+  <e k="K" key="UIRethemedAnimals_View_TableTip"><s>Show the animals as a table, with a column for each thing about them.</s><r>Покажите животных в виде таблицы со столбцом для каждого признака, связанного с ними.</r></e>
+  <e k="K" key="UIRethemedAnimals_WindowsPart"><s>The Animals tab's themed windows</s><r>Тематические окна вкладки «Животные»</r></e>
+</AutoTranslateCache>
