@@ -1,0 +1,703 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="lazyfridaystudio.uirethemed.inspectortabs" name="[LFS] UI Rethemed - Inspector Tabs" language="Russian" version="1">
+  <e k="D" t="BioButtonDef" key="VanillaSkillsExpanded_ExpertiseButton.description"><s>Opens the menu to pick one.</s><r>Открывает меню, чтобы выбрать один.</r></e>
+  <e k="D" t="GearActionDef" key="CombatExtended_EditAttachments.label"><s>edit attachments</s><r>редактировать вложения</r></e>
+  <e k="D" t="GearPolicyDef" key="CombatExtended_Loadout.label"><s>loadout</s><r>разгрузка</r></e>
+  <e k="D" t="GearPolicyDef" key="CombatExtended_Loadout.menu.2.label"><s>stop holding everything</s><r>перестань держать все в себе</r></e>
+  <e k="D" t="GearStatusDef" key="CombatExtended_Held.description"><s>Picked up on your orders, so it stays in the inventory even when the loadout doesn't ask for it. Stop holding it to let it go.</s><r>Его забирают по вашим заказам, поэтому он остается в инвентаре, даже если комплектация этого не требует. Перестаньте держать его, чтобы отпустить.</r></e>
+  <e k="D" t="GearStatusDef" key="CombatExtended_Held.label"><s>held</s><r>держал</r></e>
+  <e k="D" t="GearStatusDef" key="CombatExtended_MechanoidWeapon.description"><s>Part of the mechanoid: it can't be dropped.</s><r>Часть механоида: его нельзя уронить.</r></e>
+  <e k="D" t="GearStatusDef" key="CombatExtended_MechanoidWeapon.label"><s>built in</s><r>встроенный</r></e>
+  <e k="D" t="JobDef" key="UIRethemedInspectorTabs_CarryGear.reportString"><s>carrying TargetA.</s><r>несущий TargetA.</r></e>
+  <e k="D" t="JobDef" key="UIRethemedInspectorTabs_PutInInventory.reportString"><s>putting TargetA away.</s><r>отложив TargetA.</r></e>
+  <e k="D" t="JobDef" key="UIRethemedInspectorTabs_StripGear.reportString"><s>stripping TargetA.</s><r>зачистка TargetA.</r></e>
+  <e k="D" t="JobDef" key="UIRethemedInspectorTabs_WearFromInventory.reportString"><s>putting on TargetA.</s><r>ставим TargetA.</r></e>
+  <e k="D" t="JobDef" key="UIRethemedInspectorTabs_WieldFromInventory.reportString"><s>equipping TargetA.</s><r>оснащение TargetA.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.0.description"><s>Melee damage and melee stats on the Gear tab.</s><r>Урон в ближнем бою и статистика ближнего боя на вкладке «Снаряжение».</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.0.group"><s>Gear stats</s><r>Статистика снаряжения</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.1.description"><s>Ranged damage and ranged stats on the Gear tab.</s><r>Урон в дальнем бою и статистика дальнего боя на вкладке «Снаряжение».</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.1.group"><s>Gear stats</s><r>Статистика снаряжения</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.10.description"><s>Negotiation ability.</s><r>Умение вести переговоры.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.10.group"><s>Gear stats</s><r>Статистика снаряжения</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.11.description"><s>Conversion power.</s><r>Конверсионная мощность.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.11.group"><s>Gear stats</s><r>Статистика снаряжения</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.12.description"><s>An item's hit points, on its icon in the Gear tab's hover cards.</s><r>Очки жизни предмета указаны на его значке в карточках на вкладке «Снаряжение».</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.12.group"><s>Gear stats</s><r>Статистика снаряжения</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.12.label"><s>hit points</s><r>очки жизни</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.13.description"><s>The coldest a pawn is comfortable at, and insulation against the cold.</s><r>Самый холодный, в котором пешке комфортно, и защита от холода.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.13.group"><s>Gear stats</s><r>Статистика снаряжения</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.14.description"><s>The hottest a pawn is comfortable at, and insulation against the heat.</s><r>Самая горячая пешка чувствует себя комфортно и защищена от жары.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.14.group"><s>Gear stats</s><r>Статистика снаряжения</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.15.description"><s>A level that's fine and what's going well: a capacity or body part at full health, a need that's met, a good mood and the thoughts lifting it, a backstory's skill gains.</s><r>Уровень, с которым все в порядке и что идет хорошо: способность или часть тела полностью здоровы, потребность удовлетворена, хорошее настроение и мысли, поднимающие его, прирост навыков предыстории.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.16.description"><s>A level getting low and what needs watching: a weakened capacity, a hurt body part, a need under half, a minor break risk, pain.</s><r>Уровень падает, и за чем стоит следить: ослабленная работоспособность, поврежденная часть тела, потребность ниже половины, риск незначительного разрыва, боль.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.17.description"><s>A level in danger and what's going wrong: a capacity that's poor or gone, a badly hurt or missing part, a need nearly empty, an extreme break risk and the thoughts dragging the mood down, work a colonist can't do.</s><r>Уровень в опасности и что идет не так: способность плохая или исчезла, сильно повреждена или отсутствует часть, потребность почти пуста, крайний риск срыва и мысли, ухудшающие настроение, работа, которую колонист не может сделать.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.18.description"><s>A capacity above what's usual, from a bionic part or a drug.</s><r>Мощность выше обычной, от бионической части или от препарата.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.18.label"><s>above normal</s><r>выше нормы</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.19.description"><s>A neutral mood, between the minor break and content, and a thought that lifts the mood a little, with coloured moods on.</s><r>Нейтральное настроение, между небольшим перерывом и содержанием, и мыслью, немного поднимающей настроение, с включенными цветными настроениями.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.2.description"><s>A weapon's range.</s><r>Дальность оружия.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.2.group"><s>Gear stats</s><r>Статистика снаряжения</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.20.description"><s>The mood bar and its line once a colonist is at an extreme break risk, with coloured moods on.</s><r>Шкала настроения и ее линия, когда колонист подвергается крайнему риску разрушения, с включенными цветными настроениями.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.20.label"><s>mental break</s><r>психический перерыв</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.21.description"><s>The mood bar at its happiest, with coloured moods on.</s><r>Полоса настроения в самом счастливом виде, с включенными цветными настроениями.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.21.label"><s>very happy</s><r>очень счастлив</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.22.description"><s>A bandage on the Health tab for tending of no quality; better tending goes towards the other colour.</s><r>Повязка на вкладке Здоровье для ухода некачественная; лучше склоняться к другому цвету.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.22.label"><s>tended poorly</s><r>плохо ухаживал</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.23.description"><s>A bandage on the Health tab for the best tending; poorer tending goes towards the other colour.</s><r>Повязка на вкладке «Здоровье» для лучшего ухода; худший уход идет к другому цвету.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.23.label"><s>tended well</s><r>хорошо ухаживал</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.24.description"><s>An untended burn's mark at the end of its line on the Health tab: from fire, electricity, chemicals, acid or vacuum.</s><r>След незапланированного ожога в конце линии на вкладке «Здоровье»: от огня, электричества, химикатов, кислоты или вакуума.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.25.description"><s>An untended bruise's, crush's or crack's mark at the end of its line on the Health tab.</s><r>След незалеченного синяка, раздавливания или трещины в конце линии на вкладке «Здоровье».</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.25.label"><s>blunt wound</s><r>тупая рана</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.26.description"><s>The infection warning's icon on the Health tab, and the spores coming off it.</s><r>Значок предупреждения об инфекции на вкладке «Здоровье» и вылетающие из него споры.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.26.group"><s>Death warnings</s><r>Предупреждения о смерти</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.27.description"><s>The flu warning's icon on the Health tab, and the spores coming off it.</s><r>Значок предупреждения о гриппе на вкладке «Здоровье» и вылетающие из него споры.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.27.group"><s>Death warnings</s><r>Предупреждения о смерти</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.28.description"><s>The plague warning's icon on the Health tab, and the spores coming off it.</s><r>Значок предупреждения о чуме на вкладке «Здоровье» и исходящие от него споры.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.28.group"><s>Death warnings</s><r>Предупреждения о смерти</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.29.description"><s>The malaria warning's icon on the Health tab, and the spores coming off it.</s><r>Значок предупреждения о малярии на вкладке «Здоровье» и вылетающие из него споры.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.29.group"><s>Death warnings</s><r>Предупреждения о смерти</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.3.description"><s>Protection from sharp damage.</s><r>Защита от резких повреждений.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.3.group"><s>Gear stats</s><r>Статистика снаряжения</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.3.label"><s>sharp armour</s><r>острая броня</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.30.description"><s>The sleeping sickness warning's icon on the Health tab, and the &quot;z&quot;s rising off it.</s><r>Значок предупреждения о сонной болезни на вкладке «Здоровье» и буква «z», возвышающаяся над ним.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.30.group"><s>Death warnings</s><r>Предупреждения о смерти</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.30.label"><s>sleeping sickness</s><r>сонная болезнь</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.31.description"><s>The lung rot warning's icon on the Health tab, and the rot stink clouds rising off it.</s><r>Значок предупреждения о гниении легких на вкладке «Здоровье» и поднимающиеся от него гнилостные облака.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.31.group"><s>Death warnings</s><r>Предупреждения о смерти</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.31.label"><s>lung rot</s><r>гниль легких</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.32.description"><s>The blood rot warning's icon on the Health tab, and the drops falling from it.</s><r>Значок предупреждения о загнивании крови на вкладке «Здоровье» и падающие с него капли.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.32.group"><s>Death warnings</s><r>Предупреждения о смерти</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.32.label"><s>blood rot</s><r>кровавая гниль</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.33.description"><s>The infant illness warning's icon on the Health tab, and the spores coming off it.</s><r>Значок предупреждения о детской болезни на вкладке «Здоровье» и вылетающие из него споры.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.33.group"><s>Death warnings</s><r>Предупреждения о смерти</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.33.label"><s>infant illness</s><r>детская болезнь</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.34.description"><s>The toxic buildup warning's icon on the Health tab, and the tox gas clouds rising off it.</s><r>Значок предупреждения о накоплении токсичных веществ на вкладке «Здоровье» и облака токсичных газов, поднимающиеся от него.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.34.group"><s>Death warnings</s><r>Предупреждения о смерти</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.34.label"><s>toxic buildup</s><r>токсичное накопление</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.35.description"><s>The malnutrition warning's icon on the Health tab, and the crumbs falling from it.</s><r>Значок предупреждения о недостаточном питании на вкладке «Здоровье» и падающие от него крошки.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.35.group"><s>Death warnings</s><r>Предупреждения о смерти</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.36.description"><s>The hypothermia warning's icon on the Health tab, and the frost drifting around it.</s><r>Значок предупреждения о переохлаждении на вкладке «Здоровье» и мороз вокруг него.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.36.group"><s>Death warnings</s><r>Предупреждения о смерти</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.37.description"><s>The heatstroke warning's icon on the Health tab, and the embers rising off it.</s><r>Значок предупреждения о тепловом ударе на вкладке «Здоровье» и поднимающиеся от него угли.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.37.group"><s>Death warnings</s><r>Предупреждения о смерти</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.38.description"><s>The vacuum exposure warning's icon on the Health tab, and the air streaming off it.</s><r>Значок предупреждения о воздействии вакуума на вкладке «Здоровье» и поток воздуха, выходящий из него.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.38.group"><s>Death warnings</s><r>Предупреждения о смерти</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.38.label"><s>vacuum exposure</s><r>вакуумное воздействие</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.39.description"><s>The heart attack warning's icon on the Health tab, thumping.</s><r>Значок предупреждения о сердечном приступе на вкладке «Здоровье» стучит.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.39.group"><s>Death warnings</s><r>Предупреждения о смерти</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.39.label"><s>heart attack</s><r>острое сердечно-сосудистое заболевание</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.4.description"><s>Protection from blunt damage.</s><r>Защита от тупых повреждений.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.4.group"><s>Gear stats</s><r>Статистика снаряжения</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.4.label"><s>blunt armour</s><r>тупая броня</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.40.description"><s>The artery blockage warning's icon on the Health tab, thumping.</s><r>Значок предупреждения о закупорке артерии на вкладке «Здоровье» стучит.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.40.group"><s>Death warnings</s><r>Предупреждения о смерти</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.40.label"><s>artery blockage</s><r>закупорка артерии</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.41.description"><s>The drug overdose warning's icon on the Health tab, and the specks coming off it.</s><r>Значок предупреждения о передозировке наркотиков на вкладке «Здоровье» и оторвавшиеся от него пятнышки.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.41.group"><s>Death warnings</s><r>Предупреждения о смерти</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.41.label"><s>drug overdose</s><r>передозировка наркотиков</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.42.description"><s>The organ decay warning's icon on the Health tab, and the crumbs falling from it.</s><r>Значок предупреждения о распаде органа на вкладке «Здоровье» и падающие от него крошки.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.42.group"><s>Death warnings</s><r>Предупреждения о смерти</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.42.label"><s>organ decay</s><r>распад органов</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.43.description"><s>The chemical dependency warning's icon on the Health tab, and the rings spreading from it.</s><r>Значок предупреждения о химической зависимости на вкладке «Здоровье» и расходящиеся от него кольца.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.43.group"><s>Death warnings</s><r>Предупреждения о смерти</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.43.label"><s>chemical dependency</s><r>химическая зависимость</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.44.description"><s>The resurrection psychosis warning's icon on the Health tab, and the rings spreading from it.</s><r>Значок предупреждения о психозе воскрешения на вкладке «Здоровье» и расходящиеся от него кольца.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.44.group"><s>Death warnings</s><r>Предупреждения о смерти</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.44.label"><s>resurrection psychosis</s><r>воскресный психоз</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.45.description"><s>Pain that's past serious, on the Health tab.</s><r>Боль, которая уже прошла, на вкладке «Здоровье».</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.45.label"><s>severe pain</s><r>сильная боль</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.46.description"><s>The Prisoner tab's head and a prisoner's tags, as the game names them.</s><r>Голова вкладки «Заключенный» и теги заключенного, как их называет игра.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.47.description"><s>The Slave tab's head and a slave's tags, as the game names them.</s><r>Заголовок вкладки «Подчиненный» и теги подчиненного устройства, как их называет игра.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.48.description"><s>Work a royal title rules out, on the Bio tab, as the game shows it.</s><r>Создайте королевский титул на вкладке «Биография», как это показано в игре.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.48.label"><s>work a title rules out</s><r>работа над названием исключает</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.49.description"><s>The gender tag on the Bio tab's nameplate.</s><r>Тег пола на табличке вкладки «Биография».</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.5.description"><s>Protection from heat.</s><r>Защита от жары.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.5.group"><s>Gear stats</s><r>Статистика снаряжения</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.5.label"><s>heat armour</s><r>тепловая броня</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.50.description"><s>The gender tag on the Bio tab's nameplate.</s><r>Тег пола на табличке вкладки «Биография».</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.51.description"><s>The romance button on the Social tab.</s><r>Кнопка «Романтика» на вкладке «Социальные сети».</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.6.description"><s>Protection from vacuum.</s><r>Защита от вакуума.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.6.group"><s>Gear stats</s><r>Статистика снаряжения</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.6.label"><s>vacuum resistance</s><r>вакуумное сопротивление</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.7.description"><s>Protection from toxins.</s><r>Защита от токсинов.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.7.group"><s>Gear stats</s><r>Статистика снаряжения</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.7.label"><s>toxic resistance</s><r>токсическая устойчивость</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.8.description"><s>Psychic sensitivity and psychic stats.</s><r>Психическая чувствительность и психические характеристики.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.8.group"><s>Gear stats</s><r>Статистика снаряжения</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.9.description"><s>Social impact.</s><r>Социальное воздействие.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.9.group"><s>Gear stats</s><r>Статистика снаряжения</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.colors.9.label"><s>social impact</s><r>социальное воздействие</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.description"><s>The Bio, Gear, Social, Needs, Health, Training and Log tabs, and the world's Terrain and Planet.</s><r>Вкладки «Биография», «Снаряжение», «Социальные сети», «Потребности», «Здоровье», «Обучение» и «Журнал», а также «Местность и планета».</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.label"><s>inspector tabs</s><r>вкладки инспектора</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.patterns.0.description"><s>The pattern on every tab's title bar, fading out from the left, in the title bar's accent.</s><r>Узор в строке заголовка каждой вкладки, плавно исчезающий слева, в акценте строки заголовка.</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.patterns.0.label"><s>title bar</s><r>строка заголовка</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.patterns.1.description"><s>The pattern behind a pawn's portrait on the Bio and Prisoner tabs and the Gear tab's paper doll.</s><r>Узор позади портрета пешки на вкладках «Биография» и «Заключенный», а также бумажной куклы на вкладке «Снаряжение».</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.patterns.1.label"><s>portrait slot</s><r>портретный слот</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.patterns.2.description"><s>The pattern behind what sits in a coloured slot: the Gear tab's equipment by its quality, the items compared, and the Health tab's operations.</s><r>Схема того, что находится в цветном слоте: оборудование на вкладке «Снаряжение» по его качеству, сравниваемые предметы и операции на вкладке «Здоровье».</r></e>
+  <e k="D" t="ModThemeDef" key="UIRethemedInspectorTabs_Theme.patterns.2.label"><s>item slots</s><r>слоты для предметов</r></e>
+  <e k="D" t="SidearmsDef" key="SimpleSidearms.label"><s>sidearm</s><r>личное оружие</r></e>
+  <e k="D" t="StatLookDef" key="UIRethemedInspectorTabs_Stat_Melee.description"><s>Damage per second in melee, counting how often this colonist hits.</s><r>Урон в секунду в ближнем бою с учетом того, как часто этот колонист наносит удары.</r></e>
+  <e k="D" t="StatLookDef" key="UIRethemedInspectorTabs_Stat_Melee.label"><s>melee</s><r>ближний бой</r></e>
+  <e k="D" t="StatLookDef" key="UIRethemedInspectorTabs_Stat_Range.description"><s>How many tiles away the equipped weapon can fire.</s><r>На сколько клеток может стрелять экипированное оружие.</r></e>
+  <e k="D" t="StatLookDef" key="UIRethemedInspectorTabs_Stat_Range.label"><s>range</s><r>диапазон</r></e>
+  <e k="D" t="StatLookDef" key="UIRethemedInspectorTabs_Stat_Ranged.description"><s>Damage per second if every shot hits, from the weapon's damage, burst, aiming and cooldown. Accuracy and distance aren't counted.</s><r>Урон в секунду при попадании каждого выстрела, от урона оружия, взрыва, прицеливания и времени восстановления. Точность и расстояние не учитываются.</r></e>
+  <e k="D" t="StatLookDef" key="UIRethemedInspectorTabs_Stat_Ranged.label"><s>ranged</s><r>дальнего боя</r></e>
+  <e k="D" t="ThingCardDef" key="CombatExtended_FireModes.lines.0.label"><s>fire mode</s><r>режим огня</r></e>
+  <e k="D" t="ThingCardDef" key="CombatExtended_FireModes.lines.1.label"><s>aim mode</s><r>режим прицеливания</r></e>
+  <e k="D" t="WeaponAmmoDef" key="CombatExtended_Ammo.label"><s>ammo</s><r>боеприпасы</r></e>
+  <e k="D" t="WorkGiverDef" key="UIRethemedInspectorTabs_StripGear.gerund"><s>stripping</s><r>зачистка</r></e>
+  <e k="D" t="WorkGiverDef" key="UIRethemedInspectorTabs_StripGear.label"><s>strip gear</s><r>раздеть шестерню</r></e>
+  <e k="D" t="WorkGiverDef" key="UIRethemedInspectorTabs_StripGear.verb"><s>strip</s><r>полоска</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_Ability"><s>Ability</s><r>Способность</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_Age"><s>Age</s><r>Возраст</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_AndMore"><s>and {0} more</s><r>и еще {0}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_Backstory"><s>Backstory</s><r>Предыстория</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_Banish"><s>Banish</s><r>Изгнать</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_BiologicalAge"><s>Biological age</s><r>Биологический возраст</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_Birthday"><s>Birthday</s><r>День рождения</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_BirthdayIn"><s>Birthday in {0}</s><r>День рождения в {0}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_Born"><s>Born</s><r>Рожденный</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_ChronologicalAge"><s>Chronological age</s><r>Хронологический возраст</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_ClickToChangeTitle"><s>Click to change it</s><r>Нажмите, чтобы изменить его</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_ClickToViewGenes"><s>Click to view genes</s><r>Нажмите, чтобы просмотреть гены</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_FavoriteColor"><s>Favorite color</s><r>Любимый цвет</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_FoldSkills"><s>Fold every sub-skill</s><r>Сложите каждый поднавык</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_Genes"><s>Active genes</s><r>Активные гены</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_Guilty"><s>Guilty</s><r>Виновный</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_Kill"><s>{0} kill</s><r>{0} убить</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_Kills"><s>{0} kills</s><r>{0} убийств</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_MaxLevel"><s>Level {0}  ·  max</s><r>Уровень {0} · макс.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_Memes"><s>Memes</s><r>Мемы</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_NextLevel"><s>Level {0}  ›  {1}</s><r>Уровень {0} › {1}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_OpenSkills"><s>Open every sub-skill</s><r>Откройте каждый дополнительный навык</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_Quest"><s>Quest</s><r>Квест</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_Relation"><s>Relation</s><r>Связь</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_Relations"><s>Relations</s><r>Отношения</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_RenameDesc"><s>Give {PAWN_nameDef} a new name.</s><r>Дайте {PAWN_nameDef} новое имя.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_RenounceDesc"><s>Give up one of {PAWN_nameDef}'s royal titles.</s><r>Откажитесь от одного из королевских титулов {PAWN_nameDef}.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_RowLevel"><s>Level {0}</s><r>Уровень {0}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_SkillLevel"><s>Level {0}  ·  {1}</s><r>Уровень {0} · {1}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_Skills"><s>Skills</s><r>Навыки</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_Trait"><s>Trait</s><r>Черта</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_TraitFromGene"><s>Trait from gene: {0}</s><r>Признак от гена: {0}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_TraitSuppressed"><s>Trait (suppressed)</s><r>Черта (подавлена)</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Bio_TurningAge"><s>{0}, turning {1}</s><r>{0}, поворот {1}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Card_Details"><s>Details</s><r>Подробности</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Column_Goal"><s>Goal</s><r>Цель</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_ActionsFor"><s>Gear for {0}</s><r>Снаряжение для {0}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Biocoded"><s>Biocoded: only its owner can use it.</s><r>Биокодирован: использовать его может только его владелец.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_CannotManipulate"><s>{0} can't hold anything.</s><r>{0} ничего не может удерживать.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_AlsoCovers"><s>Also covers the {0} slot</s><r>Также охватывает слот {0}.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_ArmorPenetration"><s>Armor penetration</s><r>Бронепробитие</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_Breakdown"><s>Breakdown</s><r>Авария</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_Burst"><s>Burst</s><r>Лопаться</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_ByBodyPart"><s>By body part</s><r>По части тела</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_ByItem"><s>{0} by item</s><r>{0} по предмету</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_Capacity"><s>Capacity</s><r>Емкость</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_Carried"><s>Carried</s><r>Унесенный</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_Combat"><s>Combat</s><r>Бой</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_Damage"><s>Damage</s><r>Повреждать</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_DamagePerHit"><s>Damage per hit</s><r>Урон за удар</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_DamagePerShot"><s>Damage per shot</s><r>Урон за выстрел</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_Details"><s>Details</s><r>Подробности</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_Effects"><s>While worn</s><r>Во время ношения</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_FreeSpace"><s>Free space</s><r>Свободное место</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_FullCycle"><s>Time between bursts</s><r>Время между всплесками</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_GearMass"><s>Worn and equipped</s><r>Изношенный и оборудованный</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_Heaviest"><s>Heaviest items</s><r>Самые тяжелые предметы</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_Load"><s>Load</s><r>Нагрузка</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_LoadEffects"><s>Effects of the load</s><r>Последствия нагрузки</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_LoadedAmmo"><s>Loaded</s><r>Загружено</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_Magazine"><s>Magazine</s><r>Журнал</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_Natural"><s>Natural armor</s><r>Натуральная броня</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_NoArmor"><s>Nothing worn protects against this.</s><r>Ничто изношенное от этого не защищает.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_OtherSources"><s>Traits, genes and health</s><r>Характер, гены и здоровье</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_Overall"><s>Overall {0}</s><r>Всего {0}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_PerSecond"><s>{0} damage per second</s><r>{0} урона в секунду</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_Protection"><s>Protection</s><r>Защита</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_Range"><s>Range</s><r>Диапазон</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_RangedDps"><s>Damage per second</s><r>Урон в секунду</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_Resistances"><s>Resistances</s><r>Сопротивления</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_Seconds"><s>{0} s</s><r>{0} с</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_Sources"><s>Sources</s><r>Источники</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_SpareAmmo"><s>Spare ammo</s><r>Запасные патроны</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_Tiles"><s>{0} tiles</s><r>{0} плитки</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_TimeBetweenHits"><s>Time between hits</s><r>Время между попаданиями</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_Warmup"><s>Aim time</s><r>Время прицеливания</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Card_WornOn"><s>Worn on</s><r>Носится</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_ClickForOptions"><s>Click for options</s><r>Нажмите, чтобы увидеть варианты</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Compare"><s>Compare with equipped</s><r>Сравнить с оборудованным</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_CompareHeld"><s>Equipped</s><r>Оборудовано</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_CompareOther"><s>Comparing</s><r>Сравнивая</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_CompareTitle"><s>Compare gear</s><r>Сравнить снаряжение</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_CompareWith"><s>Compare with {0}</s><r>Сравните с {0}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_CompareWorn"><s>Worn</s><r>Изношенный</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_DragOrRightClick"><s>Click or drag to move it · right-click for options</s><r>Нажмите или перетащите, чтобы переместить · щелкните правой кнопкой мыши, чтобы просмотреть параметры.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Drag_AsksFirst"><s>{0}, so you'll be asked first</s><r>{0}, поэтому сначала вас спросят</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Drag_Cant"><s>Can't put it there</s><r>Не могу поместить это туда</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Drag_CantHere"><s>Can't put it here</s><r>Не могу разместить это здесь</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Drag_CantHold"><s>{0} can't hold {1}</s><r>{0} не может удерживать {1}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Drag_CantPutThere"><s>Can't put it there</s><r>Не могу поместить это туда</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Drag_CantSwap"><s>{0} can't be put away</s><r>{0} нельзя убрать</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Drag_CantWear"><s>{0} can't wear {1}</s><r>{0} не могу носить {1}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Drag_ClickHint"><s>Click where it goes · right-click to put it back</s><r>Нажмите туда, куда он идет · щелкните правой кнопкой мыши, чтобы вернуть его обратно</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Drag_Deliver"><s>Deliver to {0}</s><r>Доставить в {0}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Drag_HitPointsRange"><s>{0} only takes items at {1} to {2} hit points</s><r>{0} берет только предметы с хитами от {1} до {2}.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Drag_LetGoHint"><s>Let go where it goes · right-click to put it back</s><r>Отпустите его туда, куда он идет · щелкните правой кнопкой мыши, чтобы вернуть его обратно</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Drag_NoPack"><s>{0} has no inventory</s><r>{0} нет инвентаря</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Drag_NoRoom"><s>No room for {1} in {0}</s><r>Нет места для {1} в {0}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Drag_NotAllowed"><s>{0} doesn't take {1}</s><r>{0} не требует {1}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Drag_NotGear"><s>{0} can't be worn or equipped</s><r>{0} нельзя носить или экипировать</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Drag_NotNeeded"><s>{0} doesn't need {1}</s><r>{0} не нужен {1}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Drag_NotSetFor"><s>{0} isn't set to take {1}</s><r>{0} не настроен на {1}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Drag_OtherMap"><s>{0} isn't on this map</s><r>{0} нет на этой карте</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Drag_PutDown"><s>Put down here</s><r>Положи сюда</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Drag_QualityRange"><s>{0} only takes {1} to {2} quality</s><r>{0} требуется только качество от {1} до {2}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Drag_SpecialOff"><s>{0} has {1} off</s><r>{0} имеет {1} выключено</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Drag_Store"><s>Store in {0}</s><r>Магазин в {0}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Drag_Stow"><s>Put in the inventory</s><r>Положить в инвентарь</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Drag_Wear"><s>Wear</s><r>Носить</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Drag_Wield"><s>Equip</s><r>Оборудовать</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Drag_WouldRemoveLocked"><s>It would take off {0}, which can't come off</s><r>Он бы снял {0}, который не может оторваться.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_DropTip"><s>{0} drops this.</s><r>{0} удаляет это.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_EmptySlot"><s>{0}: empty</s><r>{0}: пусто</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Force"><s>Force wear</s><r>Принудительный износ</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_ForceAll"><s>Force all worn</s><r>Сила все изношена</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_ForceNothing"><s>Nothing to change.</s><r>Ничего не изменить.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Info"><s>Info</s><r>Информация</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_List"><s>List</s><r>Список</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_ListTip"><s>Show gear as a list instead of around the portrait.</s><r>Покажите снаряжение в виде списка, а не вокруг портрета.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_LodgerKeepsGear"><s>Quest guests keep the gear they came with.</s><r>Квестовые гости сохраняют снаряжение, с которым пришли.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Mass"><s>{0} / {1} kg</s><r>{0} / {1} кг</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_MoreSidearms"><s>{0} more carried</s><r>{0} больше везут</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Overview"><s>Overview</s><r>Обзор</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Portrait"><s>Portrait</s><r>Портрет</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_RightClickForActions"><s>Right-click for gear actions</s><r>Щелкните правой кнопкой мыши для действий с шестерней.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_RightClickForOptions"><s>Right-click for options</s><r>Щелкните правой кнопкой мыши, чтобы просмотреть параметры.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Rotate"><s>Rotate portrait</s><r>Поворот портрета</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_SlotMenu_BenchFull"><s>The {0} has all the bills it can take</s><r>У {0} есть все купюры, которые он может принять.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_SlotMenu_BillAdded"><s>Added a bill to make {0} at the {1}</s><r>Добавлен счет, позволяющий сделать {0} на {1}.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_SlotMenu_Bills"><s>{0} bills</s><r>{0} купюры</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_SlotMenu_ClickToEquip"><s>Click to equip it</s><r>Нажмите, чтобы оборудовать его</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_SlotMenu_ClickToMake"><s>Click to add a bill to make one</s><r>Нажмите, чтобы добавить счет, чтобы сделать его</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_SlotMenu_ClickToWear"><s>Click to wear it</s><r>Нажмите, чтобы надеть это</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_SlotMenu_Equip"><s>Equip</s><r>Оборудовать</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_SlotMenu_Full"><s>Full with {0} bills</s><r>Полный купюр {0}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_SlotMenu_Gone"><s>{0} isn't there anymore</s><r>{0} больше нет</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_SlotMenu_Hint"><s>Right-click for gear to wear or make for it</s><r>Щелкните правой кнопкой мыши, чтобы выбрать снаряжение, которое можно надеть или изготовить.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_SlotMenu_MadeAt"><s>Made at the {0}</s><r>Сделано в {0}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_SlotMenu_Make"><s>Make</s><r>Делать</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_SlotMenu_NoApparel"><s>{0} can't wear anything as a {1}</s><r>{0} не может ничего носить как {1}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_SlotMenu_NoApparelHere"><s>Nothing on the map fits {0} here</s><r>Ничто на карте не соответствует {0} здесь</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_SlotMenu_NoBench"><s>No bench here makes anything for this slot</s><r>Никакая скамейка здесь ничего не делает для этого слота.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_SlotMenu_NoBills"><s>No bills</s><r>Нет счетов</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_SlotMenu_NoSkill"><s>No colonist has the skill to make it yet</s><r>Ни у одного колониста пока нет навыков, чтобы сделать это.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_SlotMenu_NoWeaponsHere"><s>No weapons on the map</s><r>На карте нет оружия</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_SlotMenu_NotResearched"><s>Nothing for this slot is researched yet</s><r>Для этого слота еще ничего не исследовано</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_SlotMenu_NotUsable"><s>Can't be used just now</s><r>Невозможно использовать сейчас</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_SlotMenu_OneBill"><s>1 bill</s><r>1 купюра</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_SlotMenu_Open"><s>Other gear for the {0} slot</s><r>Другое снаряжение для слота {0}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_SlotMenu_Times"><s>x{0}</s><r>х{0}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_SlotMenu_WeaponHint"><s>Right-click for weapons to equip or make</s><r>Щелкните правой кнопкой мыши, чтобы выбрать оружие, которое можно экипировать или изготовить.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_SlotMenu_Wear"><s>Wear</s><r>Носить</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Slot_Belt"><s>Belt</s><r>Пояс</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Slot_Extra"><s>Extra</s><r>Дополнительный</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Slot_Face"><s>Face</s><r>Лицо</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Slot_Feet"><s>Feet</s><r>Ноги</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Slot_Hands"><s>Hands</s><r>Руки</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Slot_Head"><s>Head</s><r>Голова</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Slot_Legs"><s>Legs</s><r>Ноги</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Slot_Middle"><s>Middle</s><r>Середина</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Slot_Outer"><s>Outer</s><r>Внешний</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Slot_Primary"><s>Weapon</s><r>Оружие</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Slot_Shirt"><s>Shirt</s><r>Рубашка</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Slot_Sidearm"><s>Sidearm</s><r>Пистолет</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Status_Biocoded"><s>Biocoded</s><r>Биокодированный</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Status_Brawler"><s>Brawler</s><r>Скандалист</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Status_Forced"><s>Forced</s><r>Принужденный</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Status_Locked"><s>Locked</s><r>Заблокировано</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Status_Lodger"><s>Quest gear</s><r>Квестовое снаряжение</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Status_Tainted"><s>Tainted</s><r>Испорченный</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Status_Torn"><s>Torn</s><r>Разорванный</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_StripByColonist"><s>A colonist comes to take:</s><r>Колонист приходит забрать:</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_StripBySelf"><s>{0} takes these off and drops them:</s><r>{0} снимает их и бросает:</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_StripDamaged"><s>Strip damaged</s><r>Полоса повреждена</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_StripEverything"><s>Strip</s><r>Полоска</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_StripInventory"><s>Strip inventory</s><r>Раздеть инвентарь</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_StripItem"><s>Strip this</s><r>Раздень это</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_StripItemCancel"><s>Stop stripping this</s><r>Хватит это раздевать</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_StripNotAllowed"><s>Only your colonists, downed pawns, secure prisoners and corpses can be stripped.</s><r>Ограбить можно только ваших колонистов, поверженных пешек, заключенных и трупы.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_StripNotOnMap"><s>Only a pawn or corpse on the map can be stripped.</s><r>Ограбить можно только пешку или труп на карте.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_StripNothing"><s>Nothing to strip.</s><r>Нечего раздевать.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_StripOrdered"><s>Waiting for a colonist. Click to cancel.</s><r>Ждем колониста. Нажмите, чтобы отменить.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_StripTainted"><s>Strip tainted</s><r>Полоса испорчена</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_StripUntainted"><s>Strip untainted</s><r>Полоса незапятнанная</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_StripWeapons"><s>Strip weapons</s><r>Раздеть оружие</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_TakeOff"><s>Take off</s><r>Снимать</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_TakeOffByColonist"><s>A colonist comes and strips this one item.</s><r>Приходит колонист и снимает этот предмет.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_TakeOffStuck"><s>This can't be stripped.</s><r>Этого нельзя раздеть.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_TakeOffTip"><s>{0} takes this off and drops it.</s><r>{0} снимает это и бросает.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_ToggleHeadgear"><s>Show or hide headgear on the portrait.</s><r>Показать или скрыть головной убор на портрете.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Torn"><s>Worn down past half its durability: wearing it upsets colonists.</s><r>Изношен более чем наполовину: его ношение расстраивает колонистов.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Unarmed"><s>Unarmed</s><r>Безоружный</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_Unforce"><s>Stop forcing</s><r>Прекратите принуждать</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Gear_UnforceAll"><s>Stop forcing all</s><r>Хватит всех заставлять</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_AddOperation"><s>Add operation</s><r>Добавить операцию</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_AllMods"><s>All mods</s><r>Все моды</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_AllParts"><s>All body parts</s><r>Все части тела</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Assumption"><s>Projected from the current immunity gain and severity change, assuming the current tending is kept up.</s><r>Прогнозируется с учетом текущего прироста иммунитета и изменения тяжести заболевания при условии сохранения текущего ухода.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_BackToQueue"><s>Back to the queued operations.</s><r>Вернемся к операциям в очереди.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_BleedSources"><s>Bleeding from</s><r>Кровотечение из</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_BleedingStops"><s>Stops bleeding by itself in</s><r>Останавливает кровотечение самостоятельно</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_BloodLoss"><s>Blood loss</s><r>Потеря крови</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Body"><s>Body</s><r>Тело</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_CannotDoctor"><s>Incapable of doctoring</s><r>Не способен к врачеванию</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Capacities"><s>Capacities</s><r>Мощности</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Care"><s>Care</s><r>Уход</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_ClashBillTip"><s>Drag this operation above the one it clashes with, or remove one of them.</s><r>Перетащите эту операцию поверх той, с которой она конфликтует, или удалите одну из них.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_ClashGone"><s>&quot;{0}&quot; takes this body part first</s><r>«{0}» сначала берет эту часть тела</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_ClashOptionTip"><s>It can still be queued, but by its turn the earlier operation will have changed this body part.</s><r>Его все еще можно поставить в очередь, но, в свою очередь, предыдущая операция изменит эту часть тела.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_ClashSame"><s>&quot;{0}&quot; already puts a part here</s><r>&quot;{0}&quot; уже помещает сюда часть</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_ClickToChange"><s>Click to change.</s><r>Нажмите, чтобы изменить.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_ClickToQueue"><s>Click to queue this operation.</s><r>Нажмите, чтобы поставить эту операцию в очередь.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_ClickToToggle"><s>Click to turn on or off.</s><r>Нажмите, чтобы включить или выключить.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Compact"><s>Compact conditions</s><r>Компактные условия</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_CompactTip"><s>Each body part's name sits in a column beside its conditions, with no heading over them, so more fit before the list scrolls.</s><r>Имя каждой части тела находится в столбце рядом с ее условиями, без заголовка над ними, поэтому больше подходит перед прокруткой списка.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_ConditionIcons"><s>Condition icons</s><r>Значки состояния</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_ConditionIconsTip"><s>Each condition starts with an icon on a square in the colour of how it stands. Untick for a quieter list that starts with the names.</s><r>Каждое условие начинается со значка на квадрате того цвета, в каком оно стоит. Снимите флажок, чтобы получить более тихий список, который начинается с имен.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Conditions"><s>Conditions</s><r>Условия</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Coverage"><s>Coverage</s><r>Покрытие</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Current"><s>Current</s><r>Текущий</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_DeathIn"><s>Death in</s><r>Смерть в</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_DeathOnFail"><s>Death if it fails</s><r>Смерть, если это не удастся</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_DeathOverall"><s>Chance of death</s><r>Вероятность смерти</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_DeathWarnings"><s>Death warnings</s><r>Предупреждения о смерти</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_DeathWarningsHint"><s>A red strip shows for each while it will kill them if nothing changes.</s><r>Для каждого отображается красная полоска, пока он их убьет, если ничего не изменится.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_DiesHere"><s>Dies here: the operations below won't be done</s><r>Умирает здесь: указанные ниже операции не будут выполнены.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_DiesHereTip"><s>The operation above kills the patient, so nothing queued after it will happen.</s><r>Вышеописанная операция убивает пациента, поэтому после нее ничего не произойдет.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_DiesIn"><s>Dies in {0}</s><r>Умрет через {0}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_DoctorOff"><s>Doctoring is off</s><r>Лечение отключено</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_DoctorOffDetail"><s>Enable doctoring in the work tab, or self-tending will not happen.</s><r>Включите лечение на вкладке «Работа», иначе самообслуживания не произойдет.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_DragToReorder"><s>Drag to move this operation.</s><r>Перетащите, чтобы переместить эту операцию.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Dying"><s>Dying</s><r>Умирающий</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_DyingFrom"><s>Dies from, unless treated</s><r>Умирает от, если не лечить</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Effects"><s>Effects</s><r>Эффекты</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_FilterMod"><s>Mod</s><r>Мод</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_FilterModTip"><s>Show only the operations from one mod or DLC.</s><r>Показать только операции из одного мода или DLC.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_FilterPart"><s>Body part</s><r>Часть тела</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_FilterPartTip"><s>Show only the operations on the body parts ticked here, as many as you like.</s><r>Показывайте только операции над отмеченными здесь частями тела, сколько угодно.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_FoldAll"><s>Fold every part</s><r>Сложите каждую часть</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Found"><s>{0} found</s><r>{0} найдено</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_GoneIn"><s>Gone in</s><r>Ушел</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_GroupScars"><s>Group scars</s><r>Групповые шрамы</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_GroupScarsTip"><s>A body part's old scars share one line, each listed on its card. New wounds keep lines of their own.</s><r>Старые шрамы на частях тела разделяют одну линию, каждая из которых указана на своей карте. Новые раны сохраняют свои линии.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_HealBase"><s>Base</s><r>База</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_HealBed"><s>Bed</s><r>Кровать</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_HealBodySize"><s>Body size</s><r>Размер тела</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_HealConditions"><s>Conditions</s><r>Условия</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_HealLying"><s>Lying down</s><r>Лежа</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_HealNatural"><s>Natural healing</s><r>Естественное исцеление</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_HealRegeneration"><s>Regeneration</s><r>Регенерация</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_HealedIn"><s>Healed in {0}</s><r>Исцелено за {0}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_HealedOtherwise"><s>Wounds otherwise healed in {0}</s><r>Раны зажили в {0}.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_HealingSpeed"><s>Healing a day</s><r>Исцеление за день</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_HealsIn"><s>Heals in</s><r>Лечит в</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_HoverUnfold"><s>Open on hover</s><r>Открыть при наведении</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_HoverUnfoldTip"><s>A folded body part opens while the mouse is on it and folds again when the mouse leaves. Click its name to keep it open.</s><r>Сложенная часть тела открывается, пока на ней находится мышь, и снова складывается, когда мышь уходит. Нажмите на его имя, чтобы оставить его открытым.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_ImmuneIn"><s>Immune in</s><r>Иммунитет в</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_ImmunityGain"><s>Immunity gain</s><r>Повышение иммунитета</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Instances"><s>Instances</s><r>Экземпляры</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_KeepTended"><s>Keep it tended</s><r>Держите это в порядке</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_KeepTendedDetail"><s>Without tending it would become fatal before immunity is reached.</s><r>Без ухода это станет фатальным, прежде чем будет достигнут иммунитет.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Kills"><s>This kills {0}</s><r>Это убивает {0}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Level"><s>Level</s><r>Уровень</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_MedicineDefaultsTip"><s>Set the medicine each kind of pawn gets by default.</s><r>Установите лекарство, которое каждый вид пешек получает по умолчанию.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_MedicineOrWorse"><s>{0} or worse</s><r>{0} или хуже</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_NeedsTending"><s>Needs tending</s><r>Требуется уход</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_NeedsTendingDetail"><s>It can be tended now. Good tending slows or reverses the severity.</s><r>Теперь за ним можно ухаживать. Хороший уход замедляет или обращает вспять тяжесть.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_NoBed"><s>none</s><r>никто</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_NoOperations"><s>No operations queued.</s><r>Ни одна операция не поставлена ​​в очередь.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_NoOperationsFound"><s>No operations match.</s><r>Ни одна операция не соответствует.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_NoSurgeon"><s>Nobody in the colony can do this operation</s><r>Никто в колонии не может сделать эту операцию</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_NotLying"><s>standing</s><r>стоя</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_NothingTended"><s>nothing tended</s><r>ничто не заботилось</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_OddsBed"><s>Bed and room: {0}</s><r>Кровать и комната: {0}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_OddsLimit"><s>At most</s><r>Максимум</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_OddsMedicine"><s>Medicine</s><r>Лекарство</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_OddsNoBedNote"><s>Not in a bed yet: the bed, its room's cleanliness and light will count once the operation starts, and so will the medicine used.</s><r>Пока не в постели: кровать, чистота и свет в комнате будут иметь значение после начала операции, как и использованное лекарство.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_OddsOther"><s>Other</s><r>Другой</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_OddsRecipe"><s>Difficulty</s><r>Сложность</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_OddsSurgeon"><s>Surgeon: {0}</s><r>Хирург: {0}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Off"><s>Off</s><r>Выключенный</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_On"><s>On</s><r>На</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_OpenAll"><s>Open every part</s><r>Откройте каждую часть</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_OperationsFull"><s>No more than {0} operations can be queued.</s><r>В очередь можно поставить не более {0} операций.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_OtherSurgeons"><s>Other surgeons</s><r>Другие хирурги</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Outcome_Close"><s>Close call</s><r>Закрытие звонка</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Outcome_Fatal"><s>Fatal at this rate</s><r>Фатально при таких темпах</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Outcome_Recovering"><s>Recovering</s><r>Восстановление</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Outcome_Stable"><s>Stable</s><r>Стабильный</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Outcome_Survive"><s>Will survive</s><r>Выживет</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Outcome_WillRecover"><s>Will recover</s><r>Выздоровеет</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_PainShockNote"><s>Pain past the pain shock threshold makes the pawn collapse.</s><r>Боль, превышающая порог болевого шока, приводит к коллапсу пешки.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_PainSources"><s>Sources</s><r>Источники</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Part"><s>Body part</s><r>Часть тела</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_PartHealth"><s>Health</s><r>Здоровье</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_PartHealthBars"><s>Body part health bars</s><r>Индикаторы здоровья частей тела</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_PartHealthBarsTip"><s>Each body part's heading in the conditions shows its health as a bar. Untick to leave the bar out; the part's icon and its card still show how it stands.</s><r>Заголовок каждой части тела в условиях показывает ее здоровье в виде шкалы. Снимите флажок, чтобы не включать полосу; значок детали и ее карточка по-прежнему показывают ее состояние.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_PartHealthNumbers"><s>Body part health numbers</s><r>Цифры здоровья частей тела</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_PartHealthNumbersTip"><s>Each body part's heading in the conditions shows its health as numbers, such as 14 / 27. Untick to leave them out; the part's card still has them.</s><r>Заголовок каждой части тела в условиях показывает ее здоровье в виде цифр, например 14 / 27. Снимите отметку, чтобы не указывать их; на карточке детали они все еще есть.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_PartIcons"><s>Body part icons</s><r>Значки частей тела</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_PartIconsTip"><s>Each body part starts with an icon on a square in the colour of its health. Untick for parts that start with their names.</s><r>Каждая часть тела начинается со значка на квадрате цвета ее здоровья. Снимите отметку с частей, названия которых начинаются с их названий.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_PartValue"><s>From the part</s><r>Со стороны</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_PawnValue"><s>{0}'s market value</s><r>{0} рыночная стоимость</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_PawnValueNote"><s>The part's own price. How the operation changes health and capacities moves the price too.</s><r>Собственная цена детали. То, как операция меняет здоровье и способности, тоже влияет на цену.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_PeakSeverity"><s>Peak severity</s><r>Пик серьезности</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_PerDay"><s>{0}/day</s><r>{0}/день</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Permanent"><s>permanent</s><r>постоянный</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Prognosis"><s>Prognosis</s><r>Прогноз</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Queued"><s>Queued</s><r>В очереди</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Recovery"><s>Recovery</s><r>Восстановление</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_RecoveryNote"><s>The game heals one wound at a time, picked at random, so these times are what to expect rather than exact.</s><r>Игра лечит одну рану за раз, выбранную случайным образом, так что это именно то время, которого следует ожидать, а не точное.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Replaces"><s>replaces {0}</s><r>заменяет {0}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Requires"><s>Requires</s><r>Требует</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_RightClickForCare"><s>Right-click to set its care.</s><r>Щелкните правой кнопкой мыши, чтобы установить уход.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_RisingAssumption"><s>If it keeps rising as fast as it has lately.</s><r>Если он продолжит расти так же быстро, как в последнее время.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Row_DeathIn"><s>death in {0}</s><r>смерть через {0}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Row_GoneIn"><s>gone in {0}</s><r>ушел через {0}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Row_ImmuneIn"><s>immune in {0}</s><r>иммунитет в {0}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Row_KeepTended"><s>keep tended</s><r>следить за</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Row_NeedsTending"><s>needs tending</s><r>нуждается в уходе</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Scars"><s>Scars</s><r>Шрамы</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_SearchOperations"><s>Search operations</s><r>Поисковые операции</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_SelfTendQuality"><s>Self-tend quality</s><r>Самостоятельное качество</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Severity"><s>Severity</s><r>Серьезность</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_SeverityChange"><s>Severity change</s><r>Изменение серьезности</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Skills"><s>Skills</s><r>Навыки</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_StarvingNoHealing"><s>Starving: wounds don't heal</s><r>Голодание: раны не заживают</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_SuccessChance"><s>Chance of success</s><r>Шанс на успех</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Suspended"><s>Suspended</s><r>Приостановленный</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_TendNeeded"><s>Tend quality needed</s><r>Необходимое качество ухода</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_TendNotEnough"><s>no tending is enough</s><r>никакого ухода недостаточно</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_TendWearsOff"><s>Tending wears off in</s><r>Уход проходит через</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_TendedQuality"><s>Tended ({0})</s><r>Уход ({0})</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Tending"><s>Tending</s><r>Уход</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_ToHeal"><s>Damage to heal</s><r>Урон для исцеления</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Unavailable"><s>Unavailable</s><r>Недоступно</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Untended"><s>Untended</s><r>Без присмотра</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_ViewInLog"><s>Click to see what caused it in the combat log.</s><r>Нажмите, чтобы увидеть причину этого в журнале боя.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_WarningsOnTop"><s>Warnings on top</s><r>Предупреждения вверху</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_WarningsOnTopTip"><s>The red strips for bleeding and other deadly conditions sit over the conditions. Untick for under them.</s><r>Красные полоски, обозначающие кровотечение и другие смертельные состояния, располагаются над этими состояниями. Уберите галочку под ними.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Health_Work"><s>Work</s><r>Работа</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Log_ClickToJump"><s>Click to go to the other one on the map.</s><r>Нажмите, чтобы перейти к другому на карте.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Log_Combat"><s>Combat</s><r>Бой</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Log_Details"><s>Details</s><r>Подробности</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Log_Entries"><s>{0} entries</s><r>{0} записей</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Log_Entry"><s>{0} entry</s><r>{0} запись</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Log_Event"><s>Event</s><r>Событие</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Log_Initiator"><s>Started by</s><r>Автор:</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Log_Recipient"><s>With</s><r>С</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Log_ShowAllTip"><s>Show every combat entry, not only the main ones.</s><r>Показывайте все боевые записи, а не только основные.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Log_ShowCombatTip"><s>Show fights, a card for each battle.</s><r>Показ боёв, карта для каждого боя.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Log_ShowSocialTip"><s>Show social interactions, a card for each day.</s><r>Покажите социальные взаимодействия, карточку на каждый день.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Log_Today"><s>Today</s><r>Сегодня</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Log_When"><s>When</s><r>Когда</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Log_With"><s>Involving</s><r>Вовлечение</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Log_Yesterday"><s>Yesterday</s><r>Вчера</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Menu_Found"><s>{0} found</s><r>{0} найдено</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Menu_Search"><s>Search</s><r>Поиск</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_ModName"><s>UI Rethemed - Inspector Tabs</s><r>Обновление пользовательского интерфейса — вкладки инспектора</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Nameplate_Age"><s>Age</s><r>Возраст</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Nameplate_Birthday"><s>Next birthday</s><r>Следующий день рождения</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Nameplate_Colony"><s>Time with the colony</s><r>Время с колонией</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Nameplate_Gender"><s>Gender</s><r>Пол</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Nameplate_Ideoligion"><s>Ideoligion</s><r>Идеолигия</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Nameplate_Kills"><s>Kills</s><r>Убийства</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Nameplate_ModTags"><s>Other mods' tags</s><r>Теги других модов</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Nameplate_Quests"><s>Quests</s><r>Квесты</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Nameplate_Role"><s>Ideoligion role</s><r>Роль идеологии</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Nameplate_Title"><s>Title</s><r>Заголовок</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Nameplate_Titles"><s>Royal titles</s><r>Королевские титулы</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Nameplate_Xenotype"><s>Xenotype</s><r>Ксенотип</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Needs_BreakThresholds"><s>Mental break thresholds</s><r>Пороги психического перерыва</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Needs_Current"><s>Current</s><r>Текущий</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Needs_Duration"><s>Duration</s><r>Продолжительность</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Needs_ExpiresIn"><s>Expires in</s><r>Срок действия истекает через</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Needs_Falling"><s>Falling</s><r>Падение</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Needs_FirstExpires"><s>First expires in</s><r>Срок действия первого истекает через</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Needs_FromPrecept"><s>From precept</s><r>Из заповеди</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Needs_LastExpires"><s>Last expires in</s><r>Срок действия последнего истекает через</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Needs_LearningDesire"><s>Learning desire</s><r>Желание учиться</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Needs_Level"><s>Level</s><r>Уровень</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Needs_Major"><s>Essential needs</s><r>Основные потребности</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Needs_Minor"><s>Minor needs</s><r>Незначительные потребности</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Needs_MoodEffect"><s>Mood {0}</s><r>Настроение {0}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Needs_Negative"><s>Negative</s><r>Отрицательный</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Needs_Positive"><s>Positive</s><r>Позитивный</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Needs_Rising"><s>Rising</s><r>Восходящий</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Needs_Stacked"><s>Stacked</s><r>Сложенный</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Needs_Target"><s>Heading to</s><r>Направляясь в</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Needs_Thoughts"><s>Thoughts</s><r>Мысли</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Needs_TotalMoodEffect"><s>Total mood effect</s><r>Общий эффект настроения</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Needs_TotalMoodEffectTip"><s>The sum of every thought's effect on mood. Mood drifts towards its base level plus this total.</s><r>Сумма влияния каждой мысли на настроение. Настроение приближается к своему базовому уровню плюс эта сумма.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Needs_Trend"><s>Trend</s><r>Тренд</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_OpenSettings"><s>Settings</s><r>Настройки</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_OpenSettingsTip"><s>Resize this tab, and choose what the tabs show.</s><r>Измените размер этой вкладки и выберите, что будет отображаться на вкладках.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Planet_World"><s>World</s><r>Мир</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Prisoner_Care"><s>Care</s><r>Уход</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Prisoner_Chosen"><s>Chosen</s><r>Избранный</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Prisoner_ClickToChoose"><s>Click to choose.</s><r>Нажмите, чтобы выбрать.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Prisoner_Guilty"><s>Guilty</s><r>Виновный</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Prisoner_Interaction"><s>Interaction</s><r>Взаимодействие</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Prisoner_Medicine"><s>Medical care</s><r>Медицинская помощь</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Prisoner_NoTarget"><s>None picked</s><r>Ничего не выбрано</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Prisoner_NotChosen"><s>Not chosen</s><r>Не выбрано</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Prisoner_Now"><s>Now</s><r>Сейчас</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Prisoner_Ongoing"><s>Ongoing</s><r>Непрерывный</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Prisoner_OtherInteractions"><s>Other interactions</s><r>Другие взаимодействия</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Prisoner_ReadyToRecruit"><s>Ready to recruit</s><r>Готов принять на работу</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Prisoner_Rebelling"><s>Rebelling</s><r>Восстание</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Prisoner_Status"><s>Status</s><r>Статус</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Prisoner_Study"><s>Study</s><r>Изучать</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Prisoner_TargetUnavailable"><s>{0} (can't be used now)</s><r>{0} (сейчас нельзя использовать)</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_BioColors"><s>Colours on traits and backstories</s><r>Цвета черт характера и предыстории</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_BioColorsTip"><s>Each trait in its colour (green for what helps, red for what hurts, yellow for what cuts both ways), or a mod's where it gives one, and each backstory's icon outlined in green or red by whether it brings more gains or losses. Untick for them all in the slate gray.</s><r>Каждая черта имеет свой цвет (зеленый — то, что помогает, красный — то, что вредит, желтое — то, что разрезает обе стороны), или мод, где она ее дает, и значок каждой предыстории, обведенный зеленым или красным, в зависимости от того, приносит ли она больше выгод или потерь. Уберите галочки для них всех в грифельно-сером цвете.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_CardBars"><s>Bars on hover cards</s><r>Полосы на карточках при наведении</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_CardBarsTip"><s>Hover cards in the Gear tab show bars under their numbers, to compare at a glance. Untick for the numbers on their own.</s><r>При наведении курсора на карточки на вкладке «Снаряжение» под их номерами отображаются полосы, позволяющие быстро сравнить их. Снимите галочку с номеров самостоятельно.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_ColouredMoods"><s>Coloured moods</s><r>Цветные настроения</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_ColouredMoodsTip"><s>Give each mood a colour of its own on the Needs tab, in place of red, yellow and green: purple for a mental break, then red, orange and yellow as it nears a break, and blue for neutral, green for content and pink for happy. Thoughts are coloured the same way by how strong they are.</s><r>Присвойте каждому настроению свой собственный цвет на вкладке «Потребности» вместо красного, желтого и зеленого: фиолетовый для умственного перерыва, затем красный, оранжевый и желтый, когда оно приближается к перерыву, синий для нейтрального, зеленый для удовлетворенности и розовый для счастья. Мысли одинаково окрашены в зависимости от того, насколько они сильны.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_ColumnBeside"><s>Beside the tab</s><r>Рядом с вкладкой</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_ColumnPlace"><s>Placed</s><r>Размещено</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_ColumnPlaceTip"><s>Where {0} goes: in a column beside the tab, with its bars standing up, or in a strip across the bottom of the tab under everything, with its bars lying across.</s><r>Где находится {0}: в столбце рядом с вкладкой, с вертикально расположенными полосами, или в полосе в нижней части вкладки под всем, со столбиками, лежащими поперек.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_ColumnTip"><s>A column another mod adds to the {0} tab. Untick to leave it out, and the tab goes back to its usual size.</s><r>Столбец, который другой мод добавляет на вкладку {0}. Снимите флажок, чтобы оставить его, и вкладка вернется к своему обычному размеру.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_ColumnUnder"><s>Under the tab</s><r>Под вкладкой</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_ColumnWidthTip"><s>How wide {0} is beside the tab, from its usual width to twice that; the tab widens with it, never past the edge of the screen. A picture another mod draws in it, such as a body diagram, grows with it.</s><r>Насколько широка {0} рядом с вкладкой: от обычной ширины до вдвое большей; вкладка расширяется вместе с ним, никогда не выходя за край экрана. Изображение, которое рисует в нем другой мод, например диаграмма тела, растет вместе с ним.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_Columns"><s>Other mods' columns</s><r>Колонки других модов</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_ColumnsHint"><s>Columns other mods add beside a tab or under it. Untick one to leave it out.</s><r>Столбцы другие моды добавляют рядом с вкладкой или под ней. Снимите галочку с одного, чтобы исключить его.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_ColumnsSummary"><s>{0} of {1} shown</s><r>показано {0} из {1}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_CompareWeapons"><s>Compare gear</s><r>Сравнить снаряжение</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_CompareWeaponsTip"><s>Right-clicking another weapon or piece of apparel, in the Gear tab or on the map, offers comparing it with the weapon held or what it would replace, in a window of bars for both.</s><r>Щелчок правой кнопкой мыши по другому оружию или предмету одежды на вкладке «Снаряжение» или на карте предлагает сравнить его с имеющимся в наличии оружием или тем, чем оно могло бы заменить, в окне полос для обоих.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_DollSizeName"><s>Paper doll size</s><r>Размер бумажной куклы</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_DollSizeTip"><s>How big the portrait, its slots and the overview beside them are, as a share of their usual size. They keep their shape, and the tab widens to fit them; the inventory's slots keep their size, so a wider tab fits more of them. On a screen too small for them, they grow only as far as there's room.</s><r>Насколько велик портрет, его слоты и обзор рядом с ними, в долях от их обычного размера. Они сохраняют свою форму, а выступ расширяется, чтобы соответствовать им; Слоты инвентаря сохраняют свой размер, поэтому более широкая вкладка подходит для большего количества из них. На экране, слишком маленьком для них, они растут настолько, насколько есть место.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_HeightName"><s>Height</s><r>Высота</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_HeightTip"><s>How tall the tab is, as a share of its usual height. It never grows past the room above the inspect pane; shorter, its lists scroll.</s><r>Высота вкладки в процентах от ее обычной высоты. Он никогда не вырастает за пределы комнаты над смотровой панелью; короче, его списки прокручиваются.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_InstantInteraction"><s>Instant interaction</s><r>Мгновенное взаимодействие</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_InstantInteractionTip"><s>Gear moved with the interactive inventory goes on, comes off and is put away at once, with none of the time the game's own orders take. Put on the map, it's in the colonist's hands at once, and they still walk it to where it goes. In multiplayer, each player's own setting decides for what they move. Off, each takes as long as the game's orders do.</s><r>Механизм, перемещаемый вместе с интерактивным инвентарем, включается, снимается и убирается сразу, при этом игра не тратит времени на собственные приказы. Поместите его на карту, и он сразу же окажется в руках колониста, и они все равно проведут его туда, куда он идет. В многопользовательской игре каждый игрок сам решает, что ему двигаться. Выключено, каждый занимает столько времени, сколько занимают приказы игры.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_InstantPickup"><s>Instant pickup</s><r>Мгновенный самовывоз</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_InstantPickupTip"><s>When you order a colonist to wear something or pick it up, from the map or an outfit stand, it's done the moment they reach it, with none of the time the game's own orders take. Equipping a weapon is already at once. Colonists changing their own clothes still take their time. In multiplayer, each player's own setting decides for what they order. Off, each takes as long as the game's orders do.</s><r>Когда вы приказываете колонисту надеть что-то или взять это с карты или стенда с экипировкой, это делается в тот момент, когда он достигает этого, без времени, затрачиваемого на собственные приказы игры. Оснащение оружием происходит уже сразу. Колонисты, переодевающиеся, по-прежнему не торопятся. В многопользовательской игре каждый игрок сам решает, что ему заказывать. Выключено, каждый занимает столько времени, сколько занимают приказы игры.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_InteractiveInventory"><s>Interactive inventory</s><r>Интерактивный инвентарь</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_InteractiveInventoryTip"><s>Pick items up on the Gear tab and put them where they go. Click an item to pick it up, or drag it, then click or let go where it goes. On the paper doll an item from the inventory is worn or equipped, and what it replaces goes into the inventory; on the inventory, worn or equipped gear is put away. On the map it's delivered to a blueprint or frame that needs it, stored in the stockpile or shelf it's put on, or put down on the tile. The colonist does each as a job. Escape or a right-click puts it back, and a right-click on an item opens its options. Off, a click on an item opens its options, as it always has.</s><r>Подбирайте предметы на вкладке «Снаряжение» и кладите их туда, куда они идут. Нажмите на предмет, чтобы взять его, или перетащите его, затем нажмите или отпустите туда, где он находится. На бумажную куклу одевается или экипируется предмет из инвентаря, а то, что он заменяет, попадает в инвентарь; в инвентарь убирается изношенное или снаряженное снаряжение. На карте он доставляется в чертеж или рамку, которая в нем нуждается, хранится на складе или на полке, на которой он размещен, или кладется на плитку. Колонист выполняет каждое задание. Escape или щелчок правой кнопкой мыши возвращает его обратно, а щелчок правой кнопкой мыши по элементу открывает его параметры. Выключено, щелчок по элементу открывает его параметры, как всегда.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_InventoryRows"><s>Inventory rows</s><r>Строки инвентаря</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_InventoryRowsTip"><s>How many rows of inventory slots the Gear tab shows under the portrait. The tab is as tall as they need; an inventory with more items than fit scrolls.</s><r>Сколько рядов слотов инвентаря показано на вкладке «Снаряжение» под портретом. Вкладка настолько высока, насколько им нужно; инвентарь с большим количеством предметов, чем помещается в свитках.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_LayerSlotTip"><s>A slot beside the paper doll for an apparel layer another mod adds. Untick to hide it: anything worn on that layer moves to the slot it would have without the mod, or beside the doll if that's taken. The tab's own slots always show.</s><r>Слот рядом с бумажной куклой для слоя одежды, который добавляет другой мод. Снимите флажок, чтобы скрыть его: все, что надето на этом слое, перемещается в слот, который у него был бы без мода, или рядом с куклой, если она занята. Собственные слоты вкладки всегда отображаются.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_LayerSlots"><s>Slots for modded apparel layers</s><r>Слоты для модифицированных слоев одежды</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_LayerSlotsHint"><s>Slots beside the paper doll for layers other mods add. Untick one to hide it.</s><r>Слоты рядом с бумажной куклой для слоев, добавляемых другими модами. Снимите флажок с одного, чтобы скрыть его.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_LayerSlotsSummary"><s>{0} of {1} extra slots</s><r>{0} из {1} дополнительных слотов</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_MedicineButtons"><s>Medicine as a row of buttons</s><r>Медицина как ряд кнопок</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_MedicineButtonsTip"><s>The Health tab shows every care level as a button, with a gear for the colony's defaults. Untick for one slot that opens a menu. With more than six care levels (other mods' medicines) it's the menu either way.</s><r>На вкладке «Здоровье» каждый уровень ухода отображается в виде кнопки с шестеренкой для настроек колонии по умолчанию. Снимите флажок с одного слота, который открывает меню. Учитывая более шести уровней ухода (лекарства других модов), в любом случае это меню.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_ModBadges"><s>Mods' badges</s><r>Значки модов</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_ModBadgesTip"><s>Show the badge of the mod a trait or backstory comes from, where a mod gives one (Trait and Backstory Icons).</s><r>Покажите значок мода, из которого берется черта или предыстория, если мод ее дает (значки черт и предыстории).</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_ModdedMedicine"><s>Modded medicine choices</s><r>Модифицированный выбор лекарств</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_ModdedMedicineTip"><s>The medicine menu also offers each medicine other mods add, as &quot;(medicine) or worse&quot;, in order of potency between vanilla's choices. Untick for vanilla's choices only: patients set to a modded medicine go back to industrial-tech medicine or worse, or herbal medicine or worse for weaker medicine.</s><r>Меню лекарств также предлагает каждое лекарство, которое добавляют другие моды, как «(лекарство) или хуже» в порядке эффективности между вариантами ванили. Снимите флажок только для выбора ванили: пациенты, получающие модифицированное лекарство, возвращаются к промышленной медицине или еще хуже, или к фитотерапии или еще хуже к более слабой медицине.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_NameplateTags"><s>Nameplate tags</s><r>Таблички с паспортными данными</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_NameplateTagsHint"><s>Which tags the Bio tab's nameplate shows. The name and faction always show.</s><r>Какие теги отображаются на табличке на вкладке «Биография». Имя и фракция всегда отображаются.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_NoLayerSlots"><s>None of your mods add apparel layers, so there are no extra slots.</s><r>Ни один из ваших модов не добавляет слои одежды, поэтому дополнительных слотов нет.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_OperationsMenu"><s>Add operations from a menu</s><r>Добавление операций из меню</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_OperationsMenuTip"><s>The Health tab's Add operation button opens a menu at the mouse. Untick to pick operations from a list in the panel, with a search and filters by body part and mod.</s><r>Кнопка «Добавить операцию» на вкладке «Здоровье» открывает меню мыши. Снимите галочку, чтобы выбирать операции из списка на панели, с поиском и фильтрами по части тела и моду.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_Performance"><s>Performance</s><r>Производительность</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_ResetSize"><s>Reset size</s><r>Сбросить размер</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_ResetSizeConfirm"><s>Put the {0} tab back to its usual size? The width, height and paper doll size you set for it are lost.</s><r>Вернуть вкладку {0} к ее обычному размеру? Установленные вами ширина, высота и размер бумажной куклы теряются.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_ResetSizeNothing"><s>The tab is at its usual size already.</s><r>Вкладка уже имеет свой обычный размер.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_ResetSizeTip"><s>Puts the {0} tab back to its usual size.</s><r>Возвращает вкладку {0} к ее обычному размеру.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_Resistances"><s>Resistances card</s><r>Карта Сопротивлений</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_ResistancesTip"><s>The overview shows toxic resistance, toxic environment resistance and psychic sensitivity as bars, split by what each item adds, for a pawn whose genes, traits or gear change them.</s><r>В обзоре сопротивление токсичной среде, сопротивление токсичной среде и психическая чувствительность показаны в виде полосок, разделенных на то, что добавляет каждый предмет, для пешки, чьи гены, черты или снаряжение меняют их.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_RowSummary"><s>1 row</s><r>1 ряд</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_RowsSummary"><s>{0} rows</s><r>{0} строк</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_SizeOf"><s>Tab</s><r>Вкладка</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_SizeOfTip"><s>Which tab the sliders below resize. Each tab keeps its own size; the gear on a tab opens these settings with that tab picked.</s><r>Размер какой вкладки изменяют ползунки ниже. Каждая вкладка сохраняет свой размер; шестеренка на вкладке открывает эти настройки при выбранной вкладке.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_SkillLevels"><s>Skill level card</s><r>Карта уровня навыка</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_SkillLevelsTip"><s>Hovering a skill, or a skill row another mod adds (such as an expertise), also shows a card beside its hover card: the level as a track, and for each thing the skill affects its value now, at the next level and how far along it is. Untick for the hover card only.</s><r>При наведении курсора на навык или строку навыков, добавляемую другим модом (например, навык), рядом с картой наведения также отображается карта: уровень в виде дорожки, и для каждой вещи навык влияет на его значение сейчас, на следующем уровне и на том, как далеко он продвинулся. Снимите флажок только для карты наведения.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_SocialStats"><s>Social stats card</s><r>Карта социальной статистики</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_TabRefresh"><s>Tab updates</s><r>Обновления вкладок</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_TabRefreshTip"><s>How often the open tab rebuilds what it shows: its lists, values and hover cards. Less often costs less each frame; anything you click in a tab still shows at once, and bars and animations stay smooth either way. Every frame is the most up to date and costs the most.</s><r>Как часто открытая вкладка перестраивает то, что показывает: свои списки, значения и карточки при наведении. Реже каждый кадр стоит меньше; все, что вы щелкаете на вкладке, по-прежнему отображается сразу, а полосы и анимация в любом случае остаются плавными. Каждый кадр является самым современным и стоит дороже всего.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_TabSize"><s>Tab size</s><r>Размер вкладки</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_Tabs"><s>Restyled tabs</s><r>Обновленные вкладки</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_TabsHint"><s>Untick a tab to use the vanilla one. A tab's own options only show while it's restyled.</s><r>Снимите вкладку, чтобы использовать ванильную версию. Собственные параметры вкладки отображаются только после ее изменения стиля.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_TabsSummary"><s>{0} of {1} restyled</s><r>{0} из {1} рестайлинг</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_TakeOffButton"><s>Take off and drop buttons on slots</s><r>Снимайте и бросайте кнопки в слоты</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_TakeOffButtonTip"><s>Show a small button in the corner of each slot with something in it. On an equipped slot, a colonist takes it off and drops it; on a corpse or prisoner, a colonist comes and strips that one item. On an inventory slot, the item is dropped, in one click.</s><r>Покажите маленькую кнопку в углу каждого слота, где что-то находится. На оборудованном слоте колонист снимает его и бросает; к трупу или пленнику приходит колонист и снимает этот предмет. В слот инвентаря предмет выбрасывается в один клик.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_TraitDisplay"><s>Traits and incapable work show</s><r>Черты характера и недееспособная работа показывают</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_TraitDisplayTip"><s>How each trait and each kind of work the pawn is incapable of shows on the Bio tab: its icon and name, its icon only (its name on hover), or its name only.</s><r>Как каждая черта и каждый вид работы, которую пешка не способна отображать на вкладке «Биография»: ее значок и имя, только ее значок (его имя при наведении курсора) или только ее имя.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_WidthName"><s>Width</s><r>Ширина</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Settings_WidthTip"><s>How wide the tab is, as a share of its usual width, never wider than the screen. The extra room goes to the part of the tab that has the most to show, such as the skills, the list or the right-hand column.</s><r>Ширина вкладки в процентах от ее обычной ширины, но не шире экрана. Дополнительное место отводится той части вкладки, которая больше всего отображается, например, навыкам, списку или правому столбцу.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_Agrees"><s>Agrees</s><r>Согласен</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_Certainty"><s>Certainty</s><r>Уверенность</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_Chance"><s>Chance</s><r>Шанс</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_ChooseRoleDisabled"><s>No role can be chosen: the ideoligion has no roles to give, or no role change ritual.</s><r>Ни одна роль не может быть выбрана: у идеологии нет ролей, которые она могла бы дать, или нет ритуала смены ролей.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_Clashes"><s>Clashes</s><r>Столкновения</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_ClickToSelect"><s>Click to select</s><r>Нажмите, чтобы выбрать</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_ClickToViewIdeo"><s>Click to view the ideoligion</s><r>Нажмите, чтобы просмотреть идеологию</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_ConversionFactors"><s>Conversion</s><r>Конверсия</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_Current"><s>Current</s><r>Текущий</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_Ideoligion"><s>Ideoligion</s><r>Идеолигия</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_Interactions"><s>Recent interactions</s><r>Недавние взаимодействия</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_NoRelations"><s>No known relations</s><r>Нет известных отношений</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_NoStats"><s>No social stats to show for this pawn.</s><r>Для этой пешки нет социальной статистики.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_Opinion"><s>Opinion {0}</s><r>Мнение {0}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_Relations"><s>Relations</s><r>Отношения</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_RoleActivation"><s>Activation</s><r>Активация</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_RoleHeldBy"><s>Held by {0}</s><r>Удерживается {0}</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_RoleTaken"><s>Taken</s><r>Взятый</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_RoleYours"><s>Assigned</s><r>Назначенный</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_SortBy"><s>Sort by</s><r>Сортировать по</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_SortTip"><s>Choose the order the relations are listed in.</s><r>Выберите порядок, в котором перечислены отношения.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_Sort_Name"><s>Name</s><r>Имя</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_Sort_Opinion"><s>Opinion</s><r>Мнение</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_Sort_Relation"><s>Relation</s><r>Связь</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_Sort_TheirOpinion"><s>Their opinion</s><r>Их мнение</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_StatIncapable"><s>Incapable</s><r>Неспособный</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_StatIncapableTip"><s>{0} is incapable of what {1} is for, so it doesn't apply to {PAWN_objective}.</s><r>{0} не соответствует тому, для чего предназначен {1}, поэтому он не применим к {PAWN_objective}.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_Stats"><s>Social stats</s><r>Социальная статистика</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_StatsCard"><s>Stats</s><r>Статистика</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_StatsToggleTip"><s>Show the Social stats card at the side, over the recent interactions: social impact, negotiation, trade price, arrest, suppression, conversion, psychic sensitivity and market value.</s><r>Покажите сбоку карту социальной статистики с описанием недавних взаимодействий: социальное воздействие, переговоры, торговая цена, арест, подавление, обращение, психическая чувствительность и рыночная стоимость.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_TraitsAndMemes"><s>Traits and memes</s><r>Черты и мемы</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_TraitsAndMemesNote"><s>Agreeing traits make conversion attempts weaker; clashing traits make them stronger.</s><r>Согласование характеристик ослабляет попытки конверсии; столкновение черт делает их сильнее.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Social_Unavailable"><s>Unavailable</s><r>Недоступно</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_TabPart_ITab_Pawn_Character"><s>The themed Bio tab</s><r>Тематическая вкладка «Биография»</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_TabPart_ITab_Pawn_Gear"><s>The themed Gear tab</s><r>Тематическая вкладка «Снаряжение»</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_TabPart_ITab_Pawn_Health"><s>The themed Health tab</s><r>Тематическая вкладка «Здоровье»</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_TabPart_ITab_Pawn_Log"><s>The themed Log tab</s><r>Тематическая вкладка «Журнал»</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_TabPart_ITab_Pawn_Needs"><s>The themed Needs tab</s><r>Тематическая вкладка «Потребности»</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_TabPart_ITab_Pawn_Prisoner"><s>The themed Prisoner and Slave tabs</s><r>Тематические вкладки «Узник» и «Раб».</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_TabPart_ITab_Pawn_Social"><s>The themed Social tab</s><r>Тематическая вкладка «Соцсети»</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_TabPart_ITab_Pawn_Training"><s>The themed Training tab</s><r>Тематическая вкладка «Обучение»</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_TabPart_WITab_Planet"><s>The themed Planet tab</s><r>Тематическая вкладка «Планета»</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_TabPart_WITab_Terrain"><s>The themed Terrain tab</s><r>Тематическая вкладка «Ландшафт»</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_TabRefresh_Fast"><s>4 times a second</s><r>4 раза в секунду</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_TabRefresh_Live"><s>Every frame</s><r>Каждый кадр</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_TabRefresh_Normal"><s>Twice a second</s><r>Дважды в секунду</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_TabRefresh_Slow"><s>Once a second</s><r>Раз в секунду</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Terrain_Climate"><s>Climate</s><r>Климат</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Terrain_Land"><s>Land</s><r>Земля</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Terrain_Other"><s>Other</s><r>Другой</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Terrain_Pollution"><s>Pollution</s><r>Загрязнение</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Training_BodySize"><s>Body size</s><r>Размер тела</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Training_ClickToChange"><s>Click to change.</s><r>Нажмите, чтобы изменить.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Training_ClickToToggle"><s>Click to turn on or off.</s><r>Нажмите, чтобы включить или выключить.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Training_ClickToTrain"><s>Click to turn training on or off. Drag across rows to set several.</s><r>Нажмите, чтобы включить или выключить тренировку. Перетаскивайте строки, чтобы установить несколько.</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Training_Learned"><s>Learned</s><r>Узнал</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Training_Needs"><s>Needs more trainability</s><r>Требуется больше обучаемости</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Training_NotLearned"><s>Not learned</s><r>Не изучен</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Training_NotTraining"><s>Not being trained</s><r>Не проходит обучение</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Training_Off"><s>Off</s><r>Выключенный</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Training_On"><s>On</s><r>На</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Training_Orders"><s>Orders</s><r>Заказы</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Training_Progress"><s>Progress</s><r>Прогресс</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Training_Requires"><s>Requires</s><r>Требует</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Training_Steps"><s>Steps</s><r>Шаги</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Training_Trainables"><s>Trainables</s><r>Обучаемые</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_Training_Training"><s>Being trained</s><r>Обучение</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_TraitDisplay_IconsAndNames"><s>Icons and names</s><r>Иконки и имена</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_TraitDisplay_IconsOnly"><s>Icons only</s><r>Только значки</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_TraitDisplay_NamesOnly"><s>Names only</s><r>Только имена</r></e>
+  <e k="K" key="UIRethemedInspectorTabs_World_OtherMods"><s>Other mods</s><r>Другие моды</r></e>
+</AutoTranslateCache>
