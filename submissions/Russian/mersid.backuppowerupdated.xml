@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="mersid.backuppowerupdated" name="Backup Power (Updated)" language="Russian" version="1">
+  <e k="D" t="HugsLib.UpdateFeatureDef" key="Backup_Power_1_0_44.content"><s>
+      |img:Welcome|caption:Welcome to Backup Power!
+      |To get started, research Backup Power. It's unlocked by researching Microelectronics.
+      |When the research is done, build a backup power control box on any generator to have it automatically turn on and off depending on your energy needs.
+    </s><r>
+      |img:Welcome|caption:Добро пожаловать в Backup Power!
+ |Чтобы начать, изучите Backup Power. Его можно разблокировать, исследовав «Микроэлектронику».
+ |Когда исследование будет завершено, создайте резервный блок управления питанием на любом генераторе, чтобы он автоматически включался и выключался в зависимости от ваших энергетических потребностей.
+    </r></e>
+  <e k="D" t="HugsLib.UpdateFeatureDef" key="Backup_Power_1_0_44.modNameReadable"><s>Backup Power</s><r>Резервное питание</r></e>
+  <e k="D" t="HugsLib.UpdateFeatureDef" key="Backup_Power_1_4_149.content"><s>|img:batteryWidget|caption:Backup Power just got smarter!  
+You can now set when backup power units should turn on and off. 
+|Each backup power unit has a new widget that allows you to set a minimum and maximum threshold. 
+|When battery storage drops below the minimum threshold, the unit will turn itself on. When battery storage is again above the maximum threshold, the unit will turn itself off (but only if that would not lead to a power shortage). 
+|You can right-click a units' settings to copy them to other units in the same room, connected to the same network, or all other units on the map.
+</s><r>|img:batteryWidget|caption:Резервное питание стало еще умнее!  
+Теперь вы можете установить, когда должны включаться и выключаться блоки резервного питания. 
+|Каждый блок резервного питания имеет новый виджет, позволяющий установить минимальный и максимальный порог. 
+|Когда уровень заряда батареи упадет ниже минимального порога, устройство включится автоматически. Когда уровень заряда батареи снова превысит максимальный порог, устройство выключится (но только если это не приведет к нехватке питания). 
+|Вы можете щелкнуть правой кнопкой мыши настройки юнитов, чтобы скопировать их на другие юниты в той же комнате, подключенные к той же сети, или на все остальные юниты на карте.
+</r></e>
+  <e k="D" t="HugsLib.UpdateFeatureDef" key="Backup_Power_1_4_149.modNameReadable"><s>Backup Power</s><r>Резервное питание</r></e>
+  <e k="D" t="HugsLib.UpdateFeatureDef" key="Backup_Power_1_9_169.content"><s>
+New:
+| Backup control units now have a toggle for running on batteries, which affects when backup generators turn off. 
+| If enabled, backup generators turn off when:
+- there are batteries connected to the network, and those batteries have sufficient charge. 
+| If disabled, backup generators only turn off when:
+- power production will be higher than consumption after turning off this generator
+- if there are batteries connected, they are sufficiently charged.
+| This behaviour is enabled by default, and can be toggled for each generator.
+||Tweaks:
+| The research prerquisite for backup control units has been changed from microelectronics to electronics, and its' research cost has been decreased to 400. This brings it more in line with vanilla batteries research, which is arguably around the same tech level. 
+</s><r>
+Новинка:
+| Резервные блоки управления теперь имеют переключатель для работы от аккумуляторов, который влияет на отключение резервных генераторов. 
+| Если включено, резервные генераторы отключаются, когда:
+- к сети подключены аккумуляторы, и эти аккумуляторы имеют достаточный заряд. 
+| Если отключено, резервные генераторы отключаются только тогда, когда:
+- выработка электроэнергии будет выше, чем потребление после выключения этого генератора
+- если подключены аккумуляторы, то они достаточно заряжены.
+| Это поведение включено по умолчанию, и его можно переключать для каждого генератора.
+||Настройки:
+| Предпосылка исследования для резервных блоков управления была изменена с микроэлектроники на электронику, а стоимость исследования была снижена до 400. Это больше соответствует исследованиям ванильных батарей, которые, возможно, находятся примерно на том же технологическом уровне. 
+</r></e>
+  <e k="D" t="HugsLib.UpdateFeatureDef" key="Backup_Power_1_9_169.modNameReadable"><s>Backup Power</s><r>Резервное питание</r></e>
+  <e k="K" key="Fluffy.BackupPower.BatteryBackupEnabled.Desc"><s>Enable backup power for this building. If disabled, the backup power box will not enable or disable the generator, regardless of the current power situation.</s><r>Включите резервное питание для этого здания. Если отключено, блок резервного питания не будет включать или отключать генератор, независимо от текущей ситуации с электропитанием.</r></e>
+  <e k="K" key="Fluffy.BackupPower.BatteryBackupEnabled.Label"><s>Enabled</s><r>Включено</r></e>
+  <e k="K" key="Fluffy.BackupPower.ForceFlickOff.Desc"><s>DEV: Force the generator to flick off, regardless of the current power situation.</s><r>DEV: Принудительно отключить генератор независимо от текущей ситуации с питанием.</r></e>
+  <e k="K" key="Fluffy.BackupPower.ForceFlickOff.Label"><s>DEV: Force flick off</s><r>РАЗРАБОТЧИК: Принудительное отключение</r></e>
+  <e k="K" key="Fluffy.BackupPower.ForceFlickOn.Desc"><s>DEV: Force the generator to flick on, regardless of the current power situation.</s><r>DEV: принудительное включение генератора независимо от текущей ситуации с электропитанием.</r></e>
+  <e k="K" key="Fluffy.BackupPower.ForceFlickOn.Label"><s>DEV: Force flick on</s><r>РАЗРАБОТЧИК: Включить принудительное нажатие.</r></e>
+</AutoTranslateCache>
