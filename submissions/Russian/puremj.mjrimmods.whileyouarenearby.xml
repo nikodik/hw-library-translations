@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="puremj.mjrimmods.whileyouarenearby" name="While You Are Nearby" language="Russian" version="1">
+  <e k="K" key="BasicSettings"><s>Basic Settings</s><r>Основные настройки</r></e>
+  <e k="K" key="ClickPlusToEdit"><s>Click the &quot;+&quot; to edit</s><r>Нажмите «+», чтобы отредактировать</r></e>
+  <e k="K" key="DebugLog"><s>Log debug messages</s><r>Записывать отладочные сообщения</r></e>
+  <e k="K" key="DebugLogTooltips"><s>Turn on debug log. Do not use this on normal game play as it's very spammy.</s><r>Включите журнал отладки. Не используйте это в обычной игре, так как это очень спам.</r></e>
+  <e k="K" key="ExcludedLongDistanceWorkTypes"><s>Do not substitute these work types at long distance</s><r>Не заменяйте эти виды работ на большом расстоянии.</r></e>
+  <e k="K" key="ExcludedLongDistanceWorkTypesTooltips"><s>If enabled, any long distance work of these selected types will not be substituted with nearby work.
+
+Note: some work types are already not affected, even if they might be listed here and not selected.
+  </s><r>Если этот параметр включен, любая работа этих выбранных типов на расстоянии не будет заменена работой на близком расстоянии.
+
+Примечание: некоторые типы работы уже не затронуты, даже если они могут быть перечислены здесь, но не выбраны.
+  </r></e>
+  <e k="K" key="ExcludedNearbyWorkTypes"><s>Do not prefer these work types nearby</s><r>Не отдавайте предпочтение этим типам работ поблизости</r></e>
+  <e k="K" key="ExcludedNearbyWorkTypesTooltips"><s>If enabled, any nearby work of these selected types will not be preferred over long distance works.
+
+Note: some work types are already not affected, even if they might be listed here and not selected.
+  </s><r>Если этот параметр включен, любые работы этих выбранных типов поблизости не будут отдавать предпочтение работам на расстоянии.
+
+Примечание: некоторые типы работ уже не затронуты, даже если они могут быть перечислены здесь, но не выбраны.
+  </r></e>
+  <e k="K" key="LongDistanceThreshold"><s>&quot;Long Distance&quot; Threshold</s><r>Порог «большого расстояния»</r></e>
+  <e k="K" key="LongDistanceThresholdTooltips"><s>When the vanilla job is less than this distance, it will not be substituted.
+
+Nearby job search will only activate if vanilla job is farther away than this distance.
+  </s><r>Если ванильное задание меньше этого расстояния, оно не будет заменено.
+
+Поиск работы поблизости активируется только в том случае, если ванильное задание находится дальше этого расстояния.
+  </r></e>
+  <e k="K" key="MaxSearchRadius"><s>Nearby job search max radius</s><r>Максимальный радиус поиска работы поблизости</r></e>
+  <e k="K" key="MaxSearchRadiusTooltips"><s>Max radius of the area to search nearby jobs.
+
+Nearby job search will not go beyond this radius.
+  </s><r>Максимальный радиус области для поиска вакансий поблизости.
+
+Поиск работы поблизости не будет выходить за пределы этого радиуса.
+  </r></e>
+  <e k="K" key="PriorityBoost"><s>Max priority difference between vanilla and nearby jobs</s><r>Максимальная разница приоритетов между ванильными и соседними заданиями</r></e>
+  <e k="K" key="PriorityBoostTooltips"><s>We boost the priority of nearby jobs.
+
+Nearby jobs will not be considered if the difference between their riority and the vanilla job is higher than this value.
+  </s><r>Повышаем приоритет ближайших заданий.
+
+Ближайшие задания не будут учитываться, если разница между их приоритетностью и ванильным заданием превышает это значение.
+  </r></e>
+  <e k="K" key="VanillaChancePercentage"><s>Chance to randomly ignore nearby search and stick to vanilla job</s><r>Шанс случайным образом игнорировать поиск поблизости и придерживаться ванильной работы.</r></e>
+  <e k="K" key="VanillaChancePercentageTooltips"><s>Chance to skip nearby job search and stick to vanilla behavior
+
+If this value is 100%, we never do nearby job search and always use vanilla behavior
+
+If this value is 0% we always do nearby job search as long as vanilla gave a long distance job.
+
+Set this to a small percentage so that colonist won't be stuck at the same area for too long.
+  </s><r>Шанс пропустить поиск работы поблизости и придерживаться стандартного поведения
+
+Если это значение равно 100%, мы никогда не ищем работу поблизости и всегда используем стандартное поведение
+
+Если это значение равно 0%, мы всегда выполняем поиск работы поблизости, пока ваниль дает работу на расстоянии.
+
+Установите этот параметр на небольшой процент, чтобы колонист не застревал в одной и той же области. слишком долго.
+  </r></e>
+</AutoTranslateCache>
