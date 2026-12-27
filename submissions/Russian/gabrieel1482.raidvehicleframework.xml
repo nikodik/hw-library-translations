@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="gabrieel1482.raidvehicleframework" name="VehicleRaid Framework" language="Russian" version="1">
+  <e k="D" t="JobDef" key="VRF_HotwireVehicle.reportString"><s>hotwiring TargetA.</s><r>горячая проводка TargetA.</r></e>
+  <e k="D" t="JobDef" key="VRF_RepairVehicle.reportString"><s>repairing TargetA.</s><r>ремонт TargetA.</r></e>
+  <e k="D" t="JobDef" key="VRF_UseHoverRope.reportString"><s>approaching the vehicle's rope.</s><r>приближаясь к тросу автомобиля.</r></e>
+  <e k="D" t="JobDef" key="VRF_VanillaAssaultGoto.reportString"><s>moving into position.</s><r>переходим на позицию.</r></e>
+  <e k="D" t="JobDef" key="VRF_VehicleExitMap.reportString"><s>leaving the area.</s><r>покидая территорию.</r></e>
+  <e k="D" t="ThingDef" key="VRF_HoverEjectParatrooper.label"><s>Hover Eject</s><r>Наведите курсор на выброс</r></e>
+  <e k="D" t="ThingDef" key="VRF_HoverVehicleDummyProjectile.label"><s>aerial vehicle signature</s><r>подпись летательного аппарата</r></e>
+  <e k="K" key="CVN_CannotLand"><s>Cannot land. This runway is impossible to use.</s><r>Не могу приземлиться. Эту взлетно-посадочную полосу невозможно использовать.</r></e>
+  <e k="K" key="CVN_CannotLandOnImpassableTiles"><s>Cannot land on impassable tiles.</s><r>Не может приземлиться на непроходимые плитки.</r></e>
+  <e k="K" key="CVN_CannotTakeoff"><s>Cannot takeoff. This runway is impossible to use.</s><r>Невозможно взлететь. Эту взлетно-посадочную полосу невозможно использовать.</r></e>
+  <e k="K" key="CVN_CannotTakeoffInSpace"><s>Cannot takeoff in space.</s><r>Невозможно взлететь в космос.</r></e>
+  <e k="K" key="CVN_OnCooldown"><s>On cooldown. It will be available in {0}.</s><r>На кулдауне. Он будет доступен в {0}.</r></e>
+  <e k="K" key="MessageVRF_VehicleAbandoned"><s>The crew has abandoned {0} because it is no longer operational.</s><r>Экипаж покинул {0}, поскольку он больше не работает.</r></e>
+  <e k="K" key="MessageVRF_VehicleRetreating"><s>{0} is retreating because only the driver remains.</s><r>{0} отступает, потому что остаётся только водящий.</r></e>
+  <e k="K" key="MessageVRF_VehicleRetreatingLowFuel"><s>{0} is retreating because it is low on fuel.</s><r>{0} отступает, потому что у него мало топлива.</r></e>
+  <e k="K" key="MessageVRF_VehicleRetreatingNoAmmo"><s>{0} is retreating because it has run out of ammunition.</s><r>{0} отступает, потому что у него закончились боеприпасы.</r></e>
+  <e k="K" key="VRF_Alert_HostileVehicle"><s>Hostile vehicle nearby</s><r>Враждебный автомобиль поблизости</r></e>
+  <e k="K" key="VRF_Alert_HostileVehicles"><s>Hostile vehicles nearby ({0})</s><r>Враждебные машины поблизости ({0})</r></e>
+  <e k="K" key="VRF_Alert_HostileVehiclesDesc"><s>One or more hostile NPC vehicles are present on the map. Click to locate them.</s><r>На карте присутствует один или несколько враждебных транспортных средств NPC. Нажмите, чтобы найти их.</r></e>
+  <e k="K" key="VRF_AntiAirInterceptComponent"><s>{0}'s {1} was destroyed by an anti-air defense system!</s><r>{1} {0} был уничтожен системой ПВО!</r></e>
+  <e k="K" key="VRF_ChooseTraderType"><s>Choose trader type:</s><r>Выберите тип трейдера:</r></e>
+  <e k="K" key="VRF_HotwireFail_AlreadyOwned"><s>This vehicle is already yours.</s><r>Этот автомобиль уже ваш.</r></e>
+  <e k="K" key="VRF_HotwireFail_HasOccupants"><s>Cannot hotwire a vehicle with occupants inside.</s><r>Невозможно подключить автомобиль с пассажирами внутри.</r></e>
+  <e k="K" key="VRF_HotwireFail_NoVehicle"><s>No vehicle found.</s><r>Транспортное средство не найдено.</r></e>
+  <e k="K" key="VRF_HotwireFail_SkillRequired"><s>Crafting level {0} required to hotwire this vehicle.</s><r>Для подключения этого автомобиля требуется уровень крафта {0}.</r></e>
+  <e k="K" key="VRF_HotwireOption"><s>Hotwire {0}</s><r>Горячая проволока {0}</r></e>
+  <e k="K" key="VRF_HotwireOption_HasOccupants"><s>Cannot hotwire {0} (still has occupants)</s><r>Невозможно подключить {0} (еще есть жильцы)</r></e>
+  <e k="K" key="VRF_HotwireOption_NeedSkill"><s>Hotwire {0} (requires Crafting {1})</s><r>Hotwire {0} (требуется Создание {1})</r></e>
+  <e k="K" key="VRF_HotwireOption_NoPath"><s>Cannot reach {0}</s><r>Невозможно достичь {0}</r></e>
+  <e k="K" key="VRF_HotwireSuccess"><s>{0} has been hotwired and is now under your control.</s><r>{0} подключен к сети и теперь находится под вашим контролем.</r></e>
+  <e k="K" key="VRF_HoverAirplaneLandDesc"><s>Select a landing zone. The aircraft needs a clear runway in the approach direction.</s><r>Выберите зону посадки. Самолету необходима свободная взлетно-посадочная полоса в направлении захода на посадку.</r></e>
+  <e k="K" key="VRF_HoverAttackTarget"><s>Attack target</s><r>Цель атаки</r></e>
+  <e k="K" key="VRF_HoverAttackTargetDesc"><s>The vehicle will command all its manned or automatic turrets to fire at the target when in range, while automatically adjusting its facing.</s><r>Машина будет отдавать команду всем своим пилотируемым или автоматическим турелям стрелять по цели, когда она находится в пределах досягаемости, при этом автоматически корректируя свое направление.</r></e>
+  <e k="K" key="VRF_HoverCancelLanding"><s>Cancel landing</s><r>Отменить посадку</r></e>
+  <e k="K" key="VRF_HoverCancelLandingDesc"><s>Cancels the landing approach.</s><r>Отменяет заход на посадку.</r></e>
+  <e k="K" key="VRF_HoverCancelRoute"><s>Cancel flight route</s><r>Отменить маршрут полета</r></e>
+  <e k="K" key="VRF_HoverCancelRouteDesc"><s>Cancel the route and aiming orders. The aeroplane keeps flying; its engine remains on.</s><r>Отмените приказы о маршруте и прицеливании. Самолет продолжает лететь; его двигатель остается включенным.</r></e>
+  <e k="K" key="VRF_HoverCancelTarget"><s>Cancel target</s><r>Отменить цель</r></e>
+  <e k="K" key="VRF_HoverCancelTargetDesc"><s>Cancels the automatic tracking and the attack order on the current target.</s><r>Отменяет автоматическое сопровождение и порядок атаки на текущую цель.</r></e>
+  <e k="K" key="VRF_HoverCannotTurnOffEngine"><s>Cannot turn off the engine while the vehicle is airborne.</s><r>Невозможно выключить двигатель, пока автомобиль находится в воздухе.</r></e>
+  <e k="K" key="VRF_HoverEngineBroken"><s>{0}'s engine has been destroyed.</s><r>Двигатель {0} был разрушен.</r></e>
+  <e k="K" key="VRF_HoverEngineOff"><s>The engine must be turned on to takeoff.</s><r>Для взлета двигатель должен быть включен.</r></e>
+  <e k="K" key="VRF_HoverFaceTarget"><s>Aim at target</s><r>Целься в цель</r></e>
+  <e k="K" key="VRF_HoverFaceTargetDesc"><s>The vehicle will always face the selected target.</s><r>Транспортное средство всегда будет обращено к выбранной цели.</r></e>
+  <e k="K" key="VRF_HoverFormationLocked"><s>Positions locked. Release the right mouse button to confirm.</s><r>Позиции заблокированы. Отпустите правую кнопку мыши для подтверждения.</r></e>
+  <e k="K" key="VRF_HoverFormationRotateHint"><s>Hold Ctrl to lock positions and aim with the mouse.</s><r>Удерживайте Ctrl, чтобы зафиксировать позиции и прицелиться с помощью мыши.</r></e>
+  <e k="K" key="VRF_HoverFuelTankBroken"><s>{0}'s fuel tank has been destroyed.</s><r>Топливный бак {0} был разрушен.</r></e>
+  <e k="K" key="VRF_HoverJump"><s>Jump</s><r>Прыжок</r></e>
+  <e k="K" key="VRF_HoverJumpDesc"><s>Order a pawn to jump from the vehicle with a parachute.</s><r>Прикажите пешке спрыгнуть с машины с парашютом.</r></e>
+  <e k="K" key="VRF_HoverLand"><s>Land</s><r>Земля</r></e>
+  <e k="K" key="VRF_HoverLandAtDesc"><s>Choose a location and orientation. The helicopter will fly there and land if the area is clear.</s><r>Выберите место и ориентацию. Вертолет прилетит туда и приземлится, если местность свободна.</r></e>
+  <e k="K" key="VRF_HoverLandDesc"><s>The vehicle descends and lands.</s><r>Автомобиль опускается и приземляется.</r></e>
+  <e k="K" key="VRF_HoverLandingFailed"><s>{0} could not find a landing path. Landing aborted.</s><r>{0} не смог найти траекторию приземления. Посадка прервана.</r></e>
+  <e k="K" key="VRF_HoverNeedsPilot"><s>The vehicle needs a pilot.</s><r>Машине нужен пилот.</r></e>
+  <e k="K" key="VRF_HoverNoPilot"><s>No pilot aboard. The vehicle will crash.</s><r>На борту нет пилота. Транспортное средство разобьется.</r></e>
+  <e k="K" key="VRF_HoverStopMovementDesc"><s>Brake to a hover without turning off the engine.</s><r>Тормозите до зависания, не выключая двигатель.</r></e>
+  <e k="K" key="VRF_HoverTakeoff"><s>Takeoff</s><r>Снимать</r></e>
+  <e k="K" key="VRF_HoverTakeoffDesc"><s>The vehicle takes off and gains altitude.</s><r>Машина взлетает и набирает высоту.</r></e>
+  <e k="K" key="VRF_Hover_Altitude"><s>Hover altitude</s><r>Высота наведения</r></e>
+  <e k="K" key="VRF_Hover_AngVelPropeller"><s>Angular velocity (propeller)</s><r>Угловая скорость (пропеллер)</r></e>
+  <e k="K" key="VRF_Hover_BaseMoveSpeed"><s>Base move speed (stat override)</s><r>Базовая скорость передвижения (переопределение статистики)</r></e>
+  <e k="K" key="VRF_Hover_BobAmount"><s>Bob amount</s><r>Сумма Боба</r></e>
+  <e k="K" key="VRF_Hover_BobSpeed"><s>Bob speed</s><r>Скорость Боба</r></e>
+  <e k="K" key="VRF_Hover_ExportPatch"><s>Export as Patch XML</s><r>Экспортировать как исправление XML</r></e>
+  <e k="K" key="VRF_Hover_FlightType"><s>Flight type</s><r>Тип рейса</r></e>
+  <e k="K" key="VRF_Hover_MaxTicks"><s>Max ticks (landing)</s><r>Макс. тиков (посадка)</r></e>
+  <e k="K" key="VRF_Hover_MaxTicksPropeller"><s>Max ticks (propeller)</s><r>Макс. тиков (пропеллер)</r></e>
+  <e k="K" key="VRF_Hover_MaxTicksVertical"><s>Max ticks (vertical)</s><r>Макс. тиков (по вертикали)</r></e>
+  <e k="K" key="VRF_Hover_MoveSpeed"><s>Move speed</s><r>Скорость перемещения</r></e>
+  <e k="K" key="VRF_Hover_PatchExportFailed"><s>Failed to export hover patch.</s><r>Не удалось экспортировать патч при наведении.</r></e>
+  <e k="K" key="VRF_Hover_PatchExported"><s>Hover patch exported to: {0}</s><r>Патч при наведении экспортирован в: {0}</r></e>
+  <e k="K" key="VRF_Hover_RotationSpeed"><s>Rotation speed</s><r>Скорость вращения</r></e>
+  <e k="K" key="VRF_Hover_SectionAirplane"><s>Airplane properties</s><r>Свойства самолета</r></e>
+  <e k="K" key="VRF_Hover_SectionCommon"><s>Common properties</s><r>Общие свойства</r></e>
+  <e k="K" key="VRF_Hover_SectionHelicopter"><s>Helicopter properties</s><r>Свойства вертолета</r></e>
+  <e k="K" key="VRF_Hover_ShadowOffset"><s>Shadow offset</s><r>Смещение тени</r></e>
+  <e k="K" key="VRF_Hover_Type_Airplane"><s>Airplane (takeoff run)</s><r>Самолет (разбег)</r></e>
+  <e k="K" key="VRF_Hover_Type_Helicopter"><s>Helicopter (hover)</s><r>Вертолет (зависание)</r></e>
+  <e k="K" key="VRF_LetterLabel_AlliedSupport"><s>Allied Armored Support</s><r>Бронированная поддержка союзников</r></e>
+  <e k="K" key="VRF_LetterLabel_VehicleRaid"><s>Armored Vehicle Raid</s><r>Бронетехника Рейд</r></e>
+  <e k="K" key="VRF_LetterText_AlliedSupport"><s>An armored division from {0} has arrived to support us! Their vehicles will hunt down our enemies.</s><r>На помощь нам прибыла бронетанковая дивизия из {0}! Их машины будут выслеживать наших врагов.</r></e>
+  <e k="K" key="VRF_LetterText_VehicleRaid"><s>An armored vehicle has been spotted approaching your colony! A {0} Bulldog tank with a full crew is heading your way. Prepare your defenses!
+
+The vehicle will attempt to breach walls and destroy everything in its path.</s><r>Замечена бронемашина, приближающаяся к вашей колонии! К вам направляется танк {0} Bulldog с полным экипажем. Готовьте оборону!
+
+Машина попытается проломить стены и уничтожить все на своем пути.</r></e>
+  <e k="K" key="VRF_Outpost_VehicleEstimate"><s>approx. {0} {1}</s><r>ок. {0} {1}</r></e>
+  <e k="K" key="VRF_Preset_ExportFailed"><s>Failed to export preset.</s><r>Не удалось экспортировать набор настроек.</r></e>
+  <e k="K" key="VRF_Preset_Exported"><s>Preset exported to: {0}</s><r>Пресет экспортирован в: {0}</r></e>
+  <e k="K" key="VRF_Preset_ImportFailed"><s>Failed to import preset.</s><r>Не удалось импортировать набор настроек.</r></e>
+  <e k="K" key="VRF_Preset_Imported"><s>Preset &quot;{0}&quot; loaded successfully.</s><r>Пресет «{0}» успешно загружен.</r></e>
+  <e k="K" key="VRF_Preset_InvalidFile"><s>Invalid preset file format.</s><r>Неверный формат файла предустановки.</r></e>
+  <e k="K" key="VRF_RequestAerialTrader"><s>Request aerial trade (cost: {0} goodwill)</s><r>Запросить воздушную торговлю (стоимость: {0} гудвилл)</r></e>
+  <e k="K" key="VRF_RequestArmoredTrader"><s>Request armored trade convoy (cost: {0} goodwill)</s><r>Запросить бронированный торговый конвой (стоимость: {0} репутации)</r></e>
+  <e k="K" key="VRF_RopeBoard"><s>Climb aboard</s><r>Поднимитесь на борт</r></e>
+  <e k="K" key="VRF_RopeBoardVehicle"><s>Board {0} using rope</s><r>Доска {0} с помощью веревки</r></e>
+  <e k="K" key="VRF_RopeCabinDesc"><s>Select a vehicle occupant to use the rope without a parachute.</s><r>Выберите пассажира автомобиля, который будет использовать веревку без парашюта.</r></e>
+  <e k="K" key="VRF_RopeCabinDescend"><s>Rappel to ground</s><r>Спуститься на землю</r></e>
+  <e k="K" key="VRF_RopeCabinHold"><s>Hang from rope</s><r>Висеть на веревке</r></e>
+  <e k="K" key="VRF_RopeDeploy"><s>Deploy rope</s><r>Развернуть веревку</r></e>
+  <e k="K" key="VRF_RopeDeployDesc"><s>Deploy a rope to board, descend or hang and shoot. Only one pawn can remain hanging; others can climb aboard or descend. The rope follows the moving vehicle and retracts when hover ends.</s><r>Разверните веревку, чтобы подняться на борт, спуститься или повиснуть и стрелять. Только одна пешка может оставаться висящей; другие могут подняться на борт или спуститься. Трос следует за движущимся транспортным средством и убирается, когда зависание заканчивается.</r></e>
+  <e k="K" key="VRF_RopeDescend"><s>Descend to ground</s><r>Спуститься на землю</r></e>
+  <e k="K" key="VRF_RopeFull"><s>No compatible seats available</s><r>Нет подходящих мест</r></e>
+  <e k="K" key="VRF_RopeHold"><s>Hold position on rope</s><r>Удерживать положение на веревке</r></e>
+  <e k="K" key="VRF_RopeHoldOccupied"><s>The hanging position is already occupied</s><r>Подвесное положение уже занято</r></e>
+  <e k="K" key="VRF_RopeHoldVehicle"><s>Hang from {0}'s rope</s><r>Повиснуть на веревке {0}</r></e>
+  <e k="K" key="VRF_RopeNoPassengers"><s>No occupants can use the rope.</s><r>Никто из жильцов не может использовать веревку.</r></e>
+  <e k="K" key="VRF_RopeOccupied"><s>First board or lower the pawns on the rope.</s><r>Сначала доберитесь до или опустите пешки на веревке.</r></e>
+  <e k="K" key="VRF_RopePawnDesc"><s>Climb, descend or hang and shoot. A movement order or an ability that moves you releases the rope.</s><r>Поднимитесь, спуститесь или повисните и стреляйте. Приказ движения или способность, которая перемещает вас, освобождает веревку.</r></e>
+  <e k="K" key="VRF_RopeRetract"><s>Retract rope</s><r>Втянуть веревку</r></e>
+  <e k="K" key="VRF_RopeSelectPassenger"><s>Select pawn on rope</s><r>Выберите пешку на веревке</r></e>
+  <e k="K" key="VRF_RopeUnavailable"><s>The rope is no longer available.</s><r>Веревки больше нет.</r></e>
+  <e k="K" key="VRF_Settings_AddCaravanBudget"><s>Add arriving group budget</s><r>Добавить поступающий групповой бюджет</r></e>
+  <e k="K" key="VRF_Settings_AddColonyBudget"><s>Add colony wealth</s><r>Добавьте богатство колонии</r></e>
+  <e k="K" key="VRF_Settings_AirMultiplier"><s>AirMultiplier</s><r>AirMultiplier</r></e>
+  <e k="K" key="VRF_Settings_AirplaneMoveSpeed"><s>Move speed (airplane)</s><r>Скорость движения (самолет)</r></e>
+  <e k="K" key="VRF_Settings_AirplaneType"><s>Airplane (hover)</s><r>Самолет (зависание)</r></e>
+  <e k="K" key="VRF_Settings_AmbushVehicleSpawnChanceTitle"><s>Vehicle chance in ambushes</s><r>Вероятность попадания техники в засаду</r></e>
+  <e k="K" key="VRF_Settings_Ammo"><s>Ammo ({0} — {1}): {2}% — {3} units ({4} kg)</s><r>Боезапас ({0} — {1}): {2}% — {3} единиц ({4} кг)</r></e>
+  <e k="K" key="VRF_Settings_AutoFill"><s>Auto-fill</s><r>Автозаполнение</r></e>
+  <e k="K" key="VRF_Settings_AutoFillAllConfirm"><s>Auto-fill vehicles for all {0} factions in this tab? Existing settings in this tab will be overwritten.</s><r>Автозаполнение транспортных средств для всех {0} фракций на этой вкладке? Существующие настройки на этой вкладке будут перезаписаны.</r></e>
+  <e k="K" key="VRF_Settings_AutoFillAllDone"><s>Auto-fill completed for {0} factions.</s><r>Автозаполнение завершено для {0} фракций.</r></e>
+  <e k="K" key="VRF_Settings_AutoFillAmmoFractionTitle"><s>% of cargo capacity filled with ammo (Auto-fill)</s><r>% грузового отсека, заполненного боеприпасами (автозаполнение)</r></e>
+  <e k="K" key="VRF_Settings_AutoFillConfirm"><s>Auto-fill all vehicles for faction &quot;{0}&quot;? This will enable every vehicle and calculate combat power from their stats (HP, armor, turrets, speed, crew, size). Existing values will be overwritten.</s><r>Автозаполнить все машины фракции «{0}»? Это позволит использовать каждую машину и рассчитывать боевую мощь на основе ее характеристик (HP, броня, башни, скорость, экипаж, размер). Существующие значения будут перезаписаны.</r></e>
+  <e k="K" key="VRF_Settings_AutoFillPresetConfirm"><s>Enable preset {0} and reset its combat power and raid point limits using the base vehicle estimate?</s><r>Включить предустановку {0} и сбросить ограничения боевой мощи и очков рейда, используя оценку базовой машины?</r></e>
+  <e k="K" key="VRF_Settings_AutoFillSiegeDrop"><s>Auto-fill siege-drop pod vehicles</s><r>Автозаполнение осадных капсул</r></e>
+  <e k="K" key="VRF_Settings_AutoFillSiegeDropDesc"><s>When enabled, Auto-fill will include siege-drop pod vehicles (e.g. Goliath) and mark them as isSiegeDrop automatically. Disabled by default since they require drop-arrival raids to work correctly.</s><r>Если эта функция включена, автозаполнение будет включать в себя транспортные средства с осадными капсулами (например, «Голиаф») и автоматически помечать их как isSiegeDrop. По умолчанию отключено, поскольку для корректной работы требуются рейды с высадкой.</r></e>
+  <e k="K" key="VRF_Settings_AutoFillTransport"><s>Auto-fill transport vehicles (no turrets)</s><r>Транспортные средства с автозаправкой (без турелей)</r></e>
+  <e k="K" key="VRF_Settings_AutoFillVehicleConfirm"><s>Auto-fill {0} for this faction and spawn context? This enables the vehicle and replaces its automatically calculated settings. Flight presets are shared by vehicles of the same definition.</s><r>Автозаполнение {0} для этой фракции и контекста появления? Это активирует автомобиль и заменяет его автоматически рассчитанные настройки. Предварительные настройки полета используются транспортными средствами одного и того же определения.</r></e>
+  <e k="K" key="VRF_Settings_AutoLoadPresets"><s>Auto-load mod presets on startup</s><r>Автоматическая загрузка пресетов модов при запуске</r></e>
+  <e k="K" key="VRF_Settings_Back"><s>Back</s><r>Назад</r></e>
+  <e k="K" key="VRF_Settings_Budget"><s>Spawn budget (points):</s><r>Бюджет спауна (очки):</r></e>
+  <e k="K" key="VRF_Settings_CaravanWealthBudgetLimitTitle"><s>Caravan wealth vehicle-budget limit</s><r>Предел бюджета транспортного средства для богатства каравана</r></e>
+  <e k="K" key="VRF_Settings_CargoCapacity"><s>Cargo capacity: {0} kg</s><r>Грузоподъемность: {0} кг</r></e>
+  <e k="K" key="VRF_Settings_CargoSection"><s>Cargo [{0} kg]</s><r>Нагрузка [{0} кг]</r></e>
+  <e k="K" key="VRF_Settings_Category"><s>Vehicle Raid Framework</s><r>Система автомобильных рейдов</r></e>
+  <e k="K" key="VRF_Settings_Clear"><s>Clear</s><r>Прозрачный</r></e>
+  <e k="K" key="VRF_Settings_ClearConfirm"><s>Reset all faction vehicle settings? This cannot be undone.</s><r>Сбросить все настройки машины фракции? Это невозможно отменить.</r></e>
+  <e k="K" key="VRF_Settings_ClearFactionConfirm"><s>Reset all vehicle settings for faction &quot;{0}&quot;? This cannot be undone.</s><r>Сбросить все настройки техники для фракции «{0}»? Это невозможно отменить.</r></e>
+  <e k="K" key="VRF_Settings_CombatPower"><s>Combat power</s><r>Боевая мощь</r></e>
+  <e k="K" key="VRF_Settings_Configure"><s>Configure</s><r>Настроить</r></e>
+  <e k="K" key="VRF_Settings_CopiedAllLists"><s>Settings for {0} factions copied to clipboard.</s><r>Настройки для {0} фракций скопированы в буфер обмена.</r></e>
+  <e k="K" key="VRF_Settings_CopiedList"><s>Vehicle list for &quot;{0}&quot; copied to clipboard.</s><r>Список транспортных средств для «{0}» скопирован в буфер обмена.</r></e>
+  <e k="K" key="VRF_Settings_CopyList"><s>Copy</s><r>Копировать</r></e>
+  <e k="K" key="VRF_Settings_Details"><s>Details</s><r>Подробности</r></e>
+  <e k="K" key="VRF_Settings_EnableForRaids"><s>Enable for natural raids</s><r>Включить естественные рейды</r></e>
+  <e k="K" key="VRF_Settings_EstimatorTitle"><s>Auto-fill Parameter Configuration</s><r>Конфигурация параметров автозаполнения</r></e>
+  <e k="K" key="VRF_Settings_Export"><s>Export</s><r>Экспорт</r></e>
+  <e k="K" key="VRF_Settings_FactionListDesc"><s>Select a faction to configure which vehicles can appear in their natural raids.</s><r>Выберите фракцию, чтобы указать, какие машины могут появляться в их естественных рейдах.</r></e>
+  <e k="K" key="VRF_Settings_FactionListDesc_Ambush"><s>Select a faction to configure which vehicles spawn during ambushes.</s><r>Выберите фракцию, чтобы настроить, какие машины будут появляться во время засад.</r></e>
+  <e k="K" key="VRF_Settings_FactionListDesc_Outpost"><s>Select a faction to configure which vehicles spawn at their outposts/mission sites.</s><r>Выберите фракцию, чтобы настроить, какие транспортные средства будут появляться на их аванпостах/местах миссий.</r></e>
+  <e k="K" key="VRF_Settings_FactionListDesc_Settlement"><s>Select a faction to configure which vehicles spawn at their settlements.</s><r>Выберите фракцию, чтобы настроить, какие транспортные средства будут появляться в ее поселениях.</r></e>
+  <e k="K" key="VRF_Settings_FlightMode"><s>Flight Mode</s><r>Режим полета</r></e>
+  <e k="K" key="VRF_Settings_FlightModeDisabled"><s>Disabled</s><r>Неполноценный</r></e>
+  <e k="K" key="VRF_Settings_ForceSpawn"><s>Force spawn (ignores budget)</s><r>Принудительное появление (игнорирует бюджет)</r></e>
+  <e k="K" key="VRF_Settings_ForceSpawnDesc"><s>This vehicle will always spawn regardless of available budget. Auto-fill ignores this flag.</s><r>Этот автомобиль будет появляться всегда, независимо от доступного бюджета. Автозаполнение игнорирует этот флаг.</r></e>
+  <e k="K" key="VRF_Settings_Fuel"><s>Fuel ({0}): {1}% — {2} / {3} kg</s><r>Топливо ({0}): {1}% — {2} / {3} кг</r></e>
+  <e k="K" key="VRF_Settings_GlobalStrategyBtn"><s>Allowed raid strategies</s><r>Разрешенные рейдовые стратегии</r></e>
+  <e k="K" key="VRF_Settings_GlobalStrategyHint"><s>Unchecked strategies block all vehicles from spawning in that raid type.</s><r>Непроверенные стратегии блокируют появление всех транспортных средств в этом типе рейда.</r></e>
+  <e k="K" key="VRF_Settings_GlobalStrategyTitle"><s>Global raid strategy filter</s><r>Фильтр глобальной рейдовой стратегии</r></e>
+  <e k="K" key="VRF_Settings_GravshipSpeedInfo"><s>Speed calculated from installed thrusters</s><r>Скорость рассчитана по установленным подруливающим устройствам</r></e>
+  <e k="K" key="VRF_Settings_GravshipType"><s>Gravship (hover)</s><r>Гравшип (наведение)</r></e>
+  <e k="K" key="VRF_Settings_HelicopterType"><s>Helicopter (hover)</s><r>Вертолет (зависание)</r></e>
+  <e k="K" key="VRF_Settings_HoverDesc"><s>Configure hover properties for vehicles that have a hover component. Changes apply immediately to the vehicle def in memory and are saved to your settings.</s><r>Настройте свойства наведения для транспортных средств, имеющих компонент наведения. Изменения немедленно применяются к характеристикам автомобиля в памяти и сохраняются в ваших настройках.</r></e>
+  <e k="K" key="VRF_Settings_HoverEnable"><s>Enable hover mode</s><r>Включить режим наведения</r></e>
+  <e k="K" key="VRF_Settings_HoverMoveSpeed"><s>Hover move speed</s><r>Скорость движения при наведении</r></e>
+  <e k="K" key="VRF_Settings_HoverNative"><s>This vehicle has a native hover component.</s><r>Этот автомобиль имеет встроенный компонент зависания.</r></e>
+  <e k="K" key="VRF_Settings_HoverOverride"><s>No native hover — config stored as override.</s><r>Нет встроенного наведения — конфигурация сохраняется как переопределенная.</r></e>
+  <e k="K" key="VRF_Settings_HoverRequiresPatch"><s>To add hover to this vehicle, save the settings with Export patch and restart RimWorld. Enabling this option alone does not add hover during the current session.</s><r>Чтобы добавить ховер к этому транспортному средству, сохраните настройки с помощью патча «Экспорт» и перезапустите RimWorld. Включение только этой опции не добавляет наведение во время текущего сеанса.</r></e>
+  <e k="K" key="VRF_Settings_HoverReset"><s>Reset</s><r>Перезагрузить</r></e>
+  <e k="K" key="VRF_Settings_IsSiegeDrop"><s>Siege drop vehicle</s><r>Осадная машина</r></e>
+  <e k="K" key="VRF_Settings_IsSiegeDropDesc"><s>Mark this as a siege-drop pod (like the Goliath). It will NOT have hover/helicopter mode injected and will be allowed to spawn during drop-arrival raids. Auto-fill enables this automatically for detected siege pods.</s><r>Отметьте это как осадную капсулу (например, «Голиаф»). Он НЕ будет иметь режим зависания/вертолета, и ему будет разрешено появляться во время рейдов с высадкой. Автозаполнение включает это автоматически для обнаруженных осадных капсул.</r></e>
+  <e k="K" key="VRF_Settings_Load"><s>Load</s><r>Нагрузка</r></e>
+  <e k="K" key="VRF_Settings_MaxCombatPoints"><s>Max. narrator points to spawn</s><r>Макс. рассказчик указывает на место появления</r></e>
+  <e k="K" key="VRF_Settings_MinCombatPoints"><s>Min. narrator points to spawn</s><r>Мин. рассказчик указывает на место появления</r></e>
+  <e k="K" key="VRF_Settings_NoAutoFillPreset"><s>No saved preset is available for {0}.</s><r>Для {0} нет сохраненных настроек.</r></e>
+  <e k="K" key="VRF_Settings_NoFactions"><s>No raidable factions found.</s><r>Никаких рейдовых фракций не найдено.</r></e>
+  <e k="K" key="VRF_Settings_NoHoverVehicles"><s>No vehicles with a hover component were found. Make sure a hover-capable vehicle mod is loaded.</s><r>Транспортных средств с ховер-компонентом обнаружено не было. Убедитесь, что загружен мод автомобиля с возможностью зависания.</r></e>
+  <e k="K" key="VRF_Settings_NoPresets"><s>No presets found.</s><r>Пресеты не найдены.</r></e>
+  <e k="K" key="VRF_Settings_NoVehicles"><s>No vehicle kinds found. Make sure Vehicle Framework and a vehicle mod are loaded.</s><r>Типы транспортных средств не найдены. Убедитесь, что Vehicle Framework и мод автомобиля загружены.</r></e>
+  <e k="K" key="VRF_Settings_Optional"><s>Optional</s><r>Необязательный</r></e>
+  <e k="K" key="VRF_Settings_OutpostVehicleSpawnChanceTitle"><s>Vehicle chance in mission sites</s><r>Вероятность использования автомобиля в местах миссий</r></e>
+  <e k="K" key="VRF_Settings_PaintTitle"><s>Paint</s><r>Краска</r></e>
+  <e k="K" key="VRF_Settings_Paint_Color1"><s>Color 1</s><r>Цвет 1</r></e>
+  <e k="K" key="VRF_Settings_Paint_Color2"><s>Color 2</s><r>Цвет 2</r></e>
+  <e k="K" key="VRF_Settings_Paint_Color3"><s>Color 3</s><r>Цвет 3</r></e>
+  <e k="K" key="VRF_Settings_Paint_Colors"><s>Colors</s><r>Цвета</r></e>
+  <e k="K" key="VRF_Settings_Paint_Default"><s>Default (faction color)</s><r>По умолчанию (цвет фракции)</r></e>
+  <e k="K" key="VRF_Settings_Paint_Faction"><s>Faction color</s><r>Цвет фракции</r></e>
+  <e k="K" key="VRF_Settings_Paint_Fixed"><s>Fixed colors</s><r>Фиксированные цвета</r></e>
+  <e k="K" key="VRF_Settings_Paint_Mode"><s>Mode</s><r>Режим</r></e>
+  <e k="K" key="VRF_Settings_Paint_Pattern"><s>Pattern / Skin</s><r>Узор/скин</r></e>
+  <e k="K" key="VRF_Settings_PasteAllConfirm"><s>Paste the copied settings into this tab for {0} factions? Matching vehicle entries will be overwritten.</s><r>Вставить скопированные настройки в эту вкладку для {0} фракций? Соответствующие записи транспортных средств будут перезаписаны.</r></e>
+  <e k="K" key="VRF_Settings_PasteAllDone"><s>Settings pasted for {0} factions.</s><r>Настройки вставлены для {0} фракций.</r></e>
+  <e k="K" key="VRF_Settings_PasteConfirm"><s>Paste vehicle list from &quot;{0}&quot; into &quot;{1}&quot;? Existing entries for matching vehicles will be overwritten.</s><r>Вставить список транспортных средств из «{0}» в «{1}»? Существующие записи для соответствующих автомобилей будут перезаписаны.</r></e>
+  <e k="K" key="VRF_Settings_PasteList"><s>Paste</s><r>Вставить</r></e>
+  <e k="K" key="VRF_Settings_PasteListToAllConfirm"><s>Paste the vehicle list from &quot;{0}&quot; into all {1} factions in this tab? Existing entries for matching vehicles will be overwritten.</s><r>Вставить список техники из «{0}» во все фракции {1} на этой вкладке? Существующие записи для соответствующих автомобилей будут перезаписаны.</r></e>
+  <e k="K" key="VRF_Settings_PasteListToAllDone"><s>Vehicle list pasted into {0} factions.</s><r>Список техники вставлен в {0} фракции.</r></e>
+  <e k="K" key="VRF_Settings_PresetExport"><s>Export configuration</s><r>Экспортировать конфигурацию</r></e>
+  <e k="K" key="VRF_Settings_PresetFileName"><s>File name:</s><r>Имя файла:</r></e>
+  <e k="K" key="VRF_Settings_PresetImport"><s>Import preset</s><r>Импортировать пресет</r></e>
+  <e k="K" key="VRF_Settings_Presets"><s>Presets</s><r>Пресеты</r></e>
+  <e k="K" key="VRF_Settings_PrioritizeHighCostVehicles"><s>Prioritize spawning high-cost vehicles</s><r>Отдавайте приоритет созданию дорогих транспортных средств.</r></e>
+  <e k="K" key="VRF_Settings_RaidStrategies"><s>Raid strategies</s><r>Рейдовые стратегии</r></e>
+  <e k="K" key="VRF_Settings_RaidVehicleSpawnChanceTitle"><s>Vehicle chance in normal raids</s><r>Шанс использования техники в обычных рейдах</r></e>
+  <e k="K" key="VRF_Settings_Reset"><s>Reset Settings</s><r>Сбросить настройки</r></e>
+  <e k="K" key="VRF_Settings_ResetMsg"><s>Settings reset to default.</s><r>Настройки сброшены на значения по умолчанию.</r></e>
+  <e k="K" key="VRF_Settings_Save"><s>Save Settings</s><r>Сохранить настройки</r></e>
+  <e k="K" key="VRF_Settings_Saved"><s>Settings saved.</s><r>Настройки сохранены.</r></e>
+  <e k="K" key="VRF_Settings_SettlementVehicleSpawnChanceTitle"><s>Vehicle chance in settlements</s><r>Шанс использования автомобиля в населенных пунктах</r></e>
+  <e k="K" key="VRF_Settings_SiegeDropOnly"><s>Siege-drop pods: drop raids only</s><r>Осадные капсулы: выпадают только рейды</r></e>
+  <e k="K" key="VRF_Settings_SiegeDropOnlyDesc"><s>When enabled, vehicles marked as siege-drop pods will only appear in raids that use a drop-arrival mode (CenterDrop, EdgeDrop, etc.). They will be skipped for walking or edge-walk arrivals.</s><r>Если этот параметр включен, техника, помеченная как осадная капсула, будет появляться только в рейдах, использующих режим высадки (CenterDrop, EdgeDrop и т. д.). Они будут пропущены при прибытии пешком или по краю.</r></e>
+  <e k="K" key="VRF_Settings_TechLevel"><s>Tech level: {0}</s><r>Технический уровень: {0}</r></e>
+  <e k="K" key="VRF_Settings_ThrusterConfigBtn"><s>Configure Gravship Thrusters...</s><r>Настройка двигателей гравитационных кораблей...</r></e>
+  <e k="K" key="VRF_Settings_ThrusterConfigDesc"><s>Adjust the hover speed contributed by each thruster. The total gravship speed is the sum of all active thrusters.</s><r>Отрегулируйте скорость зависания, вносимую каждым двигателем. Общая скорость грави-корабля равна сумме всех активных двигателей.</r></e>
+  <e k="K" key="VRF_Settings_ThrusterConfigTitle"><s>Gravship Thrusters Configuration</s><r>Конфигурация гравитационных двигателей</r></e>
+  <e k="K" key="VRF_Settings_ThrusterRange"><s>Range: {0} tiles</s><r>Диапазон: {0} плиток</r></e>
+  <e k="K" key="VRF_Settings_ThrusterReset"><s>Reset to defaults</s><r>Сбросить настройки по умолчанию</r></e>
+  <e k="K" key="VRF_Settings_Tip_AirMultiplier"><s>Extra multiplier applied to the total estimated combat power for air vehicles (helicopters, airplanes). Increase it if air vehicles feel undervalued compared to ground ones.</s><r>Дополнительный множитель применяется к общей расчетной боевой мощи летательных аппаратов (вертолетов, самолетов). Увеличьте его, если воздушные транспортные средства кажутся недооцененными по сравнению с наземными.</r></e>
+  <e k="K" key="VRF_Settings_Tip_AmbushVehicleSpawnChance"><s>For each ambush, this is the chance that the injector will add vehicles configured for the enemy faction.</s><r>Для каждой засады это шанс, что инжектор добавит технику, настроенную под вражескую фракцию.</r></e>
+  <e k="K" key="VRF_Settings_Tip_Budget"><s>Points assigned by the mod to purchase vehicles in this context. The mod will pick enabled vehicles by combat power cost until this budget is exhausted. Vehicles with 'Force spawn' are always added regardless of budget.</s><r>Очки, назначаемые модом для покупки транспортных средств в этом контексте. Мод будет выбирать включенную технику по стоимости боевой мощности, пока этот бюджет не будет исчерпан. Транспортные средства с «Принудительным спавном» добавляются всегда, независимо от бюджета.</r></e>
+  <e k="K" key="VRF_Settings_Tip_CaravanBudget"><s>The final budget adds the enabled manual budget and the arriving group's raw market value. The wealth portion includes pawns and animals, equipment, apparel, inventory and carried cargo; it does not use storyteller curves, difficulty or randomization. The caravan wealth limit restricts only this dynamic portion.</s><r>В окончательный бюджет складывается активированный вручную бюджет и необработанная рыночная стоимость поступающей группы. Часть богатства включает пешки и животных, оборудование, одежду, инвентарь и перевозимый груз; он не использует кривые рассказчика, сложность или рандомизацию. Лимит богатства каравана ограничивает только эту динамическую часть.</r></e>
+  <e k="K" key="VRF_Settings_Tip_CaravanWealthBudgetLimit"><s>When &quot;Add arriving group budget&quot; is enabled, the raw market value of the arriving caravan becomes vehicle budget directly. This value caps only that wealth-derived portion; manual budget is added separately. It includes pawn and animal value, equipment, apparel, inventory and carried cargo.</s><r>Когда включена опция «Добавить бюджет прибывающей группы», необработанная рыночная стоимость прибывающего каравана напрямую становится бюджетом транспортного средства. Эта стоимость ограничивает только часть, полученную от богатства; ручной бюджет добавляется отдельно. В нее входят залоговая и животная стоимость, оборудование, одежда, инвентарь и перевозимый груз.</r></e>
+  <e k="K" key="VRF_Settings_Tip_ColonyBudget"><s>The budget receives 1 point per 50 total wealth across your home colonies, up to the configured limit. Manual points are added separately.</s><r>Бюджет получает 1 очко за каждые 50 общего богатства в ваших домашних колониях, вплоть до установленного лимита. Ручные точки добавляются отдельно.</r></e>
+  <e k="K" key="VRF_Settings_Tip_CombatPower"><s>Point cost the storyteller spends to include this vehicle when composing a raid. Higher values mean fewer of this type will appear in low-budget raids.</s><r>Стоимость очков, которую рассказчик тратит на включение этой машины при составлении рейда. Более высокие значения означают, что в малобюджетных рейдах будет появляться меньше существ этого типа.</r></e>
+  <e k="K" key="VRF_Settings_Tip_Estimator"><s>These multipliers define how Auto-fill estimates each vehicle's combat power. The formula sums: (HP × WeightHP) + (Armor × WeightArmor) + (DPS × WeightDPS) + (Range × WeightRange) + (Speed × WeightSpeed) + (Drivers × WeightDrivers) + (Gunners × WeightGunners) + (Passengers × WeightPassengers) + (Size × WeightSize).</s><r>Эти множители определяют, как автозаполнение оценивает боевую мощь каждой машины. Формула суммирует: (HP × ВесHP) + (Броня × ВесБроня) + (DPS × ВесDPS) + (Дальность × ВесДиапазон) + (Скорость × ВесСкорость) + (Водители × ВесВодители) + (Стрелки × ВесСтрелки) + (Пассажиры × ВесПассажиры) + (Размер × ВесРазмер).</r></e>
+  <e k="K" key="VRF_Settings_Tip_GlobalStrategy"><s>Controls which raid strategies can spawn vehicles globally. If a strategy is unchecked here, no vehicle will be injected into that type of raid, regardless of per-vehicle settings. Per-vehicle strategy filters apply on top of this as an additional restriction.</s><r>Определяет, какие стратегии рейдов могут создавать транспортные средства по всему миру. Если здесь не выбрана стратегия, ни одна машина не будет участвовать в этом типе рейда, независимо от настроек для каждой машины. Помимо этого в качестве дополнительного ограничения применяются фильтры стратегии для каждого автомобиля.</r></e>
+  <e k="K" key="VRF_Settings_Tip_MaxPoints"><s>Upper raid point limit above which this vehicle stops appearing. Useful to prevent light vehicles from showing up in high-difficulty raids. Set to 0 for no limit.</s><r>Верхний предел рейдовых очков, выше которого эта машина перестает появляться. Полезно для предотвращения появления легкой техники в рейдах высокой сложности. Установите значение 0 для отсутствия ограничений.</r></e>
+  <e k="K" key="VRF_Settings_Tip_MinPoints"><s>Minimum raid points required for this vehicle to be eligible. Below this threshold the storyteller will not select it.</s><r>Минимальное количество рейдовых очков, необходимое для участия этой машины в программе. Ниже этого порога рассказчик не выберет его.</r></e>
+  <e k="K" key="VRF_Settings_Tip_OutpostVehicleSpawnChance"><s>When a mission site or enemy outpost is generated, this is the chance that the injector will add vehicles configured for its faction.</s><r>При создании места миссии или вражеского аванпоста есть шанс, что инжектор добавит транспортные средства, настроенные для его фракции.</r></e>
+  <e k="K" key="VRF_Settings_Tip_RaidVehicleSpawnChance"><s>For each normal raid, this is the chance that the injector will try to add vehicles configured for the faction. At 0%, no vehicles are added; at 100%, it always tries to add them.</s><r>Для каждого обычного рейда это шанс того, что инжектор попытается добавить технику, настроенную для фракции. При 0% транспортные средства не добавляются; при 100% он всегда пытается их добавить.</r></e>
+  <e k="K" key="VRF_Settings_Tip_SettlementVehicleSpawnChance"><s>When an enemy settlement is generated, this is the chance that the injector will add vehicles configured for its faction.</s><r>При создании вражеского поселения есть шанс, что инжектор добавит транспортные средства, настроенные для его фракции.</r></e>
+  <e k="K" key="VRF_Settings_Tip_VehicleMapLimit"><s>Combined maximum of gravships and other Vehicle Map Framework vehicles that the injector may spawn in one raid. Once the limit is reached, remaining points try to select enabled ordinary vehicles. Use 0 to disable map vehicles completely.</s><r>Суммарное максимальное количество гравшипов и других транспортных средств Vehicle Map Framework, которые инжектор может создать в одном рейде. Как только лимит достигнут, оставшиеся очки пытаются выбрать активированные обычные транспортные средства. Используйте 0, чтобы полностью отключить транспортные средства на карте.</r></e>
+  <e k="K" key="VRF_Settings_Tip_WealthBudgetLimit"><s>Maximum points from colony wealth for settlements, mission sites and ambushes.</s><r>Максимальное количество очков богатства колонии за поселения, места миссий и засады.</r></e>
+  <e k="K" key="VRF_Settings_Title"><s>Vehicle Raid Framework - Natural Raid Settings</s><r>Vehicle Raid Framework – Настройки Natural Raid</r></e>
+  <e k="K" key="VRF_Settings_Turrets"><s>Weapons / Turrets</s><r>Оружие / Турели</r></e>
+  <e k="K" key="VRF_Settings_Upgrades"><s>Upgrades</s><r>Обновления</r></e>
+  <e k="K" key="VRF_Settings_UpgradesDesc"><s>Add upgrade options. One is chosen at random when the vehicle spawns. Grayed-out upgrades require unmet prerequisites.</s><r>Добавьте варианты обновления. Один из них выбирается случайным образом при появлении автомобиля. Для обновлений, выделенных серым цветом, требуются невыполненные предварительные требования.</r></e>
+  <e k="K" key="VRF_Settings_Upgrades_AddOption"><s>+ Add option</s><r>+ Добавить опцию</r></e>
+  <e k="K" key="VRF_Settings_Upgrades_Option"><s>Option {0}</s><r>Вариант {0}</r></e>
+  <e k="K" key="VRF_Settings_Upgrades_Remove"><s>Remove</s><r>Удалять</r></e>
+  <e k="K" key="VRF_Settings_UseManualBudget"><s>Manual budget</s><r>Ручной бюджет</r></e>
+  <e k="K" key="VRF_Settings_VehicleActive"><s>This vehicle will appear in natural raids from this faction.</s><r>Эта машина будет появляться в естественных рейдах этой фракции.</r></e>
+  <e k="K" key="VRF_Settings_VehicleInactive"><s>This vehicle will not appear in natural raids.</s><r>Эта машина не будет появляться в естественных рейдах.</r></e>
+  <e k="K" key="VRF_Settings_VehicleListDesc"><s>Vehicles for faction: {0}. Check a vehicle to allow it to appear in natural raids.</s><r>Транспорт для фракции: {0}. Проверьте технику, чтобы она могла появляться в естественных рейдах.</r></e>
+  <e k="K" key="VRF_Settings_VehicleMapLimitTitle"><s>Map vehicle limit per raid</s><r>Лимит техники на карте за рейд</r></e>
+  <e k="K" key="VRF_Settings_VehicleMapLimitWarning"><s>Warning: high values can cause heavy lag, errors, or instability.</s><r>Предупреждение: высокие значения могут вызвать серьезные задержки, ошибки или нестабильность.</r></e>
+  <e k="K" key="VRF_Settings_VehiclePointsFractionTitle"><s>% of raid points assigned to vehicles</s><r>% рейдовых очков, присвоенных технике</r></e>
+  <e k="K" key="VRF_Settings_WealthBudgetLimitTitle"><s>Wealth contribution limit</s><r>Лимит вклада в богатство</r></e>
+  <e k="K" key="VRF_Settings_WeightArmor"><s>WeightArmor</s><r>Весброня</r></e>
+  <e k="K" key="VRF_Settings_WeightDPS"><s>WeightDPS</s><r>ВесDPS</r></e>
+  <e k="K" key="VRF_Settings_WeightDrivers"><s>WeightDrivers</s><r>ВесДрайверы</r></e>
+  <e k="K" key="VRF_Settings_WeightGunners"><s>WeightGunners</s><r>Весканониров</r></e>
+  <e k="K" key="VRF_Settings_WeightHP"><s>WeightHP</s><r>ВесHP</r></e>
+  <e k="K" key="VRF_Settings_WeightPassengers"><s>WeightPassengers</s><r>ВесПассажиров</r></e>
+  <e k="K" key="VRF_Settings_WeightRange"><s>WeightRange</s><r>ВесДиапазон</r></e>
+  <e k="K" key="VRF_Settings_WeightSize"><s>WeightSize</s><r>ВесРазмер</r></e>
+  <e k="K" key="VRF_Settings_WeightSpeed"><s>WeightSpeed</s><r>ВесСкорость</r></e>
+  <e k="K" key="VRF_StrategyDialog_AllOff"><s>Disable all</s><r>Отключить все</r></e>
+  <e k="K" key="VRF_StrategyDialog_AllOn"><s>Enable all</s><r>Включить все</r></e>
+  <e k="K" key="VRF_StrategyDialog_Hint"><s>Checked strategies allow this vehicle to spawn. Unchecked ones block it.</s><r>Проверенные стратегии позволяют этому транспортному средству появиться. Непроверенные блокируют его.</r></e>
+  <e k="K" key="VRF_StrategyDialog_Title"><s>Raid strategies — {0}</s><r>Рейдовые стратегии — {0}</r></e>
+  <e k="K" key="VRF_Strategy_DropPod"><s>Drop Pod Raids (CenterDrop, EdgeDrop, etc.)</s><r>Рейды на десантных капсулах (CenterDrop, EdgeDrop и т. д.)</r></e>
+  <e k="K" key="VRF_Tab_Ambush"><s>Ambush</s><r>Засада</r></e>
+  <e k="K" key="VRF_Tab_Config"><s>Settings</s><r>Настройки</r></e>
+  <e k="K" key="VRF_Tab_Hover"><s>Hover Config</s><r>Конфигурация при наведении</r></e>
+  <e k="K" key="VRF_Tab_Outposts"><s>Outposts</s><r>Аванпосты</r></e>
+  <e k="K" key="VRF_Tab_Raids"><s>Raids</s><r>Рейды</r></e>
+  <e k="K" key="VRF_Tab_Settlements"><s>Settlements</s><r>Поселения</r></e>
+  <e k="K" key="VRF_ThrusterConfig_Desc"><s>Adjust the hover speed contributed by each thruster. The total gravship speed is the sum of all active thrusters.</s><r>Отрегулируйте скорость зависания, вносимую каждым двигателем. Общая скорость грави-корабля равна сумме всех активных двигателей.</r></e>
+  <e k="K" key="VRF_ThrusterConfig_OpenButton"><s>Configure Gravship Thrusters...</s><r>Настройка двигателей гравитационных кораблей...</r></e>
+  <e k="K" key="VRF_ThrusterConfig_Speed"><s>Speed</s><r>Скорость</r></e>
+  <e k="K" key="VRF_ThrusterConfig_Title"><s>Gravship Thrusters Configuration</s><r>Конфигурация гравитационных двигателей</r></e>
+  <e k="K" key="VRF_TraderCargoWeight"><s>Trader cargo weight: {0} / {1} kg</s><r>Вес груза Трейдера: {0} / {1} кг</r></e>
+  <e k="K" key="VRF_TraderOverweight"><s>The trader cannot carry this much weight in their vehicles.</s><r>Трейдер не может перевозить такой большой вес в своих транспортных средствах.</r></e>
+  <e k="K" key="VRF_Vehicle"><s>vehicle</s><r>транспортное средство</r></e>
+  <e k="K" key="VRF_VehicleCrashed"><s>{0} has crashed!</s><r>{0} разбился!</r></e>
+  <e k="K" key="VRF_Vehicles"><s>vehicles</s><r>транспортные средства</r></e>
+</AutoTranslateCache>
