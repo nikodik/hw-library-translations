@@ -1,0 +1,957 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="sk.infusion" name="Infusion 2 - Continued" language="Russian" version="1">
+  <e k="D" t="HediffDef" key="Infusion_Preservation.description"><s>This creature has been given one last chance!
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Infusion 2 - Continued&lt;/color&gt;&lt;/i&gt;</s><r>Этому существу дан последний шанс!
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Настой 2 - Продолжение&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="HediffDef" key="Infusion_Preservation.label"><s>infused preservation</s><r>настоянная консервация</r></e>
+  <e k="D" t="HediffDef" key="SK_Infusion_DamageImmunity.description"><s>Pawn is immune to any damage taken.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Infusion 2 - Continued&lt;/color&gt;&lt;/i&gt;</s><r>Пешка невосприимчива к любому полученному урону.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Настой 2 - Продолжение&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="HediffDef" key="SK_Infusion_DamageImmunity.label"><s>damageimmunity</s><r>повреждениеиммунитет</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Absorbing.label"><s>absorbing</s><r>поглощающий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Absorbing.labelShort"><s>absrb</s><r>абсрб</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Accelerated.label"><s>accelerated</s><r>ускоренный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Accelerated.labelShort"><s>accel</s><r>ускоряться</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Accelerating.label"><s>accelerating</s><r>ускоряющийся</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Accelerating.labelShort"><s>accel</s><r>ускоряться</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Accurate.label"><s>accurate</s><r>точный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Accurate.labelShort"><s>accu</s><r>аккумулятор</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Adapting.label"><s>adapting</s><r>адаптация</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Adapting.labelShort"><s>adapt</s><r>адаптироваться</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Adjustable.label"><s>adjustable</s><r>регулируемый</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Adjustable.labelShort"><s>adjst</s><r>прил.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Airtight.label"><s>airtight</s><r>воздухонепроницаемый</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Airtight.labelShort"><s>tight</s><r>тугой</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Amplifying.label"><s>amplifying</s><r>усиление</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Amplifying.labelShort"><s>ampl</s><r>усилитель</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Apefist.extraDescriptions.0"><s>Hit: 2% chance to convert target into a monkey. Does not work on colonists.</s><r>Попадание: 2% шанс превратить цель в обезьяну. Не действует на колонистов.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Apefist.label"><s>apefist</s><r>обезьянолюб</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Apefist.labelShort"><s>monke</s><r>монах</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Assisted.label"><s>assisted</s><r>помогал</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Augmenting.label"><s>augmenting</s><r>увеличение</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Augmenting.labelShort"><s>augm</s><r>увеличить</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Auxiliary.label"><s>auxiliary</s><r>вспомогательный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Auxiliary.labelShort"><s>aux</s><r>к</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Beautiful.label"><s>beautiful</s><r>красивый</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Beautiful.labelShort"><s>beaut</s><r>красота</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Blazing.extraDescriptions.0"><s>Attack: 25% chance to cause a small flame explosion, dealing 40% of the damage.</s><r>Атака: 25% шанс вызвать небольшой взрыв пламени, наносящий 40% урона.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Blazing.label"><s>blazing</s><r>пылающий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Blazing.labelShort"><s>blaz</s><r>пылать</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Blocking.label"><s>blocking</s><r>блокировка</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Blocking.labelShort"><s>blok</s><r>блокировать</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Blunt.extraDescriptions.0"><s>Hit: deals 500% extra blunt damage. Does not increase damage of other similar effects.</s><r>Попадание: наносит 500% дополнительного тупого урона. Не увеличивает урон от других подобных эффектов.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Blunt.label"><s>blunt</s><r>тупой</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Blunt.labelShort"><s>blunt</s><r>тупой</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Boosted.label"><s>boosted</s><r>усиленный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Boosted.labelShort"><s>boost</s><r>способствовать росту</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Burning.extraDescriptions.0"><s>Attack: 30% chance to deal flame damage equal to 40% of the damage.</s><r>Атака: 30% шанс нанести урон пламенем, равный 40% урона.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Burning.label"><s>burning</s><r>горящий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Burning.labelShort"><s>burn</s><r>гореть</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Calming.label"><s>calming</s><r>успокаивающий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Calming.labelShort"><s>calm</s><r>спокойствие</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Chaotic.extraDescriptions.0"><s>Hit: Applies random psychic effects to the target. Higher damage inflicts longer effects.</s><r>Попадание: Применяет к цели случайные психические эффекты. Более высокий урон наносит более продолжительный эффект.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Chaotic.extraDescriptions.1"><s>· 15% chance for slowed movement.</s><r>· 15% шанс замедления движения.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Chaotic.extraDescriptions.2"><s>· 5% chance for blindness.</s><r>· 5% шанс слепоты.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Chaotic.extraDescriptions.3"><s>· 5% chance for vertigo.</s><r>· 5% шанс головокружения.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Chaotic.label"><s>chaotic</s><r>хаотичный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Chaotic.labelShort"><s>chaos</s><r>хаос</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="ChargedApparel.label"><s>charged</s><r>заряженный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="ChargedApparel.labelShort"><s>chrg</s><r>chrg</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="ChargedMelee.extraDescriptions.0"><s>Attack: 25% chance to cause a small EMP explosion equal to 80% of the damage.</s><r>Атака: 25% шанс вызвать небольшой ЭМИ-взрыв, равный 80% урона.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="ChargedMelee.label"><s>charged</s><r>заряженный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="ChargedMelee.labelShort"><s>chrg</s><r>chrg</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Circulating.label"><s>circulating</s><r>циркулирующий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Circulating.labelShort"><s>circ</s><r>цирк</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Cleansing.label"><s>cleansing</s><r>очищение</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Comfortable.label"><s>comfortable</s><r>комфортный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Comfortable.labelShort"><s>comfy</s><r>удобный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common.label"><s>common</s><r>общий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Allure.extraDescriptions.0"><s>After a successful trade: 1% chance to charm the trader and steal random goods up to 500 silver market value.</s><r>После успешной торговли: 1% шанс очаровать торговца и украсть случайный товар стоимостью до 500 серебра.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Allure.extraDescriptions.1"><s>Rolls on every successful trade.</s><r>Накатывается на каждую успешную сделку.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Allure.extraDescriptions.2"><s>Multiple Allure apparels do not stack. Only the highest-tier Allure is used.</s><r>Несколько предметов одежды Allure не складываются. Используется только Allure самого высокого уровня.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Allure.label"><s>allure</s><r>очарование</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Allure.labelShort"><s>alr</s><r>алр</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Ambassador.extraDescriptions.0"><s>Hit: 2.5% chance to gain 15 exp in Social</s><r>Попадание: 2,5% шанс получить 15 опыта в социальных сетях.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Ambassador.label"><s>ambassador</s><r>посол</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Ambassador.labelShort"><s>ambas</s><r>оба</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Artifex.extraDescriptions.0"><s>Hit: 2.5% chance to gain 15 exp in Artistic</s><r>Попадание: 2,5% шанс получить 15 опыта в художественном искусстве.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Artifex.label"><s>artifex</s><r>художник</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Artifex.labelShort"><s>artif</s><r>искусственный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Assembler.label"><s>assembler</s><r>ассемблер</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Assembler.labelShort"><s>asm</s><r>асм</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Crownslayer.extraDescriptions.0"><s>Deal 5% additional damage against the Empire.</s><r>Нанесите 5% дополнительного урона Империи.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Crownslayer.label"><s>crownslayer</s><r>короноубийца</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Crownslayer.labelShort"><s>crwn</s><r>круглый</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Delving.extraDescriptions.0"><s>Hit: 2.5% chance to gain 15 exp in Mining</s><r>Попадание: 2,5% шанс получить 15 опыта в горном деле.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Delving.label"><s>delving</s><r>копаться</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Delving.labelShort"><s>delv</s><r>углубить</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Enlightening.extraDescriptions.0"><s>Hit: 2.5% chance to gain 15 exp in Intellectual</s><r>Попадание: 2,5% шанс получить 15 опыта в интеллектуальном режиме.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Enlightening.label"><s>enlightening</s><r>просветляющий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Enlightening.labelShort"><s>enli</s><r>широкий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Forging.extraDescriptions.0"><s>Hit: 2.5% chance to gain 15 exp in Crafting</s><r>Попадание: 2,5% шанс получить 15 опыта в крафте.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Forging.label"><s>forging</s><r>ковка</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Forging.labelShort"><s>forg</s><r>вращается</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Guiding.extraDescriptions.0"><s>Hit: 2.5% chance to gain 15 exp in Shooting</s><r>Попадание: 2,5% шанс получить 15 опыта в стрельбе.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Guiding.label"><s>guiding</s><r>направляющий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Guiding.labelShort"><s>guid</s><r>гид</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Lifebinder.extraDescriptions.0"><s>Hit: 2.5% chance to gain 15 exp in Medicine</s><r>Попадание: 2,5% шанс получить 15 опыта в медицине.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Lifebinder.label"><s>lifebinder</s><r>хранительница жизни</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Lifebinder.labelShort"><s>life</s><r>жизнь</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Paramedic.label"><s>paramedic</s><r>фельдшер</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Paramedic.labelShort"><s>medic</s><r>медик</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Prospecting.extraDescriptions.0"><s>When mining ores: 2% chance to spawn bonus mining loot from a special loot pool.</s><r>При добыче руды: 2% шанс появления бонусной добычи из специального пула добычи.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Prospecting.extraDescriptions.1"><s>When mining rocks: 0.25% chance to spawn bonus mining loot from a special loot pool.</s><r>При добыче камней: 0,25% шанс получить дополнительную добычу из специального пула добычи.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Prospecting.extraDescriptions.2"><s>Multiple Prospecting apparels do not stack. Only the highest-tier Prospecting is used.</s><r>Несколько предметов одежды Разведчика не складываются. Используется только разведка самого высокого уровня.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Prospecting.label"><s>prospecting</s><r>разведка</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Prospecting.labelShort"><s>pros</s><r>плюсы</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Reclaiming.extraDescriptions.0"><s>On construction complete: 2% chance to refund up to 10% of materials by returning a random material type.</s><r>После завершения строительства: 2% шанс вернуть до 10% материалов, вернув случайный тип материала.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Reclaiming.extraDescriptions.1"><s>The refund picks one random required material and returns a random amount within the refund cap, regardless of material value.</s><r>При возврате средств выбирается один случайный требуемый материал и возвращается случайная сумма в пределах лимита возврата, независимо от стоимости материала.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Reclaiming.extraDescriptions.2"><s>Multiple Reclaiming apparels do not stack. Only the highest-tier Reclaiming is used.</s><r>Несколько предметов одежды Reclaiming не складываются. Используется только восстановление самого высокого уровня.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Reclaiming.label"><s>reclaiming</s><r>восстановление</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Reclaiming.labelShort"><s>recl</s><r>отзыв</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Rending.extraDescriptions.0"><s>Hit: 2.5% chance to gain 15 exp in Melee</s><r>Попадание: 2,5% шанс получить 15 опыта в ближнем бою.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Rending.label"><s>rending</s><r>разрывание</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Rending.labelShort"><s>rend</s><r>разрывать</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Reprocessing.extraDescriptions.0"><s>On crafting complete: 2% chance to refund up to 10% of consumed ingredients by returning a random ingredient type.</s><r>После завершения создания: 2% шанс вернуть до 10% израсходованных ингредиентов, вернув случайный тип ингредиента.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Reprocessing.extraDescriptions.1"><s>The refund picks one random consumed ingredient and returns a random amount within the refund cap, regardless of material value.</s><r>При возврате выбирается один случайный израсходованный ингредиент и возвращается случайная сумма в пределах лимита возврата, независимо от материальной ценности.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Reprocessing.extraDescriptions.2"><s>Multiple Reprocessing apparels do not stack. Only the highest-tier Reprocessing is used.</s><r>Несколько предметов одежды Reprocessing не складываются. Используется только переработка самого высокого уровня.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Reprocessing.label"><s>reprocessing</s><r>переработка</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Reprocessing.labelShort"><s>repro</s><r>репродукция</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Savant.extraDescriptions.0"><s>Hit: 2.5% chance to add 5 research points to the current project</s><r>Попадание: 2,5% шанс добавить 5 очков исследования к текущему проекту.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Savant.label"><s>savant</s><r>ученый</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Savant.labelShort"><s>svnt</s><r>свнт</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Savoring.extraDescriptions.0"><s>Hit: 2.5% chance to gain 15 exp in Cooking</s><r>Попадание: 2,5% шанс получить 15 опыта в кулинарии.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Savoring.label"><s>savoring</s><r>наслаждаясь</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Savoring.labelShort"><s>savor</s><r>смаковать</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Shaping.extraDescriptions.0"><s>Hit: 2.5% chance to gain 15 exp in Construction</s><r>Попадание: 2,5% шанс получить 15 опыта в строительстве.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Shaping.label"><s>shaping</s><r>формирование</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Shaping.labelShort"><s>shap</s><r>форма</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Sprouting.extraDescriptions.0"><s>Hit: 2.5% chance to gain 15 exp in Plants</s><r>Попадание: 2,5% шанс получить 15 опыта в растениях.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Sprouting.label"><s>sprouting</s><r>прорастание</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Sprouting.labelShort"><s>sprt</s><r>спринт</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Stratos.label"><s>stratos</s><r>слоистые слои</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Stratos.labelShort"><s>strat</s><r>страт</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Surge.extraDescriptions.0"><s>Deal 5% additional damage against mechanoids.</s><r>Нанесите 5% дополнительного урона механоидам.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Surge.label"><s>surge</s><r>всплеск</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Surge.labelShort"><s>srg</s><r>срг</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Surgeon.label"><s>surgeon</s><r>хирург</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Surgeon.labelShort"><s>surg</s><r>прилив</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Umbra.extraDescriptions.0"><s>Hit: 2.5% chance to add 1 basic research points to the current Anomaly project</s><r>Попадание: 2,5% шанс добавить 1 очко базового исследования к текущему проекту «Аномалия».</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Umbra.label"><s>umbra</s><r>тень</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Umbra.labelShort"><s>umbr</s><r>оттенок</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Venomspite.extraDescriptions.0"><s>Deal 5% additional damage against insects.</s><r>Нанесите 5% дополнительного урона насекомым.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Venomspite.label"><s>venomspite</s><r>ядовитая злоба</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Venomspite.labelShort"><s>vnom</s><r>смысл</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Warpbreaker.extraDescriptions.0"><s>Deal 5% additional damage against anomaly entities.</s><r>Нанесите 5% дополнительного урона аномальным сущностям.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Warpbreaker.label"><s>warpbreaker</s><r>разрушитель деформации</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Warpbreaker.labelShort"><s>wrpbrk</s><r>врпбрк</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Wildheart.extraDescriptions.0"><s>Hit: 2.5% chance to gain 15 exp in Animals</s><r>Попадание: 2,5% шанс получить 15 опыта в игре &quot;Животные&quot;.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Wildheart.label"><s>wildheart</s><r>дикое сердце</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Common_Wildheart.labelShort"><s>wild</s><r>дикий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Concussive.extraDescriptions.0"><s>Hit: deals 500% extra blunt damage. Does not increase damage of other similar effects.</s><r>Попадание: наносит 500% дополнительного тупого урона. Не увеличивает урон от других подобных эффектов.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Concussive.extraDescriptions.1"><s>Hit: 10% chance to stun the target for 50% of the damage.</s><r>Попадание: 10% шанс оглушить цель на 50% урона.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Concussive.label"><s>concussive</s><r>сотрясающий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Concussive.labelShort"><s>conc</s><r>концентрация</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Crippling.extraDescriptions.0"><s>Hit: Applies random psychic effects to the target. Higher damage inflicts longer effects.</s><r>Попадание: Применяет к цели случайные психические эффекты. Более высокий урон наносит более продолжительный эффект.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Crippling.extraDescriptions.1"><s>· 10% chance for slowed movement.</s><r>· 10% шанс замедления движения.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Crippling.extraDescriptions.2"><s>· 5% chance for blindness.</s><r>· 5% шанс слепоты.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Crippling.label"><s>crippling</s><r>калечащий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Crippling.labelShort"><s>crippl</s><r>калека</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Critical.extraDescriptions.0"><s>Attack: 10% chance to explode the target, dealing 100% of the damage.</s><r>Атака: 10% шанс взорвать цель, нанеся 100% урона.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Critical.label"><s>critical</s><r>критический</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Critical.labelShort"><s>crit</s><r>крит</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Cyclic.label"><s>cyclic</s><r>циклический</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Cyclic.labelShort"><s>cycl</s><r>цикл</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Dancing.label"><s>dancing</s><r>танцы</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Dancing.labelShort"><s>dance</s><r>танцевать</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Decorated.label"><s>decorated</s><r>украшенный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Decorated.labelShort"><s>deco</s><r>деко</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Deflecting.label"><s>deflecting</s><r>отклонение</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Deflecting.labelShort"><s>deflct</s><r>отклонять</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Dispersing.label"><s>dispersing</s><r>рассеивание</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Dispersing.labelShort"><s>disps</s><r>диспы</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Disrupting.extraDescriptions.0"><s>Hit: 25% chance to explode in EMP explosion. Deals 100% of the damage within a radius of 1.4 cells.</s><r>Попадание: 25% шанс взорваться в результате ЭМИ-взрыва. Наносит 100% урона в радиусе 1,4 клетки.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Disrupting.label"><s>disrupting</s><r>нарушение</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Disrupting.labelShort"><s>dsrpt</s><r>ДСРПТ</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Durable.label"><s>durable</s><r>прочный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Durable.labelShort"><s>dura</s><r>твердая мозговая оболочка</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Efficient.label"><s>efficient</s><r>эффективный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Efficient.labelShort"><s>effc</s><r>эфф</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Encouraging.extraDescriptions.0"><s>Attack: 15% chance for psychic focus. Higher damage and burst count inflicts longer effects.</s><r>Атака: 15% шанс на психическую фокусировку. Более высокий урон и количество взрывов наносят более продолжительный эффект.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Encouraging.label"><s>encouraging</s><r>обнадеживающий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Encouraging.labelShort"><s>encrg</s><r>encrg</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Enduring.label"><s>enduring</s><r>прочный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Enduring.labelShort"><s>endur</s><r>еда на вынос</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Expanded.label"><s>expanded</s><r>расширенный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Expanded.labelShort"><s>expn</s><r>опыт</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Explosive.extraDescriptions.0"><s>On impact, 10% chance to explode. Deals 50% of the damage within a radius of 1.4 cells.</s><r>При ударе 10% шанс взорваться. Наносит 50% урона в радиусе 1,4 клетки.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Explosive.label"><s>explosive</s><r>взрывчатый</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Explosive.labelShort"><s>expl</s><r>объяснить</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Featherweight.label"><s>featherweight</s><r>полулёгкий вес</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Featherweight.labelShort"><s>fthr</s><r>fthr</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Fiery.extraDescriptions.0"><s>Hit: 30% chance to deal burn damage for 20% of the damage.</s><r>Попадание: 30% шанс нанести ожог в размере 20% урона.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Fiery.label"><s>fiery</s><r>огненный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Fiery.labelShort"><s>fire</s><r>огонь</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="FineMelee.label"><s>fine</s><r>отлично</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="FineRanged.label"><s>fine</s><r>отлично</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="FlawlessMelee.label"><s>flawless</s><r>безупречный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="FlawlessMelee.labelShort"><s>flawless</s><r>безупречный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="FlawlessRanged.label"><s>flawless</s><r>безупречный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="FlawlessRanged.labelShort"><s>flawless</s><r>безупречный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Gathering.label"><s>gathering</s><r>встреча</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Gathering.labelShort"><s>gather</s><r>собирать</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Gilding.extraDescriptions.0"><s>Hit: 1% chance to convert target into a golden sculpture. Does not work on colonists.</s><r>Попадание: 1% шанс превратить цель в золотую скульптуру. Не действует на колонистов.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Gilding.label"><s>gilding</s><r>позолота</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Gilding.labelShort"><s>gild</s><r>позолота</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Guardian.label"><s>guardian</s><r>опекун</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Guardian.labelShort"><s>guard</s><r>сторожить</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Hardened.label"><s>hardened</s><r>закаленный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Hardened.labelShort"><s>hard</s><r>жесткий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="HeavierMelee.label"><s>heavier</s><r>тяжелее</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="HeavierMelee.labelShort"><s>hevy</s><r>идея</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="HeavierRanged.label"><s>heavier</s><r>тяжелее</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="HeavierRanged.labelShort"><s>hevy</s><r>идея</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Homing.label"><s>homing</s><r>возвращение домой</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Homing.labelShort"><s>hom</s><r>ему</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Impactful.label"><s>impactful</s><r>эффектный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Impactful.labelShort"><s>imp</s><r>имп</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Insulating.label"><s>insulating</s><r>изоляционный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Insulating.labelShort"><s>insul</s><r>остров</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Interfering.label"><s>interfering</s><r>мешающий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Interfering.labelShort"><s>interfere</s><r>вмешиваться</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Invisibility.extraDescriptions.0"><s>Attack: 25% chance for psychic invisibility. Higher damage and burst count inflicts longer effects.</s><r>Атака: 25% шанс на психическую невидимость. Более высокий урон и количество взрывов наносят более продолжительный эффект.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Invisibility.label"><s>invisibility</s><r>невидимость</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Invisibility.labelShort"><s>invis</s><r>невидимый</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Keen.label"><s>keen</s><r>увлеченный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary.label"><s>legendary</s><r>легендарный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Aegis.extraDescriptions.0"><s>Equip: Generates an energy shield around the target similar to a shieldbelt. Blocks the user from using ranged weapons.</s><r>Если на персонаже: Создает вокруг цели энергетический щит, похожий на пояс со щитом. Блокирует пользователю использование оружия дальнего боя.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Aegis.label"><s>aegis</s><r>эгида</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Aegis.labelShort"><s>aegis</s><r>эгида</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Allure.extraDescriptions.0"><s>After a successful trade: 4% chance to charm the trader and steal random goods up to 4000 silver market value.</s><r>После успешной торговли: 4% шанс очаровать торговца и украсть случайный товар стоимостью до 4000 серебра.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Allure.extraDescriptions.1"><s>Rolls on every successful trade</s><r>Начисляется на каждую успешную сделку</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Allure.extraDescriptions.2"><s>Multiple Allure apparels do not stack. Only the highest-tier Allure is used.</s><r>Несколько предметов одежды Allure не складываются. Используется только Allure самого высокого уровня.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Allure.label"><s>allure</s><r>очарование</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Allure.labelShort"><s>alr</s><r>алр</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Ambassador.extraDescriptions.0"><s>Hit: 10% chance to gain 60 exp in Social</s><r>Попадание: 10% шанс получить 60 опыта в социальных сетях.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Ambassador.label"><s>ambassador</s><r>посол</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Ambassador.labelShort"><s>ambas</s><r>оба</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Animus.extraDescriptions.0"><s>Hit: 10% chance to tame a wild animal</s><r>Попадание: 10% шанс приручить дикое животное.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Animus.label"><s>animus</s><r>анимус</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Animus.labelShort"><s>anim</s><r>животное</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Aqueous.label"><s>aqueous</s><r>водный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Aqueous.labelShort"><s>aqua</s><r>вода</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Argent.extraDescriptions.0"><s>Hit: 10% chance to generate 3~5 silver</s><r>Попадание: 10% шанс получить 3~5 серебра.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Argent.label"><s>argent</s><r>серебро</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Argent.labelShort"><s>arg</s><r>аргумент</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Artifex.extraDescriptions.0"><s>Hit: 10% chance to gain 60 exp in Artistic</s><r>Попадание: 10% шанс получить 60 опыта в художественном искусстве.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Artifex.label"><s>artifex</s><r>художник</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Artifex.labelShort"><s>artif</s><r>искусственный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Assembler.label"><s>assembler</s><r>ассемблер</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Assembler.labelShort"><s>asm</s><r>асм</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Barrage.extraDescriptions.0"><s>Causes the weapon to fire a greater number of projectiles in a single burst, increasing its output by 100%.</s><r>Заставляет оружие выпускать большее количество снарядов за один выстрел, увеличивая его мощность на 100%.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Barrage.label"><s>barrage</s><r>заградительный огонь</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Barrage.labelShort"><s>barg</s><r>лист</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Crownslayer.extraDescriptions.0"><s>Deal 20% additional damage against the Empire.</s><r>Нанесите 20% дополнительного урона Империи.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Crownslayer.label"><s>crownslayer</s><r>короноубийца</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Crownslayer.labelShort"><s>crwn</s><r>круглый</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Delving.extraDescriptions.0"><s>Hit: 10% chance to gain 60 exp in Mining</s><r>Попадание: 10% шанс получить 60 опыта в горном деле.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Delving.label"><s>delving</s><r>копаться</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Delving.labelShort"><s>delv</s><r>углубить</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Disarming.extraDescriptions.0"><s>Hit: 10% chance to disarm pawn's primary weapon</s><r>Попадание: 10% шанс обезоружить основное оружие пешки.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Disarming.label"><s>disarming</s><r>обезоруживающий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Disarming.labelShort"><s>disarm</s><r>разоружить</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Enlightening.extraDescriptions.0"><s>Hit: 10% chance to gain 60 exp in Intellectual</s><r>Попадание: 10% шанс получить 60 опыта в интеллектуальном режиме.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Enlightening.label"><s>enlightening</s><r>просветляющий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Enlightening.labelShort"><s>enli</s><r>широкий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Forging.extraDescriptions.0"><s>Hit: 10% chance to gain 60 exp in Crafting</s><r>Попадание: 10% шанс получить 60 опыта в крафте.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Forging.label"><s>forging</s><r>ковка</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Forging.labelShort"><s>forg</s><r>вращается</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Foulblight.extraDescriptions.0"><s>Hit: 15% chance to spawn Rot stink gas.</s><r>Попадание: 15% шанс вызвать гнилостный вонючий газ.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Foulblight.label"><s>foulblight</s><r>гниль</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Foulblight.labelShort"><s>foul</s><r>грязный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Guiding.extraDescriptions.0"><s>Hit: 10% chance to gain 60 exp in Shooting</s><r>Попадание: 10% шанс получить 60 опыта в стрельбе.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Guiding.label"><s>guiding</s><r>направляющий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Guiding.labelShort"><s>guid</s><r>гид</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Lifebinder.extraDescriptions.0"><s>Hit: 10% chance to gain 60 exp in Medicine</s><r>Попадание: 10% шанс получить 60 опыта в медицине.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Lifebinder.label"><s>lifebinder</s><r>хранительница жизни</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Lifebinder.labelShort"><s>life</s><r>жизнь</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Mending.extraDescriptions.0"><s>Hit: Damages your enemies, heals your colonists at the cost 5% of the weapon's maximum hitpoints per heal when used for healing. Weapon is automatically destroyed once durability reaches 0.</s><r>Попадание: наносит урон вашим врагам, лечит ваших колонистов стоимостью 5% от максимального количества очков жизни оружия за исцеление при использовании для лечения. Оружие автоматически уничтожается, как только прочность достигает 0.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Mending.label"><s>mending</s><r>починка</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Mending.labelShort"><s>mend</s><r>исправить</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Mortis.extraDescriptions.0"><s>Hit: 5% chance to spawn a ghoul to fight for you for 20 seconds.</s><r>Попадание: 5% шанс вызвать гуля, который будет сражаться за вас в течение 20 секунд.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Mortis.label"><s>mortis</s><r>окоченение</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Mortis.labelShort"><s>mort</s><r>смерть</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Paramedic.label"><s>paramedic</s><r>фельдшер</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Paramedic.labelShort"><s>medic</s><r>медик</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Prospecting.extraDescriptions.0"><s>When mining ores: 8% chance to spawn bonus mining loot from a special loot pool.</s><r>При добыче руды: 8% шанс появления бонусной добычи из специального пула добычи.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Prospecting.extraDescriptions.1"><s>When mining rocks: 1% chance to spawn bonus mining loot from a special loot pool.</s><r>При добыче камней: 1% шанс получить дополнительную добычу из специального пула добычи.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Prospecting.extraDescriptions.2"><s>Multiple Prospecting apparels do not stack. Only the highest-tier Prospecting is used.</s><r>Несколько предметов одежды Разведчика не складываются. Используется только разведка самого высокого уровня.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Prospecting.label"><s>prospecting</s><r>разведка</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Prospecting.labelShort"><s>pros</s><r>плюсы</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Quickfire.extraDescriptions.0"><s>Hit: 15% chance to instantly attack again.</s><r>Попадание: 15% шанс мгновенно атаковать еще раз.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Quickfire.label"><s>quick fire</s><r>быстрый огонь</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Quickfire.labelShort"><s>qckfr</s><r>qckfr</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Reclaiming.extraDescriptions.0"><s>On construction complete: 8% chance to refund up to 25% of materials by returning a random material type.</s><r>После завершения строительства: 8% шанс вернуть до 25% материалов, вернув случайный тип материала.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Reclaiming.extraDescriptions.1"><s>The refund picks one random required material and returns a random amount within the refund cap, regardless of material value.</s><r>При возврате средств выбирается один случайный требуемый материал и возвращается случайная сумма в пределах лимита возврата, независимо от стоимости материала.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Reclaiming.extraDescriptions.2"><s>Multiple Reclaiming apparels do not stack. Only the highest-tier Reclaiming is used.</s><r>Несколько предметов одежды Reclaiming не складываются. Используется только восстановление самого высокого уровня.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Reclaiming.label"><s>reclaiming</s><r>восстановление</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Reclaiming.labelShort"><s>recl</s><r>отзыв</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Rending.extraDescriptions.0"><s>Hit: 10% chance to gain 60 exp in Melee</s><r>Попадание: 10% шанс получить 60 опыта в ближнем бою.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Rending.label"><s>rending</s><r>разрывание</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Rending.labelShort"><s>rend</s><r>разрывать</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Reprocessing.extraDescriptions.0"><s>On crafting complete: 8% chance to refund up to 25% of consumed ingredients by returning a random ingredient type.</s><r>После завершения создания: 8% шанс вернуть до 25% израсходованных ингредиентов, вернув случайный тип ингредиента.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Reprocessing.extraDescriptions.1"><s>The refund picks one random consumed ingredient and returns a random amount within the refund cap, regardless of material value.</s><r>При возврате выбирается один случайный израсходованный ингредиент и возвращается случайная сумма в пределах лимита возврата, независимо от материальной ценности.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Reprocessing.extraDescriptions.2"><s>Multiple Reprocessing apparels do not stack. Only the highest-tier Reprocessing is used.</s><r>Несколько предметов одежды Reprocessing не складываются. Используется только переработка самого высокого уровня.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Reprocessing.label"><s>reprocessing</s><r>переработка</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Reprocessing.labelShort"><s>repro</s><r>репродукция</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Ricochet.extraDescriptions.0"><s>Hit: 40% chance to ricochet to another hostile target. Each successful bounce reduces this chance by 5% for the projectile chain.</s><r>Попадание: 40% шанс рикошетить в другую враждебную цель. Каждый успешный отскок снижает этот шанс для цепочки снарядов на 5%.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Ricochet.label"><s>ricochet</s><r>рикошет</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Ricochet.labelShort"><s>rico</s><r>рико</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Savant.extraDescriptions.0"><s>Hit: 10% chance to add 20 research points to the current project</s><r>Попадание: 10% шанс добавить 20 очков исследования к текущему проекту.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Savant.label"><s>savant</s><r>ученый</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Savant.labelShort"><s>svnt</s><r>свнт</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Savoring.extraDescriptions.0"><s>Hit: 10% chance to gain 60 exp in Cooking</s><r>Попадание: 10% шанс получить 60 опыта в кулинарии.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Savoring.label"><s>savoring</s><r>наслаждаясь</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Savoring.labelShort"><s>savor</s><r>смаковать</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Shaping.extraDescriptions.0"><s>Hit: 10% chance to gain 60 exp in Construction</s><r>Попадание: 10% шанс получить 60 опыта в строительстве.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Shaping.label"><s>shaping</s><r>формирование</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Shaping.labelShort"><s>shap</s><r>форма</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Smart.extraDescriptions.0"><s>With every shot, there's a 75% chance your projectile will be a guaranteed hit. The other 25% of the time, the hit is determined by normal accuracy rules.</s><r>С каждым выстрелом вероятность попадания вашего снаряда составляет 75%. В остальных 25% случаев попадание определяется обычными правилами точности.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Smart.label"><s>smart</s><r>умный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Smart.labelShort"><s>smrt</s><r>смрт</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Soothing.extraDescriptions.0"><s>Soothed by the gentle hum of the magical infusion, adds a permnant mood bonus of 3 points.</s><r>Успокаивающий нежный гул волшебного настоя, добавляет постоянный бонус настроения в размере 3 очков.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Soothing.label"><s>soothing</s><r>успокаивающий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Soothing.labelShort"><s>sooth</s><r>успокаивать</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Sprouting.extraDescriptions.0"><s>Hit: 10% chance to gain 60 exp in Plants</s><r>Попадание: 10% шанс получить 60 опыта в растениях.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Sprouting.label"><s>sprouting</s><r>прорастание</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Sprouting.labelShort"><s>sprt</s><r>спринт</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Stratos.label"><s>stratos</s><r>слоистые слои</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Stratos.labelShort"><s>strat</s><r>страт</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Surge.extraDescriptions.0"><s>Deal 20% additional damage against mechanoids.</s><r>Нанесите 20% дополнительного урона механоидам.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Surge.label"><s>surge</s><r>всплеск</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Surge.labelShort"><s>srg</s><r>срг</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Surgeon.label"><s>surgeon</s><r>хирург</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Surgeon.labelShort"><s>surg</s><r>прилив</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Tenebrous.label"><s>tenebrous</s><r>мрачный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Tenebrous.labelShort"><s>tenebr</s><r>темнота</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Toxigen.extraDescriptions.0"><s>Hit: 15% chance to spawn tox gas.</s><r>Попадание: 15% шанс вызвать ядовитый газ.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Toxigen.label"><s>toxigen</s><r>токсин</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Toxigen.labelShort"><s>tox</s><r>токсин</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Umbra.extraDescriptions.0"><s>Hit: 5% chance to add 2 advanced research points to the current Anomaly project</s><r>Попадание: 5% шанс добавить 2 очка продвинутых исследований к текущему проекту «Аномалия».</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Umbra.label"><s>umbra</s><r>тень</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Umbra.labelShort"><s>umbr</s><r>оттенок</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Unstable.extraDescriptions.0"><s>Shot: 100% chance to randomize fired bullet projectile into a random bullet projectile.</s><r>Выстрел: 100% шанс превратить выпущенную пулю в случайную пулю.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Unstable.label"><s>unstable</s><r>нестабильный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Unstable.labelShort"><s>unst</s><r>unst</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Uplink.label"><s>uplink</s><r>восходящая линия связи</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Uplink.labelShort"><s>up</s><r>вверх</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Venomspite.extraDescriptions.0"><s>Deal 20% additional damage against insects.</s><r>Нанесите 20% дополнительного урона насекомым.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Venomspite.label"><s>venomspite</s><r>ядовитая злоба</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Venomspite.labelShort"><s>vnom</s><r>смысл</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Warpbreaker.extraDescriptions.0"><s>Deal 20% additional damage against anomaly entities.</s><r>Нанесите 20% дополнительного урона аномальным сущностям.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Warpbreaker.label"><s>warpbreaker</s><r>разрушитель деформации</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Warpbreaker.labelShort"><s>wrpbrk</s><r>врпбрк</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Wildheart.extraDescriptions.0"><s>Hit: 10% chance to gain 60 exp in Animals</s><r>Попадание: 10% шанс получить 60 опыта в игре &quot;Животные&quot;.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Wildheart.label"><s>wildheart</s><r>дикое сердце</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Legendary_Wildheart.labelShort"><s>wild</s><r>дикий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Lightning.extraDescriptions.0"><s>Hit: 2.5% for lightning to strike on the target</s><r>Попадание: 2,5% на попадание молнии в цель.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Lightning.label"><s>lightning</s><r>молния</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Lightning.labelShort"><s>litn</s><r>освещенный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Meditating.label"><s>meditating</s><r>медитирую</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Meditating.labelShort"><s>medi</s><r>меди</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Muting.label"><s>muting</s><r>приглушение звука</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Muting.labelShort"><s>mute</s><r>немой</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Nature.label"><s>nature</s><r>природа</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Nature.labelShort"><s>nature</s><r>природа</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Necrosis.extraDescriptions.0"><s>Death: The wearer resurrects as a ghoul.</s><r>Смерть: Владелец воскрешается в образе гуля.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Necrosis.extraDescriptions.1"><s>Only one Necrosis trigger can occur per death, even if multiple infused apparels are worn.</s><r>За одну смерть может сработать только один триггер некроза, даже если носить несколько пропитанных предметами одежды.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Necrosis.label"><s>necrosis</s><r>некроз</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Necrosis.labelShort"><s>necro</s><r>некро</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Nimble.label"><s>nimble</s><r>проворный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Nimble.labelShort"><s>nimb</s><r>нимб</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Optimized.label"><s>optimized</s><r>оптимизированный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Optimized.labelShort"><s>opti</s><r>опти</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Ornate.label"><s>ornate</s><r>богато украшенный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Ornate.labelShort"><s>orn</s><r>рог</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Overloaded.label"><s>overloaded</s><r>перегружен</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Overloaded.labelShort"><s>ovlod</s><r>ovlod</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Overwhelming.extraDescriptions.0"><s>Attack: 30% chance to stun the target for 25% of the damage.</s><r>Атака: 30% шанс оглушить цель на 25% урона.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Overwhelming.label"><s>overwhelming</s><r>подавляющий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Overwhelming.labelShort"><s>over</s><r>над</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Padded.label"><s>padded</s><r>мягкий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Padded.labelShort"><s>pad</s><r>подушечка</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="PiercingMelee.extraDescriptions.0"><s>Hit: 20% chance to deal sharp damage equal to 25% of the damage, with 75% armor penetration.</s><r>Попадание: 20% шанс нанести резкий урон, равный 25% урона, с пробиваемостью брони 75%.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="PiercingMelee.label"><s>piercing</s><r>пирсинг</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="PiercingMelee.labelShort"><s>pierce</s><r>пронзить</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="PiercingRanged.extraDescriptions.0"><s>Hit: 10% chance to deal sharp damage equal to 50% of the damage with 75% armor penetration.</s><r>Попадание: 10% шанс нанести резкий урон, равный 50% урона, с пробиваемостью брони 75%.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="PiercingRanged.label"><s>piercing</s><r>пирсинг</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="PiercingRanged.labelShort"><s>pierce</s><r>пронзить</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Plated.label"><s>plated</s><r>покрытый</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Plated.labelShort"><s>plat</s><r>плато</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Poisonous.extraDescriptions.0"><s>Hit: increases toxic buildup of the target by 5% of the damage.</s><r>Попадание: увеличивает накопление токсичности цели на 5% от урона.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Poisonous.label"><s>poisonous</s><r>ядовитый</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Poisonous.labelShort"><s>poison</s><r>яд</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Polymorph.extraDescriptions.0"><s>Hit: 2% chance to convert target into a chicken. Does not work on colonists.</s><r>Попадание: 2% шанс превратить цель в курицу. Не действует на колонистов.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Polymorph.label"><s>polymorph</s><r>полиморф</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Polymorph.labelShort"><s>mrph</s><r>мистерф</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Preservation.extraDescriptions.0"><s>Downed: Triggers infused preservation.</s><r>Сбитый: активирует сохранение.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Preservation.extraDescriptions.1"><s>· Suppresses pain, slows blood loss, and increases movement speed for 15 seconds.</s><r>· Подавляет боль, замедляет кровопотерю и увеличивает скорость движения на 15 секунд.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Preservation.extraDescriptions.2"><s>· Item will be destroyed in the process. Only one of similar effects will be triggered at a time.</s><r>· Предмет будет уничтожен в процессе. Одновременно будет срабатывать только один из подобных эффектов.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Preservation.label"><s>preservation</s><r>сохранение</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Preservation.labelShort"><s>presv</s><r>пресб</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Protective.label"><s>protective</s><r>защитный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Protective.labelShort"><s>prot</s><r>защита</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Purifying.label"><s>purifying</s><r>очищающий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Purifying.labelShort"><s>pure</s><r>чистый</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Quickening.label"><s>quickening</s><r>ускорение</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Quickening.labelShort"><s>quick</s><r>быстрый</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare.label"><s>rare</s><r>редкий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Aegis.extraDescriptions.0"><s>Equip: Generates an energy shield around the target similar to a shieldbelt. Blocks the user from using ranged weapons.</s><r>Если на персонаже: Создает вокруг цели энергетический щит, похожий на пояс со щитом. Блокирует пользователю использование оружия дальнего боя.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Aegis.label"><s>aegis</s><r>эгида</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Aegis.labelShort"><s>aegis</s><r>эгида</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Allure.extraDescriptions.0"><s>After a successful trade: 3% chance to charm the trader and steal random goods up to 2000 silver market value.</s><r>После успешной торговли: 3% шанс очаровать торговца и украсть случайный товар стоимостью до 2000 серебра.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Allure.extraDescriptions.1"><s>Rolls on every successful trade</s><r>Начисляется на каждую успешную сделку</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Allure.extraDescriptions.2"><s>Multiple Allure apparels do not stack. Only the highest-tier Allure is used.</s><r>Несколько предметов одежды Allure не складываются. Используется только Allure самого высокого уровня.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Allure.label"><s>allure</s><r>очарование</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Allure.labelShort"><s>alr</s><r>алр</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Ambassador.extraDescriptions.0"><s>Hit: 7.5% chance to gain 45 exp in Social</s><r>Попадание: 7,5% шанс получить 45 опыта в социальных сетях.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Ambassador.label"><s>ambassador</s><r>посол</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Ambassador.labelShort"><s>ambas</s><r>оба</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Animus.extraDescriptions.0"><s>Hit: 5% chance to tame a wild animal</s><r>Попадание: 5% шанс приручить дикое животное.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Animus.label"><s>animus</s><r>анимус</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Animus.labelShort"><s>anim</s><r>животное</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Aqueous.label"><s>aqueous</s><r>водный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Aqueous.labelShort"><s>aqua</s><r>вода</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Argent.extraDescriptions.0"><s>Hit: 5% chance to generate 2~4 silver</s><r>Попадание: 5% шанс получить 2~4 серебра.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Argent.label"><s>argent</s><r>серебро</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Argent.labelShort"><s>arg</s><r>аргумент</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Artifex.extraDescriptions.0"><s>Hit: 7.5% chance to gain 45 exp in Artistic</s><r>Попадание: 7,5% шанс получить 45 опыта в художественном искусстве.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Artifex.label"><s>artifex</s><r>художник</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Artifex.labelShort"><s>artif</s><r>искусственный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Assembler.label"><s>assembler</s><r>ассемблер</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Assembler.labelShort"><s>asm</s><r>асм</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Barrage.extraDescriptions.0"><s>Causes the weapon to fire a greater number of projectiles in a single burst, increasing its output by 50%.</s><r>Заставляет оружие выпускать большее количество снарядов за один выстрел, увеличивая его мощность на 50%.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Barrage.label"><s>barrage</s><r>заградительный огонь</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Barrage.labelShort"><s>barg</s><r>лист</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Crownslayer.extraDescriptions.0"><s>Deal 15% additional damage against the Empire.</s><r>Нанесите 15% дополнительного урона Империи.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Crownslayer.label"><s>crownslayer</s><r>короноубийца</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Crownslayer.labelShort"><s>crwn</s><r>круглый</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Delving.extraDescriptions.0"><s>Hit: 7.5% chance to gain 45 exp in Mining</s><r>Попадание: 7,5% шанс получить 45 опыта в горном деле.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Delving.label"><s>delving</s><r>копаться</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Delving.labelShort"><s>delv</s><r>углубить</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Disarming.extraDescriptions.0"><s>Hit: 5% chance to disarm pawn's primary weapon</s><r>Попадание: 5% шанс обезоружить основное оружие пешки.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Disarming.label"><s>disarming</s><r>обезоруживающий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Disarming.labelShort"><s>disarm</s><r>разоружить</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Enlightening.extraDescriptions.0"><s>Hit: 7.5% chance to gain 45 exp in Intellectual</s><r>Попадание: 7,5% шанс получить 45 опыта в интеллектуальном режиме.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Enlightening.label"><s>enlightening</s><r>просветляющий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Enlightening.labelShort"><s>enli</s><r>широкий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Forging.extraDescriptions.0"><s>Hit: 7.5% chance to gain 45 exp in Crafting</s><r>Попадание: 7,5% шанс получить 45 опыта в крафте.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Forging.label"><s>forging</s><r>ковка</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Forging.labelShort"><s>forg</s><r>вращается</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Foulblight.extraDescriptions.0"><s>Hit: 10% chance to spawn Rot stink gas.</s><r>Попадание: 10% шанс вызвать гнилостный вонючий газ.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Foulblight.label"><s>foulblight</s><r>гниль</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Foulblight.labelShort"><s>foul</s><r>грязный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Guiding.extraDescriptions.0"><s>Hit: 7.5% chance to gain 45 exp in Shooting</s><r>Попадание: 7,5% шанс получить 45 опыта в стрельбе.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Guiding.label"><s>guiding</s><r>направляющий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Guiding.labelShort"><s>guid</s><r>гид</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Lifebinder.extraDescriptions.0"><s>Hit: 7.5% chance to gain 45 exp in Medicine</s><r>Попадание: 7,5% шанс получить 45 опыта в медицине.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Lifebinder.label"><s>lifebinder</s><r>хранительница жизни</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Lifebinder.labelShort"><s>life</s><r>жизнь</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Mending.extraDescriptions.0"><s>Hit: Damages your enemies, heals your colonists at the cost 10% of the weapon's maximum hitpoints per heal when used for healing. Weapon is automatically destroyed once durability reaches 0.</s><r>Попадание: наносит урон вашим врагам, лечит ваших колонистов стоимостью 10% от максимального количества очков жизни оружия за исцеление при использовании для лечения. Оружие автоматически уничтожается, как только прочность достигает 0.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Mending.label"><s>mending</s><r>починка</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Mending.labelShort"><s>mend</s><r>исправить</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Mortis.extraDescriptions.0"><s>Hit: 3% chance to spawn a ghoul to fight for you for 10 seconds.</s><r>Попадание: 3% шанс вызвать гуля, который будет сражаться за вас в течение 10 секунд.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Mortis.label"><s>mortis</s><r>окоченение</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Mortis.labelShort"><s>mort</s><r>смерть</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Paramedic.label"><s>paramedic</s><r>фельдшер</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Paramedic.labelShort"><s>medic</s><r>медик</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Prospecting.extraDescriptions.0"><s>When mining ores: 6% chance to spawn bonus mining loot from a special loot pool.</s><r>При добыче руды: 6% шанс появления бонусной добычи из специального пула добычи.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Prospecting.extraDescriptions.1"><s>When mining rocks: 0.75% chance to spawn bonus mining loot from a special loot pool.</s><r>При добыче камней: вероятность 0,75% получить дополнительную добычу из специального пула добычи.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Prospecting.extraDescriptions.2"><s>Multiple Prospecting apparels do not stack. Only the highest-tier Prospecting is used.</s><r>Несколько предметов одежды Разведчика не складываются. Используется только разведка самого высокого уровня.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Prospecting.label"><s>prospecting</s><r>разведка</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Prospecting.labelShort"><s>pros</s><r>плюсы</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Quickfire.extraDescriptions.0"><s>Hit: 10% chance to instantly attack again.</s><r>Попадание: 10% шанс мгновенно атаковать еще раз.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Quickfire.label"><s>quick fire</s><r>быстрый огонь</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Quickfire.labelShort"><s>qckfr</s><r>qckfr</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Reclaiming.extraDescriptions.0"><s>On construction complete: 6% chance to refund up to 20% of materials by returning a random material type.</s><r>После завершения строительства: 6% шанс вернуть до 20% материалов, вернув случайный тип материала.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Reclaiming.extraDescriptions.1"><s>The refund picks one random required material and returns a random amount within the refund cap, regardless of material value.</s><r>При возврате средств выбирается один случайный требуемый материал и возвращается случайная сумма в пределах лимита возврата, независимо от стоимости материала.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Reclaiming.extraDescriptions.2"><s>Multiple Reclaiming apparels do not stack. Only the highest-tier Reclaiming is used.</s><r>Несколько предметов одежды Reclaiming не складываются. Используется только восстановление самого высокого уровня.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Reclaiming.label"><s>reclaiming</s><r>восстановление</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Reclaiming.labelShort"><s>recl</s><r>отзыв</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Rending.extraDescriptions.0"><s>Hit: 7.5% chance to gain 45 exp in Melee</s><r>Попадание: 7,5% шанс получить 45 опыта в ближнем бою.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Rending.label"><s>rending</s><r>разрывание</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Rending.labelShort"><s>rend</s><r>разрывать</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Reprocessing.extraDescriptions.0"><s>On crafting complete: 6% chance to refund up to 20% of consumed ingredients by returning a random ingredient type.</s><r>После завершения создания: 6% шанс вернуть до 20% израсходованных ингредиентов, вернув случайный тип ингредиента.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Reprocessing.extraDescriptions.1"><s>The refund picks one random consumed ingredient and returns a random amount within the refund cap, regardless of material value.</s><r>При возврате выбирается один случайный израсходованный ингредиент и возвращается случайная сумма в пределах лимита возврата, независимо от материальной ценности.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Reprocessing.extraDescriptions.2"><s>Multiple Reprocessing apparels do not stack. Only the highest-tier Reprocessing is used.</s><r>Несколько предметов одежды Reprocessing не складываются. Используется только переработка самого высокого уровня.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Reprocessing.label"><s>reprocessing</s><r>переработка</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Reprocessing.labelShort"><s>repro</s><r>репродукция</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Ricochet.extraDescriptions.0"><s>Hit: 20% chance to ricochet to another hostile target. Each successful bounce reduces this chance by 5% for the projectile chain.</s><r>Попадание: 20% шанс рикошетить в другую враждебную цель. Каждый успешный отскок снижает этот шанс для цепочки снарядов на 5%.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Ricochet.label"><s>ricochet</s><r>рикошет</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Ricochet.labelShort"><s>rico</s><r>рико</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Savant.extraDescriptions.0"><s>Hit: 7.5% chance to add 15 research points to the current project</s><r>Попадание: 7,5% шанс добавить 15 очков исследования к текущему проекту.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Savant.label"><s>savant</s><r>ученый</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Savant.labelShort"><s>svnt</s><r>свнт</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Savoring.extraDescriptions.0"><s>Hit: 7.5% chance to gain 45 exp in Cooking</s><r>Попадание: 7,5% шанс получить 45 опыта в кулинарии.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Savoring.label"><s>savoring</s><r>наслаждаясь</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Savoring.labelShort"><s>savor</s><r>смаковать</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Shaping.extraDescriptions.0"><s>Hit: 7.5% chance to gain 45 exp in Construction</s><r>Попадание: 7,5% шанс получить 45 опыта в строительстве.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Shaping.label"><s>shaping</s><r>формирование</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Shaping.labelShort"><s>shap</s><r>форма</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Smart.extraDescriptions.0"><s>With every shot, there's a 50% chance your projectile will be a guaranteed hit. The other 50% of the time, the hit is determined by normal accuracy rules.</s><r>При каждом выстреле существует 50% вероятность того, что ваш снаряд попадет гарантированно. В остальных 50% случаев попадание определяется обычными правилами точности.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Smart.label"><s>smart</s><r>умный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Smart.labelShort"><s>smrt</s><r>смрт</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Soothing.extraDescriptions.0"><s>Soothed by the gentle hum of the magical infusion, adds a permnant mood bonus of 2 points.</s><r>Успокаивающий нежный гул волшебного настоя, добавляет постоянный бонус настроения в размере 2 очков.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Soothing.label"><s>soothing</s><r>успокаивающий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Soothing.labelShort"><s>sooth</s><r>успокаивать</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Sprouting.extraDescriptions.0"><s>Hit: 7.5% chance to gain 45 exp in Plants</s><r>Попадание: 7,5% шанс получить 45 опыта в растениях.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Sprouting.label"><s>sprouting</s><r>прорастание</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Sprouting.labelShort"><s>sprt</s><r>спринт</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Stratos.label"><s>stratos</s><r>слоистые слои</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Stratos.labelShort"><s>strat</s><r>страт</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Surge.extraDescriptions.0"><s>Deal 15% additional damage against mechanoids.</s><r>Нанесите 15% дополнительного урона механоидам.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Surge.label"><s>surge</s><r>всплеск</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Surge.labelShort"><s>srg</s><r>срг</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Surgeon.label"><s>surgeon</s><r>хирург</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Surgeon.labelShort"><s>surg</s><r>прилив</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Tenebrous.label"><s>tenebrous</s><r>мрачный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Tenebrous.labelShort"><s>tenebr</s><r>темнота</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Toxigen.extraDescriptions.0"><s>Hit: 10% chance to spawn tox gas.</s><r>Попадание: 10% шанс вызвать токсичный газ.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Toxigen.label"><s>toxigen</s><r>токсин</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Toxigen.labelShort"><s>tox</s><r>токсин</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Umbra.extraDescriptions.0"><s>Hit: 2.5% chance to add 1 advanced research points to the current Anomaly project</s><r>Попадание: 2,5% шанс добавить 1 очко продвинутого исследования к текущему проекту «Аномалия».</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Umbra.label"><s>umbra</s><r>тень</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Umbra.labelShort"><s>umbr</s><r>оттенок</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Uplink.label"><s>uplink</s><r>восходящая линия связи</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Uplink.labelShort"><s>up</s><r>вверх</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Venomspite.extraDescriptions.0"><s>Deal 15% additional damage against insects.</s><r>Нанесите 15% дополнительного урона насекомым.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Venomspite.label"><s>venomspite</s><r>ядовитая злоба</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Venomspite.labelShort"><s>vnom</s><r>смысл</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Warpbreaker.extraDescriptions.0"><s>Deal 15% additional damage against anomaly entities.</s><r>Нанесите 15% дополнительного урона аномальным сущностям.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Warpbreaker.label"><s>warpbreaker</s><r>разрушитель деформации</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Warpbreaker.labelShort"><s>wrpbrk</s><r>врпбрк</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Wildheart.extraDescriptions.0"><s>Hit: 7.5% chance to gain 45 exp in Animals</s><r>Попадание: 7,5% шанс получить 45 опыта в игре «Животные».</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Wildheart.label"><s>wildheart</s><r>дикое сердце</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Rare_Wildheart.labelShort"><s>wild</s><r>дикий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Reactive.extraDescriptions.0"><s>Attack: 20% chance to explode the target, dealing 40% of the damage.</s><r>Атака: 20% шанс взорвать цель, нанеся 40% урона.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Reactive.label"><s>reactive</s><r>реактивный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Reactive.labelShort"><s>react</s><r>реагировать</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Refreshing.label"><s>refreshing</s><r>освежающий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Refreshing.labelShort"><s>refr</s><r>ссылка</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Repelling.label"><s>repelling</s><r>отталкивающий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Repelling.labelShort"><s>repl</s><r>заменить</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Resonating.label"><s>resonating</s><r>резонирующий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Resonating.labelShort"><s>reso</s><r>ресо</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Responsive.label"><s>responsive</s><r>отзывчивый</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Responsive.labelShort"><s>resp</s><r>соответственно</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Restless.label"><s>restless</s><r>беспокойный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Restless.labelShort"><s>rest</s><r>отдых</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Serene.label"><s>serene</s><r>безмятежный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Serene.labelShort"><s>seren</s><r>безмятежный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Shadowing.label"><s>shadowing</s><r>слежка</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Shadowing.labelShort"><s>shdw</s><r>шдв</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Sharpened.label"><s>sharpened</s><r>заостренный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Sharpened.labelShort"><s>sharp</s><r>острый</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Shielding.label"><s>shielding</s><r>экранирование</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Shielding.labelShort"><s>shield</s><r>щит</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Silent.label"><s>silent</s><r>тихий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Silent.labelShort"><s>silnt</s><r>ил</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Spiked.extraDescriptions.0"><s>Hit: deals 60% extra sharp damage. Does not increase damage of other similar effects.</s><r>Попадание: наносит 60% дополнительного резкого урона. Не увеличивает урон от других подобных эффектов.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Spiked.label"><s>spiked</s><r>с шипами</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Spiked.labelShort"><s>spk</s><r>СПК</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Stalking.label"><s>stalking</s><r>преследование</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Stimulating.extraDescriptions.0"><s>Attack: 30% chance for psychic focus. Higher damage and burst count inflicts longer effects.</s><r>Атака: 30% шанс на психическую фокусировку. Более высокий урон и количество взрывов наносят более продолжительный эффект.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Stimulating.label"><s>stimulating</s><r>стимулирующий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Stimulating.labelShort"><s>stim</s><r>стимулировать</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Stunning.extraDescriptions.0"><s>Attack: 25% chance to stun the target for 10% of the damage.</s><r>Атака: 25% шанс оглушить цель на 10% урона.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Stunning.label"><s>stunning</s><r>оглушительный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Stunning.labelShort"><s>stun</s><r>оглушить</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Suppressive.extraDescriptions.0"><s>Hit: 10% chance to stun the target for 10% of the damage.</s><r>Попадание: 10% шанс оглушить цель на 10% урона.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Suppressive.label"><s>suppressive</s><r>подавляющий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Suppressive.labelShort"><s>sprs</s><r>пружины</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Surging.extraDescriptions.0"><s>Attack: 80% chance to cause a large EMP explosion, stunning machines within a radius of 4 cells for 300% of the damage.</s><r>Атака: 80% шанс вызвать большой ЭМИ-взрыв, оглушающий машины в радиусе 4 клеток на 300% урона.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Surging.label"><s>surging</s><r>нарастающий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Surging.labelShort"><s>surg</s><r>прилив</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Synchronous.label"><s>synchronous</s><r>синхронный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Synchronous.labelShort"><s>sync</s><r>синхронизировать</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Taunting.extraDescriptions.0"><s>Attack: 10% chance to stun the target for 10% of the damage.</s><r>Атака: 10% шанс оглушить цель на 10% урона.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Taunting.label"><s>taunting</s><r>насмехается</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Taunting.labelShort"><s>taunt</s><r>насмехаться</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Tearing.label"><s>tearing</s><r>рвущий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Tearing.labelShort"><s>tear</s><r>рвать</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Temptating.label"><s>temptating</s><r>соблазнительный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Temptating.labelShort"><s>tempt</s><r>искушать</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Thermal.extraDescriptions.0"><s>Hit: 10% chance to explode in fire. Deals 50% of the damage.</s><r>Попадание: 10% шанс взорваться огнём. Наносит 50% урона.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Thermal.label"><s>thermal</s><r>термический</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Thermal.labelShort"><s>therm</s><r>терм</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Tough.label"><s>tough</s><r>жесткий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Transfusion.extraDescriptions.0"><s>Hit: For living targets, drains their blood and restores wielder's for 10% of the damage.</s><r>Попадание: у живых целей высасывает кровь и восстанавливает кровь владельца на 10% от урона.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Transfusion.label"><s>transfusion</s><r>переливание</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Transfusion.labelShort"><s>trans</s><r>транс</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Tuning.label"><s>tuning</s><r>тюнинг</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Tuning.labelShort"><s>tune</s><r>настраивать</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon.label"><s>uncommon</s><r>необычный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Allure.extraDescriptions.0"><s>After a successful trade: 2% chance to charm the trader and steal random goods up to 1000 silver market value.</s><r>После успешной торговли: 2% шанс очаровать торговца и украсть случайный товар стоимостью до 1000 серебра.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Allure.extraDescriptions.1"><s>Rolls on every successful trade</s><r>Начисляется на каждую успешную сделку</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Allure.extraDescriptions.2"><s>Multiple Allure apparels do not stack. Only the highest-tier Allure is used.</s><r>Несколько предметов одежды Allure не складываются. Используется только Allure самого высокого уровня.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Allure.label"><s>allure</s><r>очарование</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Allure.labelShort"><s>alr</s><r>алр</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Ambassador.extraDescriptions.0"><s>Hit: 5% chance to gain 30 exp in Social</s><r>Попадание: 5% шанс получить 30 опыта в социальных сетях.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Ambassador.label"><s>ambassador</s><r>посол</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Ambassador.labelShort"><s>ambas</s><r>оба</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Aqueous.label"><s>aqueous</s><r>водный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Aqueous.labelShort"><s>aqua</s><r>вода</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Argent.extraDescriptions.0"><s>Hit: 2.5% chance to generate 1~2 silver</s><r>Попадание: 2,5% шанс получить 1~2 серебра.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Argent.label"><s>argent</s><r>серебро</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Argent.labelShort"><s>arg</s><r>аргумент</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Artifex.extraDescriptions.0"><s>Hit: 5% chance to gain 30 exp in Artistic</s><r>Попадание: 5% шанс получить 30 опыта в художественном искусстве.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Artifex.label"><s>artifex</s><r>художник</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Artifex.labelShort"><s>artif</s><r>искусственный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Assembler.label"><s>assembler</s><r>ассемблер</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Assembler.labelShort"><s>asm</s><r>асм</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Crownslayer.extraDescriptions.0"><s>Deal 10% additional damage against the Empire.</s><r>Нанесите 10% дополнительного урона Империи.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Crownslayer.label"><s>crownslayer</s><r>короноубийца</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Crownslayer.labelShort"><s>crwn</s><r>круглый</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Delving.extraDescriptions.0"><s>Hit: 5% chance to gain 30 exp in Mining</s><r>Попадание: 5% шанс получить 30 опыта в горном деле.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Delving.label"><s>delving</s><r>копаться</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Delving.labelShort"><s>delv</s><r>углубить</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Enlightening.extraDescriptions.0"><s>Hit: 5% chance to gain 30 exp in Intellectual</s><r>Попадание: 5% шанс получить 30 опыта в интеллектуальном режиме.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Enlightening.label"><s>enlightening</s><r>просветляющий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Enlightening.labelShort"><s>enli</s><r>широкий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Forging.extraDescriptions.0"><s>Hit: 5% chance to gain 30 exp in Crafting</s><r>Попадание: 5% шанс получить 30 опыта в крафте.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Forging.label"><s>forging</s><r>ковка</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Forging.labelShort"><s>forg</s><r>вращается</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Foulblight.extraDescriptions.0"><s>Hit: 5% chance to spawn Rot stink gas.</s><r>Попадание: 5% шанс вызвать гнилостный вонючий газ.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Foulblight.label"><s>foulblight</s><r>гниль</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Foulblight.labelShort"><s>foul</s><r>грязный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Guiding.extraDescriptions.0"><s>Hit: 5% chance to gain 30 exp in Shooting</s><r>Попадание: 5% шанс получить 30 опыта в стрельбе.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Guiding.label"><s>guiding</s><r>направляющий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Guiding.labelShort"><s>guid</s><r>гид</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Lifebinder.extraDescriptions.0"><s>Hit: 5% chance to gain 30 exp in Medicine</s><r>Попадание: 5% шанс получить 30 опыта в медицине.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Lifebinder.label"><s>lifebinder</s><r>хранительница жизни</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Lifebinder.labelShort"><s>life</s><r>жизнь</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Paramedic.label"><s>paramedic</s><r>фельдшер</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Paramedic.labelShort"><s>medic</s><r>медик</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Prospecting.extraDescriptions.0"><s>When mining ores: 4% chance to spawn bonus mining loot from a special loot pool.</s><r>При добыче руды: 4% шанс появления бонусной добычи из специального пула добычи.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Prospecting.extraDescriptions.1"><s>When mining rocks: 0.5% chance to spawn bonus mining loot from a special loot pool.</s><r>При добыче камней: 0,5% шанс появления бонусной добычи из специального пула добычи.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Prospecting.extraDescriptions.2"><s>Multiple Prospecting apparels do not stack. Only the highest-tier Prospecting is used.</s><r>Несколько предметов одежды Разведчика не складываются. Используется только разведка самого высокого уровня.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Prospecting.label"><s>prospecting</s><r>разведка</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Prospecting.labelShort"><s>pros</s><r>плюсы</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Quickfire.extraDescriptions.0"><s>Hit: 5% chance to instantly attack again.</s><r>Попадание: 5% шанс мгновенно атаковать еще раз.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Quickfire.label"><s>quick fire</s><r>быстрый огонь</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Quickfire.labelShort"><s>qckfr</s><r>qckfr</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Reclaiming.extraDescriptions.0"><s>On construction complete: 4% chance to refund up to 15% of materials by returning a random material type.</s><r>После завершения строительства: 4% шанс вернуть до 15% материалов, вернув случайный тип материала.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Reclaiming.extraDescriptions.1"><s>The refund picks one random required material and returns a random amount within the refund cap, regardless of material value.</s><r>При возврате средств выбирается один случайный требуемый материал и возвращается случайная сумма в пределах лимита возврата, независимо от стоимости материала.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Reclaiming.extraDescriptions.2"><s>Multiple Reclaiming apparels do not stack. Only the highest-tier Reclaiming is used.</s><r>Несколько предметов одежды Reclaiming не складываются. Используется только восстановление самого высокого уровня.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Reclaiming.label"><s>reclaiming</s><r>восстановление</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Reclaiming.labelShort"><s>recl</s><r>отзыв</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Rending.extraDescriptions.0"><s>Hit: 5% chance to gain 30 exp in Melee</s><r>Попадание: 5% шанс получить 30 опыта в ближнем бою.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Rending.label"><s>rending</s><r>разрывание</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Rending.labelShort"><s>rend</s><r>разрывать</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Reprocessing.extraDescriptions.0"><s>On crafting complete: 4% chance to refund up to 15% of consumed ingredients by returning a random ingredient type.</s><r>После завершения создания: 4% шанс вернуть до 15% израсходованных ингредиентов, вернув случайный тип ингредиента.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Reprocessing.extraDescriptions.1"><s>The refund picks one random consumed ingredient and returns a random amount within the refund cap, regardless of material value.</s><r>При возврате выбирается один случайный израсходованный ингредиент и возвращается случайная сумма в пределах лимита возврата, независимо от материальной ценности.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Reprocessing.extraDescriptions.2"><s>Multiple Reprocessing apparels do not stack. Only the highest-tier Reprocessing is used.</s><r>Несколько предметов одежды Reprocessing не складываются. Используется только переработка самого высокого уровня.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Reprocessing.label"><s>reprocessing</s><r>переработка</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Reprocessing.labelShort"><s>repro</s><r>репродукция</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Savant.extraDescriptions.0"><s>Hit: 5% chance to add 10 research points to the current project</s><r>Попадание: 5% шанс добавить 10 очков исследования к текущему проекту.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Savant.label"><s>savant</s><r>ученый</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Savant.labelShort"><s>svnt</s><r>свнт</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Savoring.extraDescriptions.0"><s>Hit: 5% chance to gain 30 exp in Cooking</s><r>Попадание: 5% шанс получить 30 опыта в кулинарии.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Savoring.label"><s>savoring</s><r>наслаждаясь</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Savoring.labelShort"><s>savor</s><r>смаковать</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Shaping.extraDescriptions.0"><s>Hit: 5% chance to gain 30 exp in Construction</s><r>Попадание: 5% шанс получить 30 опыта в строительстве.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Shaping.label"><s>shaping</s><r>формирование</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Shaping.labelShort"><s>shap</s><r>форма</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Smart.extraDescriptions.0"><s>With every shot, there's a 10% chance your projectile will be a guaranteed hit. The other 90% of the time, the hit is determined by normal accuracy rules.</s><r>При каждом выстреле существует 10% вероятность того, что ваш снаряд попадет гарантированно. В остальных 90% случаев попадание определяется обычными правилами точности.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Smart.label"><s>smart</s><r>умный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Smart.labelShort"><s>smrt</s><r>смрт</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Soothing.extraDescriptions.0"><s>Soothed by the gentle hum of the magical infusion, adds a permnant mood bonus of 1 point.</s><r>Успокаивающий нежный гул волшебного настоя, добавляет постоянный бонус настроения в размере 1 балла.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Soothing.label"><s>soothing</s><r>успокаивающий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Soothing.labelShort"><s>sooth</s><r>успокаивать</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Sprouting.extraDescriptions.0"><s>Hit: 5% chance to gain 30 exp in Plants</s><r>Попадание: 5% шанс получить 30 опыта в растениях.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Sprouting.label"><s>sprouting</s><r>прорастание</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Sprouting.labelShort"><s>sprt</s><r>спринт</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Stratos.label"><s>stratos</s><r>слоистые слои</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Stratos.labelShort"><s>strat</s><r>страт</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Surge.extraDescriptions.0"><s>Deal 10% additional damage against mechanoids.</s><r>Нанесите 10% дополнительного урона механоидам.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Surge.label"><s>surge</s><r>всплеск</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Surge.labelShort"><s>srg</s><r>срг</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Surgeon.label"><s>surgeon</s><r>хирург</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Surgeon.labelShort"><s>surg</s><r>прилив</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Tenebrous.label"><s>tenebrous</s><r>мрачный</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Tenebrous.labelShort"><s>tenebr</s><r>темнота</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Toxigen.extraDescriptions.0"><s>Hit: 5% chance to spawn tox gas.</s><r>Попадание: 5% шанс вызвать токсичный газ.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Toxigen.label"><s>toxigen</s><r>токсин</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Toxigen.labelShort"><s>tox</s><r>токсин</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Umbra.extraDescriptions.0"><s>Hit: 5% chance to add 2 basic research points to the current Anomaly project</s><r>Попадание: 5% шанс добавить 2 очка базовых исследований к текущему проекту «Аномалия».</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Umbra.label"><s>umbra</s><r>тень</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Umbra.labelShort"><s>umbr</s><r>оттенок</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Venomspite.extraDescriptions.0"><s>Deal 10% additional damage against insects.</s><r>Нанесите 10% дополнительного урона насекомым.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Venomspite.label"><s>venomspite</s><r>ядовитая злоба</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Venomspite.labelShort"><s>vnom</s><r>смысл</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Warpbreaker.extraDescriptions.0"><s>Deal 10% additional damage against anomaly entities.</s><r>Нанесите 10% дополнительного урона аномальным сущностям.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Warpbreaker.label"><s>warpbreaker</s><r>разрушитель деформации</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Warpbreaker.labelShort"><s>wrpbrk</s><r>врпбрк</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Wildheart.extraDescriptions.0"><s>Hit: 5% chance to gain 30 exp in Animals</s><r>Попадание: 5% шанс получить 30 опыта в игре &quot;Животные&quot;.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Wildheart.label"><s>wildheart</s><r>дикое сердце</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Uncommon_Wildheart.labelShort"><s>wild</s><r>дикий</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Vampiric.extraDescriptions.0"><s>Hit: For living targets, drains their blood for 20% of the damage.</s><r>Попадание: у живых целей высасывает кровь на 20% от нанесенного урона.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Vampiric.extraDescriptions.1"><s>· Restores the wielder's blood by 10% of the damage.</s><r>· Восстанавливает кровь владельца на 10% от урона.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Vampiric.extraDescriptions.2"><s>· Heals random injury for 7.5% of the damage</s><r>· Лечит случайное ранение на 7,5% от нанесенного урона.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Vampiric.extraDescriptions.3"><s>· This effect cannot heal scars.</s><r>· Этот эффект не может излечить шрамы.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Vampiric.label"><s>vampiric</s><r>вампирический</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Vampiric.labelShort"><s>vamp</s><r>вамп</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Venomous.extraDescriptions.0"><s>Hit: Increases toxic buildup of the target by 7.5% of the damage.</s><r>Попадание: Увеличивает накопление токсичности цели на 7,5% от урона.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Venomous.label"><s>venomous</s><r>ядовитый</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Venomous.labelShort"><s>venom</s><r>яд</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Volatile.extraDescriptions.0"><s>Hit: 20% chance to explode. Deals 50% of the damage within a radius of 1.4 cells.</s><r>Попадание: 20% шанс взорваться. Наносит 50% урона в радиусе 1,4 клетки.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Volatile.extraDescriptions.1"><s>Hit: 10% chance to explode in flame. Deals 50% of the damage within a radius of 1.4 cells.</s><r>Попадание: 10% шанс взорваться пламенем. Наносит 50% урона в радиусе 1,4 клетки.</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Volatile.label"><s>volatile</s><r>изменчивый</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Volatile.labelShort"><s>vola</s><r>деньги</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Volition.label"><s>volition</s><r>воля</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Volition.labelShort"><s>voli</s><r>любит</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Warm.label"><s>warm</s><r>теплый</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Weightless.label"><s>weightless</s><r>невесомый</r></e>
+  <e k="D" t="Infusion.HashEqualDef" key="Weightless.labelShort"><s>wght</s><r>что</r></e>
+  <e k="D" t="JobDef" key="Infusion_ApplyInfuser.reportString"><s>using TargetB on TargetA.</s><r>используя TargetB на TargetA.</r></e>
+  <e k="D" t="JobDef" key="Infusion_ExtractInfusion.reportString"><s>extracting infusion from TargetA.</s><r>извлекая настой из TargetA.</r></e>
+  <e k="D" t="JobDef" key="Infusion_RemoveInfusions.reportString"><s>removing infusions of TargetA.</s><r>удаление настоев TargetA.</r></e>
+  <e k="D" t="RulePackDef" key="Infusion_Preservation.rulePack.rulesStrings.0"><s>r_logentry-&gt;[INITIATOR_definite]'s [ITEM_label] shattered and granted [INITIATOR_objective] one last chance!</s><r>r_logentry-&gt;[ITEM_label] [INITIATOR_definite] разбился и дал [INITIATOR_objective] последний шанс!</r></e>
+  <e k="D" t="SpecialThingFilterDef" key="Infusion_AllowInfusedApparels.description"><s>Allow apparels with one or more infusions.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Infusion 2 - Continued&lt;/color&gt;&lt;/i&gt;</s><r>Разрешить носить одежду с одним или несколькими растворами.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Настой 2 – продолжение&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="SpecialThingFilterDef" key="Infusion_AllowInfusedApparels.label"><s>allow infused</s><r>позволить настояться</r></e>
+  <e k="D" t="SpecialThingFilterDef" key="Infusion_AllowInfusedWeapons.description"><s>Allow weapons with one or more infusions.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Infusion 2 - Continued&lt;/color&gt;&lt;/i&gt;</s><r>Разрешить оружие с одним или несколькими вливаниями.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Вливание 2 - продолжение&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="SpecialThingFilterDef" key="Infusion_AllowInfusedWeapons.label"><s>allow infused</s><r>позволить настояться</r></e>
+  <e k="D" t="SpecialThingFilterDef" key="Infusion_AllowNonInfusedApparels.description"><s>Allow apparels without any infusion.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Infusion 2 - Continued&lt;/color&gt;&lt;/i&gt;</s><r>Разрешить носить одежду без каких-либо вливаний.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Вливание 2 – продолжение&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="SpecialThingFilterDef" key="Infusion_AllowNonInfusedApparels.label"><s>allow non-infused</s><r>разрешить ненастоянный</r></e>
+  <e k="D" t="SpecialThingFilterDef" key="Infusion_AllowNonInfusedWeapons.description"><s>Allow weapons without any infusion.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Infusion 2 - Continued&lt;/color&gt;&lt;/i&gt;</s><r>Разрешить оружие без каких-либо вливаний.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Вливание 2 - Продолжение&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="SpecialThingFilterDef" key="Infusion_AllowNonInfusedWeapons.label"><s>allow non-infused</s><r>разрешить ненастоянный</r></e>
+  <e k="D" t="ThingCategoryDef" key="Infusion_Infusers.label"><s>infusers</s><r>инфузоры</r></e>
+  <e k="D" t="ThingDef" key="Infusion_InfuserEmpty.description"><s>An empty canister that can scrape off and hold equipment enhancing mechanites.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Infusion 2 - Continued&lt;/color&gt;&lt;/i&gt;</s><r>Пустая канистра, которая может соскребать и удерживать механиты, улучшающие снаряжение.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Вливание 2 - Продолжение&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="Infusion_InfuserEmpty.label"><s>empty infuser</s><r>пустой заварочный узел</r></e>
+  <e k="D" t="ThingDef" key="Infusion_Infuser_Common.description"><s>A single-use canister containing mechanites programmed to enhance an equipment.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Infusion 2 - Continued&lt;/color&gt;&lt;/i&gt;</s><r>Одноразовая канистра, содержащая механиты, запрограммированные на улучшение оборудования.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Вливание 2 - Продолжение&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="Infusion_Infuser_Common.label"><s>Common infuser</s><r>Общий заварочный узел</r></e>
+  <e k="D" t="ThingDef" key="Infusion_Infuser_Legendary.description"><s>A single-use canister containing mechanites programmed to enhance an equipment.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Infusion 2 - Continued&lt;/color&gt;&lt;/i&gt;</s><r>Одноразовая канистра, содержащая механиты, запрограммированные на улучшение оборудования.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Вливание 2 - Продолжение&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="Infusion_Infuser_Legendary.label"><s>Legendary infuser</s><r>Легендарный инфузор</r></e>
+  <e k="D" t="ThingDef" key="Infusion_Infuser_Rare.description"><s>A single-use canister containing mechanites programmed to enhance an equipment.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Infusion 2 - Continued&lt;/color&gt;&lt;/i&gt;</s><r>Одноразовая канистра, содержащая механиты, запрограммированные на улучшение оборудования.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Вливание 2 - Продолжение&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="Infusion_Infuser_Rare.label"><s>Rare infuser</s><r>Редкое пиво</r></e>
+  <e k="D" t="ThingDef" key="Infusion_Infuser_Uncommon.description"><s>A single-use canister containing mechanites programmed to enhance an equipment.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Infusion 2 - Continued&lt;/color&gt;&lt;/i&gt;</s><r>Одноразовая канистра, содержащая механиты, запрограммированные на улучшение оборудования.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Вливание 2 - Продолжение&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="Infusion_Infuser_Uncommon.label"><s>Uncommon infuser</s><r>Необычный инфузер</r></e>
+  <e k="D" t="ThoughtDef" key="SK_Infusion_Soothed.stages.0.description"><s>Soothed by the gentle hum of the magical infusion, the user feels a sense of calm wash over them. The world seems a little less harsh, and their worries fade into the background.</s><r>Успокаиваемый нежным гулом магического настоя, пользователь чувствует чувство спокойствия, охватывающее его. Мир кажется чуть менее суровым, а их тревоги отходят на второй план.</r></e>
+  <e k="D" t="ThoughtDef" key="SK_Infusion_Soothed.stages.0.label"><s>soothed</s><r>успокоенный</r></e>
+  <e k="D" t="ThoughtDef" key="SK_Infusion_Soothed.stages.1.description"><s>Soothed by the gentle hum of the magical infusion, the user feels a sense of calm wash over them. The world seems a little less harsh, and their worries fade into the background.</s><r>Успокаиваемый нежным гулом магического настоя, пользователь чувствует чувство спокойствия, охватывающее его. Мир кажется чуть менее суровым, а их тревоги отходят на второй план.</r></e>
+  <e k="D" t="ThoughtDef" key="SK_Infusion_Soothed.stages.1.label"><s>soothed</s><r>успокоенный</r></e>
+  <e k="D" t="ThoughtDef" key="SK_Infusion_Soothed.stages.2.description"><s>Soothed by the gentle hum of the magical infusion, the user feels a sense of calm wash over them. The world seems a little less harsh, and their worries fade into the background.</s><r>Успокаиваемый нежным гулом магического настоя, пользователь чувствует чувство спокойствия, охватывающее его. Мир кажется чуть менее суровым, а их тревоги отходят на второй план.</r></e>
+  <e k="D" t="ThoughtDef" key="SK_Infusion_Soothed.stages.2.label"><s>soothed</s><r>успокоенный</r></e>
+  <e k="D" t="WorkGiverDef" key="Infusion_ApplyInfuser.gerund"><s>applying infuser</s><r>применение заварочного устройства</r></e>
+  <e k="D" t="WorkGiverDef" key="Infusion_ApplyInfuser.label"><s>apply infuser</s><r>применить заварку</r></e>
+  <e k="D" t="WorkGiverDef" key="Infusion_ApplyInfuser.verb"><s>apply</s><r>применять</r></e>
+  <e k="D" t="WorkGiverDef" key="Infusion_ExtractInfusion.gerund"><s>extracting infusion</s><r>экстрагирование настоя</r></e>
+  <e k="D" t="WorkGiverDef" key="Infusion_ExtractInfusion.label"><s>extract infusion</s><r>экстракт настоя</r></e>
+  <e k="D" t="WorkGiverDef" key="Infusion_ExtractInfusion.verb"><s>extract</s><r>извлекать</r></e>
+  <e k="D" t="WorkGiverDef" key="Infusion_RemoveInfusions.gerund"><s>removing infusions</s><r>удаление настоев</r></e>
+  <e k="D" t="WorkGiverDef" key="Infusion_RemoveInfusions.label"><s>remove infusions</s><r>удалить настои</r></e>
+  <e k="D" t="WorkGiverDef" key="Infusion_RemoveInfusions.verb"><s>remove</s><r>удалять</r></e>
+  <e k="K" key="Infusion.Allure.Success"><s>{0} charmed the trader and stole: {1}</s><r>{0} очаровал торговца и украл: {1}</r></e>
+  <e k="K" key="Infusion.ApparelPolicy.AllowAll"><s>Allow all</s><r>Разрешить все</r></e>
+  <e k="K" key="Infusion.ApparelPolicy.Allowed"><s>Allowed</s><r>Допустимый</r></e>
+  <e k="K" key="Infusion.ApparelPolicy.DisallowAll"><s>Disallow all</s><r>Запретить все</r></e>
+  <e k="K" key="Infusion.ApparelPolicy.Disallowed"><s>Disallowed</s><r>Запрещено</r></e>
+  <e k="K" key="Infusion.ApparelPolicy.DisallowedCount"><s>{0} disallowed</s><r>{0} запрещено</r></e>
+  <e k="K" key="Infusion.ApparelPolicy.ManageDescription"><s>Choose which apparel infusions are allowed for this apparel policy. By default, all apparel infusions are allowed.</s><r>Выберите, какие вливания в одежду разрешены в соответствии с этой политикой в ​​отношении одежды. По умолчанию разрешены все вливания одежды.</r></e>
+  <e k="K" key="Infusion.ApparelPolicy.ManageTip"><s>Manage which apparel infusions are allowed for policy &quot;{0}&quot;.</s><r>Управляйте тем, какие вливания одежды разрешены для политики «{0}».</r></e>
+  <e k="K" key="Infusion.ApparelPolicy.ManageWindowTitle"><s>Manage infusion policy: {0}</s><r>Управление политикой инфузии: {0}</r></e>
+  <e k="K" key="Infusion.ApparelPolicy.NoInfusions"><s>No apparel infusions match the current search.</s><r>Ни одна коллекция одежды не соответствует текущему запросу.</r></e>
+  <e k="K" key="Infusion.Disarming.Message"><s>Disarmed!</s><r>Разоружен!</r></e>
+  <e k="K" key="Infusion.EffectGizmo"><s>Infusion</s><r>Настой</r></e>
+  <e k="K" key="Infusion.EffectGizmo.Description"><s>Enables special effects such as flames or explosions.</s><r>Включает специальные эффекты, такие как пламя или взрывы.</r></e>
+  <e k="K" key="Infusion.ITab"><s>Infusions</s><r>Настои</r></e>
+  <e k="K" key="Infusion.ITab.ApplyInfuser"><s>Apply infuser...</s><r>Нанесите инфузор...</r></e>
+  <e k="K" key="Infusion.ITab.ApplyInfuser.Description"><s>Only infusers usable on this equipment will be shown.</s><r>Будут показаны только инфузоры, которые можно использовать на этом оборудовании.</r></e>
+  <e k="K" key="Infusion.ITab.ApplyInfuser.NoSuitableInfuser"><s>Can't apply infuser:
+No suitable infuser</s><r>Невозможно применить заварочный узел:
+Нет подходящего заварочного устройства.</r></e>
+  <e k="K" key="Infusion.ITab.ApplyInfuser.SlotsFull"><s>Can't apply infuser:
+Slots full</s><r>Невозможно применить заварку:
+Слоты заполнены.</r></e>
+  <e k="K" key="Infusion.ITab.Hint"><s>Click an infusion to designate for an extraction/removal</s><r>Нажмите на инфузию, чтобы назначить ее для экстракции/удаления.</r></e>
+  <e k="K" key="Infusion.ITab.MarkForExtraction"><s>Click to mark this infusion for an extraction. (Success rate {0})</s><r>Нажмите, чтобы пометить эту инфузию для извлечения. (Процент успеха {0})</r></e>
+  <e k="K" key="Infusion.ITab.MarkForRemoval"><s>Marked for an extraction. (Success rate {0})
+Extraction costs an empty infuser. Failing it may result it loss of the infusion and the infuser.
+
+One of your colonist with crafting job will extract it.
+
+
+Click again to mark this infusion for a removal instead.</s><r>Отмечено для извлечения. (Шанс успеха {0})
+Извлечение стоит пустого инфузора. В противном случае это может привести к потере настоя и заварочного устройства.
+
+Один из ваших колонистов, выполняющих ремесленную работу, извлечет его.
+
+
+Нажмите еще раз, чтобы пометить этот настой для удаления.</r></e>
+  <e k="K" key="Infusion.ITab.NoSlot"><s>The equipment quality is too low for any infusion.</s><r>Качество оборудования слишком низкое для проведения любых инфузий.</r></e>
+  <e k="K" key="Infusion.ITab.Unmark"><s>Marked for a removal.
+Removing infusion costs nothing.
+
+One of your colonist with crafting job will remove it.
+
+
+Click again to cancel the removal.</s><r>Помечено для удаления.
+Удаление настоя ничего не стоит.
+
+Один из ваших колонистов, выполняющих ремесленную работу, удалит его.
+
+
+Нажмите еще раз, чтобы отменить удаление.</r></e>
+  <e k="K" key="Infusion.Infuser.Description"><s>A single-use canister containing mechanites programmed to enhance an equipment.</s><r>Одноразовая канистра, содержащая механиты, запрограммированные для улучшения оборудования.</r></e>
+  <e k="K" key="Infusion.Infuser.Label"><s>{0} infuser</s><r>{0} настаивать</r></e>
+  <e k="K" key="Infusion.Job.FailReason.NoExtractor"><s>No reachable, un-reserved empty infuser.</s><r>Нет доступного незарезервированного пустого заварочного устройства.</r></e>
+  <e k="K" key="Infusion.Job.FailReason.NoMatchingInfuser"><s>No reachable, un-reserved, suitable infuser.</s><r>Нет доступного, незарезервированного, подходящего заварочного устройства.</r></e>
+  <e k="K" key="Infusion.Job.Message.ExtractionFailure"><s>Extraction of {0} from {1} has failed. The infusion and infuser are both lost.</s><r>Извлечение {0} из {1} не удалось. Настой и инфузион потеряны.</r></e>
+  <e k="K" key="Infusion.Job.Message.ExtractionFailureInfuser"><s>Extraction of {0} from {1} has failed. The infuser is destroyed.</s><r>Извлечение {0} из {1} не удалось. Инфузор разрушен.</r></e>
+  <e k="K" key="Infusion.Job.Message.ExtractionFailureInfusion"><s>Extraction of {0} from {1} has failed. The infusion is destroyed.</s><r>Извлечение {0} из {1} не удалось. Настой уничтожается.</r></e>
+  <e k="K" key="Infusion.Label.NotInfused"><s>{0} (not infused)</s><r>{0} (не настаивается)</r></e>
+  <e k="K" key="Infusion.Label.Suffixed"><s>{1} of {0}</s><r>{1} из {0}</r></e>
+  <e k="K" key="Infusion.LoadingLabel"><s>Infusing equipment, please wait ...</s><r>Инфузионное оборудование, пожалуйста, подождите...</r></e>
+  <e k="K" key="Infusion.Matchers.Apparel"><s>apparel</s><r>одежда</r></e>
+  <e k="K" key="Infusion.Matchers.Melee"><s>melee</s><r>ближний бой</r></e>
+  <e k="K" key="Infusion.Matchers.Negate"><s>not [{$0}]</s><r>не [{$0}]</r></e>
+  <e k="K" key="Infusion.Matchers.NotUtility"><s>armor</s><r>броня</r></e>
+  <e k="K" key="Infusion.Matchers.Ranged"><s>ranged</s><r>дальнего боя</r></e>
+  <e k="K" key="Infusion.Matchers.ShieldBelt"><s>shield belt</s><r>пояс щита</r></e>
+  <e k="K" key="Infusion.Prospecting.Message"><s>Lucky Find!</s><r>Удачная находка!</r></e>
+  <e k="K" key="Infusion.Refunding.Message"><s>Refunded!</s><r>Возврат средств!</r></e>
+  <e k="K" key="Infusion.Sacrificed"><s>Sacrificed {0}!</s><r>Принесено в жертву {0}!</r></e>
+  <e k="K" key="Infusion.Savant.Message"><s>+{0} Research Points</s><r>+{0} Очков исследования</r></e>
+  <e k="K" key="Infusion.Settings.AccuracyOvercapping"><s>Enable accuracy overcapping</s><r>Включить превышение точности</r></e>
+  <e k="K" key="Infusion.Settings.AccuracyOvercapping.Description"><s>Ranged weapon accuracy can go over 100%, with diminishing returns.</s><r>Точность оружия дальнего боя может превышать 100% с уменьшающейся отдачей.</r></e>
+  <e k="K" key="Infusion.Settings.AmountGlobalMultiplier"><s>Amount global multiplier</s><r>Глобальный множитель суммы</r></e>
+  <e k="K" key="Infusion.Settings.AmountGlobalMultiplier.Description"><s>A global multiplier that affects all the magnitude of special on hit effects such as explosions or flames. 2x = more power, 0.5x = less power</s><r>Глобальный множитель, влияющий на всю величину особых эффектов попадания, таких как взрывы или пламя. 2x = больше мощности, 0,5x = меньше мощности</r></e>
+  <e k="K" key="Infusion.Settings.BiocodeBonus"><s>Enable bonus to biocoded equipments</s><r>Включить бонус к биокодированному оборудованию</r></e>
+  <e k="K" key="Infusion.Settings.BiocodeBonus.Description"><s>Treat biocoded equipments as two quality higher when giving infusing.
+    
+For example, normal quality biocoded items will get infusions for excellent quality equipments.</s><r>Считайте оборудование с биокодированием как на два качества выше при введении.
+ 
+Например, предметы с биокодированием нормального качества получат вливание для оборудования превосходного качества.</r></e>
+  <e k="K" key="Infusion.Settings.BodyPartLimit"><s>Limit infusions by body parts covered</s><r>Ограничьте инфузии в покрытые части тела.</r></e>
+  <e k="K" key="Infusion.Settings.BodyPartLimit.Description"><s>Maximum infusion slot count will be limited to numbers of body part groups an apparel covers.</s><r>Максимальное количество слотов для инфузии будет ограничено количеством групп частей тела, которые покрывает одежда.</r></e>
+  <e k="K" key="Infusion.Settings.ChanceFactor"><s>Infusion probability factor</s><r>Фактор вероятности инфузии</r></e>
+  <e k="K" key="Infusion.Settings.ChanceFactor.Description"><s>Multiplies probability of infusions. Possible values are 0.0 ~ 10.0. Default is 1.0.
+
+With default infusions, 100 would ensure that every selected infusions will be applied to the equipment. 0 will effectively disable new infusions.
+  </s><r>Умножает вероятность инфузий. Возможные значения: 0,0 ~ 10,0. По умолчанию — 1.0.
+
+. При вливаниях по умолчанию значение 100 гарантирует, что все выбранные вливания будут применены к оборудованию. 0 фактически отключит новые вливания.
+  </r></e>
+  <e k="K" key="Infusion.Settings.ChanceGlobalMultiplier"><s>Chance global multiplier</s><r>Шанс глобального множителя</r></e>
+  <e k="K" key="Infusion.Settings.ChanceGlobalMultiplier.Description"><s>A global multiplier that affects all the chance for special on hit effects to proc such as explosions or flames. 2x = more procs, 0.5x = less procs</s><r>Глобальный множитель, влияющий на вероятность срабатывания особых эффектов при попадании, таких как взрывы или пламя. 2x = больше проков, 0,5x = меньше проков</r></e>
+  <e k="K" key="Infusion.Settings.Debug.ForceChances"><s>Force all chances to 100%</s><r>Увеличьте все шансы до 100%.</r></e>
+  <e k="K" key="Infusion.Settings.Debug.ForceChances.Description"><s>Every infusion roll and effect trigger always succeeds: infusions are applied to every available slot of newly generated or rerolled items, and on-hit, pre-hit, crafting, construction, mining, trade and Smart effects always fire. Does nothing unless developer mode is on. Existing items keep the infusions they already have.</s><r>Каждый бросок на вливание и триггер эффекта всегда успешен: вливания применяются к каждому доступному слоту вновь созданных или перебрасываемых предметов, а эффекты при попадании, предварительном попадании, крафте, строительстве, добыче полезных ископаемых, торговле и умные эффекты всегда срабатывают. Ничего не делает, если не включен режим разработчика. Существующие предметы сохраняют уже имеющиеся у них настои.</r></e>
+  <e k="K" key="Infusion.Settings.Debug.Title"><s>Debug (developer mode only)</s><r>Отладка (только в режиме разработчика)</r></e>
+  <e k="K" key="Infusion.Settings.ExtractionChanceFactor"><s>Extraction success chance factor</s><r>Шанс успеха добычи</r></e>
+  <e k="K" key="Infusion.Settings.ExtractionChanceFactor.Description"><s>Multiplies success chance of infusion extraction. Possible values are 0.0 ~ 100.0. Default is 1.0.</s><r>Умножает шанс успеха при извлечении настоя. Возможные значения: 0,0 ~ 100,0. По умолчанию — 1,0.</r></e>
+  <e k="K" key="Infusion.Settings.General.Title"><s>General Settings</s><r>Общие настройки</r></e>
+  <e k="K" key="Infusion.Settings.InfuseUniqueWeapons"><s>Infuse unique weapons</s><r>Создайте уникальное оружие</r></e>
+  <e k="K" key="Infusion.Settings.Infusions.Defs.DisableAllTiersMessage"><s>All tiers of {0} were disabled</s><r>Все уровни {0} были отключены.</r></e>
+  <e k="K" key="Infusion.Settings.Infusions.Defs.DisableButton"><s>Disable</s><r>Запрещать</r></e>
+  <e k="K" key="Infusion.Settings.Infusions.Defs.DisableMessage"><s>{0} was disabled</s><r>{0} было отключено</r></e>
+  <e k="K" key="Infusion.Settings.Infusions.Defs.EnableAllTiersMessage"><s>All tiers of {0} were enabled</s><r>Все уровни {0} были включены.</r></e>
+  <e k="K" key="Infusion.Settings.Infusions.Defs.EnableButton"><s>Enable</s><r>Давать возможность</r></e>
+  <e k="K" key="Infusion.Settings.Infusions.Defs.EnableDisableAllTiers"><s>Enable/Disable All Tiers</s><r>Включить/отключить все уровни</r></e>
+  <e k="K" key="Infusion.Settings.Infusions.Defs.EnableMessage"><s>{0} was enabled</s><r>{0} было включено</r></e>
+  <e k="K" key="Infusion.Settings.Infusions.Defs.Title"><s>Enable/Disable Infusions</s><r>Включить/отключить инфузии</r></e>
+  <e k="K" key="Infusion.Settings.Infusions.Slots.Title"><s>Infusion Slots per Quality</s><r>Слоты для инфузии по качеству</r></e>
+  <e k="K" key="Infusion.Settings.Infusions.Title"><s>Infusions Settings</s><r>Настройки инфузии</r></e>
+  <e k="K" key="Infusion.Settings.InfusionsFromCrafting"><s>Infusions from crafting</s><r>Настои из крафта</r></e>
+  <e k="K" key="Infusion.Settings.InfusionsFromCrafting.Description"><s>Crafted equipment will be infused</s><r>Созданное снаряжение будет пропитано</r></e>
+  <e k="K" key="Infusion.Settings.Label.DisableItemInfusion"><s>Disable Item Infusion</s><r>Отключить инфузию предметов</r></e>
+  <e k="K" key="Infusion.Settings.Label.RestartGameInfo"><s>Always restart the game after changing any settings</s><r>Всегда перезапускайте игру после изменения каких-либо настроек.</r></e>
+  <e k="K" key="Infusion.Settings.LayerBonuses"><s>More infusions for more layers occupied</s><r>Больше инфузий для большего количества занятых слоев</r></e>
+  <e k="K" key="Infusion.Settings.LayerBonuses.Description"><s>For each extra layer an apparel occupies, grant one infusion slot.
+
+Applied after the body part limit, i.e. an apparel which protects arms and torso will have its slots limited to 2. But if it occupies 3 layers, the limit will become 4 instead.
+  </s><r>За каждый дополнительный слой, занимаемый одеждой, предоставьте один слот для инфузии.
+
+Применяется после ограничения количества частей тела, т. е. одежда, защищающая руки и туловище, будет иметь количество слотов, ограниченное 2. Но если она занимает 3 слоя, вместо этого ограничение станет 4.
+  </r></e>
+  <e k="K" key="Infusion.Settings.Mu"><s>Infusion distribution mu</s><r>Распределение инфузии му</r></e>
+  <e k="K" key="Infusion.Settings.Mu.Description"><s>Specifies multiplier for mu value of normal distribution, to use when selecting infusions from pool. Possible values are 0.5 ~ 10.0. Default is 1.0.
+
+Larger values result in more strictly limited infusions for the equipment's quality.
+
+Note: Infusions must also pass probability test before infusing. Change probability factor to adjust overall number of infusions an equipment may get.
+  </s><r>Указывает множитель для значения mu нормального распределения, который будет использоваться при выборе инфузий из пула. Возможные значения: 0,5 ~ 10,0. По умолчанию установлено значение 1.0.
+
+Большие значения приводят к более строгому ограничению вливаний с точки зрения качества оборудования.
+
+Примечание: перед вливанием вливания также должны пройти тест на вероятность. Измените коэффициент вероятности, чтобы скорректировать общее количество инфузий, которое может получить оборудование.
+  </r></e>
+  <e k="K" key="Infusion.Settings.ReusableInfusers"><s>Reusable infusers</s><r>Многоразовые инфузоры</r></e>
+  <e k="K" key="Infusion.Settings.ReusableInfusers.Description"><s>Infusing an equipment with an infuser creates a new empty infuser.</s><r>Заполнение оборудования с помощью заварочного устройства создает новый пустой заварочное устройство.</r></e>
+  <e k="K" key="Infusion.Settings.Sigma"><s>Infusion distribution sigma</s><r>Распределение инфузии сигма</r></e>
+  <e k="K" key="Infusion.Settings.Sigma.Description"><s>Specifies sigma value of normal distribution, to use when selecting infusions from pool. Possible values are 0.5 ~ 10.0. Default is 1.5.
+
+Larger values allow more varied infusions, regardless of the equipment's quality.
+
+Note: Infusions must also pass probability test before infusing. Change probability factor to adjust overall number of infusions an equipment may get.
+  </s><r>Указывает значение сигмы нормального распределения, которое будет использоваться при выборе инфузий из пула. Возможные значения: 0,5 ~ 10,0. По умолчанию установлено значение 1,5.
+
+Большие значения позволяют проводить более разнообразные вливания, независимо от качества оборудования.
+
+Примечание: перед вливанием вливания также должны пройти тест на вероятность. Измените коэффициент вероятности, чтобы скорректировать общее количество инфузий, которое может получить оборудование.
+  </r></e>
+  <e k="K" key="Infusion.Settings.Slot.Description"><s>0 ~ 20, default {0}</s><r>0 ~ 20, по умолчанию {0}</r></e>
+  <e k="K" key="Infusion.Settings.Slots.CloseSettings"><s>Close infusion slot options</s><r>Закрыть слот для инфузии</r></e>
+  <e k="K" key="Infusion.Settings.Slots.OpenSettings"><s>Open infusion slot options</s><r>Опции открытого инфузионного слота</r></e>
+  <e k="K" key="Infusion.Settings.StatsGlobalMultiplier"><s>Stats global multiplier</s><r>Глобальный множитель статистики</r></e>
+  <e k="K" key="Infusion.Settings.StatsGlobalMultiplier.Description"><s>A global multiplier that affects all infusions' stats bonuses. 2x = twice the stats, 0.5x = half the stats.</s><r>Глобальный множитель, влияющий на бонусы к характеристикам всех вливаний. 2x = вдвое больше статистики, 0,5x = половина статистики.</r></e>
+  <e k="K" key="Infusion.Settings.Tier.Description"><s>{0} infusions found</s><r>{0} найдено инфузий</r></e>
+  <e k="K" key="Infusion.Settings.Tiers.CloseSettings"><s>Close tier availabilities</s><r>Доступность закрытого уровня</r></e>
+  <e k="K" key="Infusion.Settings.Tiers.Color.Title"><s>Edit Tier Color</s><r>Изменить цвет уровня</r></e>
+  <e k="K" key="Infusion.Settings.Tiers.ColorAlreadyDefaultMessage"><s>{0} is already using the default color</s><r>{0} уже использует цвет по умолчанию.</r></e>
+  <e k="K" key="Infusion.Settings.Tiers.ColorResetMessage"><s>{0} color was reset to default</s><r>{0} цвет был сброшен до значения по умолчанию.</r></e>
+  <e k="K" key="Infusion.Settings.Tiers.ColorSavedMessage"><s>{0} color was saved</s><r>{0} цвет сохранен</r></e>
+  <e k="K" key="Infusion.Settings.Tiers.OpenSettings"><s>Open tier availabilities</s><r>Доступность открытого уровня</r></e>
+  <e k="K" key="Infusion.Settings.Tiers.SaveColorButton.Label"><s>Save Color</s><r>Сохранить цвет</r></e>
+  <e k="K" key="Infusion.Settings.Tiers.Title"><s>Enable/Disable Tiers</s><r>Включить/отключить уровни</r></e>
+  <e k="K" key="Infusion.Settings.Tooltip.DisableItemInfusion"><s>The only way to infuse items with this option is to find infusers them as loot/quest rewards</s><r>Единственный способ наполнить предметы этой опцией — найти их в качестве награды за добычу/задание.</r></e>
+</AutoTranslateCache>
