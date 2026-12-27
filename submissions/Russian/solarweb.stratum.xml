@@ -1,0 +1,691 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="solarweb.stratum" name="Stratum" language="Russian" version="1">
+  <e k="D" t="ConceptDef" key="SolarWeb-Stratum-ManualRoofs.helpText"><s>In Stratum, roofs are no longer built automatically when you enclose a room.
+
+You must manually designate roofs to be built. You can find various roofing options in the 'Roofs' tab of the architect menu.
+</s><r>В Stratum крыши больше не строятся автоматически, когда вы загораживаете комнату.
+
+Вы должны вручную указать крыши для строительства. Вы можете найти различные варианты кровли на вкладке «Крыши» меню архитектора.
+</r></e>
+  <e k="D" t="ConceptDef" key="SolarWeb-Stratum-ManualRoofs.label"><s>Manual roofing</s><r>Ручная кровля</r></e>
+  <e k="D" t="HediffDef" key="SolarWeb-Stratum-CeilingFanBreeze.description"><s>A cool breeze from a ceiling fan makes the heat more tolerable.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Прохладный ветерок от потолочного вентилятора делает жару более терпимой.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="HediffDef" key="SolarWeb-Stratum-CeilingFanBreeze.label"><s>ceiling fan breeze</s><r>потолочный вентилятор ветерок</r></e>
+  <e k="D" t="HediffDef" key="SolarWeb-Stratum-PA_Analytical_Hediff.description"><s>Complex data feeds playing from the local PA speaker, helping with research focus.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Сложные потоки данных, воспроизводимые местным динамиком PA, помогают сосредоточить внимание на исследованиях.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="HediffDef" key="SolarWeb-Stratum-PA_Analytical_Hediff.label"><s>analytical feed</s><r>аналитическая подача</r></e>
+  <e k="D" t="HediffDef" key="SolarWeb-Stratum-PA_Calming_Hediff.description"><s>Soothing sounds playing from the local PA speaker.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Из местного динамика громкой связи воспроизводятся успокаивающие звуки.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="HediffDef" key="SolarWeb-Stratum-PA_Calming_Hediff.label"><s>calming audio</s><r>успокаивающий звук</r></e>
+  <e k="D" t="HediffDef" key="SolarWeb-Stratum-PA_Educational_Hediff.description"><s>Informative lectures playing from the local PA speaker, helping with learning.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Информативные лекции местного диктора, помогающие в обучении.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="HediffDef" key="SolarWeb-Stratum-PA_Educational_Hediff.label"><s>educational audio</s><r>обучающее аудио</r></e>
+  <e k="D" t="HediffDef" key="SolarWeb-Stratum-PA_Inspirational_Hediff.description"><s>Uplifting music playing from the local PA speaker, improving productivity.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Воодушевляющая музыка, играющая из местного громкоговорителя, повышает производительность.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="HediffDef" key="SolarWeb-Stratum-PA_Inspirational_Hediff.label"><s>inspirational audio</s><r>вдохновляющий звук</r></e>
+  <e k="D" t="HediffDef" key="SolarWeb-Stratum-PA_SleepAid_Hediff.description"><s>Subtle white noise playing from a nearby speaker, improving sleep efficiency.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Из ближайшего динамика воспроизводится тонкий белый шум, повышающий эффективность сна.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="HediffDef" key="SolarWeb-Stratum-PA_SleepAid_Hediff.label"><s>sleep aid</s><r>снотворное</r></e>
+  <e k="D" t="IncidentDef" key="SolarWeb_Stratum_SkylightCoating.label"><s>skylight coating</s><r>покрытие мансардного окна</r></e>
+  <e k="D" t="JobDef" key="SolarWeb-Stratum-BuildCustomRoof.reportString"><s>installing roof.</s><r>установка крыши.</r></e>
+  <e k="D" t="JobDef" key="SolarWeb-Stratum-CleanSkylight.reportString"><s>cleaning skylight.</s><r>чистка светового люка.</r></e>
+  <e k="D" t="JobDef" key="SolarWeb-Stratum-DeliverRoofIngredients.reportString"><s>hauling roof materials.</s><r>перевозка кровельных материалов.</r></e>
+  <e k="D" t="JobDef" key="SolarWeb-Stratum-GreenhouseGaze.reportString"><s>gazing at the sky from greenhouse.</s><r>глядя на небо из оранжереи.</r></e>
+  <e k="D" t="JobDef" key="SolarWeb-Stratum-OperateRetractableRoofConsole.reportString"><s>operating retractable roof console.</s><r>управление выдвижной потолочной консолью.</r></e>
+  <e k="D" t="JobDef" key="SolarWeb-Stratum-RepairCustomRoof.reportString"><s>repairing roof.</s><r>ремонт крыши.</r></e>
+  <e k="D" t="JobDef" key="SolarWeb-Stratum-SmoothRoof.reportString"><s>smoothing roof.</s><r>выравнивание крыши.</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-CompositeInsulatedPanel.description"><s>Modern sandwich-style roofing panels. A durable steel frame holds thick layers of textile-based insulation batting. While expensive, it provides exceptional temperature stability.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Современные кровельные панели типа сэндвич. Прочный стальной каркас удерживает толстые слои изоляционного ватина на текстильной основе. Хотя он и дорогой, он обеспечивает исключительную температурную стабильность.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-CompositeInsulatedPanel.label"><s>composite insulated panel</s><r>композитная изолированная панель</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-HullPlating.description"><s>Simple, airtight metal plates used for basic spacecraft hull construction. It is perfectly impermeable but lacks the structural reinforcement of higher-tier plating.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Простые воздухонепроницаемые металлические пластины, используемые для изготовления основного корпуса космического корабля. Он абсолютно непроницаем, но ему не хватает структурного усиления обшивки более высокого уровня.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Стратум&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-HullPlating.label"><s>hull plating</s><r>обшивка корпуса</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-LuxuryGlassPanel.description"><s>Lead glass decoratively arranged in a metal frame. Doesn't allow as much light through as a standard skylight, but greatly improves room aesthetics.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Свинцовое стекло декоративно оформлено в металлической раме. Не пропускает столько света, как стандартное мансардное окно, но значительно улучшает эстетику помещения.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-LuxuryGlassPanel.label"><s>luxury glass panel</s><r>роскошная стеклянная панель</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-ReinforcedGlassPanel.description"><s>Thick, lead-lined glass panels held in a steel frame. The optically pure crystal passes more light than a standard skylight, making it the best roof to grow crops under. Allows viewing the stars while maintaining an airtight seal, though it is less insulating and strong than solid hull plates.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Толстые стеклянные панели со свинцовым покрытием, заключенные в стальную раму. Оптически чистый кристалл пропускает больше света, чем стандартное потолочное окно, что делает его лучшей крышей для выращивания сельскохозяйственных культур. Позволяет наблюдать за звездами, сохраняя при этом герметичность, хотя он менее изолирующий и прочный, чем плиты сплошного корпуса.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-ReinforcedGlassPanel.label"><s>reinforced glass panel</s><r>усиленная стеклянная панель</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-ReinforcedHullPlating.description"><s>Heavy-duty, double-layered metal plates with internal structural supports. Designed to withstand significant pressure differentials and micrometeoroid impacts.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Сверхпрочные двухслойные металлические пластины с внутренними структурными опорами. Разработан, чтобы выдерживать значительные перепады давления и удары микрометеороидов.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-ReinforcedHullPlating.label"><s>reinforced hull plating</s><r>усиленная обшивка корпуса</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-RetractableRoof.description"><s>A motorized, high-tech armored canopy segment. Retracts outward when authorized by a connected console. Requires extreme power when transitioning.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Моторизованный сегмент высокотехнологичного бронированного фонаря. Выдвигается наружу при разрешении подключенной консоли. При переходе требуется чрезвычайная мощность.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Стратум&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-RetractableRoof.label"><s>heavy retractable canopy</s><r>тяжелый выдвижной навес</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-RetractableRoofLight.description"><s>A lightweight, motorized canopy segment. Retracts outward quickly when authorized by a connected console. Requires less power and materials than the heavy variant, but offers minimal protection.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Легкий моторизованный сегмент навеса. Быстро выдвигается наружу при разрешении подключенной консоли. Требует меньше энергии и материалов, чем тяжелый вариант, но обеспечивает минимальную защиту.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-RetractableRoofLight.label"><s>light retractable canopy</s><r>легкий выдвижной навес</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-RoofGlass.description"><s>Standard glass panels set in a light frame. Useful for greenhouses, but fragile and poor at insulating.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Стандартные стеклянные панели в легкой раме. Полезен для теплиц, но хрупкий и плохо изолирует.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Стратум&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-RoofGlass.label"><s>skylight panel</s><r>световая панель</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-RoofOverheadMountainSmoothed.description"><s>A massive thickness of solid rock, smoothed to a clean finish.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Массивная толща твердой породы, сглаженная до чистой поверхности.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Стратум&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-RoofOverheadMountainSmoothed.label"><s>smoothed overhead mountain</s><r>сглаженная гора над головой</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-RoofShingle.description"><s>Simple shingles made from various materials. Provides a solid, airtight seal and durable protection.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Простая черепица из различных материалов. Обеспечивает прочное, воздухонепроницаемое уплотнение и надежную защиту.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-RoofShingle.label"><s>shingle roof</s><r>черепичная крыша</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-RoofSolarShingles.label"><s>solar shingle roof</s><r>солнечная черепичная крыша</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-RoofThatch.description"><s>A primitive roof made from bundled hay or straw. It is extremely cheap and quick to assemble, but it leaks air badly and offers almost no protection against extreme temperatures.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Примитивная крыша из связок сена или соломы. Он чрезвычайно дешев и быстро собирается, но плохо пропускает воздух и почти не обеспечивает защиты от экстремальных температур.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-RoofThatch.label"><s>primitive thatch roof</s><r>примитивная соломенная крыша</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-RoofThatchHay.description"><s>A more substantial thatch roof made from cultivated hay. Advanced building techniques make this an effective roof option for the discerning thatcher.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Более прочная соломенная крыша из выращенного сена. Передовые технологии строительства делают эту крышу эффективным вариантом для взыскательных тэтчер.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-RoofThatchHay.label"><s>thatch roof</s><r>соломенная крыша</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-RoofThinRockSmoothed.description"><s>A natural roof of thin stone, smoothed to a clean finish.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Естественная крыша из тонкого камня, отшлифованная до чистоты.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-RoofThinRockSmoothed.label"><s>smoothed thin rock roof</s><r>сглаженная тонкая каменная крыша</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-SolarHullPlate.description"><s>Top-tier orbital roofing. Combines the structural integrity of reinforced hull plating with integrated solar collection cells. While expensive, it provides power while serving as a high-pressure seal.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Орбитальная кровля высшего уровня. Сочетает в себе структурную целостность усиленной обшивки корпуса со встроенными элементами сбора солнечной энергии. Несмотря на свою дороговизну, он обеспечивает мощность и одновременно служит уплотнением высокого давления.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-SolarHullPlate.label"><s>reinforced solar hull plating</s><r>усиленная солнечная обшивка корпуса</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-SolarSkylight.description"><s>An advanced skylight panel incorporating highly transparent photovoltaic micro-film within glass-composite plating. It generates clean electrical power while allowing ample natural sunlight to pass through for plant growth.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Усовершенствованная световая панель, включающая высокопрозрачную фотоэлектрическую микропленку внутри стеклокомпозитного покрытия. Он генерирует чистую электроэнергию, пропуская при этом достаточное количество естественного солнечного света для роста растений.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-SolarSkylight.label"><s>solar skylight</s><r>солнечный световой люк</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-SterileTiledRoof.description"><s>Roof tiles with a special silver-infused coating to inhibit microbial growth. Essential for high-tech hospitals and laboratories.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Черепица со специальным покрытием с добавлением серебра для подавления роста микробов. Незаменим для высокотехнологичных больниц и лабораторий.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-SterileTiledRoof.label"><s>sterile tiled roof</s><r>стерильная черепичная крыша</r></e>
+  <e k="D" t="RoofDef" key="SolarWeb-Stratum-ThermalRadiatorRoof.label"><s>active thermal radiator roof</s><r>активная крыша теплового радиатора</r></e>
+  <e k="D" t="RoomRoleDef" key="SolarWeb-Stratum-Greenhouse.label"><s>greenhouse</s><r>теплица</r></e>
+  <e k="D" t="RoomStatDef" key="SolarWeb-Stratum-SkylightPercentage.label"><s>skylight coverage</s><r>освещение в крыше</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Analytical_RulePack.rulePack.rulesStrings.1"><s>intro-&gt;Telemetry loop:</s><r>intro-&gt;Петля телеметрии:</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Analytical_RulePack.rulePack.rulesStrings.10"><s>ana_process-&gt;a malfunctioning mechanoid cluster</s><r>ana_process-&gt;неисправный кластер механоидов</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Analytical_RulePack.rulePack.rulesStrings.11"><s>ana_process-&gt;local squirrel migration patterns</s><r>ana_process-&gt;местные модели миграции белок</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Analytical_RulePack.rulePack.rulesStrings.12"><s>ana_process-&gt;colony nutrient paste efficiency</s><r>ana_process-&gt;эффективность питательной пасты для колоний</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Analytical_RulePack.rulePack.rulesStrings.13"><s>ana_process-&gt;orbital trash trajectory</s><r>ana_process-&gt;орбитальная траектория мусора</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Analytical_RulePack.rulePack.rulesStrings.14"><s>ana_process-&gt;the heat output of the reactor</s><r>ana_process-&gt;тепловая мощность реактора</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Analytical_RulePack.rulePack.rulesStrings.15"><s>ana_purpose-&gt;to aid research efficiency.</s><r>ana_purpose-&gt;для повышения эффективности исследований.</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Analytical_RulePack.rulePack.rulesStrings.16"><s>ana_purpose-&gt;for calculating minds.</s><r>ana_purpose-&gt;для расчетливого ума.</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Analytical_RulePack.rulePack.rulesStrings.17"><s>ana_purpose-&gt;to stimulate synaptic pathways.</s><r>ana_purpose-&gt;для стимуляции синаптических путей.</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Analytical_RulePack.rulePack.rulesStrings.18"><s>ana_purpose-&gt;to optimize colony spreadsheets.</s><r>ana_purpose-&gt;оптимизировать электронные таблицы колоний.</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Analytical_RulePack.rulePack.rulesStrings.19"><s>ana_purpose-&gt;to predict the future with 4% accuracy.</s><r>ana_purpose-&gt;предсказать будущее с точностью 4%.</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Analytical_RulePack.rulePack.rulesStrings.2"><s>intro-&gt;Data stream active:</s><r>intro-&gt;Поток данных активен:</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Analytical_RulePack.rulePack.rulesStrings.3"><s>intro-&gt;Frequency feed:</s><r>intro-&gt;Частотная подача:</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Analytical_RulePack.rulePack.rulesStrings.4"><s>intro-&gt;Raw static feed:</s><r>intro-&gt;Необработанный статический фид:</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Analytical_RulePack.rulePack.rulesStrings.5"><s>ana_data-&gt;binary dumps of</s><r>ana_data-&gt;бинарные дампы</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Analytical_RulePack.rulePack.rulesStrings.6"><s>ana_data-&gt;real-time tracking of</s><r>ana_data-&gt;отслеживание в режиме реального времени</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Analytical_RulePack.rulePack.rulesStrings.7"><s>ana_data-&gt;decrypted radio logs from</s><r>ana_data-&gt;расшифрованные радиологи из</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Analytical_RulePack.rulePack.rulesStrings.8"><s>ana_data-&gt;chemical molecular scans of</s><r>ana_data-&gt;химическое молекулярное сканирование</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Analytical_RulePack.rulePack.rulesStrings.9"><s>ana_data-&gt;mathematical calculations regarding</s><r>ana_data-&gt;математические расчеты относительно</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings.10"><s>calm_adjective-&gt;sub-audible</s><r>calm_adjective-&gt;почти слышимый</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings.11"><s>calm_adjective-&gt;heavily-filtered</s><r>calm_adjective-&gt;сильно отфильтрованный</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings.12"><s>calm_adjective-&gt;lo-fi</s><r>calm_adjective-&gt;лоу-фай</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings.13"><s>calm_sound-&gt;rain over rusted steel roofs</s><r>calm_sound-&gt;дождь над ржавыми стальными крышами</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings.14"><s>calm_sound-&gt;chimes in a synthetic garden</s><r>calm_sound-&gt;колокольчики в синтетическом саду</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings.15"><s>calm_sound-&gt;mechanical white noise</s><r>calm_sound-&gt;механический белый шум</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings.16"><s>calm_sound-&gt;distant whale songs</s><r>calm_sound-&gt;далекие песни китов</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings.17"><s>calm_sound-&gt;purring of a sleeping centipede</s><r>calm_sound-&gt;мурлыканье спящей многоножки</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings.18"><s>calm_sound-&gt;coolant flowing through pipes</s><r>calm_sound-&gt;теплоноситель течет по трубам</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings.19"><s>calm_sound-&gt;whispers of a friendly AI</s><r>calm_sound-&gt;шепот дружественного ИИ</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings.20"><s>calm_sound-&gt;nutrient paste bubbling</s><r>calm_sound-&gt;питательная паста пузырится</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings.21"><s>calm_modifier-&gt;during a toxic fallout</s><r>calm_modifier-&gt;во время токсичных осадков</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings.22"><s>calm_modifier-&gt;on a rainy Tuesday</s><r>calm_modifier-&gt;в дождливый вторник</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings.23"><s>calm_modifier-&gt;in an empty warehouse</s><r>calm_modifier-&gt;на пустом складе</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings.24"><s>calm_modifier-&gt;to mask nearby explosions</s><r>calm_modifier-&gt;чтобы замаскировать ближайшие взрывы</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings.25"><s>calm_modifier-&gt;at low volumes</s><r>calm_modifier-&gt;на малых объемах</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings.26"><s>calm_purpose-&gt;to ease anxiety.</s><r>calm_purpose-&gt;чтобы облегчить тревогу.</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings.27"><s>calm_purpose-&gt;for worker composure.</s><r>calm_purpose-&gt;за спокойствие работника.</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings.28"><s>calm_purpose-&gt;to assist with stress relief.</s><r>calm_purpose-&gt;для помощи в снятии стресса.</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings.29"><s>calm_purpose-&gt;to lower colony blood pressure.</s><r>calm_purpose-&gt;для снижения кровяного давления в колонии.</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings.30"><s>calm_purpose-&gt;to quiet the voices in the walls.</s><r>calm_purpose-&gt;чтобы заглушить голоса в стенах.</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings.5"><s>calm_adjective-&gt;ambient</s><r>calm_adjective-&gt;окружающий</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings.6"><s>calm_adjective-&gt;soothing</s><r>calm_adjective-&gt;успокаивающий</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings.7"><s>calm_adjective-&gt;gentle</s><r>calm_adjective-&gt;нежный</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings.8"><s>calm_adjective-&gt;hypnotic</s><r>calm_adjective-&gt;гипнотический</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings.9"><s>calm_adjective-&gt;ASMR-grade</s><r>calm_adjective-&gt;ASMR-класс</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Educational_RulePack.rulePack.rulesStrings.10"><s>edu_topic-&gt;Glitterworld tax codes</s><r>edu_topic-&gt;Налоговые кодексы Glitterworld</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Educational_RulePack.rulePack.rulesStrings.11"><s>edu_topic-&gt;Rimworld structural physics</s><r>edu_topic-&gt;Структурная физика Rimworld</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Educational_RulePack.rulePack.rulesStrings.12"><s>edu_topic-&gt;hygiene in cannibal tribes</s><r>edu_topic-&gt;гигиена в племенах каннибалов</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Educational_RulePack.rulePack.rulesStrings.13"><s>edu_topic-&gt;how to identify edible insects</s><r>edu_topic-&gt;как распознать съедобных насекомых</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Educational_RulePack.rulePack.rulesStrings.14"><s>edu_topic-&gt;safe handling of toxic waste</s><r>edu_topic-&gt;безопасное обращение с токсичными отходами</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Educational_RulePack.rulePack.rulesStrings.15"><s>edu_topic-&gt;proper posture during raids</s><r>edu_topic-&gt;правильная осанка во время рейдов</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Educational_RulePack.rulePack.rulesStrings.16"><s>edu_purpose-&gt;for student growth.</s><r>edu_purpose-&gt;для роста студентов.</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Educational_RulePack.rulePack.rulesStrings.17"><s>edu_purpose-&gt;to expand pawn horizons.</s><r>edu_purpose-&gt;расширить пешечные горизонты.</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Educational_RulePack.rulePack.rulesStrings.18"><s>edu_purpose-&gt;for minor intellectual stimulus.</s><r>edu_purpose-&gt;для незначительного интеллектуального стимула.</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Educational_RulePack.rulePack.rulesStrings.19"><s>edu_purpose-&gt;to comply with learning regulations.</s><r>edu_purpose-&gt;соблюдать правила обучения.</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Educational_RulePack.rulePack.rulesStrings.2"><s>intro-&gt;Audiobook loop:</s><r>intro-&gt;Цикл аудиокниги:</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Educational_RulePack.rulePack.rulesStrings.20"><s>edu_purpose-&gt;to prevent cognitive stagnation.</s><r>edu_purpose-&gt;предотвратить когнитивный застой.</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Educational_RulePack.rulePack.rulesStrings.3"><s>intro-&gt;Seminar broadcast:</s><r>intro-&gt;Трансляция семинара:</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Educational_RulePack.rulePack.rulesStrings.5"><s>edu_style-&gt;a dry reading of</s><r>edu_style-&gt;сухое прочтение</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Educational_RulePack.rulePack.rulesStrings.6"><s>edu_style-&gt;an interactive quiz about</s><r>edu_style-&gt;интерактивная викторина о</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Educational_RulePack.rulePack.rulesStrings.7"><s>edu_style-&gt;a 10-hour lecture on</s><r>edu_style-&gt;10-часовая лекция по</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Educational_RulePack.rulePack.rulesStrings.8"><s>edu_style-&gt;a children's rhyme explaining</s><r>edu_style-&gt;детский стишок, объясняющий</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Educational_RulePack.rulePack.rulesStrings.9"><s>edu_style-&gt;a dramatic monologue regarding</s><r>edu_style-&gt;драматический монолог о</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Inspirational_RulePack.rulePack.rulesStrings.1"><s>intro-&gt;Now playing:</s><r>intro-&gt;Сейчас играет:</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Inspirational_RulePack.rulePack.rulesStrings.10"><s>insp_adjective-&gt;bass-boosted</s><r>insp_adjective-&gt;усиленный басами</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Inspirational_RulePack.rulePack.rulesStrings.11"><s>insp_action-&gt;marches of</s><r>insp_action-&gt;марши</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Inspirational_RulePack.rulePack.rulesStrings.12"><s>insp_action-&gt;techno beats for</s><r>insp_action-&gt;техно-биты для</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Inspirational_RulePack.rulePack.rulesStrings.13"><s>insp_action-&gt;accordion solos celebrating</s><r>insp_action-&gt;соло на аккордеоне празднование</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Inspirational_RulePack.rulePack.rulesStrings.14"><s>insp_action-&gt;chants dedicated to</s><r>insp_action-&gt;песнопения, посвященные</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Inspirational_RulePack.rulePack.rulesStrings.15"><s>insp_action-&gt;screaming speeches regarding</s><r>insp_action-&gt;кричащие речи по поводу</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Inspirational_RulePack.rulePack.rulesStrings.16"><s>insp_target-&gt;the industrial complex</s><r>insp_target-&gt;промышленный комплекс</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Inspirational_RulePack.rulePack.rulesStrings.17"><s>insp_target-&gt;legendary thrumbo slayers</s><r>insp_target-&gt;легендарные убийцы трамбо</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Inspirational_RulePack.rulePack.rulesStrings.18"><s>insp_target-&gt;highly-caffeinated engineers</s><r>insp_target-&gt;инженеры с высоким содержанием кофеина</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Inspirational_RulePack.rulePack.rulesStrings.19"><s>insp_target-&gt;heroic cleaning droids</s><r>insp_target-&gt;героические дроиды-уборщики</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Inspirational_RulePack.rulePack.rulesStrings.2"><s>intro-&gt;Uplifting audio active:</s><r>intro-&gt;Поднимающее настроение аудио активное:</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Inspirational_RulePack.rulePack.rulesStrings.20"><s>insp_target-&gt;the glory of manual labor</s><r>insp_target-&gt;слава ручного труда</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Inspirational_RulePack.rulePack.rulesStrings.21"><s>insp_purpose-&gt;to boost base productivity.</s><r>insp_purpose-&gt;для повышения базовой производительности.</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Inspirational_RulePack.rulePack.rulesStrings.22"><s>insp_purpose-&gt;for optimal work speed.</s><r>insp_purpose-&gt;для оптимальной скорости работы.</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Inspirational_RulePack.rulePack.rulesStrings.23"><s>insp_purpose-&gt;to motivate the workforce.</s><r>insp_purpose-&gt;мотивировать персонал.</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Inspirational_RulePack.rulePack.rulesStrings.24"><s>insp_purpose-&gt;to banish exhaustion.</s><r>insp_purpose-&gt;чтобы прогнать усталость.</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Inspirational_RulePack.rulePack.rulesStrings.25"><s>insp_purpose-&gt;to encourage working twice as hard.</s><r>insp_purpose-&gt;поощрять работать вдвое усерднее.</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Inspirational_RulePack.rulePack.rulesStrings.3"><s>intro-&gt;Grid feed:</s><r>intro-&gt;Подача сетки:</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Inspirational_RulePack.rulePack.rulesStrings.5"><s>insp_adjective-&gt;heroic</s><r>insp_adjective-&gt;героический</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Inspirational_RulePack.rulePack.rulesStrings.6"><s>insp_adjective-&gt;high-energy</s><r>insp_adjective-&gt;высокоэнергетический</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Inspirational_RulePack.rulePack.rulesStrings.7"><s>insp_adjective-&gt;aggressive</s><r>insp_adjective-&gt;агрессивный</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Inspirational_RulePack.rulePack.rulesStrings.8"><s>insp_adjective-&gt;motivational</s><r>insp_adjective-&gt;мотивационный</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_Inspirational_RulePack.rulePack.rulesStrings.9"><s>insp_adjective-&gt;relentless</s><r>insp_adjective-&gt;безжалостный</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_SleepAid_RulePack.rulePack.rulesStrings.10"><s>sleep_effect-&gt;that induces immediate drowsiness</s><r>sleep_effect-&gt;что вызывает немедленную сонливость</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_SleepAid_RulePack.rulePack.rulesStrings.11"><s>sleep_effect-&gt;that slows brain activity</s><r>sleep_effect-&gt;это замедляет мозговую активность</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_SleepAid_RulePack.rulePack.rulesStrings.12"><s>sleep_effect-&gt;that mimics dreamless slumber</s><r>sleep_effect-&gt;это имитирует сон без сновидений</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_SleepAid_RulePack.rulePack.rulesStrings.13"><s>sleep_effect-&gt;that sounds vaguely like an engine room</s><r>sleep_effect-&gt;это смутно похоже на машинное отделение</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_SleepAid_RulePack.rulePack.rulesStrings.14"><s>sleep_purpose-&gt;to promote rest.</s><r>sleep_purpose-&gt;способствовать отдыху.</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_SleepAid_RulePack.rulePack.rulesStrings.15"><s>sleep_purpose-&gt;for dreamless sleep.</s><r>sleep_purpose-&gt;для сна без сновидений.</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_SleepAid_RulePack.rulePack.rulesStrings.16"><s>sleep_purpose-&gt;to suppress nightmare activity.</s><r>sleep_purpose-&gt;для подавления кошмарной активности.</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_SleepAid_RulePack.rulePack.rulesStrings.17"><s>sleep_purpose-&gt;to encourage peaceful compliance.</s><r>sleep_purpose-&gt;поощрять мирное соблюдение.</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_SleepAid_RulePack.rulePack.rulesStrings.18"><s>sleep_purpose-&gt;to keep pawns firmly in bed.</s><r>sleep_purpose-&gt;чтобы крепко держать пешек в постели.</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_SleepAid_RulePack.rulePack.rulesStrings.2"><s>intro-&gt;White noise active:</s><r>intro-&gt;Белый шум активен:</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_SleepAid_RulePack.rulePack.rulesStrings.5"><s>sleep_sound-&gt;a deep subterranean rumble</s><r>sleep_sound-&gt;глубокий подземный грохот</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_SleepAid_RulePack.rulePack.rulesStrings.6"><s>sleep_sound-&gt;rhythmic hydraulic venting</s><r>sleep_sound-&gt;ритмичная гидравлическая вентиляция</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_SleepAid_RulePack.rulePack.rulesStrings.7"><s>sleep_sound-&gt;a monotone reading of weather data</s><r>sleep_sound-&gt;монотонное чтение данных о погоде</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_SleepAid_RulePack.rulePack.rulesStrings.8"><s>sleep_sound-&gt;simulated heartbeats of a muffalo</s><r>sleep_sound-&gt;имитация сердцебиения муффало</r></e>
+  <e k="D" t="RulePackDef" key="SolarWeb-Stratum-PA_SleepAid_RulePack.rulePack.rulesStrings.9"><s>sleep_sound-&gt;low buzz of fluorescent tubes</s><r>sleep_sound-&gt;низкий уровень шума люминесцентных ламп</r></e>
+  <e k="D" t="StatDef" key="SolarWeb-Stratum-ArmorRating.description"><s>The base armor rating of the roof against attacks.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Базовый рейтинг защиты крыши от атак.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="StatDef" key="SolarWeb-Stratum-ArmorRating.label"><s>armor rating</s><r>рейтинг брони</r></e>
+  <e k="D" t="StatDef" key="SolarWeb-Stratum-DamageThreshold.description"><s>The amount of damage the roof can take before being destroyed.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Сумма урона, которую крыша может выдержать, прежде чем будет разрушена.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Стратум&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="StatDef" key="SolarWeb-Stratum-DamageThreshold.label"><s>damage threshold</s><r>порог повреждения</r></e>
+  <e k="D" t="StatDef" key="SolarWeb-Stratum-Insulation.description"><s>How well this material prevents heat from passing through. Higher values mean better temperature retention.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Насколько хорошо этот материал предотвращает прохождение тепла. Более высокие значения означают лучшее сохранение температуры.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="StatDef" key="SolarWeb-Stratum-Insulation.label"><s>insulation</s><r>изоляция</r></e>
+  <e k="D" t="StatDef" key="SolarWeb-Stratum-ScanSpeed.description"><s>The scanning speed of this scanner.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Скорость сканирования этого сканера.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="StatDef" key="SolarWeb-Stratum-ScanSpeed.label"><s>scan speed</s><r>скорость сканирования</r></e>
+  <e k="D" t="StatDef" key="SolarWeb-Stratum-ScanSpeedOffset.description"><s>Offset applied to the scanning speed of scanners.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Смещение применяется к скорости сканирования сканеров.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="StatDef" key="SolarWeb-Stratum-ScanSpeedOffset.label"><s>scan speed offset</s><r>смещение скорости сканирования</r></e>
+  <e k="D" t="StatDef" key="SolarWeb-Stratum-SolarOutput.description"><s>The direct power output generated by this roof tile when exposed to sunlight.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Прямая выходная мощность, генерируемая этой черепицей под воздействием солнечного света.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="StatDef" key="SolarWeb-Stratum-SolarOutput.label"><s>solar output</s><r>солнечная мощность</r></e>
+  <e k="D" t="StatDef" key="SolarWeb-Stratum-StuffArmorMultiplier.description"><s>Multiplier applied to the armor rating provided by the material used to build the roof.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Множитель, применяемый к рейтингу брони, обеспечиваемому материалом, из которого построена крыша.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="StatDef" key="SolarWeb-Stratum-StuffArmorMultiplier.label"><s>stuff armor multiplier</s><r>множитель брони</r></e>
+  <e k="D" t="StatDef" key="SolarWeb-Stratum-StuffBeautyMultiplier.description"><s>Multiplier applied to the beauty rating provided by the material used to build the roof.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Множитель, применяемый к рейтингу красоты, обеспечиваемому материалом, из которого построена крыша.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="StatDef" key="SolarWeb-Stratum-StuffBeautyMultiplier.label"><s>stuff beauty multiplier</s><r>множитель красоты вещей</r></e>
+  <e k="D" t="StatDef" key="SolarWeb-Stratum-StuffInsulationMultiplier.description"><s>Multiplier applied to the insulation provided by the material used to build the roof.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Множитель, применяемый к изоляции, обеспечиваемой материалом, из которого построена крыша.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="StatDef" key="SolarWeb-Stratum-StuffInsulationMultiplier.label"><s>stuff insulation multiplier</s><r>множитель изоляции материала</r></e>
+  <e k="D" t="StatDef" key="SolarWeb-Stratum-ThermalConductivity.description"><s>How quickly heat transfers through the roof.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Насколько быстро тепло передается через крышу.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="StatDef" key="SolarWeb-Stratum-ThermalConductivity.label"><s>thermal conductivity</s><r>теплопроводность</r></e>
+  <e k="D" t="StatDef" key="SolarWeb-Stratum-TransitionSpeed.description"><s>The time it takes for a retractable roof to open or close one ring.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Время, необходимое складной крыше для открытия или закрытия одного кольца.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="StatDef" key="SolarWeb-Stratum-TransitionSpeed.formatString"><s>{0} ticks</s><r>{0} тиков</r></e>
+  <e k="D" t="StatDef" key="SolarWeb-Stratum-TransitionSpeed.label"><s>retraction speed</s><r>скорость втягивания</r></e>
+  <e k="D" t="StatDef" key="SolarWeb-Stratum-Transparency.description"><s>The amount of light that passes through this roof.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Количество света, проходящего через эту крышу.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Стратум&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="StatDef" key="SolarWeb-Stratum-Transparency.label"><s>transparency</s><r>прозрачность</r></e>
+  <e k="D" t="TaleDef" key="SolarWeb-Stratum-GreenhouseGazedTogether.label"><s>greenhouse gazed together</s><r>теплица смотрели вместе</r></e>
+  <e k="D" t="TaleDef" key="SolarWeb-Stratum-GreenhouseGazedTogether.rulePack.rulesStrings.0"><s>tale_noun-&gt;a gathering of [GAZER_nameDef], [COMPANION_nameDef], [THIRDPAWN_nameDef], and [FOURTHPAWN_nameDef] gazing in the greenhouse</s><r>tale_noun-&gt;собрание [GAZER_nameDef], [COMPANION_nameDef], [THIRDPAWN_nameDef] и [FOURTHPAWN_nameDef] смотрят в оранжерее</r></e>
+  <e k="D" t="TaleDef" key="SolarWeb-Stratum-GreenhouseGazedTogether.rulePack.rulesStrings.1"><s>tale_noun-&gt;[GAZER_nameDef], [COMPANION_nameDef], [THIRDPAWN_nameDef], and [FOURTHPAWN_nameDef] sharing a peaceful moment under the glass</s><r>tale_noun-&gt;[GAZER_nameDef], [COMPANION_nameDef], [THIRDPAWN_nameDef] и [FOURTHPAWN_nameDef] мирно проводят время под стеклом</r></e>
+  <e k="D" t="TaleDef" key="SolarWeb-Stratum-GreenhouseGazedTogether.rulePack.rulesStrings.10"><s>desc_sentence-&gt;[GAZER_nameDef] is pointing towards a distant cloud or star.</s><r>desc_sentence-&gt;[GAZER_nameDef] указывает на далекое облако или звезду.</r></e>
+  <e k="D" t="TaleDef" key="SolarWeb-Stratum-GreenhouseGazedTogether.rulePack.rulesStrings.11"><s>desc_sentence-&gt;[COMPANION_nameDef] is smiling softly at [GAZER_nameDef].</s><r>desc_sentence-&gt;[COMPANION_nameDef] мягко улыбается [GAZER_nameDef].</r></e>
+  <e k="D" t="TaleDef" key="SolarWeb-Stratum-GreenhouseGazedTogether.rulePack.rulesStrings.12"><s>desc_sentence-&gt;[THIRDPAWN_nameDef] and [FOURTHPAWN_nameDef] are lounging nearby, enjoying the quiet scenery.</s><r>desc_sentence-&gt;[THIRDPAWN_nameDef] и [FOURTHPAWN_nameDef] отдыхают неподалеку, наслаждаясь тихим пейзажем.</r></e>
+  <e k="D" t="TaleDef" key="SolarWeb-Stratum-GreenhouseGazedTogether.rulePack.rulesStrings.13"><s>desc_sentence-&gt;A group of four is gathered together under the glass: [GAZER_nameDef], [COMPANION_nameDef], [THIRDPAWN_nameDef], and [FOURTHPAWN_nameDef].</s><r>desc_sentence-&gt;Под стеклом собралась группа из четырех человек: [GAZER_nameDef], [COMPANION_nameDef], [THIRDPAWN_nameDef] и [FOURTHPAWN_nameDef].</r></e>
+  <e k="D" t="TaleDef" key="SolarWeb-Stratum-GreenhouseGazedTogether.rulePack.rulesStrings.2"><s>image-&gt;[GAZER_nameFull], [COMPANION_nameFull], [THIRDPAWN_nameFull], and [FOURTHPAWN_nameFull] relaxing together under a glass canopy, with [WEATHER_description], [circumstance_group]</s><r>image-&gt;[GAZER_nameFull], [COMPANION_nameFull], [THIRDPAWN_nameFull] и [FOURTHPAWN_nameFull] вместе отдыхают под стеклянным навесом с [WEATHER_description], [circumstance_group]</r></e>
+  <e k="D" t="TaleDef" key="SolarWeb-Stratum-GreenhouseGazedTogether.rulePack.rulesStrings.3"><s>image-&gt;[GAZER_nameFull], [COMPANION_nameFull], [THIRDPAWN_nameFull], and [FOURTHPAWN_nameFull] looking up at the sky through greenhouse glass [circumstance_group]</s><r>image-&gt;[GAZER_nameFull], [COMPANION_nameFull], [THIRDPAWN_nameFull] и [FOURTHPAWN_nameFull] глядя на небо через оранжерею [circumstance_group]</r></e>
+  <e k="D" t="TaleDef" key="SolarWeb-Stratum-GreenhouseGazedTogether.rulePack.rulesStrings.4"><s>circumstance_phrase-&gt;surrounded by vibrant, green foliage</s><r>circumstance_phrase-&gt;в окружении яркой зеленой листвы</r></e>
+  <e k="D" t="TaleDef" key="SolarWeb-Stratum-GreenhouseGazedTogether.rulePack.rulesStrings.5"><s>circumstance_phrase-&gt;with sunlight filtering through the leaves</s><r>circumstance_phrase-&gt;солнечный свет проникает сквозь листья</r></e>
+  <e k="D" t="TaleDef" key="SolarWeb-Stratum-GreenhouseGazedTogether.rulePack.rulesStrings.6"><s>circumstance_phrase-&gt;in quiet, peaceful contemplation</s><r>circumstance_phrase-&gt;в тихом, мирном созерцании</r></e>
+  <e k="D" t="TaleDef" key="SolarWeb-Stratum-GreenhouseGazedTogether.rulePack.rulesStrings.7"><s>desc_sentence-&gt;All four are looking up with expressions of peaceful serenity.</s><r>desc_sentence-&gt;Все четверо смотрят вверх с выражением мирного спокойствия.</r></e>
+  <e k="D" t="TaleDef" key="SolarWeb-Stratum-GreenhouseGazedTogether.rulePack.rulesStrings.8"><s>desc_sentence-&gt;Through the glass ceiling, [WEATHER_description] is visible.</s><r>desc_sentence-&gt;Сквозь стеклянный потолок видно [WEATHER_description].</r></e>
+  <e k="D" t="TaleDef" key="SolarWeb-Stratum-GreenhouseGazedTogether.rulePack.rulesStrings.9"><s>desc_sentence-&gt;A variety of potted plants and growing vegetation frames the scene.</s><r>desc_sentence-&gt;Разнообразие горшечных растений и растущей растительности обрамляет сцену.</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-CompositeInsulatedPanel_Buildable.description"><s>Modern sandwich-style roofing panels. A durable steel frame holds thick layers of textile-based insulation batting. While expensive, it provides exceptional temperature stability.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Современные кровельные панели типа сэндвич. Прочный стальной каркас удерживает толстые слои изоляционного ватина на текстильной основе. Хотя он и дорогой, он обеспечивает исключительную температурную стабильность.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-CompositeInsulatedPanel_Buildable.label"><s>composite insulated panel</s><r>композитная изолированная панель</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-FireSprinkler.comps.0.fuelGizmoLabel"><s>Chemfuel</s><r>Химтопливо</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-FireSprinkler.comps.0.fuelLabel"><s>Chemfuel</s><r>Химтопливо</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-FireSprinkler.description"><s>An automated fire sprinkler system that hangs from the ceiling. When fire is detected, it discharges firefoam to extinguish them. Uses chemfuel to spray the foam and must be recharged after going off.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Автоматизированная спринклерная система пожаротушения, подвешенная к потолку. При обнаружении возгорания он выпускает огнестойкую пену для его тушения. Для распыления пены используется химическое топливо, и после взрыва его необходимо перезарядить.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-FireSprinkler.label"><s>hanging fire sprinkler</s><r>подвесной пожарный спринклер</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-HullPlating_Buildable.description"><s>Simple, airtight metal plates used for basic spacecraft hull construction. It is perfectly impermeable but lacks the structural reinforcement of higher-tier plating.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Простые воздухонепроницаемые металлические пластины, используемые для изготовления основного корпуса космического корабля. Он абсолютно непроницаем, но ему не хватает структурного усиления обшивки более высокого уровня.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Стратум&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-HullPlating_Buildable.label"><s>hull plating</s><r>обшивка корпуса</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-LightningRod.description"><s>A copper rod mounted on top of a roof. Attracts lightning strikes within the colony, safely converting the electrical discharge into power stored directly in connected batteries.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Медный стержень, установленный на крыше. Привлекает удары молнии внутри колонии, безопасно преобразуя электрический разряд в энергию, хранящуюся непосредственно в подключенных батареях.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-LightningRod.label"><s>rooftop lightning rod</s><r>громоотвод на крыше</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-LuxuryGlassPanel_Buildable.description"><s>Lead glass decoratively arranged in a metal frame. Doesn't allow as much light through as a standard skylight, but greatly improves room aesthetics.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Свинцовое стекло декоративно оформлено в металлической раме. Не пропускает столько света, как стандартное мансардное окно, но значительно улучшает эстетику помещения.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-LuxuryGlassPanel_Buildable.label"><s>luxury glass panel</s><r>роскошная стеклянная панель</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-PASpeaker_Hanging.label"><s>hanging speaker</s><r>подвесной динамик</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-PATransmitter.description"><s>A console used to broadcast audio programs to all speakers connected on the same power grid.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Консоль, используемая для трансляции аудиопрограмм на все динамики, подключенные к одной электросети.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-PATransmitter.label"><s>broadcaster</s><r>телеведущий</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-ReinforcedGlassPanel_Buildable.description"><s>Thick, lead-lined glass panels held in a steel frame. The optically pure crystal passes more light than a standard skylight, making it the best roof to grow crops under. Allows viewing the stars while maintaining an airtight seal, though it is less insulating and strong than solid hull plates.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Толстые стеклянные панели со свинцовым покрытием, заключенные в стальную раму. Оптически чистый кристалл пропускает больше света, чем стандартное потолочное окно, что делает его лучшей крышей для выращивания сельскохозяйственных культур. Позволяет наблюдать за звездами, сохраняя при этом герметичность, хотя он менее изолирующий и прочный, чем плиты сплошного корпуса.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-ReinforcedGlassPanel_Buildable.label"><s>reinforced glass panel</s><r>усиленная стеклянная панель</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-ReinforcedHullPlating_Buildable.description"><s>Heavy-duty, double-layered metal plates with internal structural supports. Designed to withstand significant pressure differentials and micrometeoroid impacts.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Сверхпрочные двухслойные металлические пластины с внутренними структурными опорами. Разработан, чтобы выдерживать значительные перепады давления и удары микрометеороидов.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-ReinforcedHullPlating_Buildable.label"><s>reinforced hull plating</s><r>усиленная обшивка корпуса</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RetractableRoofConsole.description"><s>A command console that links to all retractable armored canopy segments in its room. Requires 200W of standby power, but draws 1500W while actively opening or closing the canopy. Pawns can operate this console to trigger a 1-second authorization sequence.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Командная консоль, которая связана со всеми выдвижными сегментами бронированного купола в комнате. Требует 200 Вт в режиме ожидания, но потребляет 1500 Вт при активном открытии или закрытии купола. Пешки могут управлять этой консолью, чтобы вызвать 1-секундную последовательность авторизации.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RetractableRoofConsole.label"><s>retractable canopy console</s><r>выдвижная консоль навеса</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RetractableRoofLight_Buildable.description"><s>A lightweight, motorized canopy segment. Retracts outward quickly when authorized by a connected console. Requires less power and materials than the heavy variant, but offers minimal protection.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Легкий моторизованный сегмент навеса. Быстро выдвигается наружу при разрешении подключенной консоли. Требует меньше энергии и материалов, чем тяжелый вариант, но обеспечивает минимальную защиту.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RetractableRoofLight_Buildable.label"><s>light retractable canopy</s><r>легкий выдвижной навес</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RetractableRoof_Buildable.description"><s>A motorized, high-tech armored canopy segment. Retracts outward when authorized by a connected console. Requires extreme power when transitioning.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Моторизованный сегмент высокотехнологичного бронированного фонаря. Выдвигается наружу при разрешении подключенной консоли. При переходе требуется чрезвычайная мощность.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Стратум&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RetractableRoof_Buildable.label"><s>heavy retractable canopy</s><r>тяжелый выдвижной навес</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RoofFire.label"><s>fire (roof)</s><r>огонь (крыша)</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RoofFrame.description"><s>A temporary marker placed on a designated roof cell. Haul materials here to begin construction.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Временный маркер, установленный на обозначенной ячейке крыши. Принесите сюда материалы, чтобы начать строительство.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Стратум&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RoofFrame.label"><s>roof construction site</s><r>строительная площадка крыши</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RoofGlass_Buildable.description"><s>Standard glass panels set in a light frame. Useful for greenhouses, but fragile and poor at insulating.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Стандартные стеклянные панели в легкой раме. Полезен для теплиц, но хрупкий и плохо изолирует.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Стратум&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RoofGlass_Buildable.label"><s>skylight panel</s><r>световая панель</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RoofOverheadMountainSmoothed_Buildable.description"><s>A massive thickness of solid rock, smoothed to a clean finish.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Массивная толща твердой породы, сглаженная до чистой поверхности.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Стратум&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RoofOverheadMountainSmoothed_Buildable.label"><s>smoothed overhead mountain</s><r>сглаженная гора над головой</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RoofOverheadMountain_Buildable.description"><s>A massive thickness of solid rock. Practically indestructible and offers perfect insulation.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Огромная толща твердой породы. Практически не поддается разрушению и обеспечивает идеальную изоляцию.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RoofOverheadMountain_Buildable.label"><s>overhead mountain</s><r>надземная гора</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RoofShingle_Buildable.description"><s>Simple shingles made from various materials. Provides a solid, airtight seal and durable protection.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Простая черепица из различных материалов. Обеспечивает прочное, воздухонепроницаемое уплотнение и надежную защиту.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RoofShingle_Buildable.label"><s>shingle roof</s><r>черепичная крыша</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RoofSolarShingles_Buildable.label"><s>solar shingle roof</s><r>солнечная черепичная крыша</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RoofStandard_Buildable.description"><s>The standard roof used by most colonies. It is durable and airtight, providing reliable protection against the elements.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Стандартная крыша, используемая большинством колоний. Он прочен и герметичен, обеспечивая надежную защиту от непогоды.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RoofStandard_Buildable.label"><s>standard roof</s><r>стандартная крыша</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RoofThatchHay_Buildable.description"><s>A more substantial thatch roof made from cultivated hay. Advanced building techniques make this an effective roof option for the discerning thatcher.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Более прочная соломенная крыша из выращенного сена. Передовые технологии строительства делают эту крышу эффективным вариантом для взыскательных тэтчер.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RoofThatchHay_Buildable.label"><s>thatch roof</s><r>соломенная крыша</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RoofThatch_Buildable.description"><s>A primitive roof made from bundled hay or straw. It is extremely cheap and quick to assemble, but it leaks air badly and offers almost no protection against extreme temperatures.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Примитивная крыша из связок сена или соломы. Он чрезвычайно дешев и быстро собирается, но плохо пропускает воздух и почти не обеспечивает защиты от экстремальных температур.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RoofThatch_Buildable.label"><s>primitive thatch roof</s><r>примитивная соломенная крыша</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RoofThinRockSmoothed_Buildable.description"><s>A natural roof of thin stone, smoothed to a clean finish.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Естественная крыша из тонкого камня, отшлифованная до чистоты.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RoofThinRockSmoothed_Buildable.label"><s>smoothed thin rock roof</s><r>сглаженная тонкая каменная крыша</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RoofThinRock_Buildable.description"><s>A natural roof of thin stone. While sturdy, it is rough and unattractive.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Натуральная крыша из тонкого камня. Несмотря на свою прочность, он грубый и непривлекательный.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RoofThinRock_Buildable.label"><s>thin rock roof</s><r>тонкая каменная крыша</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RooftopScannerBooster.description"><s>A high-gain tracking dish antenna mounted on the roof. By linking with advanced scanning arrays like long-range mineral scanners and orbital signals consoles, it boosts their scanning and signal acquisition speeds. Must be powered to function.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>На крыше установлена ​​антенна слежения с высоким коэффициентом усиления. Благодаря связи с передовыми сканирующими массивами, такими как сканеры минералов дальнего действия и орбитальные сигнальные консоли, он повышает скорость их сканирования и сбора сигналов. Для работы необходимо питание.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RooftopScannerBooster.label"><s>rooftop scan booster</s><r>усилитель сканирования на крыше</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RooftopSolarGenerator.description"><s>A rooftop-mounted solar panel that produces electricity from sunlight.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Установленная на крыше солнечная панель, которая производит электричество из солнечного света.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RooftopSolarGenerator.label"><s>rooftop solar generator</s><r>солнечный генератор на крыше</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RotaryTurbineVent.description"><s>A vent with a built-in rotary turbine designed to pull hot air out of the room below it without using any power. Wind drives the turbine, so in periods of low wind this provides little benefit.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Вентиляционное отверстие со встроенной вращающейся турбиной, предназначенное для вытягивания горячего воздуха из помещения под ним без использования энергии. Ветер приводит в движение турбину, поэтому в периоды слабого ветра от этого мало пользы.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-RotaryTurbineVent.label"><s>rooftop rotary turbine vent</s><r>вентиляционное отверстие роторной турбины на крыше</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-SolarHullPlate_Buildable.description"><s>Top-tier orbital roofing. Combines the structural integrity of reinforced hull plating with integrated solar collection cells. While expensive, it provides power while serving as a high-pressure seal.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Орбитальная кровля высшего уровня. Сочетает в себе структурную целостность усиленной обшивки корпуса со встроенными элементами сбора солнечной энергии. Несмотря на свою дороговизну, он обеспечивает мощность и одновременно служит уплотнением высокого давления.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-SolarHullPlate_Buildable.label"><s>reinforced solar hull plating</s><r>усиленная солнечная обшивка корпуса</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-SolarSkylight_Buildable.description"><s>An advanced skylight panel incorporating highly transparent photovoltaic micro-film within glass-composite plating. It generates clean electrical power while allowing ample natural sunlight to pass through for plant growth.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Усовершенствованная световая панель, включающая высокопрозрачную фотоэлектрическую микропленку внутри стеклокомпозитного покрытия. Он генерирует чистую электроэнергию, пропуская при этом достаточное количество естественного солнечного света для роста растений.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-SolarSkylight_Buildable.label"><s>solar skylight</s><r>солнечный световой люк</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-SterileTiledRoof_Buildable.description"><s>Roof tiles with a special silver-infused coating to inhibit microbial growth. Essential for high-tech hospitals and laboratories.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Черепица со специальным покрытием с добавлением серебра для подавления роста микробов. Незаменим для высокотехнологичных больниц и лабораторий.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-SterileTiledRoof_Buildable.label"><s>sterile tiled roof</s><r>стерильная черепичная крыша</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-ThermalRadiatorRoof_Buildable.label"><s>active thermal radiator roof</s><r>активная крыша теплового радиатора</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-Thermostat.description"><s>A wall-mounted temperature control console, used to control the target temperature of roofs.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</s><r>Настенный пульт управления температурой, используемый для контроля заданной температуры крыш.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Stratum&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="SolarWeb-Stratum-Thermostat.label"><s>thermostat</s><r>термостат</r></e>
+  <e k="D" t="ThoughtDef" key="SolarWeb-Stratum-PA_Calming_Thought.stages.0.description"><s>The speaker is playing very soothing audio. I feel a bit more at ease.</s><r>Динамик воспроизводит очень успокаивающий звук. Я чувствую себя немного спокойнее.</r></e>
+  <e k="D" t="ThoughtDef" key="SolarWeb-Stratum-PA_Calming_Thought.stages.0.label"><s>calming broadcast</s><r>успокаивающая трансляция</r></e>
+  <e k="D" t="ThoughtDef" key="SolarWeb-Stratum-SkylightMood.stages.0.description"><s>I'm indoors.</s><r>Я в помещении.</r></e>
+  <e k="D" t="ThoughtDef" key="SolarWeb-Stratum-SkylightMood.stages.0.label"><s>indoor</s><r>крытый</r></e>
+  <e k="D" t="ThoughtDef" key="SolarWeb-Stratum-SkylightMood.stages.1.description"><s>It's nice to see some natural light while I'm indoors.</s><r>Приятно видеть немного естественного света, пока я нахожусь в помещении.</r></e>
+  <e k="D" t="ThoughtDef" key="SolarWeb-Stratum-SkylightMood.stages.1.label"><s>partial skylight</s><r>частичное окно в крыше</r></e>
+  <e k="D" t="ThoughtDef" key="SolarWeb-Stratum-SkylightMood.stages.2.description"><s>The glass roof provides a beautiful view. It feels much more open in here.</s><r>Стеклянная крыша обеспечивает прекрасный вид. Здесь кажется гораздо более открытым.</r></e>
+  <e k="D" t="ThoughtDef" key="SolarWeb-Stratum-SkylightMood.stages.2.label"><s>skylight</s><r>световой люк</r></e>
+  <e k="D" t="ThoughtDef" key="SolarWeb-Stratum-SkylightMood.stages.3.description"><s>It almost feels like I'm outside. I love looking up and seeing everything above me.</s><r>Такое ощущение, будто я нахожусь снаружи. Я люблю смотреть вверх и видеть все, что надо мной.</r></e>
+  <e k="D" t="ThoughtDef" key="SolarWeb-Stratum-SkylightMood.stages.3.label"><s>glass dome</s><r>стеклянный купол</r></e>
+  <e k="D" t="ThoughtDef" key="SolarWeb-Stratum-SkylightMood.stages.4.description"><s>There's a window in the roof. I don't like being seen from above.</s><r>В крыше есть окно. Мне не нравится, когда меня видят сверху.</r></e>
+  <e k="D" t="ThoughtDef" key="SolarWeb-Stratum-SkylightMood.stages.4.label"><s>exposed by skylight</s><r>выставленный светом в крыше</r></e>
+  <e k="D" t="ThoughtDef" key="SolarWeb-Stratum-SkylightMood.stages.5.description"><s>This glass roof makes me feel far too exposed. I'd much rather have solid stone above my head.</s><r>Эта стеклянная крыша заставляет меня чувствовать себя слишком незащищенным. Я бы предпочел иметь над головой твердый камень.</r></e>
+  <e k="D" t="ThoughtDef" key="SolarWeb-Stratum-SkylightMood.stages.5.label"><s>hates skylight</s><r>ненавидит световое окно</r></e>
+  <e k="D" t="ThoughtDef" key="SolarWeb-Stratum-SkylightMood.stages.6.description"><s>There's barely any roof at all! I feel completely vulnerable to the sky. Get me into a real room!</s><r>Крыши почти нет! Я чувствую себя полностью уязвимым перед небом. Отведите меня в настоящую комнату!</r></e>
+  <e k="D" t="ThoughtDef" key="SolarWeb-Stratum-SkylightMood.stages.6.label"><s>terrified by glass dome</s><r>в ужасе от стеклянного купола</r></e>
+  <e k="D" t="WorkGiverDef" key="SolarWeb-Stratum-BuildCustomRoof.gerund"><s>installing roof</s><r>установка крыши</r></e>
+  <e k="D" t="WorkGiverDef" key="SolarWeb-Stratum-BuildCustomRoof.label"><s>build custom roofs</s><r>построить крышу по индивидуальному заказу</r></e>
+  <e k="D" t="WorkGiverDef" key="SolarWeb-Stratum-BuildCustomRoof.verb"><s>install roof</s><r>установить крышу</r></e>
+  <e k="D" t="WorkGiverDef" key="SolarWeb-Stratum-CleanSkylights.gerund"><s>cleaning skylight</s><r>очистка светового люка</r></e>
+  <e k="D" t="WorkGiverDef" key="SolarWeb-Stratum-CleanSkylights.label"><s>clean skylights</s><r>чистые мансардные окна</r></e>
+  <e k="D" t="WorkGiverDef" key="SolarWeb-Stratum-CleanSkylights.verb"><s>clean skylight</s><r>чистый световой люк</r></e>
+  <e k="D" t="WorkGiverDef" key="SolarWeb-Stratum-DeliverRoofIngredients.gerund"><s>hauling roof materials</s><r>перевозка кровельных материалов</r></e>
+  <e k="D" t="WorkGiverDef" key="SolarWeb-Stratum-DeliverRoofIngredients.label"><s>deliver roof materials</s><r>доставим кровельные материалы</r></e>
+  <e k="D" t="WorkGiverDef" key="SolarWeb-Stratum-DeliverRoofIngredients.verb"><s>haul roof materials</s><r>перевезти кровельные материалы</r></e>
+  <e k="D" t="WorkGiverDef" key="SolarWeb-Stratum-FightRoofFires.gerund"><s>extinguishing</s><r>тушение</r></e>
+  <e k="D" t="WorkGiverDef" key="SolarWeb-Stratum-FightRoofFires.label"><s>fight roof fires</s><r>бороться с пожаром на крыше</r></e>
+  <e k="D" t="WorkGiverDef" key="SolarWeb-Stratum-FightRoofFires.verb"><s>extinguish</s><r>гасить</r></e>
+  <e k="D" t="WorkGiverDef" key="SolarWeb-Stratum-OperateRetractableRoofConsole.gerund"><s>operating roof console</s><r>консоль управления на крыше</r></e>
+  <e k="D" t="WorkGiverDef" key="SolarWeb-Stratum-OperateRetractableRoofConsole.label"><s>operate retractable roof console</s><r>управлять выдвижной консолью крыши</r></e>
+  <e k="D" t="WorkGiverDef" key="SolarWeb-Stratum-OperateRetractableRoofConsole.verb"><s>operate roof console</s><r>управлять консолью на крыше</r></e>
+  <e k="D" t="WorkGiverDef" key="SolarWeb-Stratum-RepairCustomRoof.gerund"><s>repairing roof</s><r>ремонт крыши</r></e>
+  <e k="D" t="WorkGiverDef" key="SolarWeb-Stratum-RepairCustomRoof.label"><s>repair custom roofs</s><r>ремонт индивидуальной крыши</r></e>
+  <e k="D" t="WorkGiverDef" key="SolarWeb-Stratum-RepairCustomRoof.verb"><s>repair roof</s><r>ремонт крыши</r></e>
+  <e k="D" t="WorkGiverDef" key="SolarWeb-Stratum-SmoothRoof.gerund"><s>smoothing roof</s><r>сглаживание крыши</r></e>
+  <e k="D" t="WorkGiverDef" key="SolarWeb-Stratum-SmoothRoof.label"><s>smooth stone roofs</s><r>гладкие каменные крыши</r></e>
+  <e k="D" t="WorkGiverDef" key="SolarWeb-Stratum-SmoothRoof.verb"><s>smooth roof</s><r>гладкая крыша</r></e>
+  <e k="K" key="MustPlaceOnRoof"><s>Must be placed on a roof tile.</s><r>Необходимо разместить на черепичной крыше.</r></e>
+  <e k="K" key="RoofAttachmentNotSupported"><s>Roof does not support this attachment type.</s><r>Крыша не поддерживает этот тип крепления.</r></e>
+  <e k="K" key="ShowRoofBuildingsToggleButton"><s>Toggle visibility of roof-attached buildings.</s><r>Переключить видимость зданий, прикрепленных к крышам.</r></e>
+  <e k="K" key="SolarWeb_Stratum_ActiveProgram"><s>Active Program: {0}</s><r>Активная программа: {0}</r></e>
+  <e k="K" key="SolarWeb_Stratum_AeroponicsMisterBoost"><s>Aeroponics Mister</s><r>Аэропоника Мистер</r></e>
+  <e k="K" key="SolarWeb_Stratum_BroadcastTransmitterDesc"><s>Change the active audio program broadcasted to connected speakers.</s><r>Измените активную аудиопрограмму, транслируемую на подключенные динамики.</r></e>
+  <e k="K" key="SolarWeb_Stratum_CancelSmoothRoof"><s>Cancel smoothing roof</s><r>Отменить сглаживание крыши</r></e>
+  <e k="K" key="SolarWeb_Stratum_CancelSmoothRoofDesc"><s>Cancel the smoothing of this natural stone roof.</s><r>Отмените сглаживание этой крыши из натурального камня.</r></e>
+  <e k="K" key="SolarWeb_Stratum_ConnectedSpeakersCount"><s>Connected speakers: {0}</s><r>Подключенные колонки: {0}</r></e>
+  <e k="K" key="SolarWeb_Stratum_DesignatorSmoothRoof"><s>Smooth stone roof</s><r>Гладкая каменная крыша</r></e>
+  <e k="K" key="SolarWeb_Stratum_DesignatorSmoothRoofDesc"><s>Smooth a rough natural rock roof to improve its beauty.</s><r>Сгладьте грубую крышу из натурального камня, чтобы улучшить ее красоту.</r></e>
+  <e k="K" key="SolarWeb_Stratum_Dust"><s>Dust</s><r>Пыль</r></e>
+  <e k="K" key="SolarWeb_Stratum_DustCoating_Description"><s>Strong atmospheric winds have deposited a heavy layer of dust over the skylights in the {0}, blocking light. They must be cleaned to restore full light transmission.</s><r>Сильный атмосферный ветер нанес тяжелый слой пыли на световые люки в {0}, блокируя свет. Их необходимо очистить для восстановления полноценного светопропускания.</r></e>
+  <e k="K" key="SolarWeb_Stratum_DustCoating_Label"><s>Dust-coated skylights</s><r>Покрытые пылью мансардные окна</r></e>
+  <e k="K" key="SolarWeb_Stratum_MessageMustDesignateNaturalRoof"><s>Must designate a rough natural rock roof.</s><r>Должен обозначать грубую крышу из натурального камня.</r></e>
+  <e k="K" key="SolarWeb_Stratum_Pollen"><s>Pollen</s><r>Пыльца</r></e>
+  <e k="K" key="SolarWeb_Stratum_PollenCoating_Description"><s>A thick wave of seasonal pollen has coated all of the skylights in the {0}, leaving a sticky yellow film that blocks light. They must be cleaned to restore full light transmission.</s><r>Густая волна сезонной пыльцы покрыла все световые люки в {0}, оставив липкую желтую пленку, блокирующую свет. Их необходимо очистить для восстановления полноценного светопропускания.</r></e>
+  <e k="K" key="SolarWeb_Stratum_PollenCoating_Label"><s>Pollen-coated skylights</s><r>Мансардные окна, покрытые пыльцой</r></e>
+  <e k="K" key="SolarWeb_Stratum_Program_Analytical"><s>Analytical</s><r>Аналитический</r></e>
+  <e k="K" key="SolarWeb_Stratum_Program_Calming"><s>Calming</s><r>Успокаивающий</r></e>
+  <e k="K" key="SolarWeb_Stratum_Program_Educational"><s>Educational</s><r>Образовательный</r></e>
+  <e k="K" key="SolarWeb_Stratum_Program_Inspirational"><s>Inspirational</s><r>Вдохновляющий</r></e>
+  <e k="K" key="SolarWeb_Stratum_Program_None"><s>None</s><r>Никто</r></e>
+  <e k="K" key="SolarWeb_Stratum_Program_SleepAid"><s>Sleep Aid</s><r>Помощь во сне</r></e>
+  <e k="K" key="SolarWeb_Stratum_RoofAlreadySmoothed"><s>Already smoothed.</s><r>Уже разгладил.</r></e>
+  <e k="K" key="SolarWeb_Stratum_RotaryTurbineVent_CoolingRate"><s>Current cooling rate: {0}/s</s><r>Текущая скорость охлаждения: {0}/с</r></e>
+  <e k="K" key="SolarWeb_Stratum_RotaryTurbineVent_NoCooling"><s>Current cooling rate: {0}/s (room not warmer than outside)</s><r>Текущая скорость охлаждения: {0}/с (в помещении не теплее, чем снаружи)</r></e>
+  <e k="K" key="SolarWeb_Stratum_RotaryTurbineVent_NoRoom"><s>Current cooling rate: {0}/s (no room or outdoors)</s><r>Текущая скорость охлаждения: {0}/с (без помещения или на открытом воздухе)</r></e>
+  <e k="K" key="SolarWeb_Stratum_Snow"><s>Snow</s><r>Снег</r></e>
+  <e k="K" key="SolarWeb_Stratum_SpeakerConnected"><s>Transmitter Connection: Connected</s><r>Подключение передатчика: подключено</r></e>
+  <e k="K" key="SolarWeb_Stratum_SpeakerDisconnected"><s>Transmitter Connection: Disconnected</s><r>Соединение передатчика: отключено</r></e>
+  <e k="K" key="SolarWeb_Stratum_WindSpeed"><s>Wind speed: {0}</s><r>Скорость ветра: {0}</r></e>
+  <e k="K" key="Stratum_Alert_RoofOnFire"><s>Roof on fire</s><r>Крыша в огне</r></e>
+  <e k="K" key="Stratum_Alert_RoofOnFireDesc"><s>A roof is on fire!</s><r>Крыша горит!</r></e>
+  <e k="K" key="Stratum_AlreadyRemoving"><s>This roof is already being removed.</s><r>Эту крышу уже снимают.</r></e>
+  <e k="K" key="Stratum_BuildRoofDesc"><s>Build a {0}.</s><r>Постройте {0}.</r></e>
+  <e k="K" key="Stratum_CancelRoofRemoval"><s>Cancel roof removal</s><r>Отменить снятие крыши</r></e>
+  <e k="K" key="Stratum_CancelRoofRemovalDesc"><s>Cancel the removal of this roof.</s><r>Отмените снос этой крыши.</r></e>
+  <e k="K" key="Stratum_CancelTransition"><s>Cancel Transition</s><r>Отменить переход</r></e>
+  <e k="K" key="Stratum_CancelTransitionDesc"><s>Halt the canopy transition.</s><r>Остановите переход купола.</r></e>
+  <e k="K" key="Stratum_CannotBuildOverRooftopBuilding"><s>Cannot build on upper level: Occupied by rooftop building below.</s><r>Невозможно строить на верхнем уровне: занято зданием на крыше ниже.</r></e>
+  <e k="K" key="Stratum_CannotPlaceRooftopUnderUpperLevel"><s>Cannot place rooftop building: Covered by upper level floor above.</s><r>Невозможно разместить здание на крыше: оно закрыто верхним этажом.</r></e>
+  <e k="K" key="Stratum_CanopyAwaitingColonist"><s>Waiting for a colonist to operate the console.</s><r>Ожидание колониста для управления консолью.</r></e>
+  <e k="K" key="Stratum_CanopyBlockedCells"><s>{0} panel(s) could not retract: unsupported or bordering open air.</s><r>{0} панель(и) не может быть убрана: не поддерживается или граничит с открытым воздухом.</r></e>
+  <e k="K" key="Stratum_CanopyClosing"><s>Closing</s><r>Закрытие</r></e>
+  <e k="K" key="Stratum_CanopyClosingSlowed"><s>Closing (Slowed: {0}%)</s><r>Закрытие (Замедлено: {0}%)</r></e>
+  <e k="K" key="Stratum_CanopyExtended"><s>Extended</s><r>Расширенный</r></e>
+  <e k="K" key="Stratum_CanopyIdle"><s>Idle</s><r>Праздный</r></e>
+  <e k="K" key="Stratum_CanopyNoCells"><s>No retractable roof connected</s><r>Раздвижная крыша не подключена</r></e>
+  <e k="K" key="Stratum_CanopyNoPower"><s>No power</s><r>Нет мощности</r></e>
+  <e k="K" key="Stratum_CanopyOpening"><s>Opening</s><r>Открытие</r></e>
+  <e k="K" key="Stratum_CanopyOpeningSlowed"><s>Opening (Slowed: {0}%)</s><r>Открытие (Замедлено: {0}%)</r></e>
+  <e k="K" key="Stratum_CanopyPartiallyRetracted"><s>Partially Retracted</s><r>Частично втянут</r></e>
+  <e k="K" key="Stratum_CanopyPausedNoPower"><s>Paused (No power)</s><r>Приостановлено (нет питания)</r></e>
+  <e k="K" key="Stratum_CanopyRetracted"><s>Retracted</s><r>Втянут</r></e>
+  <e k="K" key="Stratum_CanopyStatus"><s>Canopy Status: {0}</s><r>Статус купола: {0}</r></e>
+  <e k="K" key="Stratum_CanopyStyle"><s>Retraction Style: {0}</s><r>Стиль втягивания: {0}</r></e>
+  <e k="K" key="Stratum_CanopySwitchedOff"><s>Switched off</s><r>Выключено</r></e>
+  <e k="K" key="Stratum_CloseCanopy"><s>Close Canopy</s><r>Закрыть навес</r></e>
+  <e k="K" key="Stratum_CloseCanopyDesc"><s>Extend the roof canopy in this room.</s><r>Расширьте навес крыши в этой комнате.</r></e>
+  <e k="K" key="Stratum_ConnectedTiles"><s>Connected Tiles: {0}</s><r>Связанные плитки: {0}</r></e>
+  <e k="K" key="Stratum_ConstructionProgress"><s>Construction progress: {0}</s><r>Ход строительства: {0}</r></e>
+  <e k="K" key="Stratum_GreenhouseGazingReport"><s>contemplating the plants and sky under the glass</s><r>созерцая растения и небо под стеклом</r></e>
+  <e k="K" key="Stratum_GreenhouseGazingReportTogether"><s>contemplating the plants and sky under the glass with {0}</s><r>созерцая растения и небо под стеклом с {0}</r></e>
+  <e k="K" key="Stratum_GreenhouseGazingReportTogether2"><s>contemplating the plants and sky under the glass with {0} and {1}</s><r>созерцание растений и неба под стеклом с {0} и {1}</r></e>
+  <e k="K" key="Stratum_GreenhouseGazingReportTogether3"><s>contemplating the plants and sky under the glass with {0}, {1}, and {2}</s><r>созерцание растений и неба под стеклом с помощью {0}, {1} и {2}</r></e>
+  <e k="K" key="Stratum_ModSettings_Category_Gameplay"><s>Gameplay Mechanics</s><r>Механика игрового процесса</r></e>
+  <e k="K" key="Stratum_ModSettings_Category_Graphics"><s>Graphics &amp; Performance</s><r>Графика и производительность</r></e>
+  <e k="K" key="Stratum_ModSettings_Category_Skylights"><s>Skylight Coatings</s><r>Покрытия для мансардных окон</r></e>
+  <e k="K" key="Stratum_ModSettings_DirtGraphicsDisabled_Desc"><s>Dirt coatings and floor shadows are disabled.</s><r>Грязевые покрытия и тени на полу отключены.</r></e>
+  <e k="K" key="Stratum_ModSettings_DirtGraphicsEnabled_Desc"><s>Render dirt overlay coatings on skylights and their shadows on the floor.</s><r>Рендеринг грязевых покрытий на мансардных окнах и их теней на полу.</r></e>
+  <e k="K" key="Stratum_ModSettings_DropPodInterceptionDisabled_Desc"><s>Drop pods and skyfallers will ignore buildable roofs and land normally.</s><r>Десантные капсулы и скайфоллеры игнорируют сборные крыши и приземляются нормально.</r></e>
+  <e k="K" key="Stratum_ModSettings_DropPodInterceptionEnabled_Desc"><s>High-integrity buildable roofs will block and redirect incoming drop pods and skyfallers (like meteorites and spaceship debris) to prevent them from landing directly inside your rooms.</s><r>Высоконадежные сборные крыши будут блокировать и перенаправлять приближающиеся десантные капсулы и небесные тела (например, метеориты и обломки космических кораблей), не допуская их приземления прямо в ваши комнаты.</r></e>
+  <e k="K" key="Stratum_ModSettings_EnableDirtGraphics"><s>Render dirt details</s><r>Рендеринг деталей грязи</r></e>
+  <e k="K" key="Stratum_ModSettings_EnableDropPodInterception"><s>Enable drop pod interception</s><r>Включить перехват десантных капсул</r></e>
+  <e k="K" key="Stratum_ModSettings_EnableLightningStrikesTargetRoofs"><s>Lightning strikes target roofs</s><r>Молния ударила в целевые крыши</r></e>
+  <e k="K" key="Stratum_ModSettings_EnablePollenGraphics"><s>Render pollen details</s><r>Отобразить детали пыльцы</r></e>
+  <e k="K" key="Stratum_ModSettings_EnableRoofDamageScratches"><s>Render roof damage scratches</s><r>Рендеринг царапин на крыше</r></e>
+  <e k="K" key="Stratum_ModSettings_EnableRoofFires"><s>Enable roof fires</s><r>Включить пожары на крыше</r></e>
+  <e k="K" key="Stratum_ModSettings_EnableRoofLightningExplosions"><s>Roof lightning explosions</s><r>Взрывы молний на крыше</r></e>
+  <e k="K" key="Stratum_ModSettings_EnableSkylightCoating"><s>Enable skylight dirt &amp; snow</s><r>Включить грязь и снег в крыше</r></e>
+  <e k="K" key="Stratum_ModSettings_EnableSkylightLighting"><s>Enable skylight lighting</s><r>Включить потолочное освещение</r></e>
+  <e k="K" key="Stratum_ModSettings_EnableSkylightShadows"><s>Enable skylight floor shadows</s><r>Включить тени от пола в мансардном окне</r></e>
+  <e k="K" key="Stratum_ModSettings_EnableSnowGraphics"><s>Render snow details</s><r>Рендеринг деталей снега</r></e>
+  <e k="K" key="Stratum_ModSettings_LightningStrikesTargetRoofsDisabled_Desc"><s>Lightning strikes will only target completely unroofed areas.</s><r>Удары молний поражают только полностью незакрытые помещения.</r></e>
+  <e k="K" key="Stratum_ModSettings_LightningStrikesTargetRoofsEnabled_Desc"><s>Lightning strikes can target cells covered by roofs.</s><r>Удары молний могут поражать ячейки, покрытые крышами.</r></e>
+  <e k="K" key="Stratum_ModSettings_PollenGraphicsDisabled_Desc"><s>Pollen coatings and floor shadows are disabled.</s><r>Покрытия пыльцы и тени на полу отключены.</r></e>
+  <e k="K" key="Stratum_ModSettings_PollenGraphicsEnabled_Desc"><s>Render pollen overlay coatings on skylights and their shadows on the floor.</s><r>Отобразите наложение пыльцы на мансардных окнах и их тени на полу.</r></e>
+  <e k="K" key="Stratum_ModSettings_RoofDamageScratchesDisabled_Desc"><s>Damaged roofs will not display scratch visual overlays.</s><r>Поврежденные крыши не будут отображать визуальные наложения царапин.</r></e>
+  <e k="K" key="Stratum_ModSettings_RoofDamageScratchesEnabled_Desc"><s>Render scratches overlay on damaged roofs.</s><r>Рендеринг царапин на поврежденных крышах.</r></e>
+  <e k="K" key="Stratum_ModSettings_RoofFiresDisabled_Description"><s>Roofs will not catch on fire, and fires will not be able to spread to roofs.</s><r>Крыши не загорятся, и огонь не сможет распространиться на крышу.</r></e>
+  <e k="K" key="Stratum_ModSettings_RoofFiresEnabled_Description"><s>Fires will be able to spread to roofs and ignite them, and roof fires will be able to spread to other roofs.</s><r>Пожар сможет распространиться на крыши и воспламенить их, а пожар на крыше сможет распространиться на другие крыши.</r></e>
+  <e k="K" key="Stratum_ModSettings_RoofLightningExplosionsDisabled_Desc"><s>Lightning strikes hitting a roof will not cause rooftop explosions or fires.</s><r>Удары молнии, поражающие крышу, не вызывают взрывов или пожаров на крыше.</r></e>
+  <e k="K" key="Stratum_ModSettings_RoofLightningExplosionsEnabled_Desc"><s>Lightning strikes hitting a roof will cause a rooftop explosion and fire.</s><r>Удары молнии, попавшие в крышу, вызовут взрыв на крыше и пожар.</r></e>
+  <e k="K" key="Stratum_ModSettings_SkylightCoatingDisabled_Desc"><s>Skylights will remain perfectly clean, allowing maximum light passage indefinitely.</s><r>Мансардные окна останутся идеально чистыми, обеспечивая максимальное прохождение света в течение неопределенного времени.</r></e>
+  <e k="K" key="Stratum_ModSettings_SkylightCoatingEnabled_Desc"><s>Skylights will passively accumulate dirt, pollen, and snow over time, reducing light transmission.</s><r>Мансардные окна со временем пассивно накапливают грязь, пыльцу и снег, уменьшая светопропускание.</r></e>
+  <e k="K" key="Stratum_ModSettings_SkylightCoatingLightPenalty"><s>Coating light penalty: {0}</s><r>Штраф за световое покрытие: {0}</r></e>
+  <e k="K" key="Stratum_ModSettings_SkylightCoatingLightPenalty_Desc"><s>How much of a skylight's dirt, pollen, and snow actually blocks light. At 0% a coating is purely cosmetic: it still builds up and can still be cleaned, but plants below never notice it. At 50% a fully filthy panel loses half its light. At 100% a coating blocks light one-for-one, which is harsh on crops, because plants only use the brightest half of the light range and so lose closer to two points of growth rate per point of dirt.</s><r>Какая часть грязи, пыльцы и снега в потолочном люке фактически блокирует свет. При 0% покрытие носит чисто косметический характер: оно все еще накапливается и его еще можно очистить, но растения ниже этого не замечают. При 50% полностью грязная панель теряет половину своего света. При 100% покрытии блокируется свет один к одному, что вредно для сельскохозяйственных культур, поскольку растения используют только самую яркую половину светового диапазона и, таким образом, теряют примерно два пункта скорости роста на единицу загрязнения.</r></e>
+  <e k="K" key="Stratum_ModSettings_SkylightDirtAccumulationRate"><s>Skylight dirt accumulation rate: {0}</s><r>Скорость накопления грязи в просвете: {0}</r></e>
+  <e k="K" key="Stratum_ModSettings_SkylightLightingDisabled_Desc"><s>Skylight lighting and glow pools are disabled.</s><r>Мансардное освещение и светящиеся бассейны отключены.</r></e>
+  <e k="K" key="Stratum_ModSettings_SkylightLightingEnabled_Desc"><s>Natural light passes through skylights visually with light pools and floor illumination.</s><r>Естественный свет визуально проходит через мансардные окна со световыми лужами и подсветкой пола.</r></e>
+  <e k="K" key="Stratum_ModSettings_SkylightShadowsDisabled_Desc"><s>Dynamic floor shadows under skylights are disabled.</s><r>Динамические тени пола под мансардными окнами отключены.</r></e>
+  <e k="K" key="Stratum_ModSettings_SkylightShadowsEnabled_Desc"><s>Dynamic floor shadows are cast under skylights by dirt, pollen, and snow coatings.</s><r>Динамические тени от пола под мансардными окнами отбрасываются грязью, пыльцой и снегом.</r></e>
+  <e k="K" key="Stratum_ModSettings_SkylightTransmission"><s>Skylight light transmission: {0}</s><r>Светопропускание мансардного окна: {0}</r></e>
+  <e k="K" key="Stratum_ModSettings_SkylightTransmission_Desc"><s>Scales how much light every skylight lets through, before any dirt is applied. At 100% each panel uses its own transparency, so clearer panels stay better than cheap ones. Past about 115% every glass panel reaches fully transparent and that difference disappears, so set it there if you want skylights to be as good as open sky.</s><r>Масштабирует, сколько света пропускает каждое окно в крыше, прежде чем будет нанесена грязь. При значении 100% каждая панель использует собственную прозрачность, поэтому более четкие панели остаются лучше, чем дешевые. При достижении примерно 115% каждая стеклянная панель становится полностью прозрачной, и эта разница исчезает, поэтому установите это значение, если вы хотите, чтобы световые люки были такими же хорошими, как открытое небо.</r></e>
+  <e k="K" key="Stratum_ModSettings_SnowGraphicsDisabled_Desc"><s>Snow coatings and floor shadows are disabled.</s><r>Снежные покрытия и тени на полу отключены.</r></e>
+  <e k="K" key="Stratum_ModSettings_SnowGraphicsEnabled_Desc"><s>Render snow overlay coatings on roofs/skylights and their shadows on the floor.</s><r>Рендеринг снежных покрытий на крышах/световых люках и их теней на полу.</r></e>
+  <e k="K" key="Stratum_OpenCanopy"><s>Open Canopy</s><r>Открытый навес</r></e>
+  <e k="K" key="Stratum_OpenCanopyDesc"><s>Retract the roof canopy in this room.</s><r>Уберите навес крыши в этой комнате.</r></e>
+  <e k="K" key="Stratum_ReconnectRoofNet"><s>Reconnect Roof Net</s><r>Подсоединить сетку на крыше</r></e>
+  <e k="K" key="Stratum_ReconnectRoofNetDesc"><s>Cycle through available power networks for the connected radiator roofs.</s><r>Переключите доступные сети электропитания для подключенных крыш радиаторов.</r></e>
+  <e k="K" key="Stratum_Roof"><s>roof</s><r>крыша</r></e>
+  <e k="K" key="Stratum_RoofFrameLabel"><s>{0} frame</s><r>{0} кадр</r></e>
+  <e k="K" key="Stratum_SelectCanopyStyle"><s>Retraction Style</s><r>Стиль втягивания</r></e>
+  <e k="K" key="Stratum_SelectCanopyStyleDesc"><s>Configure how the retractable roof panels open and close.</s><r>Настройте, как открываются и закрываются выдвижные панели крыши.</r></e>
+  <e k="K" key="Stratum_SolarEfficiency"><s>Solar efficiency</s><r>Солнечная эффективность</r></e>
+  <e k="K" key="Stratum_SolarPower_Cell"><s>Power - Cell: {0}W / {1}W</s><r>Мощность — ячейка: {0}Вт / {1}Вт</r></e>
+  <e k="K" key="Stratum_SolarPower_Grid"><s>Power - Grid: {0}W / {1}W</s><r>Мощность — сеть: {0}Вт / {1}Вт</r></e>
+  <e k="K" key="Stratum_Style_ConsoleRadial"><s>Console Radial</s><r>Консоль Радиальная</r></e>
+  <e k="K" key="Stratum_Style_ConsoleRadial_Desc"><s>Retracts panels in outward rings starting from the console.</s><r>Убирает панели во внешних кольцах, начиная с консоли.</r></e>
+  <e k="K" key="Stratum_Style_Iris"><s>Iris (Concentric)</s><r>Ирис (концентрический)</r></e>
+  <e k="K" key="Stratum_Style_Iris_Desc"><s>Retracts from the room center outward in concentric rings.</s><r>Выдвигается из центра комнаты наружу концентрическими кольцами.</r></e>
+  <e k="K" key="Stratum_Style_LinearX"><s>Linear Sweep (West to East)</s><r>Линейная развертка (с запада на восток)</r></e>
+  <e k="K" key="Stratum_Style_LinearX_Desc"><s>Retracts panels sequentially from West to East across the ceiling.</s><r>Убирает панели последовательно с запада на восток по потолку.</r></e>
+  <e k="K" key="Stratum_Style_LinearZ"><s>Linear Sweep (South to North)</s><r>Линейная развертка (с юга на север)</r></e>
+  <e k="K" key="Stratum_Style_LinearZ_Desc"><s>Retracts panels sequentially from South to North across the ceiling.</s><r>Убирает панели последовательно с юга на север по потолку.</r></e>
+  <e k="K" key="Stratum_Style_Quadrant"><s>Quadrant (4-Way Split)</s><r>Квадрант (4-стороннее разделение)</r></e>
+  <e k="K" key="Stratum_Style_Quadrant_Desc"><s>Divides into four quadrants retracting outward to the outer corners.</s><r>Делится на четыре квадранта, убирающихся наружу к внешним углам.</r></e>
+  <e k="K" key="Stratum_Style_SplitX"><s>Split X (East / West)</s><r>Сплит X (Восток/Запад)</r></e>
+  <e k="K" key="Stratum_Style_SplitX_Desc"><s>Divides down the middle and retracts outward toward the East and West walls.</s><r>Разделяется посередине и убирается наружу к восточной и западной стенам.</r></e>
+  <e k="K" key="Stratum_Style_SplitY"><s>Split Y (North / South)</s><r>Разделение Y (Север / Юг)</r></e>
+  <e k="K" key="Stratum_Style_SplitY_Desc"><s>Divides down the middle and retracts outward toward the North and South walls.</s><r>Делится посередине и убирается наружу к северной и южной стенкам.</r></e>
+  <e k="K" key="Stratum_TransitionPower"><s>Transition Power: {0} W</s><r>Переходная мощность: {0} Вт</r></e>
+  <e k="K" key="Stratum_TransitionPowerThrottled"><s>Transition Power: {0} W / {1} W</s><r>Переходная мощность: {0} Вт / {1} Вт</r></e>
+  <e k="K" key="Stratum_Transparency"><s>Transparency</s><r>Прозрачность</r></e>
+</AutoTranslateCache>
