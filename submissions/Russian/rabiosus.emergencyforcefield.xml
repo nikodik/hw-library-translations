@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="rabiosus.emergencyforcefield" name="Emergency Force Field" language="Russian" version="1">
+  <e k="D" t="GravshipComponentTypeDef" key="EFF_ForceFieldEmitter.label"><s>emergency force field emitter</s><r>излучатель аварийного силового поля</r></e>
+  <e k="D" t="RoofDef" key="EFF_ForceFieldRoof.label"><s>force field roof</s><r>крыша силового поля</r></e>
+  <e k="D" t="TerrainDef" key="EFF_ForceFieldDeck.description"><s>An emergency force field spanning a hole in the deck. It prevents air from escaping and is solid enough to walk on. The field collapses if its energy supply is exhausted.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Emergency Force Field&lt;/color&gt;&lt;/i&gt;</s><r>Аварийное силовое поле, охватывающее дыру в палубе. Он предотвращает утечку воздуха и достаточно прочен, чтобы по нему можно было ходить. Поле разрушается, если его запас энергии исчерпан.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Поле Чрезвычайной Силы&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="TerrainDef" key="EFF_ForceFieldDeck.label"><s>force field deck</s><r>колода силового поля</r></e>
+  <e k="D" t="ThingDef" key="EFF_ForceFieldBarrier.description"><s>A glowing force field sealing a breach in the hull. It keeps air inside and blocks both movement and projectiles. Absorbing damage drains energy from the ship's field emitters.
+
+The field dissipates once the breach is repaired or its energy supply is exhausted.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Emergency Force Field&lt;/color&gt;&lt;/i&gt;</s><r>Светящееся силовое поле закрывало брешь в корпусе. Он удерживает воздух внутри и блокирует движение и снаряды. Поглощение повреждений истощает энергию полевых излучателей корабля.
+
+Поле рассеивается после устранения нарушения или исчерпания запаса энергии.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Поле чрезвычайной ситуации&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="EFF_ForceFieldBarrier.label"><s>force field wall</s><r>стена силового поля</r></e>
+  <e k="D" t="ThingDef" key="EFF_ForceFieldEmitter.description"><s>An emergency system that projects airtight force fields across breaches in a gravship's hull. In space, the emitter instantly seals gaps left by destroyed walls, doors, roofs and deck sections, keeping the remaining air inside while the crew makes repairs.
+
+Each emitter draws energy from an internal capacitor. Emitters linked to the same grav engine work together to sustain the fields. Their capacitors can only recharge while the ship has no active fields.
+
+A fully charged emitter can sustain up to 24 cells of force field for half a day. Absorbing damage drains the capacitor faster.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Emergency Force Field&lt;/color&gt;&lt;/i&gt;</s><r>Аварийная система, которая создает герметичные силовые поля через бреши в корпусе грави-корабля. В космосе излучатель мгновенно заделывает щели, оставленные разрушенными стенами, дверями, крышами и секциями палубы, удерживая оставшийся воздух внутри, пока экипаж занимается ремонтом.
+
+Каждый излучатель черпает энергию из внутреннего конденсатора. Эмиттеры, подключенные к одному и тому же гравитационному двигателю, работают вместе, чтобы поддерживать поля. Их конденсаторы могут перезаряжаться только тогда, когда на корабле нет активных полей.
+
+ Полностью заряженный эмиттер может выдерживать до 24 ячеек силового поля в течение полдня. Поглощение урона истощает конденсатор быстрее.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Аварийное силовое поле&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="EFF_ForceFieldEmitter.label"><s>emergency force field emitter</s><r>излучатель аварийного силового поля</r></e>
+  <e k="K" key="EFF_AutoDeploy"><s>Auto deploy on ship</s><r>Автоматическое развертывание на корабле</r></e>
+  <e k="K" key="EFF_AutoDeploy_Desc"><s>Automatically seal breaches anywhere on this gravship. Turning this off leaves existing fields in place.</s><r>Автоматически заделывайте бреши в любом месте этого гравилета. Отключение этого параметра оставляет существующие поля на месте.</r></e>
+  <e k="K" key="EFF_CapacitorCooldown"><s>Capacitor drained, cooling down: {0} left (no charging or deploying)</s><r>Конденсатор разряжен, остывает: осталось {0} (без зарядки и развертывания)</r></e>
+  <e k="K" key="EFF_Dismiss"><s>Dismiss field</s><r>Закрыть поле</r></e>
+  <e k="K" key="EFF_DismissAll"><s>Dismiss ship fields</s><r>Удалить поля корабля</r></e>
+  <e k="K" key="EFF_DismissAll_Desc"><s>Remove every wall, roof and deck field on this gravship. Air will escape through any remaining breaches.</s><r>Удалите все стены, крышу и палубу этого корабля. Воздух выйдет через оставшиеся отверстия.</r></e>
+  <e k="K" key="EFF_Dismiss_Desc"><s>Remove this field. Air will escape if the breach is still open.</s><r>Удалите это поле. Воздух выйдет, если брешь все еще открыта.</r></e>
+  <e k="K" key="EFF_EmpDisabled"><s>Charging disabled by EMP: {0} left</s><r>Зарядка отключена ЭМИ: осталось {0}</r></e>
+  <e k="K" key="EFF_FieldsActive"><s>Ship fields {0} / {1} · Available charge {2}</s><r>Поля доставки {0} / {1} · Доступная плата {2}</r></e>
+  <e k="K" key="EFF_GizmoCapacitor"><s>Field capacitor</s><r>Полевой конденсатор</r></e>
+  <e k="K" key="EFF_GizmoCapacitor_Tip"><s>Powered emitters on this gravship need at least 600 units of charge between them to deploy new fields. Charging resumes when the last field dissipates.
+
+If capacity falls, the emitters keep wall fields active first, followed by deck fields and then roof fields.
+
+{0}</s><r>Для создания новых полей мощным излучателям этого гравилета требуется не менее 600 единиц заряда. Зарядка возобновляется, когда рассеивается последнее поле.
+
+Если мощность падает, эмиттеры сначала поддерживают активными поля стен, затем поля палубы, а затем поля крыши.
+
+{0}</r></e>
+  <e k="K" key="EFF_NoEngine"><s>Not linked to a grav engine.</s><r>Не связан с гравитационным двигателем.</r></e>
+</AutoTranslateCache>
