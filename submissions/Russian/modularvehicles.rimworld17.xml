@@ -1,0 +1,1581 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="modularvehicles.rimworld17" name="Modular Vehicles Framework" language="Russian" version="1">
+  <e k="D" t="JobDef" key="MV_InstallVehiclePart.reportString"><s>installing TargetB into TargetA.</s><r>установка TargetB в TargetA.</r></e>
+  <e k="D" t="JobDef" key="MV_LoadMountWeapon.reportString"><s>mounting weapon TargetB onto TargetA.</s><r>установка оружия TargetB на TargetA.</r></e>
+  <e k="D" t="JobDef" key="MV_RefuelModularVehicle.reportString"><s>refueling TargetA.</s><r>заправка TargetA.</r></e>
+  <e k="D" t="JobDef" key="MV_RemoveVehiclePart.reportString"><s>removing part from TargetA.</s><r>удаление части из TargetA.</r></e>
+  <e k="D" t="JobDef" key="MV_RetrofitVehiclePart.reportString"><s>retrofitting TargetA.</s><r>дооснащение TargetA.</r></e>
+  <e k="D" t="ThingDef" key="MV_ArmoredRunFlatWheel.description"><s>A wheel with an armored rim and reinforced tire sidewalls. It withstands hard knocks and supports heavier loads on rough ground, at the cost of slightly higher rolling resistance.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Колесо с армированным ободом и усиленными боковинами покрышек. Он выдерживает сильные удары и выдерживает более тяжелые нагрузки на неровной поверхности за счет немного более высокого сопротивления качению.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортного средства&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="MV_ArmoredRunFlatWheel.label"><s>armored run-flat wheel</s><r>бронированное колесо Run-Flat</r></e>
+  <e k="D" t="ThingDef" key="MV_ElectricMotor.label"><s>vehicle electric motor</s><r>электродвигатель автомобиля</r></e>
+  <e k="D" t="ThingDef" key="MV_Kit_CargoRack.description"><s>A reinforced roof rack with tie-down points for bulky cargo. It increases carrying capacity and uses the same roof mounts as the modular passenger cabin.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Усиленный багажник на крыше с точками крепления для крупногабаритного груза. Он увеличивает грузоподъемность и использует те же крепления на крыше, что и модульная пассажирская кабина.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортного средства&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="MV_Kit_CargoRack.label"><s>heavy modular cargo rack</s><r>тяжелая модульная грузовая стойка</r></e>
+  <e k="D" t="ThingDef" key="MV_Kit_ExternalFuelPods.description"><s>A set of auxiliary tanks plumbed into the main fuel line. They add 95 L of base fuel capacity, allowing longer trips between refueling stops.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Комплект вспомогательных баков подсоединен к основному топливопроводу. Они добавляют 95 л базового запаса топлива, что позволяет совершать более длительные поездки между остановками для дозаправки.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортного средства&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="MV_Kit_ExternalFuelPods.label"><s>external auxiliary fuel pods</s><r>внешние вспомогательные топливные блоки</r></e>
+  <e k="D" t="ThingDef" key="MV_Kit_FrontArmorPlate.description"><s>A thick slab of welded glacis armor bolted across the front of a land vehicle. Up to 5 layers can be stacked on the nose to shrug off heavy mechanoid fire head-on, at the cost of massive dead weight and sharply reduced speed. Side and rear armor gain minimal benefit, so keep your front facing the threat.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Толстая плита сварной лобовой брони прикручена к передней части наземной машины. На носовую часть можно уложить до 5 слоев, чтобы отразить сильный огонь механоидов в лоб, ценой огромного собственного веса и резкого снижения скорости. Боковая и задняя броня получают минимальную выгоду, поэтому держите переднюю часть лицом к угрозе.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортных средств&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="MV_Kit_FrontArmorPlate.label"><s>front bolt-on armor plate</s><r>передний бронелист на болтах</r></e>
+  <e k="D" t="ThingDef" key="MV_Kit_HeavyBumper.description"><s>A reinforced bumper that bolts to the front of a land vehicle. It adds armor and deals more damage to whatever the vehicle rams.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Усиленный бампер, крепящийся к передней части наземного транспортного средства. Он добавляет броню и наносит больше урона всему, что таранит машина.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная система транспортных средств&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="MV_Kit_HeavyBumper.label"><s>heavy-duty ram bumper</s><r>сверхпрочный бампер</r></e>
+  <e k="D" t="ThingDef" key="MV_Kit_HeavySkirtArmor.description"><s>Thick armor plates hang along the sides of the hull, shielding exposed equipment and improving protection against sharp and blunt attacks. The plates add considerable weight.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Толстые броневые листы свисают по бокам корпуса, защищая открытое оборудование и улучшая защиту от резких и тупых атак. Пластины значительно увеличивают вес.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортного средства&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="MV_Kit_HeavySkirtArmor.label"><s>heavy skirt armor kit</s><r>комплект брони тяжелой юбки</r></e>
+  <e k="D" t="ThingDef" key="MV_Kit_LightweightHull.description"><s>Light composite panels replace heavier sections of the hull. The lighter vehicle accelerates faster and uses less fuel, but offers less protection against sharp and blunt attacks.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Легкие композитные панели заменяют более тяжелые секции корпуса. Более легкий автомобиль ускоряется быстрее и потребляет меньше топлива, но обеспечивает меньшую защиту от резких и тупых атак.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортных средств&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="MV_Kit_LightweightHull.label"><s>lightweight composite hull kit</s><r>комплект облегченного композитного корпуса</r></e>
+  <e k="D" t="ThingDef" key="MV_Kit_ModularCabin.description"><s>A bolt-on cabin with two padded passenger seats. It takes up space otherwise available for cargo and shares its roof mounts with the cargo rack.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Кабина с болтовым креплением и двумя мягкими пассажирскими сиденьями. Он занимает пространство, доступное для груза, и размещается на крыше совместно с грузовым багажником.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортного средства&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="MV_Kit_ModularCabin.label"><s>modular passenger cabin</s><r>модульная пассажирская кабина</r></e>
+  <e k="D" t="ThingDef" key="MV_Kit_PressurizedCabin.description"><s>A sealed multi-row passenger cabin designed for cargo aircraft, armored transports, and heavy haulers. Adds six extra seats at the cost of substantial cargo space and shares its roof mount with the cargo rack and standard passenger cabin.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Герметичный многорядный пассажирский салон, предназначенный для грузовых самолетов, бронетранспортеров и тяжеловозов. Добавляет шесть дополнительных сидений за счет значительного грузового пространства и разделяет крепление на крыше с грузовым багажником и стандартной пассажирской кабиной.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортного средства&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="MV_Kit_PressurizedCabin.label"><s>pressurized troop cabin kit</s><r>комплект герметичной боевой кабины</r></e>
+  <e k="D" t="ThingDef" key="MV_Kit_RacingSpoiler.description"><s>A rear spoiler shaped to direct airflow over a land vehicle. It improves grip at speed and lets the vehicle travel faster both locally and on the world map.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Задний спойлер, предназначенный для направления воздушного потока над наземным транспортным средством. Это улучшает сцепление на скорости и позволяет автомобилю двигаться быстрее как на местном уровне, так и на карте мира.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная система транспортных средств&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="MV_Kit_RacingSpoiler.label"><s>racing aero spoiler</s><r>гоночный аэродинамический спойлер</r></e>
+  <e k="D" t="ThingDef" key="MV_OffRoadSuspension.description"><s>Long-travel springs and reinforced mounts help the wheels stay in contact with uneven ground. This heavy suspension carries larger loads and makes travel easier over rough terrain and through snow.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Пружины с длинным ходом и усиленные опоры помогают колесам оставаться в контакте с неровной поверхностью. Эта тяжелая подвеска выдерживает большие нагрузки и облегчает передвижение по пересеченной местности и снегу.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортного средства&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="MV_OffRoadSuspension.label"><s>off-road vehicle suspension</s><r>подвеска внедорожника</r></e>
+  <e k="D" t="ThingDef" key="MV_PerformanceTire.label"><s>performance vehicle tire</s><r>шина для автомобиля с высокими эксплуатационными характеристиками</r></e>
+  <e k="D" t="ThingDef" key="MV_RacingSuspension.description"><s>Short, stiff springs keep the vehicle level through fast turns. The suspension favors speed and grip on paved roads at the expense of carrying capacity and off-road handling.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Короткие, жесткие пружины удерживают автомобиль ровно во время быстрых поворотов. Подвеска способствует повышению скорости и сцепления с дорогой с твердым покрытием в ущерб грузоподъемности и управляемости на бездорожье.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортного средства&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="MV_RacingSuspension.label"><s>racing vehicle suspension</s><r>подвеска гоночного автомобиля</r></e>
+  <e k="D" t="ThingDef" key="MV_SolarGeneratorModule.label"><s>vehicle solar generator module</s><r>модуль солнечного генератора автомобиля</r></e>
+  <e k="D" t="ThingDef" key="MV_TurretKit_Autocannon.description"><s>A 20 mm autocannon with a heavy turret ring and recoil mechanism. Its wide base needs more hull space than a machine gun mount.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>20-мм автопушка с тяжелым подбашенным кольцом и противооткатным механизмом. Его широкая база требует больше места в корпусе, чем пулеметная установка.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортного средства&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="MV_TurretKit_Autocannon.label"><s>20mm vehicle autocannon turret kit</s><r>Комплект турельной установки с 20-мм автомобильной автопушкой</r></e>
+  <e k="D" t="ThingDef" key="MV_TurretKit_CoaxialMG.description"><s>A compact armored ball-mount and 7.62mm coaxial machine gun with side ammunition feed. Lightweight enough to mount beside main cannons or on armored vehicle glacis plates.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Компактная бронированная шаровая установка и спаренный 7,62-мм пулемет с боковой подачей боеприпасов. Достаточно легкий, чтобы его можно было установить рядом с главными пушками или на лобовых пластинах бронетехники.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортного средства&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="MV_TurretKit_CoaxialMG.label"><s>coaxial vehicle machine gun kit</s><r>комплект спаренного автомобильного пулемета</r></e>
+  <e k="D" t="ThingDef" key="MV_TurretKit_Flamer.description"><s>A short-range incendiary projector with a fuel feed and rotating mount. Keep friendly units clear of the firing arc.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Зажигательный прожектор ближнего действия с подачей топлива и вращающейся установкой. Держите дружественные отряды подальше от зоны обстрела.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортных средств&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="MV_TurretKit_Flamer.label"><s>vehicle flamethrower turret kit</s><r>комплект огнеметной башни автомобиля</r></e>
+  <e k="D" t="ThingDef" key="MV_TurretKit_HeavyMG.description"><s>A reinforced swivel mount, belt feed and heavy machine gun. Assign a gunner to provide sustained fire from the vehicle.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Усиленная поворотная установка, ленточное питание и крупнокалиберный пулемет. Назначьте наводчика для обеспечения непрерывного огня из машины.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортных средств&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="MV_TurretKit_HeavyMG.label"><s>heavy vehicle machine gun turret kit</s><r>комплект пулеметной башни для тяжелой машины</r></e>
+  <e k="D" t="ThingDef" key="MV_TurretKit_ManualWeaponMount.description"><s>A rotating pintle cradle and belted ammo hopper that accepts almost any handheld ranged weapon—preserving weapon quality and modular weapon attachments while expanding vehicle magazine capacity (2x, min 24 rounds). Operated by an exposed crew member who leans out to aim and can duck back inside when under fire.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Вращающаяся подставка для цапфы и бункер для боеприпасов с ремнем, в который можно разместить практически любое ручное оружие дальнего боя, сохраняя качество оружия и модульные крепления для оружия, одновременно увеличивая емкость автомобильного магазина (2x, минимум 24 патрона). Управляется незащищенным членом экипажа, который высовывается, чтобы прицелиться, и может нырнуть внутрь, когда находится под огнем.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Конструкция модульного транспортного средства&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="MV_TurretKit_ManualWeaponMount.label"><s>universal vehicle gun mount (exposed)</s><r>универсальная автомобильная артиллерийская установка (открытая)</r></e>
+  <e k="D" t="ThingDef" key="MV_TurretKit_Mortar.description"><s>A reinforced barrel and a wide rotating base for a vehicle mortar. Leave room on the hull for the mount and carry shells for the crew to load.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Усиленный ствол и широкая вращающаяся база для автомобильного миномета. Оставьте в корпусе место для крепления и переноски снарядов для загрузки экипажа.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортного средства&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="MV_TurretKit_Mortar.label"><s>vehicle mortar turret kit</s><r>комплект минометной башни для автомобиля</r></e>
+  <e k="D" t="ThingDef" key="MV_TurretKit_NoseCannon.description"><s>A streamlined chin-mounted rotary cannon pod built for gunship helicopters and light strike vehicles. Packs heavy punch into a compact 1x1 hardpoint.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Обтекаемая поворотная пушечная установка, установленная на подбородке, предназначенная для боевых вертолетов и легких ударных машин. Компактная точка крепления 1x1 обеспечивает мощную мощность.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортных средств&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="MV_TurretKit_NoseCannon.label"><s>chin ground-support autocannon kit</s><r>комплект автопушки для наземной поддержки подбородка</r></e>
+  <e k="D" t="ThingDef" key="MV_TurretKit_PointDefense.description"><s>A stabilized roof-mounted remote machine gun station with thermal optics and electric drive. Fits any vehicle with a battery for unmanned close protection.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Стабилизированный крышный дистанционный пулеметный комплекс с тепловизионной оптикой и электроприводом. Подходит для любого автомобиля с аккумулятором для беспилотной непосредственной защиты.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортных средств&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="MV_TurretKit_PointDefense.label"><s>remote weapon station kit (RWS)</s><r>комплект дистанционного боевого модуля (RWS)</r></e>
+  <e k="D" t="ThingDef" key="MV_TurretKit_TwinMG.description"><s>A shielded cupola ring mounting twin linked 7.62mm machine guns with dual ammunition drums. Requires a gunner aboard the vehicle.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Экранированная башенка, на которой установлены спаренные 7,62-мм пулеметы со сдвоенными боекомплектами. На борту машины требуется наводчик.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортных средств&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="MV_TurretKit_TwinMG.label"><s>twin vehicle machine gun kit</s><r>спаренный автомобильный пулеметный комплект</r></e>
+  <e k="D" t="ThingDef" key="MV_TurretKit_UniversalRWS.description"><s>An optoelectronic unmanned turret cradle with a high-capacity vehicle ammo feed box. Mount almost any handheld ranged weapon—automatically inheriting weapon quality and modular weapon attachments while expanding magazine capacity (default 4x, min 48 rounds; configurable in Mod Settings). Runs autonomously on vehicle battery power with zero crew exposure.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Оптико-электронная беспилотная турельная люлька с автомобильной боепитательной коробкой повышенной емкости. Устанавливайте практически любое ручное оружие дальнего боя — автоматически наследуя качество оружия и модульные крепления для оружия, одновременно увеличивая емкость магазина (по умолчанию 4x, минимум 48 патронов; настраивается в настройках мода). Работает автономно от аккумулятора транспортного средства, не подвергая опасности экипаж.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортных средств&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="ThingDef" key="MV_TurretKit_UniversalRWS.label"><s>universal remote weapon station (RWS)</s><r>универсальный дистанционный боевой модуль (УРБ)</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_CargoPlane_UpgradeTree.nodes.0.description"><s>Install electronic systems to manage general storage. This eliminates inefficiencies and practically frees up 50 kilos of capacity.
+
+Incompatible with other storage management systems.</s><r>Установите электронные системы для управления общим хранилищем. Это устраняет неэффективность и практически высвобождает 50 килограммов емкости.
+
+Несовместимо с другими системами управления хранилищем.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_CargoPlane_UpgradeTree.nodes.0.label"><s>Storage management systems</s><r>Системы управления хранением</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_CargoPlane_UpgradeTree.nodes.1.description"><s>Install electronic systems to manage fuel storage. This eliminates inefficiencies and practically frees up 60 units of fuel space.
+
+Incompatible with other storage management systems.</s><r>Установите электронные системы для управления хранением топлива. Это устраняет неэффективность и практически освобождает 60 единиц топливного пространства.
+
+Несовместимо с другими системами управления хранилищем.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_CargoPlane_UpgradeTree.nodes.1.label"><s>Fuel management systems</s><r>Системы управления топливом</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_CargoPlane_UpgradeTree.nodes.2.description"><s>Tune the engine for better performance using more advanced parts.
+
+Incompatible with other engine tuning options.</s><r>Настройте двигатель для повышения производительности, используя более совершенные детали.
+
+Несовместимо с другими вариантами настройки двигателя.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_CargoPlane_UpgradeTree.nodes.2.label"><s>High-performance engine</s><r>Высокопроизводительный двигатель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_CargoPlane_UpgradeTree.nodes.3.description"><s>Tune the engine for better fuel mileage using more advanced parts.
+
+Incompatible with other engine tuning options.</s><r>Настройте двигатель для увеличения расхода топлива, используя более совершенные детали.
+
+Несовместимо с другими вариантами настройки двигателя.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_CargoPlane_UpgradeTree.nodes.3.label"><s>Economy engine</s><r>Экономичный двигатель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_CargoPlane_UpgradeTree.nodes.4.description"><s>Use the lightweight properties of plasteel to reinforce the vehicle's armor while not introducing any additional mass.
+
+Incompatible with other hull modifications.</s><r>Используйте легкие свойства пластали, чтобы усилить броню машины, не увеличивая при этом дополнительную массу.
+
+Несовместимо с другими модификациями корпуса.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_CargoPlane_UpgradeTree.nodes.4.label"><s>Reinforced hull</s><r>Усиленный корпус</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_CargoPlane_UpgradeTree.nodes.5.description"><s>Use the lightweight properties of plasteel to make the vehicle lighter while not compromising protection. This reduction to mass makes the vehicle more agile and fuel efficient.
+
+Incompatible with other hull modifications.</s><r>Используйте легкие свойства пластали, чтобы сделать автомобиль легче, не ставя под угрозу защиту. Такое уменьшение массы делает машину более маневренной и экономичной.
+
+Несовместимо с другими модификациями корпуса.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_CargoPlane_UpgradeTree.nodes.5.label"><s>Lightweight hull</s><r>Легкий корпус</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_CargoPlane_UpgradeTree.nodes.6.description"><s>Pressurize the cargo holds and make space for 12 seats. This reduces the effective cargo capacity of the vehicle by 2800 kilos.</s><r>Герметизируйте грузовые отсеки и освободите место для 12 сидений. Это снижает эффективную грузоподъемность автомобиля на 2800 килограммов.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_CargoPlane_UpgradeTree.nodes.6.label"><s>Pressurized cabin</s><r>Гермокабина</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_CargoPlane_UpgradeTree.nodes.7.description"><s>Install external chemfuel tanks that increase the fuel capacity of the vehicle by 320 units.</s><r>Установите внешние баки для химтоплива, увеличивающие запас топлива автомобиля на 320 единиц.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_CargoPlane_UpgradeTree.nodes.7.label"><s>Auxiliary fuel tanks</s><r>Вспомогательные топливные баки</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Chopper_UpgradeTree.nodes.0.description"><s>Install electronic systems to manage general storage. This eliminates inefficiencies and practically frees up 50 kilos of capacity.
+
+Incompatible with other storage management systems.</s><r>Установите электронные системы для управления общим хранилищем. Это устраняет неэффективность и практически высвобождает 50 килограммов емкости.
+
+Несовместимо с другими системами управления хранилищем.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Chopper_UpgradeTree.nodes.0.label"><s>Storage management systems</s><r>Системы управления хранением</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Chopper_UpgradeTree.nodes.1.description"><s>Install electronic systems to manage fuel storage. This eliminates inefficiencies and practically frees up 60 units of fuel space.
+
+Incompatible with other storage management systems.</s><r>Установите электронные системы для управления хранением топлива. Это устраняет неэффективность и практически освобождает 60 единиц топливного пространства.
+
+Несовместимо с другими системами управления хранилищем.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Chopper_UpgradeTree.nodes.1.label"><s>Fuel management systems</s><r>Системы управления топливом</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Chopper_UpgradeTree.nodes.2.description"><s>Tune the engine for better performance using more advanced parts.
+
+Incompatible with other engine tuning options.</s><r>Настройте двигатель для повышения производительности, используя более совершенные детали.
+
+Несовместимо с другими вариантами настройки двигателя.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Chopper_UpgradeTree.nodes.2.label"><s>High-performance engine</s><r>Высокопроизводительный двигатель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Chopper_UpgradeTree.nodes.3.description"><s>Tune the engine for better fuel mileage using more advanced parts.
+
+Incompatible with other engine tuning options.</s><r>Настройте двигатель для увеличения расхода топлива, используя более совершенные детали.
+
+Несовместимо с другими вариантами настройки двигателя.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Chopper_UpgradeTree.nodes.3.label"><s>Economy engine</s><r>Экономичный двигатель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Chopper_UpgradeTree.nodes.4.description"><s>Use the lightweight properties of plasteel to reinforce the vehicle's armor while not introducing any additional mass.
+
+Incompatible with other hull modifications.</s><r>Используйте легкие свойства пластали, чтобы усилить броню машины, не увеличивая при этом дополнительную массу.
+
+Несовместимо с другими модификациями корпуса.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Chopper_UpgradeTree.nodes.4.label"><s>Reinforced hull</s><r>Усиленный корпус</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Chopper_UpgradeTree.nodes.5.description"><s>Use the lightweight properties of plasteel to make the vehicle lighter while not compromising protection. This reduction to mass makes the vehicle more agile and fuel efficient.
+
+Incompatible with other hull modifications.</s><r>Используйте легкие свойства пластали, чтобы сделать автомобиль легче, не ставя под угрозу защиту. Такое уменьшение массы делает машину более маневренной и экономичной.
+
+Несовместимо с другими модификациями корпуса.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Chopper_UpgradeTree.nodes.5.label"><s>Lightweight hull</s><r>Легкий корпус</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Chopper_UpgradeTree.nodes.6.description"><s>Mount a high-caliber cannon at the nose of the helicopter. This gun will be controlled by the pilot of the vehicle.</s><r>Установите крупнокалиберную пушку в носовой части вертолета. Управлять этой пушкой будет пилот машины.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Chopper_UpgradeTree.nodes.6.label"><s>Ground support package</s><r>Пакет наземной поддержки</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Chopper_UpgradeTree.nodes.6.upgrades.1.turrets.0.gizmoLabel"><s>mounted gun</s><r>установленная пушка</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ClassicCar_UpgradeTree.nodes.0.description"><s>Install electronic systems to manage general storage. This eliminates inefficiencies and practically frees up 50 kilos of capacity.
+
+Incompatible with other storage management systems.</s><r>Установите электронные системы для управления общим хранилищем. Это устраняет неэффективность и практически высвобождает 50 килограммов емкости.
+
+Несовместимо с другими системами управления хранилищем.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ClassicCar_UpgradeTree.nodes.0.label"><s>Storage management systems</s><r>Системы управления хранением</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ClassicCar_UpgradeTree.nodes.1.description"><s>Install electronic systems to manage fuel storage. This eliminates inefficiencies and practically frees up 60 units of fuel space.
+
+Incompatible with other storage management systems.</s><r>Установите электронные системы для управления хранением топлива. Это устраняет неэффективность и практически освобождает 60 единиц топливного пространства.
+
+Несовместимо с другими системами управления хранилищем.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ClassicCar_UpgradeTree.nodes.1.label"><s>Fuel management systems</s><r>Системы управления топливом</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ClassicCar_UpgradeTree.nodes.2.description"><s>Tune the engine for better performance using more advanced parts.
+
+Incompatible with other engine tuning options.</s><r>Настройте двигатель для повышения производительности, используя более совершенные детали.
+
+Несовместимо с другими вариантами настройки двигателя.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ClassicCar_UpgradeTree.nodes.2.label"><s>High-performance engine</s><r>Высокопроизводительный двигатель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ClassicCar_UpgradeTree.nodes.3.description"><s>Tune the engine for better fuel mileage using more advanced parts.
+
+Incompatible with other engine tuning options.</s><r>Настройте двигатель для увеличения расхода топлива, используя более совершенные детали.
+
+Несовместимо с другими вариантами настройки двигателя.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ClassicCar_UpgradeTree.nodes.3.label"><s>Economy engine</s><r>Экономичный двигатель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ClassicCar_UpgradeTree.nodes.4.description"><s>Use the lightweight properties of plasteel to reinforce the vehicle's armor while not introducing any additional mass.
+
+Incompatible with other hull modifications.</s><r>Используйте легкие свойства пластали, чтобы усилить броню машины, не увеличивая при этом дополнительную массу.
+
+Несовместимо с другими модификациями корпуса.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ClassicCar_UpgradeTree.nodes.4.label"><s>Reinforced hull</s><r>Усиленный корпус</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ClassicCar_UpgradeTree.nodes.5.description"><s>Use the lightweight properties of plasteel to make the vehicle lighter while not compromising protection. This reduction to mass makes the vehicle more agile and fuel efficient.
+
+Incompatible with other hull modifications.</s><r>Используйте легкие свойства пластали, чтобы сделать автомобиль легче, не ставя под угрозу защиту. Такое уменьшение массы делает машину более маневренной и экономичной.
+
+Несовместимо с другими модификациями корпуса.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ClassicCar_UpgradeTree.nodes.5.label"><s>Lightweight hull</s><r>Легкий корпус</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ClassicCar_UpgradeTree.nodes.6.description"><s>Install advanced suspension systems that improve the top speed of the vehicle.
+
+Incompatible with other suspension modifications.</s><r>Установите усовершенствованные системы подвески, улучшающие максимальную скорость автомобиля.
+
+Несовместимо с другими модификациями подвески.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ClassicCar_UpgradeTree.nodes.6.label"><s>Racing suspension</s><r>Гоночная подвеска</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ClassicCar_UpgradeTree.nodes.7.description"><s>Install advanced suspension systems that offer better performance on rough, uneven terrain.
+
+Incompatible with other suspension modifications.</s><r>Установите усовершенствованные системы подвески, которые обеспечивают лучшую производительность на пересеченной и неровной местности.
+
+Несовместимо с другими модификациями подвески.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ClassicCar_UpgradeTree.nodes.7.label"><s>Off-road suspension</s><r>Внедорожная подвеска</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ClassicCar_UpgradeTree.nodes.8.description"><s>Install a lightweight plasteel spoiler that improves downforce, increasing the top speed of the vehicle.</s><r>Установите легкий пласталевой спойлер, который улучшает прижимную силу и увеличивает максимальную скорость автомобиля.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ClassicCar_UpgradeTree.nodes.8.label"><s>Racing spoiler</s><r>Гоночный спойлер</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ClassicCar_UpgradeTree.nodes.9.description"><s>Install advanced high performance tires that improve grip, increasing the top speed of the vehicle.</s><r>Установите усовершенствованные высокопроизводительные шины, которые улучшают сцепление с дорогой и увеличивают максимальную скорость автомобиля.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ClassicCar_UpgradeTree.nodes.9.label"><s>Performance tires</s><r>Высокопроизводительные шины</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ColdTruck_UpgradeTree.nodes.0.description"><s>Install electronic systems to manage general storage. This eliminates inefficiencies and practically frees up 50 kilos of capacity.
+
+Incompatible with other storage management systems.</s><r>Установите электронные системы для управления общим хранилищем. Это устраняет неэффективность и практически высвобождает 50 килограммов емкости.
+
+Несовместимо с другими системами управления хранилищем.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ColdTruck_UpgradeTree.nodes.0.label"><s>Storage management systems</s><r>Системы управления хранением</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ColdTruck_UpgradeTree.nodes.1.description"><s>Install electronic systems to manage fuel storage. This eliminates inefficiencies and practically frees up 60 units of fuel space.
+
+Incompatible with other storage management systems.</s><r>Установите электронные системы для управления хранением топлива. Это устраняет неэффективность и практически освобождает 60 единиц топливного пространства.
+
+Несовместимо с другими системами управления хранилищем.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ColdTruck_UpgradeTree.nodes.1.label"><s>Fuel management systems</s><r>Системы управления топливом</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ColdTruck_UpgradeTree.nodes.10.description"><s>Install large chemfuel tanks that increase the fuel capacity of the vehicle by 78 units.</s><r>Установите большие баки для химтоплива, которые увеличивают запас топлива машины на 78 единиц.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ColdTruck_UpgradeTree.nodes.10.label"><s>Expanded fuel tanks</s><r>Расширенные топливные баки</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ColdTruck_UpgradeTree.nodes.11.description"><s>Install advanced high performance tires that improve grip, increasing the top speed of the vehicle.</s><r>Установите усовершенствованные высокопроизводительные шины, которые улучшают сцепление с дорогой и увеличивают максимальную скорость автомобиля.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ColdTruck_UpgradeTree.nodes.11.label"><s>Performance tires</s><r>Высокопроизводительные шины</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ColdTruck_UpgradeTree.nodes.2.description"><s>Tune the engine for better performance using more advanced parts.
+
+Incompatible with other engine tuning options.</s><r>Настройте двигатель для повышения производительности, используя более совершенные детали.
+
+Несовместимо с другими вариантами настройки двигателя.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ColdTruck_UpgradeTree.nodes.2.label"><s>High-performance engine</s><r>Высокопроизводительный двигатель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ColdTruck_UpgradeTree.nodes.3.description"><s>Tune the engine for better fuel mileage using more advanced parts.
+
+Incompatible with other engine tuning options.</s><r>Настройте двигатель для увеличения расхода топлива, используя более совершенные детали.
+
+Несовместимо с другими вариантами настройки двигателя.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ColdTruck_UpgradeTree.nodes.3.label"><s>Economy engine</s><r>Экономичный двигатель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ColdTruck_UpgradeTree.nodes.4.description"><s>Use the lightweight properties of plasteel to reinforce the vehicle's armor while not introducing any additional mass.
+
+Incompatible with other hull modifications.</s><r>Используйте легкие свойства пластали, чтобы усилить броню машины, не увеличивая при этом дополнительную массу.
+
+Несовместимо с другими модификациями корпуса.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ColdTruck_UpgradeTree.nodes.4.label"><s>Reinforced hull</s><r>Усиленный корпус</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ColdTruck_UpgradeTree.nodes.5.description"><s>Use the lightweight properties of plasteel to make the vehicle lighter while not compromising protection. This reduction to mass makes the vehicle more agile and fuel efficient.
+
+Incompatible with other hull modifications.</s><r>Используйте легкие свойства пластали, чтобы сделать автомобиль легче, не ставя под угрозу защиту. Такое уменьшение массы делает машину более маневренной и экономичной.
+
+Несовместимо с другими модификациями корпуса.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ColdTruck_UpgradeTree.nodes.5.label"><s>Lightweight hull</s><r>Легкий корпус</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ColdTruck_UpgradeTree.nodes.6.description"><s>Install advanced suspension systems that improve the top speed of the vehicle.
+
+Incompatible with other suspension modifications.</s><r>Установите усовершенствованные системы подвески, улучшающие максимальную скорость автомобиля.
+
+Несовместимо с другими модификациями подвески.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ColdTruck_UpgradeTree.nodes.6.label"><s>Racing suspension</s><r>Гоночная подвеска</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ColdTruck_UpgradeTree.nodes.7.description"><s>Install advanced suspension systems that offer better performance on rough, uneven terrain.
+
+Incompatible with other suspension modifications.</s><r>Установите усовершенствованные системы подвески, которые обеспечивают лучшую производительность на пересеченной и неровной местности.
+
+Несовместимо с другими модификациями подвески.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ColdTruck_UpgradeTree.nodes.7.label"><s>Off-road suspension</s><r>Внедорожная подвеска</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ColdTruck_UpgradeTree.nodes.8.description"><s>Refit the vehicle with an additional passenger seat and increase the fuel capacity of the vehicle by 24 units.
+
+Incompatible with other conversions.</s><r>Оборудуйте автомобиль дополнительным пассажирским сиденьем и увеличьте запас топлива автомобиля на 24 единицы.
+
+Несовместимо с другими переоборудованиями.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ColdTruck_UpgradeTree.nodes.8.label"><s>Panel van conversion</s><r>Переоборудование панельного фургона</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ColdTruck_UpgradeTree.nodes.9.description"><s>Refit the vehicle with 120 kilos of extra cargo space.
+
+Incompatible with other conversions.</s><r>Оборудуйте автомобиль дополнительным грузовым пространством на 120 кг.
+
+Несовместимо с другими переоборудованиями.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_ColdTruck_UpgradeTree.nodes.9.label"><s>Box truck conversion</s><r>Переоборудование автофургона</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTree.nodes.0.description"><s>Install electronic systems to manage general storage. This eliminates inefficiencies and practically frees up 50 kilos of capacity.
+
+Incompatible with other storage management systems.</s><r>Установите электронные системы для управления общим хранилищем. Это устраняет неэффективность и практически высвобождает 50 килограммов емкости.
+
+Несовместимо с другими системами управления хранилищем.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTree.nodes.0.label"><s>Storage management systems</s><r>Системы управления хранением</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTree.nodes.1.description"><s>Install electronic systems to manage fuel storage. This eliminates inefficiencies and practically frees up 60 units of fuel space.
+
+Incompatible with other storage management systems.</s><r>Установите электронные системы для управления хранением топлива. Это устраняет неэффективность и практически освобождает 60 единиц топливного пространства.
+
+Несовместимо с другими системами управления хранилищем.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTree.nodes.1.label"><s>Fuel management systems</s><r>Системы управления топливом</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTree.nodes.2.description"><s>Tune the engine for better performance using more advanced parts.
+
+Incompatible with other engine tuning options.</s><r>Настройте двигатель для повышения производительности, используя более совершенные детали.
+
+Несовместимо с другими вариантами настройки двигателя.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTree.nodes.2.label"><s>High-performance engine</s><r>Высокопроизводительный двигатель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTree.nodes.3.description"><s>Tune the engine for better fuel mileage using more advanced parts.
+
+Incompatible with other engine tuning options.</s><r>Настройте двигатель для увеличения расхода топлива, используя более совершенные детали.
+
+Несовместимо с другими вариантами настройки двигателя.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTree.nodes.3.label"><s>Economy engine</s><r>Экономичный двигатель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTree.nodes.4.description"><s>Use the lightweight properties of plasteel to reinforce the vehicle's armor while not introducing any additional mass.
+
+Incompatible with other hull modifications.</s><r>Используйте легкие свойства пластали, чтобы усилить броню машины, не увеличивая при этом дополнительную массу.
+
+Несовместимо с другими модификациями корпуса.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTree.nodes.4.label"><s>Reinforced hull</s><r>Усиленный корпус</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTree.nodes.5.description"><s>Use the lightweight properties of plasteel to make the vehicle lighter while not compromising protection. This reduction to mass makes the vehicle more agile and fuel efficient.
+
+Incompatible with other hull modifications.</s><r>Используйте легкие свойства пластали, чтобы сделать автомобиль легче, не ставя под угрозу защиту. Такое уменьшение массы делает машину более маневренной и экономичной.
+
+Несовместимо с другими модификациями корпуса.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTree.nodes.5.label"><s>Lightweight hull</s><r>Легкий корпус</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTree.nodes.6.description"><s>Install advanced suspension systems that improve the top speed of the vehicle.
+
+Incompatible with other suspension modifications.</s><r>Установите усовершенствованные системы подвески, улучшающие максимальную скорость автомобиля.
+
+Несовместимо с другими модификациями подвески.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTree.nodes.6.label"><s>Racing suspension</s><r>Гоночная подвеска</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTree.nodes.7.description"><s>Install advanced suspension systems that offer better performance on rough, uneven terrain.
+
+Incompatible with other suspension modifications.</s><r>Установите усовершенствованные системы подвески, которые обеспечивают лучшую производительность на пересеченной и неровной местности.
+
+Несовместимо с другими модификациями подвески.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTree.nodes.7.label"><s>Off-road suspension</s><r>Внедорожная подвеска</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTreeAircraft.nodes.0.description"><s>Install electronic systems to manage general storage. This eliminates inefficiencies and practically frees up 50 kilos of capacity.
+
+Incompatible with other storage management systems.</s><r>Установите электронные системы для управления общим хранилищем. Это устраняет неэффективность и практически высвобождает 50 килограммов емкости.
+
+Несовместимо с другими системами управления хранилищем.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTreeAircraft.nodes.0.label"><s>Storage management systems</s><r>Системы управления хранением</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTreeAircraft.nodes.1.description"><s>Install electronic systems to manage fuel storage. This eliminates inefficiencies and practically frees up 60 units of fuel space.
+
+Incompatible with other storage management systems.</s><r>Установите электронные системы для управления хранением топлива. Это устраняет неэффективность и практически освобождает 60 единиц топливного пространства.
+
+Несовместимо с другими системами управления хранилищем.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTreeAircraft.nodes.1.label"><s>Fuel management systems</s><r>Системы управления топливом</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTreeAircraft.nodes.2.description"><s>Tune the engine for better performance using more advanced parts.
+
+Incompatible with other engine tuning options.</s><r>Настройте двигатель для повышения производительности, используя более совершенные детали.
+
+Несовместимо с другими вариантами настройки двигателя.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTreeAircraft.nodes.2.label"><s>High-performance engine</s><r>Высокопроизводительный двигатель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTreeAircraft.nodes.3.description"><s>Tune the engine for better fuel mileage using more advanced parts.
+
+Incompatible with other engine tuning options.</s><r>Настройте двигатель для увеличения расхода топлива, используя более совершенные детали.
+
+Несовместимо с другими вариантами настройки двигателя.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTreeAircraft.nodes.3.label"><s>Economy engine</s><r>Экономичный двигатель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTreeAircraft.nodes.4.description"><s>Use the lightweight properties of plasteel to reinforce the vehicle's armor while not introducing any additional mass.
+
+Incompatible with other hull modifications.</s><r>Используйте легкие свойства пластали, чтобы усилить броню машины, не увеличивая при этом дополнительную массу.
+
+Несовместимо с другими модификациями корпуса.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTreeAircraft.nodes.4.label"><s>Reinforced hull</s><r>Усиленный корпус</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTreeAircraft.nodes.5.description"><s>Use the lightweight properties of plasteel to make the vehicle lighter while not compromising protection. This reduction to mass makes the vehicle more agile and fuel efficient.
+
+Incompatible with other hull modifications.</s><r>Используйте легкие свойства пластали, чтобы сделать автомобиль легче, не ставя под угрозу защиту. Такое уменьшение массы делает машину более маневренной и экономичной.
+
+Несовместимо с другими модификациями корпуса.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_GenericUpgradeTreeAircraft.nodes.5.label"><s>Lightweight hull</s><r>Легкий корпус</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Humvee_UpgradeTree.nodes.0.description"><s>Install electronic systems to manage general storage. This eliminates inefficiencies and practically frees up 50 kilos of capacity.
+
+Incompatible with other storage management systems.</s><r>Установите электронные системы для управления общим хранилищем. Это устраняет неэффективность и практически высвобождает 50 килограммов емкости.
+
+Несовместимо с другими системами управления хранилищем.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Humvee_UpgradeTree.nodes.0.label"><s>Storage management systems</s><r>Системы управления хранением</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Humvee_UpgradeTree.nodes.1.description"><s>Install electronic systems to manage fuel storage. This eliminates inefficiencies and practically frees up 60 units of fuel space.
+
+Incompatible with other storage management systems.</s><r>Установите электронные системы для управления хранением топлива. Это устраняет неэффективность и практически освобождает 60 единиц топливного пространства.
+
+Несовместимо с другими системами управления хранилищем.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Humvee_UpgradeTree.nodes.1.label"><s>Fuel management systems</s><r>Системы управления топливом</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Humvee_UpgradeTree.nodes.2.description"><s>Tune the engine for better performance using more advanced parts.
+
+Incompatible with other engine tuning options.</s><r>Настройте двигатель для повышения производительности, используя более совершенные детали.
+
+Несовместимо с другими вариантами настройки двигателя.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Humvee_UpgradeTree.nodes.2.label"><s>High-performance engine</s><r>Высокопроизводительный двигатель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Humvee_UpgradeTree.nodes.3.description"><s>Tune the engine for better fuel mileage using more advanced parts.
+
+Incompatible with other engine tuning options.</s><r>Настройте двигатель для увеличения расхода топлива, используя более совершенные детали.
+
+Несовместимо с другими вариантами настройки двигателя.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Humvee_UpgradeTree.nodes.3.label"><s>Economy engine</s><r>Экономичный двигатель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Humvee_UpgradeTree.nodes.4.description"><s>Use the lightweight properties of plasteel to reinforce the vehicle's armor while not introducing any additional mass.
+
+Incompatible with other hull modifications.</s><r>Используйте легкие свойства пластали, чтобы усилить броню машины, не увеличивая при этом дополнительную массу.
+
+Несовместимо с другими модификациями корпуса.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Humvee_UpgradeTree.nodes.4.label"><s>Reinforced hull</s><r>Усиленный корпус</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Humvee_UpgradeTree.nodes.5.description"><s>Use the lightweight properties of plasteel to make the vehicle lighter while not compromising protection. This reduction to mass makes the vehicle more agile and fuel efficient.
+
+Incompatible with other hull modifications.</s><r>Используйте легкие свойства пластали, чтобы сделать автомобиль легче, не ставя под угрозу защиту. Такое уменьшение массы делает машину более маневренной и экономичной.
+
+Несовместимо с другими модификациями корпуса.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Humvee_UpgradeTree.nodes.5.label"><s>Lightweight hull</s><r>Легкий корпус</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Humvee_UpgradeTree.nodes.6.description"><s>Install advanced suspension systems that improve the top speed of the vehicle.
+
+Incompatible with other suspension modifications.</s><r>Установите усовершенствованные системы подвески, улучшающие максимальную скорость автомобиля.
+
+Несовместимо с другими модификациями подвески.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Humvee_UpgradeTree.nodes.6.label"><s>Racing suspension</s><r>Гоночная подвеска</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Humvee_UpgradeTree.nodes.7.description"><s>Install advanced suspension systems that offer better performance on rough, uneven terrain.
+
+Incompatible with other suspension modifications.</s><r>Установите усовершенствованные системы подвески, которые обеспечивают лучшую производительность на пересеченной и неровной местности.
+
+Несовместимо с другими модификациями подвески.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Humvee_UpgradeTree.nodes.7.label"><s>Off-road suspension</s><r>Внедорожная подвеска</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Humvee_UpgradeTree.nodes.8.description"><s>Convert the vehicle to an open bed truck to increase its cargo capacity by 220 kilos.</s><r>Превратите автомобиль в грузовик с открытой платформой, чтобы увеличить его грузоподъемность на 220 килограммов.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Humvee_UpgradeTree.nodes.8.label"><s>Expanded cargo bed</s><r>Расширенная грузовая платформа</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Humvee_UpgradeTree.nodes.9.description"><s>Mount a heavy duty bumper to protect the vehicle. This bumper also deals more damage in head-on collisions.</s><r>Установите прочный бампер для защиты автомобиля. Этот бампер также наносит больший урон при лобовых столкновениях.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Humvee_UpgradeTree.nodes.9.label"><s>Heavy duty bumper</s><r>Сверхмощный бампер</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_SiegeEngine_UpgradeTree.nodes.0.description"><s>Install electronic systems to manage general storage. This eliminates inefficiencies and practically frees up 50 kilos of capacity.
+
+Incompatible with other storage management systems.</s><r>Установите электронные системы для управления общим хранилищем. Это устраняет неэффективность и практически высвобождает 50 килограммов емкости.
+
+Несовместимо с другими системами управления хранилищем.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_SiegeEngine_UpgradeTree.nodes.0.label"><s>Storage management systems</s><r>Системы управления хранением</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_SiegeEngine_UpgradeTree.nodes.1.description"><s>Install electronic systems to manage fuel storage. This eliminates inefficiencies and practically frees up 60 units of fuel space.
+
+Incompatible with other storage management systems.</s><r>Установите электронные системы для управления хранением топлива. Это устраняет неэффективность и практически освобождает 60 единиц топливного пространства.
+
+Несовместимо с другими системами управления хранилищем.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_SiegeEngine_UpgradeTree.nodes.1.label"><s>Fuel management systems</s><r>Системы управления топливом</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_SiegeEngine_UpgradeTree.nodes.2.description"><s>Tune the engine for better performance using more advanced parts.
+
+Incompatible with other engine tuning options.</s><r>Настройте двигатель для повышения производительности, используя более совершенные детали.
+
+Несовместимо с другими вариантами настройки двигателя.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_SiegeEngine_UpgradeTree.nodes.2.label"><s>High-performance engine</s><r>Высокопроизводительный двигатель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_SiegeEngine_UpgradeTree.nodes.3.description"><s>Tune the engine for better fuel mileage using more advanced parts.
+
+Incompatible with other engine tuning options.</s><r>Настройте двигатель для увеличения расхода топлива, используя более совершенные детали.
+
+Несовместимо с другими вариантами настройки двигателя.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_SiegeEngine_UpgradeTree.nodes.3.label"><s>Economy engine</s><r>Экономичный двигатель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_SiegeEngine_UpgradeTree.nodes.4.description"><s>Use the lightweight properties of plasteel to reinforce the vehicle's armor while not introducing any additional mass.
+
+Incompatible with other hull modifications.</s><r>Используйте легкие свойства пластали, чтобы усилить броню машины, не увеличивая при этом дополнительную массу.
+
+Несовместимо с другими модификациями корпуса.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_SiegeEngine_UpgradeTree.nodes.4.label"><s>Reinforced hull</s><r>Усиленный корпус</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_SiegeEngine_UpgradeTree.nodes.5.description"><s>Use the lightweight properties of plasteel to make the vehicle lighter while not compromising protection. This reduction to mass makes the vehicle more agile and fuel efficient.
+
+Incompatible with other hull modifications.</s><r>Используйте легкие свойства пластали, чтобы сделать автомобиль легче, не ставя под угрозу защиту. Такое уменьшение массы делает машину более маневренной и экономичной.
+
+Несовместимо с другими модификациями корпуса.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_SiegeEngine_UpgradeTree.nodes.5.label"><s>Lightweight hull</s><r>Легкий корпус</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_SiegeEngine_UpgradeTree.nodes.6.description"><s>Install advanced suspension systems that improve the top speed of the vehicle.
+
+Incompatible with other suspension modifications.</s><r>Установите усовершенствованные системы подвески, улучшающие максимальную скорость автомобиля.
+
+Несовместимо с другими модификациями подвески.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_SiegeEngine_UpgradeTree.nodes.6.label"><s>Racing suspension</s><r>Гоночная подвеска</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_SiegeEngine_UpgradeTree.nodes.7.description"><s>Install advanced suspension systems that offer better performance on rough, uneven terrain.
+
+Incompatible with other suspension modifications.</s><r>Установите усовершенствованные системы подвески, которые обеспечивают лучшую производительность на пересеченной и неровной местности.
+
+Несовместимо с другими модификациями подвески.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_SiegeEngine_UpgradeTree.nodes.7.label"><s>Off-road suspension</s><r>Внедорожная подвеска</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_SiegeEngine_UpgradeTree.nodes.8.description"><s>Mount an autonomous turret at the front of the vehicle.</s><r>Установите автономную турель в передней части машины.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_SiegeEngine_UpgradeTree.nodes.9.description"><s>Reinforce the armor of the vehicle with additional steel plates. These plates reinforce the hull and cover external parts like the treads. The added weight will make the vehicle heavier and somewhat slower.</s><r>Усильте броню машины дополнительными стальными пластинами. Эти пластины усиливают корпус и закрывают внешние части, такие как гусеницы. Дополнительный вес сделает автомобиль тяжелее и несколько медленнее.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_SiegeEngine_UpgradeTree.nodes.9.label"><s>Heavy armor</s><r>Тяжелая броня</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Supercar_UpgradeTree.nodes.0.description"><s>Install electronic systems to manage general storage. This eliminates inefficiencies and practically frees up 50 kilos of capacity.
+
+Incompatible with other storage management systems.</s><r>Установите электронные системы для управления общим хранилищем. Это устраняет неэффективность и практически высвобождает 50 килограммов емкости.
+
+Несовместимо с другими системами управления хранилищем.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Supercar_UpgradeTree.nodes.0.label"><s>Storage management systems</s><r>Системы управления хранением</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Supercar_UpgradeTree.nodes.1.description"><s>Install electronic systems to manage fuel storage. This eliminates inefficiencies and practically frees up 60 units of fuel space.
+
+Incompatible with other storage management systems.</s><r>Установите электронные системы для управления хранением топлива. Это устраняет неэффективность и практически освобождает 60 единиц топливного пространства.
+
+Несовместимо с другими системами управления хранилищем.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Supercar_UpgradeTree.nodes.1.label"><s>Fuel management systems</s><r>Системы управления топливом</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Supercar_UpgradeTree.nodes.2.description"><s>Tune the engine for better performance using more advanced parts.
+
+Incompatible with other engine tuning options.</s><r>Настройте двигатель для повышения производительности, используя более совершенные детали.
+
+Несовместимо с другими вариантами настройки двигателя.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Supercar_UpgradeTree.nodes.2.label"><s>High-performance engine</s><r>Высокопроизводительный двигатель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Supercar_UpgradeTree.nodes.3.description"><s>Tune the engine for better fuel mileage using more advanced parts.
+
+Incompatible with other engine tuning options.</s><r>Настройте двигатель для увеличения расхода топлива, используя более совершенные детали.
+
+Несовместимо с другими вариантами настройки двигателя.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Supercar_UpgradeTree.nodes.3.label"><s>Economy engine</s><r>Экономичный двигатель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Supercar_UpgradeTree.nodes.4.description"><s>Use the lightweight properties of plasteel to reinforce the vehicle's armor while not introducing any additional mass.
+
+Incompatible with other hull modifications.</s><r>Используйте легкие свойства пластали, чтобы усилить броню машины, не увеличивая при этом дополнительную массу.
+
+Несовместимо с другими модификациями корпуса.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Supercar_UpgradeTree.nodes.4.label"><s>Reinforced hull</s><r>Усиленный корпус</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Supercar_UpgradeTree.nodes.5.description"><s>Use the lightweight properties of plasteel to make the vehicle lighter while not compromising protection. This reduction to mass makes the vehicle more agile and fuel efficient.
+
+Incompatible with other hull modifications.</s><r>Используйте легкие свойства пластали, чтобы сделать автомобиль легче, не ставя под угрозу защиту. Такое уменьшение массы делает машину более маневренной и экономичной.
+
+Несовместимо с другими модификациями корпуса.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Supercar_UpgradeTree.nodes.5.label"><s>Lightweight hull</s><r>Легкий корпус</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Supercar_UpgradeTree.nodes.6.description"><s>Install advanced suspension systems that improve the top speed of the vehicle.
+
+Incompatible with other suspension modifications.</s><r>Установите усовершенствованные системы подвески, улучшающие максимальную скорость автомобиля.
+
+Несовместимо с другими модификациями подвески.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Supercar_UpgradeTree.nodes.6.label"><s>Racing suspension</s><r>Гоночная подвеска</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Supercar_UpgradeTree.nodes.7.description"><s>Install advanced suspension systems that offer better performance on rough, uneven terrain.
+
+Incompatible with other suspension modifications.</s><r>Установите усовершенствованные системы подвески, которые обеспечивают лучшую производительность на пересеченной и неровной местности.
+
+Несовместимо с другими модификациями подвески.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Supercar_UpgradeTree.nodes.7.label"><s>Off-road suspension</s><r>Внедорожная подвеска</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Supercar_UpgradeTree.nodes.8.description"><s>Install a lightweight plasteel spoiler that improves downforce, increasing the top speed of the vehicle.</s><r>Установите легкий пласталевой спойлер, который улучшает прижимную силу и увеличивает максимальную скорость автомобиля.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Supercar_UpgradeTree.nodes.8.label"><s>Racing spoiler</s><r>Гоночный спойлер</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Supercar_UpgradeTree.nodes.9.description"><s>Install advanced high performance tires that improve grip, increasing the top speed of the vehicle.</s><r>Установите усовершенствованные высокопроизводительные шины, которые улучшают сцепление с дорогой и увеличивают максимальную скорость автомобиля.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_Supercar_UpgradeTree.nodes.9.label"><s>Performance tires</s><r>Высокопроизводительные шины</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_IFV_UpgradeTree.nodes.0.description"><s>Install electronic systems to manage general storage. This eliminates inefficiencies and practically frees up 50 kilos of capacity.
+
+Incompatible with other storage management systems.</s><r>Установите электронные системы для управления общим хранилищем. Это устраняет неэффективность и практически высвобождает 50 килограммов емкости.
+
+Несовместимо с другими системами управления хранилищем.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_IFV_UpgradeTree.nodes.0.label"><s>Storage management systems</s><r>Системы управления хранением</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_IFV_UpgradeTree.nodes.1.description"><s>Install electronic systems to manage fuel storage. This eliminates inefficiencies and practically frees up 60 units of fuel space.
+
+Incompatible with other storage management systems.</s><r>Установите электронные системы для управления хранением топлива. Это устраняет неэффективность и практически освобождает 60 единиц топливного пространства.
+
+Несовместимо с другими системами управления хранилищем.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_IFV_UpgradeTree.nodes.1.label"><s>Fuel management systems</s><r>Системы управления топливом</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_IFV_UpgradeTree.nodes.2.description"><s>Tune the engine for better performance using more advanced parts.
+
+Incompatible with other engine tuning options.</s><r>Настройте двигатель для повышения производительности, используя более совершенные детали.
+
+Несовместимо с другими вариантами настройки двигателя.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_IFV_UpgradeTree.nodes.2.label"><s>High-performance engine</s><r>Высокопроизводительный двигатель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_IFV_UpgradeTree.nodes.3.description"><s>Tune the engine for better fuel mileage using more advanced parts.
+
+Incompatible with other engine tuning options.</s><r>Настройте двигатель для увеличения расхода топлива, используя более совершенные детали.
+
+Несовместимо с другими вариантами настройки двигателя.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_IFV_UpgradeTree.nodes.3.label"><s>Economy engine</s><r>Экономичный двигатель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_IFV_UpgradeTree.nodes.4.description"><s>Use the lightweight properties of plasteel to reinforce the vehicle's armor while not introducing any additional mass.
+
+Incompatible with other hull modifications.</s><r>Используйте легкие свойства пластали, чтобы усилить броню машины, не увеличивая при этом дополнительную массу.
+
+Несовместимо с другими модификациями корпуса.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_IFV_UpgradeTree.nodes.4.label"><s>Reinforced hull</s><r>Усиленный корпус</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_IFV_UpgradeTree.nodes.5.description"><s>Use the lightweight properties of plasteel to make the vehicle lighter while not compromising protection. This reduction to mass makes the vehicle more agile and fuel efficient.
+
+Incompatible with other hull modifications.</s><r>Используйте легкие свойства пластали, чтобы сделать автомобиль легче, не ставя под угрозу защиту. Такое уменьшение массы делает машину более маневренной и экономичной.
+
+Несовместимо с другими модификациями корпуса.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_IFV_UpgradeTree.nodes.5.label"><s>Lightweight hull</s><r>Легкий корпус</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_IFV_UpgradeTree.nodes.6.description"><s>Install advanced suspension systems that improve the top speed of the vehicle.
+
+Incompatible with other suspension modifications.</s><r>Установите усовершенствованные системы подвески, улучшающие максимальную скорость автомобиля.
+
+Несовместимо с другими модификациями подвески.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_IFV_UpgradeTree.nodes.6.label"><s>Racing suspension</s><r>Гоночная подвеска</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_IFV_UpgradeTree.nodes.7.description"><s>Install advanced suspension systems that offer better performance on rough, uneven terrain.
+
+Incompatible with other suspension modifications.</s><r>Установите усовершенствованные системы подвески, которые обеспечивают лучшую производительность на пересеченной и неровной местности.
+
+Несовместимо с другими модификациями подвески.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_IFV_UpgradeTree.nodes.7.label"><s>Off-road suspension</s><r>Внедорожная подвеска</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_IFV_UpgradeTree.nodes.8.description"><s>Expand the cabin to fit two more seats into the vehicle.</s><r>Расширьте салон, чтобы в автомобиль поместилось еще два сиденья.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_IFV_UpgradeTree.nodes.8.label"><s>Expanded cabin</s><r>Расширенная кабина</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_LAV_UpgradeTree.nodes.0.description"><s>Install electronic systems to manage general storage. This eliminates inefficiencies and practically frees up 50 kilos of capacity.
+
+Incompatible with other storage management systems.</s><r>Установите электронные системы для управления общим хранилищем. Это устраняет неэффективность и практически высвобождает 50 килограммов емкости.
+
+Несовместимо с другими системами управления хранилищем.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_LAV_UpgradeTree.nodes.0.label"><s>Storage management systems</s><r>Системы управления хранением</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_LAV_UpgradeTree.nodes.1.description"><s>Install electronic systems to manage fuel storage. This eliminates inefficiencies and practically frees up 60 units of fuel space.
+
+Incompatible with other storage management systems.</s><r>Установите электронные системы для управления хранением топлива. Это устраняет неэффективность и практически освобождает 60 единиц топливного пространства.
+
+Несовместимо с другими системами управления хранилищем.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_LAV_UpgradeTree.nodes.1.label"><s>Fuel management systems</s><r>Системы управления топливом</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_LAV_UpgradeTree.nodes.2.description"><s>Tune the engine for better performance using more advanced parts.
+
+Incompatible with other engine tuning options.</s><r>Настройте двигатель для повышения производительности, используя более совершенные детали.
+
+Несовместимо с другими вариантами настройки двигателя.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_LAV_UpgradeTree.nodes.2.label"><s>High-performance engine</s><r>Высокопроизводительный двигатель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_LAV_UpgradeTree.nodes.3.description"><s>Tune the engine for better fuel mileage using more advanced parts.
+
+Incompatible with other engine tuning options.</s><r>Настройте двигатель для увеличения расхода топлива, используя более совершенные детали.
+
+Несовместимо с другими вариантами настройки двигателя.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_LAV_UpgradeTree.nodes.3.label"><s>Economy engine</s><r>Экономичный двигатель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_LAV_UpgradeTree.nodes.4.description"><s>Use the lightweight properties of plasteel to reinforce the vehicle's armor while not introducing any additional mass.
+
+Incompatible with other hull modifications.</s><r>Используйте легкие свойства пластали, чтобы усилить броню машины, не увеличивая при этом дополнительную массу.
+
+Несовместимо с другими модификациями корпуса.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_LAV_UpgradeTree.nodes.4.label"><s>Reinforced hull</s><r>Усиленный корпус</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_LAV_UpgradeTree.nodes.5.description"><s>Use the lightweight properties of plasteel to make the vehicle lighter while not compromising protection. This reduction to mass makes the vehicle more agile and fuel efficient.
+
+Incompatible with other hull modifications.</s><r>Используйте легкие свойства пластали, чтобы сделать автомобиль легче, не ставя под угрозу защиту. Такое уменьшение массы делает машину более маневренной и экономичной.
+
+Несовместимо с другими модификациями корпуса.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_LAV_UpgradeTree.nodes.5.label"><s>Lightweight hull</s><r>Легкий корпус</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_LAV_UpgradeTree.nodes.6.description"><s>Install advanced suspension systems that improve the top speed of the vehicle.
+
+Incompatible with other suspension modifications.</s><r>Установите усовершенствованные системы подвески, улучшающие максимальную скорость автомобиля.
+
+Несовместимо с другими модификациями подвески.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_LAV_UpgradeTree.nodes.6.label"><s>Racing suspension</s><r>Гоночная подвеска</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_LAV_UpgradeTree.nodes.7.description"><s>Install advanced suspension systems that offer better performance on rough, uneven terrain.
+
+Incompatible with other suspension modifications.</s><r>Установите усовершенствованные системы подвески, которые обеспечивают лучшую производительность на пересеченной и неровной местности.
+
+Несовместимо с другими модификациями подвески.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_LAV_UpgradeTree.nodes.7.label"><s>Off-road suspension</s><r>Внедорожная подвеска</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_LAV_UpgradeTree.nodes.8.description"><s>Mount four autonomous turrets around the vehicle. These low-power turrets provide the vehicle with full weapons coverage</s><r>Установите вокруг машины четыре автономные турели. Эти маломощные башни обеспечивают машине полный прицел вооружения.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_LAV_UpgradeTree.nodes.8.label"><s>Escort package</s><r>Пакет сопровождения</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_LAV_UpgradeTree.nodes.8.upgrades.0.turrets.0.gizmoLabel"><s>front-left turret</s><r>передняя левая турель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_LAV_UpgradeTree.nodes.8.upgrades.0.turrets.1.gizmoLabel"><s>front-right turret</s><r>передняя правая турель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_LAV_UpgradeTree.nodes.8.upgrades.0.turrets.2.gizmoLabel"><s>rear-right turret</s><r>задняя правая турель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_LAV_UpgradeTree.nodes.8.upgrades.0.turrets.3.gizmoLabel"><s>rear-left turret</s><r>задняя левая турель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_LAV_UpgradeTree.nodes.9.description"><s>Expand the cabin to fit two more seats into the vehicle.</s><r>Расширьте салон, чтобы в автомобиль поместилось еще два сиденья.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_LAV_UpgradeTree.nodes.9.label"><s>Expanded cabin</s><r>Расширенная кабина</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_Tank_UpgradeTree.nodes.0.description"><s>Install electronic systems to manage general storage. This eliminates inefficiencies and practically frees up 50 kilos of capacity.
+
+Incompatible with other storage management systems.</s><r>Установите электронные системы для управления общим хранилищем. Это устраняет неэффективность и практически высвобождает 50 килограммов емкости.
+
+Несовместимо с другими системами управления хранилищем.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_Tank_UpgradeTree.nodes.0.label"><s>Storage management systems</s><r>Системы управления хранением</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_Tank_UpgradeTree.nodes.1.description"><s>Install electronic systems to manage fuel storage. This eliminates inefficiencies and practically frees up 60 units of fuel space.
+
+Incompatible with other storage management systems.</s><r>Установите электронные системы для управления хранением топлива. Это устраняет неэффективность и практически освобождает 60 единиц топливного пространства.
+
+Несовместимо с другими системами управления хранилищем.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_Tank_UpgradeTree.nodes.1.label"><s>Fuel management systems</s><r>Системы управления топливом</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_Tank_UpgradeTree.nodes.2.description"><s>Tune the engine for better performance using more advanced parts.
+
+Incompatible with other engine tuning options.</s><r>Настройте двигатель для повышения производительности, используя более совершенные детали.
+
+Несовместимо с другими вариантами настройки двигателя.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_Tank_UpgradeTree.nodes.2.label"><s>High-performance engine</s><r>Высокопроизводительный двигатель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_Tank_UpgradeTree.nodes.3.description"><s>Tune the engine for better fuel mileage using more advanced parts.
+
+Incompatible with other engine tuning options.</s><r>Настройте двигатель для увеличения расхода топлива, используя более совершенные детали.
+
+Несовместимо с другими вариантами настройки двигателя.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_Tank_UpgradeTree.nodes.3.label"><s>Economy engine</s><r>Экономичный двигатель</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_Tank_UpgradeTree.nodes.4.description"><s>Use the lightweight properties of plasteel to reinforce the vehicle's armor while not introducing any additional mass.
+
+Incompatible with other hull modifications.</s><r>Используйте легкие свойства пластали, чтобы усилить броню машины, не увеличивая при этом дополнительную массу.
+
+Несовместимо с другими модификациями корпуса.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_Tank_UpgradeTree.nodes.4.label"><s>Reinforced hull</s><r>Усиленный корпус</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_Tank_UpgradeTree.nodes.5.description"><s>Use the lightweight properties of plasteel to make the vehicle lighter while not compromising protection. This reduction to mass makes the vehicle more agile and fuel efficient.
+
+Incompatible with other hull modifications.</s><r>Используйте легкие свойства пластали, чтобы сделать автомобиль легче, не ставя под угрозу защиту. Такое уменьшение массы делает машину более маневренной и экономичной.
+
+Несовместимо с другими модификациями корпуса.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_Tank_UpgradeTree.nodes.5.label"><s>Lightweight hull</s><r>Легкий корпус</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_Tank_UpgradeTree.nodes.6.description"><s>Install advanced suspension systems that improve the top speed of the vehicle.
+
+Incompatible with other suspension modifications.</s><r>Установите усовершенствованные системы подвески, улучшающие максимальную скорость автомобиля.
+
+Несовместимо с другими модификациями подвески.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_Tank_UpgradeTree.nodes.6.label"><s>Racing suspension</s><r>Гоночная подвеска</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_Tank_UpgradeTree.nodes.7.description"><s>Install advanced suspension systems that offer better performance on rough, uneven terrain.
+
+Incompatible with other suspension modifications.</s><r>Установите усовершенствованные системы подвески, которые обеспечивают лучшую производительность на пересеченной и неровной местности.
+
+Несовместимо с другими модификациями подвески.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_Tank_UpgradeTree.nodes.7.label"><s>Off-road suspension</s><r>Внедорожная подвеска</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_Tank_UpgradeTree.nodes.8.description"><s>Reinforce the armor of the vehicle with additional steel plates. These plates reinforce the hull and cover external parts like the treads. The added weight will make the vehicle heavier and somewhat slower.</s><r>Усильте броню машины дополнительными стальными пластинами. Эти пластины усиливают корпус и закрывают внешние части, такие как гусеницы. Дополнительный вес сделает автомобиль тяжелее и несколько медленнее.</r></e>
+  <e k="D" t="Vehicles.UpgradeTreeDef" key="SEX_T3_Tank_UpgradeTree.nodes.8.label"><s>Heavy armor</s><r>Тяжелая броня</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_Autocannon.description"><s>A crew-operated 20 mm autocannon for engaging targets at long range. The gunner can fire a single shot or a short burst.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Управляемая расчетом 20-мм автоматическая пушка для поражения целей на дальних дистанциях. Наводчик может произвести одиночный выстрел или короткую очередь.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортного средства&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_Autocannon.gizmoDescription"><s>Select a target.
+
+Fire for effect.</s><r>Выберите цель.
+
+Стреляйте по эффекту.</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_Autocannon.label"><s>20mm vehicle autocannon turret</s><r>20-мм автомобильная турельная автоматическая пушка</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_CoaxialMG.description"><s>A low-profile armored 7.62mm coaxial machine gun for hulls and turret mantlets. Delivers rapid anti-infantry suppression with minimal weight.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Низкопрофильный бронированный спаренный пулемет калибра 7,62 мм для корпуса и маски башни. Обеспечивает быстрое противопехотное подавление при минимальном весе.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортных средств&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_CoaxialMG.gizmoDescription"><s>Select a target.
+
+Fire for effect.</s><r>Выберите цель.
+
+Стреляйте по эффекту.</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_CoaxialMG.label"><s>coaxial vehicle machine gun</s><r>спаренный автомобильный пулемет</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_EmptyManualMount.gizmoDescription"><s>Select a target.
+
+Fire for effect.</s><r>Выберите цель.
+
+Стреляйте по эффекту.</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_EmptyManualMount.label"><s>universal gun mount (empty)</s><r>универсальная артиллерийская установка (пустая)</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_EmptyUniversalRWS.description"><s>A stabilized unmanned RWS cradle with an oversized belted ammo hopper waiting for a handheld ranged weapon. Powered by the vehicle battery with zero crew exposure.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Стабилизированная беспилотная подставка для RWS с огромным бункером для боеприпасов, закрепленным на ремне, в ожидании ручного оружия дальнего боя. Питание от аккумулятора транспортного средства без воздействия на экипаж.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортных средств&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_EmptyUniversalRWS.gizmoDescription"><s>Select a target.
+
+Fire for effect.</s><r>Выберите цель.
+
+Стреляйте по эффекту.</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_EmptyUniversalRWS.label"><s>universal remote weapon station (empty)</s><r>универсальный дистанционный боевой модуль (пустой)</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_Flamer.description"><s>A crew-operated incendiary weapon for close combat. Its bursts ignite the ground around the target and can cut off a narrow approach.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Зажигательное оружие, управляемое расчетом, для ближнего боя. Его выстрелы поджигают землю вокруг цели и могут отрезать узкий проход.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортных средств&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_Flamer.gizmoDescription"><s>Select a target.
+
+Fire for effect.</s><r>Выберите цель.
+
+Стреляйте по эффекту.</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_Flamer.label"><s>vehicle flamethrower turret</s><r>огнеметная башня автомобиля</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_HeavyMG.description"><s>A crew-operated heavy machine gun with a large ammunition belt. Short bursts conserve ammunition while automatic fire covers a wider approach.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Крупнокалиберный пулемет, управляемый расчетом, с большой боеукладкой. Короткие очереди экономят боеприпасы, а автоматический огонь обеспечивает более широкий охват.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Конструкция модульной техники&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_HeavyMG.gizmoDescription"><s>Select a target.
+
+Fire for effect.</s><r>Выберите цель.
+
+Стреляйте по эффекту.</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_HeavyMG.label"><s>heavy vehicle machine gun turret</s><r>пулеметная башня тяжелой машины</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_Mortar.description"><s>A crew-operated mortar that fires one shell at a time over obstacles. Its minimum range leaves a blind zone close to the vehicle.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Управляемый расчетом миномет, стреляющий по одному снаряду через препятствия. Его минимальный радиус действия оставляет слепую зону вблизи автомобиля.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортных средств&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_Mortar.gizmoDescription"><s>Select a target.
+
+Fire for effect.</s><r>Выберите цель.
+
+Стреляйте по эффекту.</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_Mortar.label"><s>vehicle mortar turret</s><r>автомобильная минометная башня</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_NoseCannon.description"><s>A compact chin-mounted 20mm close air and ground-support cannon pod. Fits both attack helicopters and fast light armor on a single hull cell.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Компактная подвесная 20-мм пушечная установка ближнего действия и поддержки с земли. Подходит как для ударных вертолетов, так и для быстрой легкой бронетехники на одной ячейке корпуса.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортных средств&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_NoseCannon.gizmoDescription"><s>Select a target.
+
+Fire for effect.</s><r>Выберите цель.
+
+Стреляйте по эффекту.</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_NoseCannon.label"><s>chin ground-support autocannon</s><r>автопушка наземной поддержки подбородка</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_PointDefense.description"><s>An electrically stabilized military remote weapon station with optical tracking. Fires automatically while the vehicle battery has charge and shuts down when power runs dry.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Электрически стабилизированный военный дистанционный боевой модуль с оптическим сопровождением. Срабатывает автоматически, пока аккумулятор автомобиля заряжен, и выключается, когда заканчивается заряд.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортных средств&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_PointDefense.gizmoDescription"><s>Select a target.
+
+Fire for effect.</s><r>Выберите цель.
+
+Стреляйте по эффекту.</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_PointDefense.label"><s>remote weapon station (RWS)</s><r>дистанционный боевой модуль (RWS)</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_TwinMG.description"><s>A crew-operated twin-barrel 7.62mm vehicle machine gun mount behind an angled gun shield. Pours dense suppressive fire against infantry and light targets.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Управляемая расчетом двухствольная автомобильная пулеметная установка калибра 7,62 мм за наклонным орудийным щитом. Ведёт плотный подавляющий огонь по пехоте и лёгким целям.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортных средств&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_TwinMG.gizmoDescription"><s>Select a target.
+
+Fire for effect.</s><r>Выберите цель.
+
+Стреляйте по эффекту.</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="MV_VTurret_TwinMG.label"><s>twin vehicle machine gun mount</s><r>спаренная автомобильная пулеметная установка</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="SEX_GroundSupportGun.description"><s>A machine gun mounted onto the hull of a helicopter.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Пулемет, установленный на корпусе вертолета.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортного средства&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="SEX_GroundSupportGun.gizmoDescription"><s>Select a target.
+
+Fire for effect.</s><r>Выберите цель.
+
+Стреляйте по эффекту.</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="SEX_GroundSupportGun.label"><s>mounted gun</s><r>установленная пушка</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="SEX_LAV_MicroTurret.description"><s>A small gun turret mounted on a mobile siege engine.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Небольшая орудийная турель, установленная на мобильной осадной машине.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортных средств&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="SEX_LAV_MicroTurret.gizmoDescription"><s>Select a target.
+
+Fire for effect.</s><r>Выберите цель.
+
+Стреляйте по эффекту.</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="SEX_LAV_MicroTurret.label"><s>micro-turret</s><r>микротурель</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="SEX_SiegeEngine_MiniTurret.description"><s>An autonomous gun turret mounted on a mobile siege engine.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Modular Vehicles Framework&lt;/color&gt;&lt;/i&gt;</s><r>Автономная орудийная башня, установленная на мобильной осадной машине.
+
+&lt;i&gt;&lt;color=#66E0E4FF&gt;Модульная конструкция транспортных средств&lt;/color&gt;&lt;/i&gt;</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="SEX_SiegeEngine_MiniTurret.gizmoDescription"><s>Select a target.
+
+Fire for effect.</s><r>Выберите цель.
+
+Стреляйте по эффекту.</r></e>
+  <e k="D" t="Vehicles.VehicleTurretDef" key="SEX_SiegeEngine_MiniTurret.label"><s>mounted turret</s><r>установленная турель</r></e>
+  <e k="D" t="WorkGiverDef" key="MV_WorkGiver_InstallVehiclePart.gerund"><s>installing part into</s><r>установка детали в</r></e>
+  <e k="D" t="WorkGiverDef" key="MV_WorkGiver_InstallVehiclePart.label"><s>install vehicle parts</s><r>установить детали автомобиля</r></e>
+  <e k="D" t="WorkGiverDef" key="MV_WorkGiver_InstallVehiclePart.verb"><s>install part into</s><r>установить деталь в</r></e>
+  <e k="D" t="WorkGiverDef" key="MV_WorkGiver_RefuelModularVehicle.gerund"><s>refueling</s><r>дозаправка</r></e>
+  <e k="D" t="WorkGiverDef" key="MV_WorkGiver_RefuelModularVehicle.label"><s>refuel modular vehicles</s><r>заправка модульных транспортных средств</r></e>
+  <e k="D" t="WorkGiverDef" key="MV_WorkGiver_RefuelModularVehicle.verb"><s>refuel</s><r>заправиться</r></e>
+  <e k="D" t="WorkGiverDef" key="MV_WorkGiver_RemoveVehiclePart.gerund"><s>removing part from</s><r>удаление части из</r></e>
+  <e k="D" t="WorkGiverDef" key="MV_WorkGiver_RemoveVehiclePart.label"><s>remove vehicle parts</s><r>снять детали автомобиля</r></e>
+  <e k="D" t="WorkGiverDef" key="MV_WorkGiver_RemoveVehiclePart.verb"><s>remove part from</s><r>удалить часть из</r></e>
+  <e k="K" key="MV_AbsorbedKitConflict"><s>Incompatible with another installed vehicle upgrade.</s><r>Несовместимо с другим установленным обновлением автомобиля.</r></e>
+  <e k="K" key="MV_AbsorbedKitDuplicate"><s>This vehicle upgrade is already installed or queued.</s><r>Это обновление автомобиля уже установлено или находится в очереди.</r></e>
+  <e k="K" key="MV_Acceleration"><s>Acceleration</s><r>Ускорение</r></e>
+  <e k="K" key="MV_AlreadyInstalledShort"><s>Installed</s><r>Установлено</r></e>
+  <e k="K" key="MV_AlreadyQueued"><s>This part is already in the queue.</s><r>Эта часть уже в очереди.</r></e>
+  <e k="K" key="MV_AlreadyQueuedShort"><s>Queued</s><r>В очереди</r></e>
+  <e k="K" key="MV_AlternatorMissingTank"><s>No tank</s><r>Нет танка</r></e>
+  <e k="K" key="MV_AlternatorMissingTankTip"><s>The range-extender needs a fuel tank to generate electricity.</s><r>Удлинителю запаса хода необходим топливный бак для выработки электроэнергии.</r></e>
+  <e k="K" key="MV_AnyStuff"><s>Any material</s><r>Любой материал</r></e>
+  <e k="K" key="MV_ApplyStock"><s>Fit standard parts</s><r>Установите стандартные детали</r></e>
+  <e k="K" key="MV_ApplyStockTip"><s>Queue the standard parts for this chassis using available stock.</s><r>Поставьте в очередь стандартные детали для этого шасси, используя доступный запас.</r></e>
+  <e k="K" key="MV_ApplyTemplate"><s>Apply template</s><r>Применить шаблон</r></e>
+  <e k="K" key="MV_ApplyTemplateTip"><s>Choose a saved template and queue matching parts from stock.</s><r>Выберите сохраненный шаблон и поставьте в очередь соответствующие детали со склада.</r></e>
+  <e k="K" key="MV_ApplyTurretChanges"><s>Apply Changes</s><r>Применить изменения</r></e>
+  <e k="K" key="MV_ApplyTurretPosition"><s>Move / Update Arc</s><r>Переместить/обновить дугу</r></e>
+  <e k="K" key="MV_Arc_Front120"><s>Front 120°</s><r>Передний 120°</r></e>
+  <e k="K" key="MV_Arc_Front180"><s>Front 180°</s><r>Передняя часть 180°</r></e>
+  <e k="K" key="MV_Arc_Full360"><s>360° Full</s><r>360° Полный</r></e>
+  <e k="K" key="MV_Arc_Left120"><s>Left 120°</s><r>Влево 120°</r></e>
+  <e k="K" key="MV_Arc_Rear120"><s>Rear 120°</s><r>Задний 120°</r></e>
+  <e k="K" key="MV_Arc_Rear180"><s>Rear 180°</s><r>Задний 180°</r></e>
+  <e k="K" key="MV_Arc_Right120"><s>Right 120°</s><r>Вправо 120°</r></e>
+  <e k="K" key="MV_ArmorShort"><s>Armor</s><r>Броня</r></e>
+  <e k="K" key="MV_AssistReady"><s>Motor assist active</s><r>Моторная помощь активна</r></e>
+  <e k="K" key="MV_AutoBest"><s>Auto-fit</s><r>Автоподбор</r></e>
+  <e k="K" key="MV_AutoBestTip"><s>Choose available parts by power, cooling, local speed and world travel speed.</s><r>Выбирайте доступные детали по мощности, охлаждению, местной скорости и мировой скорости движения.</r></e>
+  <e k="K" key="MV_AutoGridChargeTip"><s>Toggle automatic grid charging while parked within 6 cells of the colony power grid. Grid charging uses no fuel.</s><r>Включите автоматическую зарядку сети, когда вы припаркованы в пределах 6 ячеек от электросети колонии. Зарядка от сети не требует топлива.</r></e>
+  <e k="K" key="MV_AutoRefuelTip"><s>Toggle automatic refueling by colonists. The lower marker starts refueling, and the upper marker sets the fill target.</s><r>Включить автоматическую дозаправку колонистами. Нижний маркер начинает заправку, а верхний маркер устанавливает цель заправки.</r></e>
+  <e k="K" key="MV_BatteryCapacity"><s>Battery capacity</s><r>Емкость аккумулятора</r></e>
+  <e k="K" key="MV_BatteryDischargeTip"><s>Battery discharge limit {0}W</s><r>Предел разрядки аккумулятора {0}Вт</r></e>
+  <e k="K" key="MV_BatteryPowerTip"><s>Battery discharge limit {0}W
+Motor demand {1}W
+Range-extender power {2}W</s><r>Предел разрядки аккумулятора {0}Вт
+Потребность двигателя {1}Вт
+Мощность расширителя диапазона {2}Вт</r></e>
+  <e k="K" key="MV_BatteryPowered"><s>Pure electric · Battery powered</s><r>Чисто электрический · Питание от аккумулятора</r></e>
+  <e k="K" key="MV_BatteryRange"><s>Range</s><r>Диапазон</r></e>
+  <e k="K" key="MV_BatteryThresholdTip"><s>At or below {0} ({1}%), automatic grid charging starts and continues to {2} ({3}%) when enabled and parked within 6 cells of the colony power grid.</s><r>При {0} ({1}%) или ниже начинается автоматическая зарядка сети, которая продолжается до {2} ({3}%), если она включена и припаркована в пределах 6 ячеек электросети колонии.</r></e>
+  <e k="K" key="MV_BatteryThresholds"><s>Charge {0}% → {1}%</s><r>Заряд {0}% → {1}%</r></e>
+  <e k="K" key="MV_BespokeBadge"><s>Bespoke</s><r>На заказ</r></e>
+  <e k="K" key="MV_BespokeRetrofitShort"><s>Vehicle Upgrade</s><r>Обновление автомобиля</r></e>
+  <e k="K" key="MV_CabinOccupiedCannotRemove"><s>Disembark passengers from the modular cabin before removing it.</s><r>Высадите пассажиров из модульной кабины перед ее снятием.</r></e>
+  <e k="K" key="MV_Cancel"><s>Cancel</s><r>Отмена</r></e>
+  <e k="K" key="MV_CancelOnSiteOrderTip"><s>Cancel this on-site retrofit and refund 100% of delivered ingredients beside the vehicle.</s><r>Отмените модернизацию на месте и верните 100 % стоимости доставленных ингредиентов, находящихся рядом с автомобилем.</r></e>
+  <e k="K" key="MV_CancelOrder"><s>Cancel order</s><r>Отменить заказ</r></e>
+  <e k="K" key="MV_CancelOrderTip"><s>Cancel this order and release the reserved part.</s><r>Отмените этот заказ и освободите зарезервированную часть.</r></e>
+  <e k="K" key="MV_CancelRemoval"><s>Cancel removal</s><r>Отменить удаление</r></e>
+  <e k="K" key="MV_CargoCapacity"><s>Payload limit</s><r>Предел полезной нагрузки</r></e>
+  <e k="K" key="MV_CargoShort"><s>Cargo</s><r>Груз</r></e>
+  <e k="K" key="MV_CeArmorActive"><s>Combat Extended armor scaling active (mm RHA / MPa)</s><r>Активное масштабирование расширенной боевой брони (мм RHA / МПа)</r></e>
+  <e k="K" key="MV_ChargeRate"><s>Fast charging power</s><r>Быстрая зарядка</r></e>
+  <e k="K" key="MV_ChargeShort"><s>Charge rate</s><r>Ставка заряда</r></e>
+  <e k="K" key="MV_ChassisOnly"><s>Empty chassis</s><r>Пустое шасси</r></e>
+  <e k="K" key="MV_ChassisStyleShort"><s>Kit</s><r>Набор</r></e>
+  <e k="K" key="MV_ClearQueue"><s>Clear queue</s><r>Очистить очередь</r></e>
+  <e k="K" key="MV_ClearSlotQueue"><s>Clear slot queue</s><r>Очистить очередь слотов</r></e>
+  <e k="K" key="MV_ConfirmDeleteTemplate"><s>Delete template “{0}”?</s><r>Удалить шаблон «{0}»?</r></e>
+  <e k="K" key="MV_ConfirmDismantle"><s>Dismantle {0}? The chassis will be destroyed.</s><r>Разобрать {0}? Шасси будет уничтожено.</r></e>
+  <e k="K" key="MV_ConfirmMountTurret"><s>Queue Mount Here</s><r>Очередь монтируется здесь</r></e>
+  <e k="K" key="MV_ConfirmRemoveAll"><s>Remove all parts from {0}? It will be unable to move until its required parts are refitted.</s><r>Удалить все части из {0}? Он не сможет двигаться, пока не будут установлены необходимые детали.</r></e>
+  <e k="K" key="MV_CoolShort"><s>Cooling</s><r>Охлаждение</r></e>
+  <e k="K" key="MV_CoolingAdvice"><s>At {0}% power. Upgrade cooling or exhaust.</s><r>При мощности {0}%. Модернизация охлаждения или выхлопа.</r></e>
+  <e k="K" key="MV_CoolingCapacity"><s>Cooling capacity</s><r>Холодопроизводительность</r></e>
+  <e k="K" key="MV_CoolingSufficient"><s>Cooling is sufficient</s><r>Охлаждения достаточно</r></e>
+  <e k="K" key="MV_CoreMissing"><s>Core parts missing</s><r>Отсутствуют основные детали</r></e>
+  <e k="K" key="MV_CurrentLoad"><s>Current payload</s><r>Текущая полезная нагрузка</r></e>
+  <e k="K" key="MV_Cust_Aircraft"><s>Aircraft</s><r>Самолет</r></e>
+  <e k="K" key="MV_Cust_Applied"><s>Vehicle settings saved and applied.</s><r>Настройки автомобиля сохранены и применены.</r></e>
+  <e k="K" key="MV_Cust_Apply"><s>Save &amp; apply now</s><r>Сохраните и подайте заявку сейчас</r></e>
+  <e k="K" key="MV_Cust_Boat"><s>Boat</s><r>Лодка</r></e>
+  <e k="K" key="MV_Cust_Cancel"><s>Cancel</s><r>Отмена</r></e>
+  <e k="K" key="MV_Cust_ConfirmClose"><s>Apply your changes to vehicle blueprints and existing vehicles before closing?</s><r>Применить изменения к чертежам и существующим автомобилям перед закрытием?</r></e>
+  <e k="K" key="MV_Cust_Discard"><s>Discard</s><r>Отказаться</r></e>
+  <e k="K" key="MV_Cust_Electric"><s>Electric</s><r>Электрический</r></e>
+  <e k="K" key="MV_Cust_Empty"><s>No matching vehicles. Try another search or filter.</s><r>Нет подходящих автомобилей. Попробуйте другой поиск или фильтр.</r></e>
+  <e k="K" key="MV_Cust_FilterAll"><s>All ({0})</s><r>Все ({0})</r></e>
+  <e k="K" key="MV_Cust_FilterCustom"><s>Customized ({0})</s><r>Индивидуально ({0})</r></e>
+  <e k="K" key="MV_Cust_FilterMotorized"><s>Motorized ({0})</s><r>Моторизованный ({0})</r></e>
+  <e k="K" key="MV_Cust_FilterSkipped"><s>Skipped ({0})</s><r>Пропущено ({0})</r></e>
+  <e k="K" key="MV_Cust_FilterZero"><s>Human / 0 required ({0})</s><r>Человек / требуется 0 ({0})</r></e>
+  <e k="K" key="MV_Cust_HumanOrAnimal"><s>Human / animal</s><r>Человек/животное</r></e>
+  <e k="K" key="MV_Cust_KeepEditing"><s>Keep editing</s><r>Продолжайте редактировать</r></e>
+  <e k="K" key="MV_Cust_LandFuel"><s>Fuel</s><r>Топливо</r></e>
+  <e k="K" key="MV_Cust_ModeAuto"><s>Auto</s><r>Авто</r></e>
+  <e k="K" key="MV_Cust_ModeAutoTip"><s>Use the detected powertrain and default requirements. Click a part below to override its requirement for this vehicle type.</s><r>Используйте обнаруженную трансмиссию и требования по умолчанию. Щелкните деталь ниже, чтобы отменить ее требования для этого типа транспортного средства.</r></e>
+  <e k="K" key="MV_Cust_ModeOptionalOnly"><s>All optional</s><r>Все опционально</r></e>
+  <e k="K" key="MV_Cust_ModeOptionalOnlyTip"><s>Drive without installing any modular parts. All available upgrade slots stay open in the Assembly tab.</s><r>Привод без установки каких-либо модульных деталей. Все доступные слоты для улучшений остаются открытыми на вкладке «Сборка».</r></e>
+  <e k="K" key="MV_Cust_ModeSkipModular"><s>Skip</s><r>Пропускать</r></e>
+  <e k="K" key="MV_Cust_ModeSkipModularTip"><s>Exclude this vehicle type from modular assembly. Restore its original build recipe and behavior and hide the Assembly tab.</s><r>Исключить данный тип автомобиля из модульной сборки. Восстановите исходный рецепт и поведение сборки и скройте вкладку «Сборка».</r></e>
+  <e k="K" key="MV_Cust_NoSlots"><s>No adjustable requirements for this vehicle type.</s><r>Никаких регулируемых требований для этого типа транспортного средства нет.</r></e>
+  <e k="K" key="MV_Cust_Optional"><s>Optional</s><r>Необязательный</r></e>
+  <e k="K" key="MV_Cust_OptionalHint"><s>Drive with no parts installed. Upgrades are still available in Assembly.</s><r>Привод без установленных деталей. Обновления по-прежнему доступны в сборке.</r></e>
+  <e k="K" key="MV_Cust_PartTip"><s>{0} · {1}
+Default — {2}
+Click to switch to {3}.</s><r>{0} · {1}
+По умолчанию — {2}
+Нажмите, чтобы переключиться на {3}.</r></e>
+  <e k="K" key="MV_Cust_PowertrainTip"><s>Detected powertrain · {0}
+This badge always shows the automatic profile, even after you change modes.</s><r>Обнаружена трансмиссия · {0}
+На этом значке всегда отображается автоматический профиль, даже после смены режимов.</r></e>
+  <e k="K" key="MV_Cust_Required"><s>Required</s><r>Необходимый</r></e>
+  <e k="K" key="MV_Cust_Reset"><s>Reset</s><r>Перезагрузить</r></e>
+  <e k="K" key="MV_Cust_ResetAll"><s>Reset all</s><r>Сбросить все</r></e>
+  <e k="K" key="MV_Cust_ResetAllTip"><s>Clear all draft overrides, including vehicles hidden by the current search or filter. Save to apply the reset.</s><r>Удалите все переопределения черновиков, включая транспортные средства, скрытые текущим поиском или фильтром. Сохраните, чтобы применить сброс.</r></e>
+  <e k="K" key="MV_Cust_Search"><s>Search by name, defName or mod</s><r>Поиск по имени, defName или моду</r></e>
+  <e k="K" key="MV_Cust_SkippedHint"><s>Original recipe and behavior restored. The Assembly tab is hidden.</s><r>Оригинальный рецепт и поведение восстановлены. Вкладка «Сборка» скрыта.</r></e>
+  <e k="K" key="MV_Cust_Stats"><s>Showing {0} / {1} vehicles  ·  {2} customized</s><r>Показаны {0} / {1} автомобили · {2} индивидуальные</r></e>
+  <e k="K" key="MV_Cust_Steam"><s>Steam</s><r>Пар</r></e>
+  <e k="K" key="MV_Cust_Subtitle"><s>Choose a mode or click a part to change its requirement. Saving updates blueprints and existing vehicles immediately. No restart needed.</s><r>Выберите режим или щелкните деталь, чтобы изменить ее требования. Немедленное сохранение обновлений чертежей и существующих транспортных средств. Перезапуск не требуется.</r></e>
+  <e k="K" key="MV_Cust_Title"><s>Vehicle customization</s><r>Кастомизация автомобиля</r></e>
+  <e k="K" key="MV_Cust_Unknown"><s>Unknown</s><r>Неизвестный</r></e>
+  <e k="K" key="MV_DailyRange"><s>Fuel · Range</s><r>Топливо · Запас хода</r></e>
+  <e k="K" key="MV_Dashboard"><s>Engineering</s><r>Инженерное дело</r></e>
+  <e k="K" key="MV_DefaultTemplateName"><s>{0} template</s><r>{0} шаблон</r></e>
+  <e k="K" key="MV_DeficitDriving"><s>Battery deficit</s><r>Дефицит батареи</r></e>
+  <e k="K" key="MV_DeleteTemplate"><s>Delete template</s><r>Удалить шаблон</r></e>
+  <e k="K" key="MV_DevMode"><s>Developer tools</s><r>Инструменты разработчика</r></e>
+  <e k="K" key="MV_Dev_CompleteQueue"><s>Dev · Finish queued work</s><r>Разработчик · Завершить работу в очереди</r></e>
+  <e k="K" key="MV_Dev_DumpProfile"><s>Dev · Log chassis profile</s><r>Разработчик · Профиль бревенчатого шасси</r></e>
+  <e k="K" key="MV_Dev_DumpStats"><s>Dev · Log performance data</s><r>Разработка · Журналирование данных о производительности</r></e>
+  <e k="K" key="MV_Dev_InstallStock"><s>Dev · Fit stock parts instantly</s><r>Разработка · Мгновенная установка стандартных деталей</r></e>
+  <e k="K" key="MV_Dev_Recalculate"><s>Dev · Recalculate performance</s><r>Разработчик · Пересчитать производительность</r></e>
+  <e k="K" key="MV_Dev_RemoveAll"><s>Dev · Remove all parts instantly</s><r>Разработчик · Мгновенно удалить все детали</r></e>
+  <e k="K" key="MV_Dev_SpawnParts"><s>Dev · Spawn spare parts</s><r>Разработчик · Создать запасные части</r></e>
+  <e k="K" key="MV_DischargeDemand"><s>Discharge / demand</s><r>Разряд/спрос</r></e>
+  <e k="K" key="MV_Dismantle"><s>Dismantle vehicle</s><r>Разобрать автомобиль</r></e>
+  <e k="K" key="MV_DismantleTip"><s>Remove the parts and dismantle the chassis to recover materials.</s><r>Снимите детали и разберите корпус, чтобы восстановить материалы.</r></e>
+  <e k="K" key="MV_DriveParallelHybrid"><s>Parallel hybrid</s><r>Параллельный гибрид</r></e>
+  <e k="K" key="MV_DrivePureElectric"><s>Pure electric</s><r>Чистый электрический</r></e>
+  <e k="K" key="MV_DriveSeriesHybrid"><s>Series hybrid</s><r>Серия гибрид</r></e>
+  <e k="K" key="MV_DriveShort"><s>Drive</s><r>Водить машину</r></e>
+  <e k="K" key="MV_Durability"><s>Durability</s><r>Долговечность</r></e>
+  <e k="K" key="MV_EcuLabel"><s>ECU</s><r>ЭБУ</r></e>
+  <e k="K" key="MV_EffectiveHorsepower"><s>Effective horsepower</s><r>Эффективная мощность</r></e>
+  <e k="K" key="MV_EffectiveHorsepowerTip"><s>Power delivered after transmission losses, exhaust bonuses and thermal limits.</s><r>Мощность, поставляемая после потерь в трансмиссии, бонусов выхлопа и тепловых ограничений.</r></e>
+  <e k="K" key="MV_EjectFuel"><s>Eject excess fuel</s><r>Выбросить излишки топлива</r></e>
+  <e k="K" key="MV_EjectFuelTip"><s>Eject auxiliary fuel above the target fill level or incompatible with the active engine.</s><r>Слейте вспомогательное топливо, уровень которого превышает заданный или несовместим с активным двигателем.</r></e>
+  <e k="K" key="MV_ElectricAssistMissingBattery"><s>Electric assist needs a battery</s><r>Электрической помощи нужна батарея</r></e>
+  <e k="K" key="MV_ElectricBalance"><s>Gen {0} kW / Draw {1} kW</s><r>Генератор {0} кВт / Потребляемая мощность {1} кВт</r></e>
+  <e k="K" key="MV_ElectricNet"><s>Net electric balance {0}W</s><r>Чистый электрический баланс {0}Вт</r></e>
+  <e k="K" key="MV_ElectricOutput"><s>Motor output / peak</s><r>Мощность двигателя/пиковая</r></e>
+  <e k="K" key="MV_ElectricalEfficiency"><s>Electrical efficiency</s><r>Электрический КПД</r></e>
+  <e k="K" key="MV_EmptyMass"><s>Curb mass</s><r>Снаряженная масса</r></e>
+  <e k="K" key="MV_EmptySlot"><s>Empty slot</s><r>Пустой слот</r></e>
+  <e k="K" key="MV_EmptyTopSpeed"><s>Top speed (empty)</s><r>Максимальная скорость (пустой)</r></e>
+  <e k="K" key="MV_EnergyBattery"><s>Battery</s><r>Батарея</r></e>
+  <e k="K" key="MV_EnergyDeficitShort"><s>Deficit {0}W</s><r>Дефицит {0}Вт</r></e>
+  <e k="K" key="MV_EnergyFuel"><s>Fuel</s><r>Топливо</r></e>
+  <e k="K" key="MV_EnergyPer100"><s>Daily Energy</s><r>Ежедневная энергия</r></e>
+  <e k="K" key="MV_FlightSpeed"><s>Flight speed</s><r>Скорость полета</r></e>
+  <e k="K" key="MV_FlowReady"><s>Power online</s><r>Мощность онлайн</r></e>
+  <e k="K" key="MV_FrontArmorShort"><s>Front</s><r>Передний</r></e>
+  <e k="K" key="MV_FuelAssistMissingTank"><s>Fuel assist needs a tank</s><r>Топливной системе нужен бак</r></e>
+  <e k="K" key="MV_FuelCapacity"><s>Fuel capacity</s><r>Запас топлива</r></e>
+  <e k="K" key="MV_FuelPer100"><s>Daily Fuel</s><r>Ежедневное топливо</r></e>
+  <e k="K" key="MV_FuelThresholdTip"><s>At or below {0} ({1}%), colonists automatically refuel to {2} ({3}%) when auto-refueling is enabled.</s><r>При {0} ({1}%) или ниже колонисты автоматически дозаправляются до {2} ({3}%), когда включена автоматическая дозаправка.</r></e>
+  <e k="K" key="MV_FuelThresholds"><s>Refill {0}% → {1}%</s><r>Пополнение {0}% → {1}%</r></e>
+  <e k="K" key="MV_FullPowerOutput"><s>Full output</s><r>Полный вывод</r></e>
+  <e k="K" key="MV_GarageBonus"><s>Roof +{0}%</s><r>Крыша +{0}%</r></e>
+  <e k="K" key="MV_GarageBonusTip"><s>A roof over the vehicle speeds up assembly and removal. The default bonus is +25%.</s><r>Крыша над автомобилем ускоряет сборку и демонтаж. Бонус по умолчанию составляет +25%.</r></e>
+  <e k="K" key="MV_GarageUnroofed"><s>Outdoors</s><r>На открытом воздухе</r></e>
+  <e k="K" key="MV_GeneratorDeficit"><s>{0}W generator · Deficit</s><r>{0}W генератор · Дефицит</r></e>
+  <e k="K" key="MV_GeneratorPowerTip"><s>Generator output {0}W</s><r>Выходная мощность генератора {0}Вт</r></e>
+  <e k="K" key="MV_GeneratorRunning"><s>{0}W generator running</s><r>{0}W генератор работает</r></e>
+  <e k="K" key="MV_GodModeApplyTurretChanges"><s>⚡ Apply Instantly</s><r>⚡ Подайте заявку мгновенно</r></e>
+  <e k="K" key="MV_GodModeBadge"><s>⚡ God Mode · Instant</s><r>⚡ Режим Бога · Мгновенно</r></e>
+  <e k="K" key="MV_GodModeBadgeTip"><s>God Mode active: edit any spawned vehicle and instantly install or remove any compatible part, styling kit, or vehicle weapon without building or hauling.</s><r>Режим Бога активен: редактируйте любое созданное транспортное средство и мгновенно устанавливайте или удаляйте любую совместимую деталь, комплект для стайлинга или оружие транспортного средства, не собирая и не перетаскивая его.</r></e>
+  <e k="K" key="MV_GodModeCatalogHeader"><s>⚡ Full Catalog (Click to Install)</s><r>⚡ Полный каталог (нажмите, чтобы установить)</r></e>
+  <e k="K" key="MV_GodModeEnergyFilled"><s>God Mode: fuel and battery topped up to 100%.</s><r>Режим Бога: топливо и аккумулятор заряжены до 100%.</r></e>
+  <e k="K" key="MV_GodModeFillEnergy"><s>Fill Fuel/Bat</s><r>Заправить топливо/летучую мышь</r></e>
+  <e k="K" key="MV_GodModeFillEnergyTip"><s>Instantly fill vehicle fuel tank and battery to 100%.</s><r>Мгновенно заполните топливный бак и аккумулятор автомобиля до 100%.</r></e>
+  <e k="K" key="MV_GodModeInstallTip"><s>God Mode: click to spawn and install this part immediately.</s><r>Режим Бога: нажмите, чтобы появиться, и немедленно установите эту часть.</r></e>
+  <e k="K" key="MV_GodModeQualityTip"><s>Choose quality for God Mode part spawning.</s><r>Выберите качество для появления частей режима Бога.</r></e>
+  <e k="K" key="MV_GodModeReadyLine"><s>⚡ God Mode: zero-wait tuning enabled</s><r>⚡ Режим Бога: включена настройка с нулевым ожиданием.</r></e>
+  <e k="K" key="MV_GodModeRemoveTip"><s>God Mode: click to remove this part immediately.</s><r>Режим Бога: нажмите, чтобы немедленно удалить эту часть.</r></e>
+  <e k="K" key="MV_GodModeShort"><s>⚡ God Mode</s><r>⚡ Режим Бога</r></e>
+  <e k="K" key="MV_GodModeStockApplied"><s>God Mode: equipped stock build and filled fuel/battery.</s><r>Режим Бога: экипированная стандартная сборка и заправленное топливо/батарея.</r></e>
+  <e k="K" key="MV_GodModeStripped"><s>God Mode: stripped all parts immediately.</s><r>Режим Бога: немедленно удалены все части.</r></e>
+  <e k="K" key="MV_GodModeStuffTip"><s>Choose material for God Mode part spawning.</s><r>Выберите материал для создания частей режима Бога.</r></e>
+  <e k="K" key="MV_GodModeTemplateApplied"><s>God Mode: instantly applied template &quot;{0}&quot; ({1} parts).</s><r>Режим Бога: мгновенно применяется шаблон «{0}» ({1} частей).</r></e>
+  <e k="K" key="MV_GodModeTurretCatalog"><s>⚡ All Weapons</s><r>⚡ Все оружие</r></e>
+  <e k="K" key="MV_GridCharging"><s>Grid charging</s><r>Зарядка сети</r></e>
+  <e k="K" key="MV_GridExportShortOff"><s>Off</s><r>Выключенный</r></e>
+  <e k="K" key="MV_GridExportShortStandby"><s>Standby</s><r>Поддерживать</r></e>
+  <e k="K" key="MV_GridExportStandbyCaption"><s>⚡ V2G Linked (Standby)</s><r>⚡ Соединение V2G (режим ожидания)</r></e>
+  <e k="K" key="MV_GridExport_BarTip"><s>Bidirectional V2G link (max {0}W): {1}</s><r>Двунаправленный канал V2G (макс. {0}W): {1}</r></e>
+  <e k="K" key="MV_GridExport_Desc"><s>Bidirectional smart connection to any colony PowerNet within 6 tiles while parked (rated up to {0}W). Automatically exports power during colony deficits or battery charging (Solar first → onboard battery down to {1}% reserve → optional parked fuel alternator) and automatically absorbs colony surplus generation to recharge the vehicle battery without draining colony batteries. Disconnects immediately when moving or drafted.
+
+Current status: {2}</s><r>Двустороннее интеллектуальное соединение с любой колонией PowerNet в пределах 6 клеток во время парковки (номинальная мощность до {0}Вт). Автоматически экспортирует энергию во время дефицита колонии или зарядки аккумулятора (сначала солнечная батарея → резерв бортовой батареи до {1}% резерва → дополнительный припаркованный топливный генератор) и автоматически поглощает излишки колонии для подзарядки аккумулятора транспортного средства, не разряжая батареи колонии. Немедленно отключается при перемещении или составлении.
+
+Текущий статус: {2}</r></e>
+  <e k="K" key="MV_GridExport_InspectActive"><s>V2G Exporting: {0}W (Solar {1}W · Battery {2}W · Gen {3}W)</s><r>Экспорт V2G: {0}Вт (солнечная энергия {1}Вт · батарея {2}Вт · генератор {3}Вт)</r></e>
+  <e k="K" key="MV_GridExport_InspectNoGrid"><s>V2G Enabled (no colony PowerNet within 6 tiles)</s><r>V2G включен (нет колонии PowerNet в радиусе 6 клеток)</r></e>
+  <e k="K" key="MV_GridExport_InspectStandby"><s>V2G Linked (Standby · up to {0}W)</s><r>Соединение V2G (режим ожидания · до {0}Вт)</r></e>
+  <e k="K" key="MV_GridExport_InspectSurplusCharge"><s>V2G Surplus Recharge: +{0}W from colony grid</s><r>Дополнительная перезарядка V2G: +{0}Вт от сети колонии.</r></e>
+  <e k="K" key="MV_GridExport_Off"><s>V2G Grid Link: OFF</s><r>Связь с сетью V2G: ВЫКЛ.</r></e>
+  <e k="K" key="MV_GridExport_On"><s>V2G Grid Link: ON</s><r>Связь с сетью V2G: ВКЛ.</r></e>
+  <e k="K" key="MV_GridExport_StatusActive"><s>Exporting {0}W to colony grid (Solar {1}W · Battery {2}W · Generator {3}W)</s><r>Экспорт {0}Вт в сеть колонии (Солнечная {1}Вт · Батарея {2}Вт · Генератор {3}Вт)</r></e>
+  <e k="K" key="MV_GridExport_StatusNoGrid"><s>Waiting (no colony power grid within 6 tiles)</s><r>Ожидание (нет электросети колонии в радиусе 6 клеток)</r></e>
+  <e k="K" key="MV_GridExport_StatusOff"><s>Disabled</s><r>Неполноценный</r></e>
+  <e k="K" key="MV_GridExport_StatusStandby"><s>Linked · Standby (0W — grid balanced &amp; batteries full)</s><r>Подключено · Режим ожидания (0 Вт — баланс сети, батареи заряжены)</r></e>
+  <e k="K" key="MV_GridExport_StatusSurplusCharge"><s>Absorbing {0}W colony grid overflow into vehicle battery</s><r>Поглощение переполнения {0}W сетки колоний в аккумулятор автомобиля.</r></e>
+  <e k="K" key="MV_GridExportingCaption"><s>⚡ Export -{0}W</s><r>⚡ Экспорт -{0}W</r></e>
+  <e k="K" key="MV_GridSnap1Tip"><s>Full-cell snap (1.0 cell step)</s><r>Полная привязка ячейки (шаг ячейки 1,0)</r></e>
+  <e k="K" key="MV_GridSnap2Tip"><s>Half-cell snap (0.5 cell step, 2x2 sub-grid)</s><r>Привязка на половину ячейки (шаг 0,5 ячейки, подсетка 2x2)</r></e>
+  <e k="K" key="MV_GridSnap4Tip"><s>Quarter-cell fine snap (0.25 cell step, 4x4 sub-grid)</s><r>Точная привязка на четверть ячейки (шаг 0,25 ячейки, подсетка 4x4)</r></e>
+  <e k="K" key="MV_GridSnap8Tip"><s>Eighth-cell ultra-fine snap (0.125 cell step, 4x finer than half-cell)</s><r>Сверхтонкая привязка восьмой ячейки (шаг ячейки 0,125, в 4 раза тоньше, чем полуячейка)</r></e>
+  <e k="K" key="MV_GridSnapFull"><s>Full Cell</s><r>Полная ячейка</r></e>
+  <e k="K" key="MV_GridSnapHalf"><s>Half-Cell</s><r>Полуклетка</r></e>
+  <e k="K" key="MV_GridSurplusChargingCaption"><s>⚡ Overflow +{0}W</s><r>⚡ Переполнение +{0}W</r></e>
+  <e k="K" key="MV_Grip"><s>Grip</s><r>Схватить</r></e>
+  <e k="K" key="MV_GripShort"><s>Grip</s><r>Схватить</r></e>
+  <e k="K" key="MV_Group_AuxPods"><s>Auxiliary mounts</s><r>Вспомогательные крепления</r></e>
+  <e k="K" key="MV_Group_FrontBumper"><s>Front bumper</s><r>Передний бампер</r></e>
+  <e k="K" key="MV_Group_HullFrame"><s>Hull frame</s><r>Каркас корпуса</r></e>
+  <e k="K" key="MV_Group_RearAero"><s>Rear aerodynamics</s><r>Задняя аэродинамика</r></e>
+  <e k="K" key="MV_Group_RoofModule"><s>Roof module</s><r>Крышный модуль</r></e>
+  <e k="K" key="MV_HeatBalance"><s>Heat balance</s><r>Тепловой баланс</r></e>
+  <e k="K" key="MV_HeatBalanceTip"><s>Cooling capacity minus heat output. A negative value indicates insufficient cooling.</s><r>Холодопроизводительность минус тепловая мощность. Отрицательное значение указывает на недостаточное охлаждение.</r></e>
+  <e k="K" key="MV_HeatLossHp"><s>Heat loss: -{0} HP</s><r>Теплопотери: -{0} HP</r></e>
+  <e k="K" key="MV_HeatOutput"><s>Heat output</s><r>Тепловая мощность</r></e>
+  <e k="K" key="MV_HeatPair"><s>Heat in / out</s><r>Вход/выход тепла</r></e>
+  <e k="K" key="MV_HeatShort"><s>Heat</s><r>Нагревать</r></e>
+  <e k="K" key="MV_HeatStatus"><s>Overheating · {0}% power</s><r>Перегрев · {0}% мощности</r></e>
+  <e k="K" key="MV_HoverPreview"><s>Previewing</s><r>Предварительный просмотр</r></e>
+  <e k="K" key="MV_Hud_Armor"><s>Armor</s><r>Броня</r></e>
+  <e k="K" key="MV_Hud_ArmorReadout"><s>S {0} / B {1}</s><r>С {0} / Б {1}</r></e>
+  <e k="K" key="MV_Hud_Battery"><s>Batt</s><r>Батт</r></e>
+  <e k="K" key="MV_Hud_Cargo"><s>Cargo</s><r>Груз</r></e>
+  <e k="K" key="MV_Hud_CargoClickTip"><s>Click to open Cargo tab.</s><r>Нажмите, чтобы открыть вкладку «Груз».</r></e>
+  <e k="K" key="MV_Hud_Crew"><s>Crew</s><r>Экипаж</r></e>
+  <e k="K" key="MV_Hud_CrewEmpty"><s>Empty · Click for Passengers</s><r>Пусто · Нажмите, чтобы увидеть пассажиров</r></e>
+  <e k="K" key="MV_Hud_CrewNeedDriver"><s>Needs {0} driver(s)</s><r>Требуется {0} драйвер(ы)</r></e>
+  <e k="K" key="MV_Hud_CrewOverflowTip"><s>{0} more crew aboard:
+{1}</s><r>{0} ещё экипаж на борту:
+{1}</r></e>
+  <e k="K" key="MV_Hud_CrewPortraitTip"><s>{0}
+Seat: {1}
+Health: {2}  Mood: {3}
+Weapon: {4}
+Left-click: Passengers tab · Right-click: Character info</s><r>{0}
+Сиденье: {1}
+Здоровье: {2} Настроение: {3}
+Оружие: {4}
+Левый клик: вкладка «Пассажиры» · Правый клик: информация о персонаже</r></e>
+  <e k="K" key="MV_Hud_CrewRoleDriver"><s>D</s><r>Д</r></e>
+  <e k="K" key="MV_Hud_CrewRoleGunner"><s>G</s><r>Г</r></e>
+  <e k="K" key="MV_Hud_CrewRolePax"><s>P</s><r>П</r></e>
+  <e k="K" key="MV_Hud_EnergyLink"><s>Grid</s><r>Сетка</r></e>
+  <e k="K" key="MV_Hud_FooterChassisSummary"><s>Hull {0} kg + Parts {1} kg · Empty {2} kg</s><r>Корпус {0} кг + Детали {1} кг · Пустой {2} кг</r></e>
+  <e k="K" key="MV_Hud_FooterHoverTip"><s>Additional &amp; third-party status lines:
+{0}</s><r>Дополнительные и сторонние строки статуса:
+{0}</r></e>
+  <e k="K" key="MV_Hud_FooterModCount"><s>{0} items</s><r>{0} предметов</r></e>
+  <e k="K" key="MV_Hud_FooterPendingOrders"><s>Assembly queue: {0} order(s) active (click to open)</s><r>Очередь сборки: {0} активных заказов (нажмите, чтобы открыть)</r></e>
+  <e k="K" key="MV_Hud_FooterVanillaSummary"><s>Vehicle Framework chassis · Click Text to toggle view</s><r>Шасси транспортного средства · Нажмите «Текст», чтобы переключить вид</r></e>
+  <e k="K" key="MV_Hud_FrontArmorTag"><s>Front×{0}</s><r>Передний×{0}</r></e>
+  <e k="K" key="MV_Hud_Fuel"><s>Fuel</s><r>Топливо</r></e>
+  <e k="K" key="MV_Hud_GridExporting"><s>Export -{0}W</s><r>Экспорт -{0}W</r></e>
+  <e k="K" key="MV_Hud_GridNoNet"><s>V2G No Grid</s><r>V2G без сетки</r></e>
+  <e k="K" key="MV_Hud_GridStandby"><s>V2G Ready {0}W</s><r>Готовность к V2G {0}W</r></e>
+  <e k="K" key="MV_Hud_GridSurplus"><s>Grid +{0}W</s><r>Сетка +{0}W</r></e>
+  <e k="K" key="MV_Hud_Hull"><s>Hull</s><r>Халл</r></e>
+  <e k="K" key="MV_Hud_HullAllIntact"><s>All {0} vehicle components intact</s><r>Все компоненты автомобиля {0} целы.</r></e>
+  <e k="K" key="MV_Hud_HullClickTip"><s>Click to open Health tab.</s><r>Нажмите, чтобы открыть вкладку «Здоровье».</r></e>
+  <e k="K" key="MV_Hud_HullDamaged"><s>{0} · {1} dmg</s><r>{0} · {1} урон</r></e>
+  <e k="K" key="MV_Hud_HullDamagedList"><s>Damaged components:</s><r>Поврежденные компоненты:</r></e>
+  <e k="K" key="MV_Hud_LeanOutOff"><s>Ducked</s><r>Пригнулся</r></e>
+  <e k="K" key="MV_Hud_LeanOutTip"><s>Click to toggle passenger lean-out firing vs ducked armor cover.</s><r>Нажмите, чтобы переключить стрельбу с высунутого пассажира на прикрытую броню.</r></e>
+  <e k="K" key="MV_Hud_MassOnly"><s>Mass {0} kg</s><r>Масса {0} кг</r></e>
+  <e k="K" key="MV_Hud_NonMotorizedBar"><s>Drive</s><r>Водить машину</r></e>
+  <e k="K" key="MV_Hud_NonMotorizedText"><s>Manual / Draft</s><r>Руководство/Черновик</r></e>
+  <e k="K" key="MV_Hud_OpenAssembly"><s>Parts</s><r>Части</r></e>
+  <e k="K" key="MV_Hud_OpenAssemblyPendingTip"><s>Click to open or close the modular vehicle Assembly tab.
+{0} pending assembly order(s) queued.</s><r>Нажмите, чтобы открыть или закрыть вкладку «Сборка модульного транспортного средства».
+{0} ожидающие заказы на сборку поставлены в очередь.</r></e>
+  <e k="K" key="MV_Hud_OpenAssemblyTip"><s>Click to open or close the modular vehicle Assembly tab.</s><r>Нажмите, чтобы открыть или закрыть вкладку «Сборка модульного автомобиля».</r></e>
+  <e k="K" key="MV_Hud_Power"><s>Power</s><r>Власть</r></e>
+  <e k="K" key="MV_Hud_PowerReadout"><s>{0} HP · {1} HP/t</s><r>{0} HP · {1} HP/т</r></e>
+  <e k="K" key="MV_Hud_SolarActive"><s>Solar +{0}W</s><r>Солнечная +{0}Вт</r></e>
+  <e k="K" key="MV_Hud_Speed"><s>Speed</s><r>Скорость</r></e>
+  <e k="K" key="MV_Hud_SpeedFlight"><s>Flight {0}</s><r>Рейс {0}</r></e>
+  <e k="K" key="MV_Hud_SpeedParked"><s>Max {0} c/s</s><r>Макс. {0} с/с</r></e>
+  <e k="K" key="MV_Hud_Status_Drafted"><s>Drafted</s><r>Составлено</r></e>
+  <e k="K" key="MV_Hud_Status_MissingParts"><s>Incomplete</s><r>Неполный</r></e>
+  <e k="K" key="MV_Hud_Status_Moving"><s>Moving</s><r>Движущийся</r></e>
+  <e k="K" key="MV_Hud_Status_NoDriver"><s>No Driver</s><r>Нет драйвера</r></e>
+  <e k="K" key="MV_Hud_Status_NoEnergy"><s>No Power</s><r>Нет мощности</r></e>
+  <e k="K" key="MV_Hud_Status_Offline"><s>Disabled</s><r>Неполноценный</r></e>
+  <e k="K" key="MV_Hud_Status_Ready"><s>Ready</s><r>Готовый</r></e>
+  <e k="K" key="MV_Hud_SwitchToHud"><s>HUD</s><r>HUD</r></e>
+  <e k="K" key="MV_Hud_SwitchToHudTip"><s>Switch back to the Modular Vehicle HUD dashboard.</s><r>Вернитесь к приборной панели модульного транспортного средства HUD.</r></e>
+  <e k="K" key="MV_Hud_SwitchToText"><s>Text</s><r>Текст</r></e>
+  <e k="K" key="MV_Hud_SwitchToTextTip"><s>Switch to vanilla plain-text inspect view (click HUD anytime to return).</s><r>Переключитесь на обычный текстовый вид проверки (нажмите HUD в любое время, чтобы вернуться).</r></e>
+  <e k="K" key="MV_Hud_Thermal"><s>Heat</s><r>Нагревать</r></e>
+  <e k="K" key="MV_Hud_ThermalHot"><s>Limit {0}!</s><r>Лимит {0}!</r></e>
+  <e k="K" key="MV_Hud_ThermalOk"><s>OK {0}</s><r>ОК {0}</r></e>
+  <e k="K" key="MV_Hud_Weapons"><s>Arms</s><r>Оружие</r></e>
+  <e k="K" key="MV_Hud_WeaponsNoAmmo"><s>{0} Turrets · Empty!</s><r>{0} Турели · Пусто!</r></e>
+  <e k="K" key="MV_Hud_WeaponsNone"><s>Unarmed</s><r>Безоружный</r></e>
+  <e k="K" key="MV_Hud_WeaponsRwsEmpty"><s>Mount Empty</s><r>Гора Пустая</r></e>
+  <e k="K" key="MV_Hud_WeaponsSummary"><s>{0} Turrets · {1} rds</s><r>{0} Турели · {1} выстрелов</r></e>
+  <e k="K" key="MV_Hud_WoodFuel"><s>Wood</s><r>Древесина</r></e>
+  <e k="K" key="MV_Hud_WorldMult"><s>World {0}×</s><r>Мир {0}×</r></e>
+  <e k="K" key="MV_HullLabel"><s>{0} chassis</s><r>{0} шасси</r></e>
+  <e k="K" key="MV_HullMass"><s>Chassis mass</s><r>Масса шасси</r></e>
+  <e k="K" key="MV_HumanAssistHint"><s>Fit an engine or wheels for assistance.</s><r>Установите двигатель или колеса для помощи.</r></e>
+  <e k="K" key="MV_HvShort"><s>HV</s><r>ВН</r></e>
+  <e k="K" key="MV_HybridReserve"><s>{0} L · {1} kW range-extender</s><r>{0} L · {1} кВт расширитель диапазона</r></e>
+  <e k="K" key="MV_HybridStorage"><s>Fuel {0} L + Battery {1} Wd</s><r>Топливо {0} л + аккумулятор {1} вд.</r></e>
+  <e k="K" key="MV_Ignition"><s>Ignition</s><r>Зажигание</r></e>
+  <e k="K" key="MV_IgnitionBlocked"><s>Cannot start</s><r>Не могу начать</r></e>
+  <e k="K" key="MV_IgnitionMissingParts"><s>Cannot start until the missing parts are installed.</s><r>Невозможно запустить, пока не будут установлены недостающие детали.</r></e>
+  <e k="K" key="MV_IgnitionReady"><s>Ready to start</s><r>Готов начать</r></e>
+  <e k="K" key="MV_IncompatiblePart"><s>This part does not fit the selected slot.</s><r>Эта деталь не подходит к выбранному слоту.</r></e>
+  <e k="K" key="MV_Install"><s>Install</s><r>Установить</r></e>
+  <e k="K" key="MV_InstallTip"><s>Queue this part for installation.</s><r>Поставьте эту часть в очередь на установку.</r></e>
+  <e k="K" key="MV_InstallWork"><s>Assembly work</s><r>Монтажные работы</r></e>
+  <e k="K" key="MV_Installed"><s>Installed</s><r>Установлено</r></e>
+  <e k="K" key="MV_Installing"><s>Installing {0}</s><r>Установка {0}</r></e>
+  <e k="K" key="MV_Insufficient"><s>Low!</s><r>Низкий!</r></e>
+  <e k="K" key="MV_KitConflict"><s>Conflicts with an installed chassis kit of the same group.</s><r>Конфликтует с установленным комплектом шасси той же группы.</r></e>
+  <e k="K" key="MV_KitMaxStackReached"><s>{0} has reached the maximum stack limit ({1} layers) on this vehicle.</s><r>{0} достиг максимального предела стопки ({1} слоев) на этом автомобиле.</r></e>
+  <e k="K" key="MV_LandOnlyPart"><s>This part can only be installed on land vehicles.</s><r>Эту деталь можно устанавливать только на наземную технику.</r></e>
+  <e k="K" key="MV_Layer_Gear"><s>Gearing</s><r>Передача</r></e>
+  <e k="K" key="MV_Layer_Mass"><s>Mass</s><r>Масса</r></e>
+  <e k="K" key="MV_Layer_Power"><s>Power</s><r>Власть</r></e>
+  <e k="K" key="MV_Layer_Suspension"><s>Suspension</s><r>Приостановка</r></e>
+  <e k="K" key="MV_Layer_Terrain"><s>Terrain</s><r>Местность</r></e>
+  <e k="K" key="MV_Layer_Tire"><s>Tires</s><r>Шины</r></e>
+  <e k="K" key="MV_LeanOut_ExposedHitMsg"><s>{0} was struck by enemy fire while leaning out of the vehicle!</s><r>{0} был поражен вражеским огнём, когда высунулся из машины!</r></e>
+  <e k="K" key="MV_LeanOut_GizmoDesc"><s>Controls whether exposed T1 manual gunners and non-driver passengers lean out to engage enemies. Active gunners can be hit by incoming fire; toggle OFF to duck safely behind vehicle armor.</s><r>Определяет, высовываются ли незащищенные ручные стрелки T1 и пассажиры, не являющиеся водителем, для нападения на врагов. Активные артиллеристы могут быть поражены встречным огнем; выключите, чтобы безопасно нырнуть за броню машины.</r></e>
+  <e k="K" key="MV_LeanOut_GizmoOff"><s>Ducked Inside</s><r>Нырнул внутрь</r></e>
+  <e k="K" key="MV_LeanOut_GizmoOn"><s>Lean-Out Fire: ON</s><r>Наклонный огонь: ВКЛ.</r></e>
+  <e k="K" key="MV_LeanOut_PassengerPrefix"><s>Passenger</s><r>Пассажир</r></e>
+  <e k="K" key="MV_LegendElec"><s>Electric</s><r>Электрический</r></e>
+  <e k="K" key="MV_LegendHeat"><s>Heat</s><r>Нагревать</r></e>
+  <e k="K" key="MV_LegendPower"><s>Power</s><r>Власть</r></e>
+  <e k="K" key="MV_LimitShort"><s>Heat</s><r>Нагревать</r></e>
+  <e k="K" key="MV_LimpMode"><s>Range-extender limp mode</s><r>Вялый режим расширителя диапазона</r></e>
+  <e k="K" key="MV_LoadedMass"><s>Loaded mass</s><r>Загруженная масса</r></e>
+  <e k="K" key="MV_LoadedTopSpeed"><s>Top speed (full load)</s><r>Максимальная скорость (полная нагрузка)</r></e>
+  <e k="K" key="MV_ManualReady"><s>Unpowered · Assist optional</s><r>Без двигателя · Помощь по желанию</r></e>
+  <e k="K" key="MV_MassSplit"><s>(Hull {0} + parts {1})</s><r>(Корпус {0} + детали {1})</r></e>
+  <e k="K" key="MV_Material"><s>Material</s><r>Материал</r></e>
+  <e k="K" key="MV_MissingParts"><s>Missing parts</s><r>Отсутствующие детали</r></e>
+  <e k="K" key="MV_MissingPartsReason"><s>Install {0} to start the vehicle.</s><r>Установите {0}, чтобы завести автомобиль.</r></e>
+  <e k="K" key="MV_MissingRetrofitMaterial"><s>Missing material: {0} ×{1}</s><r>Отсутствует материал: {0} ×{1}</r></e>
+  <e k="K" key="MV_ModName"><s>Modular Vehicles Framework</s><r>Модульная конструкция транспортных средств</r></e>
+  <e k="K" key="MV_ModularCabinRoleLabel"><s>Modular cabin</s><r>Модульная кабина</r></e>
+  <e k="K" key="MV_MotorDemandTip"><s>Motor demand {0}W</s><r>Потребление двигателя {0}Вт</r></e>
+  <e k="K" key="MV_NoAvailableParts"><s>No parts are available to install.</s><r>Деталей для установки нет.</r></e>
+  <e k="K" key="MV_NoInstalledParts"><s>No parts installed.</s><r>Детали не установлены.</r></e>
+  <e k="K" key="MV_NoSalvage"><s>No usable parts remain.</s><r>Никаких годных к использованию деталей не осталось.</r></e>
+  <e k="K" key="MV_NoStock"><s>No compatible parts in stock.</s><r>Совместимых запчастей на складе нет.</r></e>
+  <e k="K" key="MV_NoTemplates"><s>No saved templates for this chassis.</s><r>Для этого шасси нет сохраненных шаблонов.</r></e>
+  <e k="K" key="MV_NotEnoughStock"><s>Stock is short by {0}.</s><r>Акции коротки на {0}.</r></e>
+  <e k="K" key="MV_OffRoad"><s>Off-road performance</s><r>Внедорожные характеристики</r></e>
+  <e k="K" key="MV_OnSiteBuildHeader"><s>On-Site Chassis Retrofit (Haul Raw Materials)</s><r>Модернизация шасси на месте (доставка сырья)</r></e>
+  <e k="K" key="MV_OnSiteBuildTip"><s>Click any vehicle-specific upgrade or universal chassis kit to queue an on-site retrofit. Colonists haul raw ingredients directly to the vehicle and construct it on the hull. Removing a completed retrofit drops a reusable physical kit.</s><r>Щелкните любое обновление для конкретного автомобиля или универсальный комплект шасси, чтобы поставить в очередь модернизацию на месте. Колонисты доставляют сырье прямо в машину и собирают его на корпусе. При удалении завершенной модернизации остается физический комплект многоразового использования.</r></e>
+  <e k="K" key="MV_OnSiteBuildingShort"><s>Building {0}%</s><r>Строительство {0}%</r></e>
+  <e k="K" key="MV_OnSiteClickToQueueTip"><s>Click to queue on-site retrofit construction (colonists haul raw materials directly to the vehicle).</s><r>Нажмите, чтобы поставить в очередь модернизированное строительство на месте (колонисты доставляют сырье прямо в машину).</r></e>
+  <e k="K" key="MV_OnSiteHaulingShort"><s>Hauling {0}/{1}</s><r>Перевозка {0}/{1}</r></e>
+  <e k="K" key="MV_OnSiteQueuedMsg"><s>Queued on-site retrofit: {0}.</s><r>В очереди на модернизацию на месте: {0}.</r></e>
+  <e k="K" key="MV_OnSiteStackClickTip"><s>Click to queue another welded layer on-site ({0}/{1} installed or queued; cancel individual layers above).</s><r>Нажмите, чтобы поставить в очередь еще один сварной слой на месте ({0}/{1} установлен или поставлен в очередь; отмените отдельные слои выше).</r></e>
+  <e k="K" key="MV_OnSiteStuffTip"><s>Choose metallic material for stuffable universal chassis kits.</s><r>Выбирайте металлический материал для набивных универсальных комплектов шасси.</r></e>
+  <e k="K" key="MV_OpenTurretGrid"><s>Hull Grid Layout</s><r>Схема сетки корпуса</r></e>
+  <e k="K" key="MV_Optional"><s>Optional</s><r>Необязательный</r></e>
+  <e k="K" key="MV_OutOfAllEnergy"><s>Fuel and battery depleted</s><r>Топливо и аккумулятор разряжены</r></e>
+  <e k="K" key="MV_OutOfBattery"><s>Battery depleted.</s><r>Батарея разряжена.</r></e>
+  <e k="K" key="MV_OutOfBatteryShort"><s>Battery depleted</s><r>Батарея разряжена</r></e>
+  <e k="K" key="MV_OutOfFuelShort"><s>Fuel depleted</s><r>Топливо закончилось</r></e>
+  <e k="K" key="MV_OwnedVehicleOnly"><s>Only your faction's vehicles can be fitted with parts or managed with templates. You can still remove parts.</s><r>Только транспортные средства вашей фракции можно оснащать деталями или управлять ими с помощью шаблонов. Вы все еще можете удалить детали.</r></e>
+  <e k="K" key="MV_ParkedGenerator"><s>Parked generator</s><r>Припаркованный генератор</r></e>
+  <e k="K" key="MV_ParkedGeneratorTip"><s>Parked vehicles near the colony power grid can automatically charge from the grid without burning fuel. Enable this to let the 1500W range-extender burn fuel to recharge while parked away from the grid.</s><r>Транспортные средства, припаркованные рядом с электросетью колонии, могут автоматически заряжаться от сети, не сжигая топливо. Включите эту опцию, чтобы позволить расширителю запаса хода мощностью 1500 Вт сжигать топливо для подзарядки, когда он припаркован вдали от электросети.</r></e>
+  <e k="K" key="MV_Part"><s>Part</s><r>Часть</r></e>
+  <e k="K" key="MV_PartCondition"><s>Condition</s><r>Состояние</r></e>
+  <e k="K" key="MV_PartForbidden"><s>This part is forbidden.</s><r>Эта часть запрещена.</r></e>
+  <e k="K" key="MV_PartInspectPrefix"><s>Vehicle Part [{0}]: </s><r>Деталь автомобиля [{0}]: </r></e>
+  <e k="K" key="MV_PartMass"><s>Part mass</s><r>Масса детали</r></e>
+  <e k="K" key="MV_PartReserved"><s>This part is reserved.</s><r>Эта часть зарезервирована.</r></e>
+  <e k="K" key="MV_PartScore"><s>Score</s><r>Счет</r></e>
+  <e k="K" key="MV_PartScoreTip"><s>Compare parts for the same subsystem. Higher scores rank first when selecting the best available parts.</s><r>Сравните детали для одной и той же подсистемы. Более высокие оценки занимают первое место при выборе лучших доступных деталей.</r></e>
+  <e k="K" key="MV_PartStat_AccelBonus"><s>Acceleration bonus</s><r>Бонус ускорения</r></e>
+  <e k="K" key="MV_PartStat_AccelBonusDesc"><s>Increases vehicle acceleration and throttle responsiveness.</s><r>Увеличивает ускорение автомобиля и отзывчивость дроссельной заслонки.</r></e>
+  <e k="K" key="MV_PartStat_AeroSpeed"><s>Top speed bonus</s><r>Бонус за максимальную скорость</r></e>
+  <e k="K" key="MV_PartStat_AeroSpeedDesc"><s>Increases the vehicle’s top speed on the local map.</s><r>Увеличивает максимальную скорость автомобиля на локальной карте.</r></e>
+  <e k="K" key="MV_PartStat_ArmorBlunt"><s>Armor - Blunt</s><r>Броня - Дробящий</r></e>
+  <e k="K" key="MV_PartStat_ArmorDesc"><s>Change to the vehicle’s armor rating against this damage type. Negative values reduce protection.</s><r>Изменить рейтинг брони машины против этого типа урона. Отрицательные значения снижают защиту.</r></e>
+  <e k="K" key="MV_PartStat_ArmorSharp"><s>Armor - Sharp</s><r>Броня – Острая</r></e>
+  <e k="K" key="MV_PartStat_BatteryCap"><s>Battery capacity</s><r>Емкость аккумулятора</r></e>
+  <e k="K" key="MV_PartStat_BatteryCapDesc"><s>Onboard electrical storage (base {0} Wd, material conductivity {1}%).</s><r>Бортовой аккумулятор электроэнергии (основание {0} Wd, проводимость материала {1}%).</r></e>
+  <e k="K" key="MV_PartStat_CargoBonus"><s>Cargo capacity bonus</s><r>Бонус за грузоподъемность</r></e>
+  <e k="K" key="MV_PartStat_CargoBonusDesc"><s>Percentage bonus to total vehicle cargo capacity when installed.</s><r>Процентный бонус к общей грузоподъемности автомобиля при установке.</r></e>
+  <e k="K" key="MV_PartStat_CargoFlat"><s>Flat cargo bonus</s><r>Фиксированный бонус за груз</r></e>
+  <e k="K" key="MV_PartStat_Collision"><s>Ramming damage</s><r>Урон от тарана</r></e>
+  <e k="K" key="MV_PartStat_CollisionDesc"><s>Increases the damage the vehicle deals to targets it rams.</s><r>Увеличивает урон, наносимый машиной целям, которые она таранит.</r></e>
+  <e k="K" key="MV_PartStat_Cooling"><s>Cooling capacity</s><r>Холодопроизводительность</r></e>
+  <e k="K" key="MV_PartStat_CoolingDesc"><s>Engine heat load dissipated (base {0} × material thermal ×{1} × quality ×{2}). High-conductivity materials like Silver, Gold, Plasteel, and Copper dramatically outperform Steel and Uranium.</s><r>Рассеянная тепловая нагрузка двигателя (база {0} × тепловая нагрузка материала ×{1} × качество ×{2}). Материалы с высокой проводимостью, такие как серебро, золото, пласталь и медь, значительно превосходят сталь и уран.</r></e>
+  <e k="K" key="MV_PartStat_Discharge"><s>Peak discharge power</s><r>Пиковая мощность разряда</r></e>
+  <e k="K" key="MV_PartStat_DischargeDesc"><s>Maximum sustained output power supplied to electric motors; multiple batteries stack at 100%.</s><r>Максимальная устойчивая выходная мощность, подаваемая на электродвигатели; несколько батарей складываются на 100%.</r></e>
+  <e k="K" key="MV_PartStat_Durability"><s>Subsystem durability factor</s><r>Коэффициент долговечности подсистемы</r></e>
+  <e k="K" key="MV_PartStat_DurabilityDesc"><s>Hitpoint multiplier granted to the matching vehicle hitbox (part bonus {0}%, material durability ×{1}).</s><r>Множитель очков жизни, присвоенный соответствующему хитбоксу транспортного средства (бонус детали {0}%, прочность материала ×{1}).</r></e>
+  <e k="K" key="MV_PartStat_EffectiveMass"><s>Installed mass</s><r>Установленная масса</r></e>
+  <e k="K" key="MV_PartStat_EffectiveMassDesc"><s>Actual mass added to vehicle curb weight (material {0}, mass factor ×{1}).</s><r>Фактическая масса добавляется к снаряженной массе автомобиля (материал {0}, коэффициент массы ×{1}).</r></e>
+  <e k="K" key="MV_PartStat_ExclusiveGroup"><s>Mounting position</s><r>Монтажное положение</r></e>
+  <e k="K" key="MV_PartStat_ExclusiveGroupDesc"><s>Only one kit in this group can be installed or queued for installation at a time.</s><r>Одновременно можно установить или поставить в очередь на установку только один комплект в этой группе.</r></e>
+  <e k="K" key="MV_PartStat_ExtraSeats"><s>Extra passenger seats</s><r>Дополнительные пассажирские места</r></e>
+  <e k="K" key="MV_PartStat_ExtraSeatsDesc"><s>Number of additional passengers the vehicle can carry. Passengers must leave the cabin before it can be removed.</s><r>Количество дополнительных пассажиров, которое может перевозить автомобиль. Пассажиры должны покинуть кабину, прежде чем ее можно будет снять.</r></e>
+  <e k="K" key="MV_PartStat_FrontArmorBlunt"><s>Directional front blunt armor</s><r>Направленная передняя тупая броня</r></e>
+  <e k="K" key="MV_PartStat_FrontArmorDesc"><s>Heavily reinforces front-facing vehicle components (nose, hood, front bumper, glacis) with only minor wrap-around hull benefit. Ideal for absorbing heavy mechanoid fire head-on while leaving flanks vulnerable.</s><r>Значительно усиливает передние компоненты автомобиля (нос, капот, передний бампер, гласис) с лишь незначительным преимуществом по периметру корпуса. Идеально подходит для отражения тяжелого огня механоидов в лоб, оставляя уязвимыми фланги.</r></e>
+  <e k="K" key="MV_PartStat_FrontArmorSharp"><s>Directional front sharp armor</s><r>Направленная лобовая острая броня</r></e>
+  <e k="K" key="MV_PartStat_FrontDurability"><s>Front component HP bonus</s><r>Бонус HP переднего компонента</r></e>
+  <e k="K" key="MV_PartStat_FrontDurabilityDesc"><s>Increases the maximum hit points of front-facing vehicle components so stacked armor plates endure prolonged heavy fire.</s><r>Увеличивает максимальную живучесть передних компонентов машины, поэтому сложенные друг на друга бронелисты выдерживают длительный шквальный огонь.</r></e>
+  <e k="K" key="MV_PartStat_FuelCap"><s>Fuel capacity</s><r>Запас топлива</r></e>
+  <e k="K" key="MV_PartStat_FuelCapDesc"><s>Adds fuel tank volume (base {0} L, scaled by quality and condition).</s><r>Добавляет объем топливного бака (базовый {0} л, масштабируется в зависимости от качества и состояния).</r></e>
+  <e k="K" key="MV_PartStat_FuelRate"><s>Fuel burn factor</s><r>Коэффициент сгорания топлива</r></e>
+  <e k="K" key="MV_PartStat_FuelRateDesc"><s>Fuel consumption multiplier relative to a stock engine (×{0}).</s><r>Множитель расхода топлива относительно стандартного двигателя (×{0}).</r></e>
+  <e k="K" key="MV_PartStat_FuelSave"><s>Fuel saving bonus</s><r>Бонус за экономию топлива</r></e>
+  <e k="K" key="MV_PartStat_FuelSaveDesc"><s>Reduces combustion engine fuel consumption.</s><r>Снижает расход топлива двигателя внутреннего сгорания.</r></e>
+  <e k="K" key="MV_PartStat_GenPower"><s>Range-extender output</s><r>Выход расширителя диапазона</r></e>
+  <e k="K" key="MV_PartStat_GenPowerDesc"><s>Converts chemfuel into electricity when paired with a fuel tank (~{0} L/day at full load, conductivity {1}%).</s><r>Преобразует химтопливо в электричество в сочетании с топливным баком (~{0} л/день при полной нагрузке, проводимость {1}%).</r></e>
+  <e k="K" key="MV_PartStat_Grip"><s>Grip / handling factor</s><r>Коэффициент сцепления / управляемости</r></e>
+  <e k="K" key="MV_PartStat_GripDesc"><s>Improves lateral tire traction and cornering stability.</s><r>Улучшает боковое сцепление шин и устойчивость на поворотах.</r></e>
+  <e k="K" key="MV_PartStat_HeatOutput"><s>Heat output</s><r>Тепловая мощность</r></e>
+  <e k="K" key="MV_PartStat_HeatOutputDesc"><s>Thermal load generated at full power (base {0}), dissipated by radiators or exhausts.</s><r>Тепловая нагрузка, создаваемая при полной мощности (база {0}), рассеивается радиаторами или вытяжными устройствами.</r></e>
+  <e k="K" key="MV_PartStat_Horsepower"><s>Output horsepower</s><r>Выходная мощность</r></e>
+  <e k="K" key="MV_PartStat_HorsepowerDesc"><s>Propulsive power delivered to the vehicle (base {0} HP × quality ×{1} × condition ×{2}) with no multi-part diminishing penalty.</s><r>Пропульсивная мощность, передаваемая транспортному средству (базовая {0} л.с. × качество × {1} × состояние × {2}) без многочастного уменьшающего штрафа.</r></e>
+  <e k="K" key="MV_PartStat_HullMass"><s>Hull mass factor</s><r>Коэффициент массы корпуса</r></e>
+  <e k="K" key="MV_PartStat_HullMassDesc"><s>Multiplies the mass of the bare chassis. Installed parts and cargo retain their full weight.</s><r>Умножает массу голого шасси. Установленные детали и груз сохраняют свой полный вес.</r></e>
+  <e k="K" key="MV_PartStat_HvBonus"><s>Multi-battery HV bonus</s><r>Многоаккумуляторный высоковольтный бонус</r></e>
+  <e k="K" key="MV_PartStat_HvBonusDesc"><s>Each additional battery beyond the first boosts electric motor horsepower by this percentage.</s><r>Каждая дополнительная батарея после первой увеличивает мощность электродвигателя на этот процент.</r></e>
+  <e k="K" key="MV_PartStat_InstallWork"><s>Install work</s><r>Монтажные работы</r></e>
+  <e k="K" key="MV_PartStat_InstallWorkDesc"><s>Base work required by colonists to install this part (accelerated under a roofed garage).</s><r>Базовые работы, необходимые колонистам для установки этой детали (ускоряются под крытым гаражом).</r></e>
+  <e k="K" key="MV_PartStat_MaxStack"><s>Max layers per vehicle</s><r>Максимальное количество слоев на автомобиль</r></e>
+  <e k="K" key="MV_PartStat_MaxStackValue"><s>Stackable up to {0} layers</s><r>Возможность штабелирования до {0} слоев</r></e>
+  <e k="K" key="MV_PartStat_MotorDemand"><s>Electric motor draw</s><r>Электрический двигатель</r></e>
+  <e k="K" key="MV_PartStat_MotorDemandDesc"><s>Electrical power drawn from onboard batteries and range-extenders while moving (base {0} W).</s><r>Электрическая мощность, потребляемая от бортовых аккумуляторов и расширителей дальности во время движения (база {0} Вт).</r></e>
+  <e k="K" key="MV_PartStat_OffRoad"><s>Off-road terrain bonus</s><r>Бонус за бездорожье</r></e>
+  <e k="K" key="MV_PartStat_OffRoadDesc"><s>Reduces movement penalty on mud, snow, hills, and rough terrain.</s><r>Уменьшает штраф за движение по грязи, снегу, холмам и пересеченной местности.</r></e>
+  <e k="K" key="MV_PartStat_PowerBonus"><s>Engine power bonus</s><r>Бонус мощности двигателя</r></e>
+  <e k="K" key="MV_PartStat_PowerBonusDesc"><s>Percentage boost to combustion engine output horsepower.</s><r>Процент увеличения мощности двигателя внутреннего сгорания.</r></e>
+  <e k="K" key="MV_PartStat_ProtectGear"><s>External equipment protection</s><r>Внешняя защита оборудования</r></e>
+  <e k="K" key="MV_PartStat_ProtectGearDesc"><s>Shields equipment mounted on the outside of the vehicle from incoming damage.</s><r>Защищает оборудование, установленное снаружи автомобиля, от входящих повреждений.</r></e>
+  <e k="K" key="MV_PartStat_ProtectGearValue"><s>Protected</s><r>Защищено</r></e>
+  <e k="K" key="MV_PartStat_RestrictedHull"><s>Compatible hull</s><r>Совместимый корпус</r></e>
+  <e k="K" key="MV_PartStat_RollingMu"><s>Rolling resistance</s><r>Сопротивление качению</r></e>
+  <e k="K" key="MV_PartStat_Slot"><s>Vehicle slot</s><r>Слот для автомобиля</r></e>
+  <e k="K" key="MV_PartStat_SlotDesc"><s>Modular vehicle hardware installed into the [{0}] slot.</s><r>Модульное оборудование автомобиля, установленное в слот [{0}].</r></e>
+  <e k="K" key="MV_PartStat_SolarDeployed"><s>Solar output (deployed)</s><r>Солнечная мощность (развернута)</r></e>
+  <e k="K" key="MV_PartStat_SolarDeployedDesc"><s>Free photovoltaic charging power when parked outdoors with wings unfolded in 100% sunlight (base {0}W, material conductivity {1}%). Vehicle-wide cap: {2}W across up to 2 modules.</s><r>Бесплатная фотоэлектрическая зарядная мощность при парковке на открытом воздухе с раскрытыми крыльями при 100% солнечном свете (база {0}Вт, проводимость материала {1}%). Ограничение по ширине автомобиля: {2}Вт на максимум 2 модуля.</r></e>
+  <e k="K" key="MV_PartStat_SolarStowed"><s>Solar output (stowed / driving)</s><r>Солнечная мощность (положенная/вождение)</r></e>
+  <e k="K" key="MV_PartStat_SolarStowedDesc"><s>Roof-cassette solar power while driving, drafted, or force-stowed in 100% sunlight (base {0}W). Vehicle-wide cap: {1}W across up to 2 modules.</s><r>Солнечная энергия от кассеты на крыше во время вождения, тяги или принудительного укладывания при 100% солнечном свете (база {0}Вт). Ограничение по ширине автомобиля: {1}Вт на максимум 2 модуля.</r></e>
+  <e k="K" key="MV_PartStat_StuffThermal"><s>Material thermal factor</s><r>Термический коэффициент материала</r></e>
+  <e k="K" key="MV_PartStat_StuffThermalDesc"><s>Thermal dissipation multiplier from material: Uranium/Lead ~×0.75, Steel ×1.00, Copper ×1.65, Plasteel ×1.75, Gold ×2.00, Silver ×2.25, high-tier modded alloys up to ×3.00.</s><r>Множитель тепловыделения от материала: уран/свинец ~×0,75, сталь ×1,00, медь ×1,65, пласталь ×1,75, золото ×2,00, серебро ×2,25, модифицированные сплавы высокого уровня до ×3,00.</r></e>
+  <e k="K" key="MV_PartStat_SuspensionCargoDesc"><s>Base per-strut cargo bonus {0}% (scaled by quality and condition). Extra struts stack at 100% with no diminishing penalty.</s><r>Базовый бонус за груз на каждую стойку {0}% (зависит от качества и состояния). Дополнительные стойки суммируются на 100% без уменьшения штрафа.</r></e>
+  <e k="K" key="MV_PartStat_TransEff"><s>Transmission efficiency</s><r>Эффективность передачи</r></e>
+  <e k="K" key="MV_PartStat_TransEffDesc"><s>Multiplies effective engine horsepower, scaling with material durability and quality.</s><r>Умножает эффективную мощность двигателя, увеличивая долговечность и качество материала.</r></e>
+  <e k="K" key="MV_PartStat_TurretCeAmmo"><s>CE ammunition</s><r>CE боеприпасы</r></e>
+  <e k="K" key="MV_PartStat_TurretControl"><s>Fire control</s><r>Управление огнем</r></e>
+  <e k="K" key="MV_PartStat_TurretFootprint"><s>Turret footprint</s><r>След турели</r></e>
+  <e k="K" key="MV_PartStat_TurretPower"><s>Turret power draw</s><r>Потребляемая мощность турели</r></e>
+  <e k="K" key="MV_PartStat_TurretRange"><s>Effective range</s><r>Эффективный диапазон</r></e>
+  <e k="K" key="MV_PartStat_VisualStyle"><s>Exterior style</s><r>Внешний стиль</r></e>
+  <e k="K" key="MV_PartStat_VisualStyleDesc"><s>Appearance of the kit on the vehicle when exterior styling is enabled.</s><r>Внешний вид комплекта на автомобиле при включенном внешнем стиле.</r></e>
+  <e k="K" key="MV_PartStat_WinterCost"><s>Winter travel cost reduction</s><r>Снижение стоимости зимних поездок</r></e>
+  <e k="K" key="MV_PartStat_WinterCostDesc"><s>Reduces the extra travel time caused by winter conditions on the world map.</s><r>Уменьшает дополнительное время в пути, вызванное зимними условиями на карте мира.</r></e>
+  <e k="K" key="MV_PartStat_WiringEff"><s>ECU efficiency</s><r>Эффективность ЭБУ</r></e>
+  <e k="K" key="MV_PartStat_WiringEffDesc"><s>Improves the effectiveness of engine tuning, increasing fuel savings in Eco mode and power in Sport mode.</s><r>Повышает эффективность настройки двигателя, увеличивая экономию топлива в режиме Eco и мощность в режиме Sport.</r></e>
+  <e k="K" key="MV_PartStat_WorkBonus"><s>Utility work bonus</s><r>Бонус за коммунальные услуги</r></e>
+  <e k="K" key="MV_PartStat_WorkBonusDesc"><s>Boosts work speed on supported utility vehicles.</s><r>Повышает скорость работы на поддерживаемых внедорожниках.</r></e>
+  <e k="K" key="MV_PartStat_WorldBonus"><s>World cruising bonus</s><r>Бонус за кругосветное путешествие</r></e>
+  <e k="K" key="MV_PartStat_WorldBonusDesc"><s>Multiplicative bonus to caravan travel speed on the world map.</s><r>Мультипликативный бонус к скорости движения каравана по карте мира.</r></e>
+  <e k="K" key="MV_PartTier"><s>Tier {0}</s><r>Уровень {0}</r></e>
+  <e k="K" key="MV_PartUnavailable"><s>This part is no longer available.</s><r>Эта часть больше не доступна.</r></e>
+  <e k="K" key="MV_PartUnreachable"><s>No path to this part.</s><r>Нет пути к этой части.</r></e>
+  <e k="K" key="MV_PartsMass"><s>Installed parts mass</s><r>Масса установленной детали</r></e>
+  <e k="K" key="MV_PartsTotal"><s>{0} parts in all</s><r>{0} частей всего</r></e>
+  <e k="K" key="MV_PayloadGrip"><s>Load · Grip</s><r>Нагрузка · Сцепление</r></e>
+  <e k="K" key="MV_PendingInstall"><s>Awaiting installation</s><r>Ожидает установки</r></e>
+  <e k="K" key="MV_PendingRemove"><s>Awaiting removal</s><r>Ожидает удаления</r></e>
+  <e k="K" key="MV_PickerHint"><s>Hover to compare · Click to fit</s><r>Наведите курсор, чтобы сравнить · Нажмите, чтобы соответствовать</r></e>
+  <e k="K" key="MV_PowerOutput"><s>Output / peak power</s><r>Выходная/пиковая мощность</r></e>
+  <e k="K" key="MV_PowerShort"><s>Power</s><r>Власть</r></e>
+  <e k="K" key="MV_PowerToWeight"><s>Power-to-weight ratio</s><r>Соотношение мощности и веса</r></e>
+  <e k="K" key="MV_PowerToWeightTip"><s>Effective horsepower per tonne of vehicle mass.</s><r>Эффективная мощность в лошадиных силах на тонну массы автомобиля.</r></e>
+  <e k="K" key="MV_Powertrain"><s>Powertrain</s><r>Силовой агрегат</r></e>
+  <e k="K" key="MV_Powertrain_Aircraft"><s>Aircraft</s><r>Самолет</r></e>
+  <e k="K" key="MV_Powertrain_Boat"><s>Marine</s><r>Морской</r></e>
+  <e k="K" key="MV_Powertrain_Electric"><s>Electric</s><r>Электрический</r></e>
+  <e k="K" key="MV_Powertrain_HumanOrAnimal"><s>Human or animal power</s><r>Человеческая или животная сила</r></e>
+  <e k="K" key="MV_Powertrain_LandFuel"><s>Fuel-powered</s><r>Топливный</r></e>
+  <e k="K" key="MV_Powertrain_Steam"><s>Steam</s><r>Пар</r></e>
+  <e k="K" key="MV_PreviewMode"><s>Preview</s><r>Предварительный просмотр</r></e>
+  <e k="K" key="MV_Quality"><s>Quality</s><r>Качество</r></e>
+  <e k="K" key="MV_Queue"><s>Assembly queue</s><r>Очередь сборки</r></e>
+  <e k="K" key="MV_QueueEmpty"><s>No work queued.</s><r>Никаких работ в очереди.</r></e>
+  <e k="K" key="MV_QueueSummary"><s>{0} to install, {1} to remove</s><r>{0} для установки, {1} для удаления</r></e>
+  <e k="K" key="MV_Range"><s>Est. Range</s><r>Восток. Аккуратный</r></e>
+  <e k="K" key="MV_RangeTip"><s>Estimated continuous travel duration on a full tank or battery at the current Vehicle Framework daily consumption rate.</s><r>Расчетная продолжительность непрерывного путешествия с полным баком или аккумулятором при текущем ежедневном расходе топлива в рамках Vehicle Framework.</r></e>
+  <e k="K" key="MV_RefuelFromCargoDisabled"><s>Cannot refuel from inventory: tank full, in flight, or no {0} available.</s><r>Невозможно заправиться из инвентаря: бак полный, в полете или нет {0}.</r></e>
+  <e k="K" key="MV_RefuelFromCargoTip"><s>Refuel from vehicle or caravan inventory ({0} {1} available).</s><r>Заправьтесь топливом из инвентаря транспортного средства или каравана (доступно {0} {1}).</r></e>
+  <e k="K" key="MV_Remove"><s>Remove</s><r>Удалять</r></e>
+  <e k="K" key="MV_RemoveAll"><s>Remove all</s><r>Удалить все</r></e>
+  <e k="K" key="MV_RemoveAllTip"><s>Queue removal of every installed part. The chassis will remain in place.</s><r>Очередное удаление каждой установленной детали. Шасси останется на месте.</r></e>
+  <e k="K" key="MV_RemoveTip"><s>Queue this part for removal. It will be placed beside the vehicle.</s><r>Поставьте эту часть в очередь на удаление. Он будет установлен рядом с автомобилем.</r></e>
+  <e k="K" key="MV_Removing"><s>Removing {0}</s><r>Удаление {0}</r></e>
+  <e k="K" key="MV_Replace"><s>Replace</s><r>Заменять</r></e>
+  <e k="K" key="MV_ReplaceTip"><s>Remove the installed part before fitting the selected replacement.</s><r>Снимите установленную деталь перед установкой выбранной замены.</r></e>
+  <e k="K" key="MV_RepositionTurret"><s>Move</s><r>Двигаться</r></e>
+  <e k="K" key="MV_RepositionTurretTip"><s>Open the hull grid to drag turrets into new positions or adjust firing arcs.</s><r>Откройте сетку корпуса, чтобы переместить турели на новые позиции или отрегулировать дугу обстрела.</r></e>
+  <e k="K" key="MV_Required"><s>Required</s><r>Необходимый</r></e>
+  <e k="K" key="MV_RequiredRemovalWarning"><s>Removing this part will prevent the vehicle from moving.</s><r>Снятие этой детали предотвратит движение автомобиля.</r></e>
+  <e k="K" key="MV_RollingResistance"><s>Rolling resistance</s><r>Сопротивление качению</r></e>
+  <e k="K" key="MV_RollingResistanceTip"><s>Lower resistance reduces the power needed to keep moving.</s><r>Меньшее сопротивление уменьшает мощность, необходимую для продолжения движения.</r></e>
+  <e k="K" key="MV_SalvageParts"><s>Salvage parts</s><r>Аварийные детали</r></e>
+  <e k="K" key="MV_SalvagePartsTip"><s>Recover surviving parts from the wreck.</s><r>Восстановите уцелевшие части места крушения.</r></e>
+  <e k="K" key="MV_SalvagedCount"><s>Parts recovered from {1} — {0}</s><r>Части, восстановленные с {1} — {0}</r></e>
+  <e k="K" key="MV_Save"><s>Save</s><r>Сохранять</r></e>
+  <e k="K" key="MV_SaveShort"><s>Fuel Save</s><r>Экономия топлива</r></e>
+  <e k="K" key="MV_SaveTemplate"><s>Save template</s><r>Сохранить шаблон</r></e>
+  <e k="K" key="MV_SaveTemplateTip"><s>Save the current parts, quantities and preferred materials for future assemblies.</s><r>Сохраните текущие детали, количества и предпочтительные материалы для будущих сборок.</r></e>
+  <e k="K" key="MV_SaveTemplateTitle"><s>Save assembly template</s><r>Сохранить шаблон сборки</r></e>
+  <e k="K" key="MV_SchematicTitle"><s>Chassis schematic</s><r>Схема шасси</r></e>
+  <e k="K" key="MV_SeatsShort"><s>Seats</s><r>Сиденья</r></e>
+  <e k="K" key="MV_SelectPart"><s>Choose a part</s><r>Выберите часть</r></e>
+  <e k="K" key="MV_SelectPartFor"><s>Choose a part for {0}</s><r>Выберите деталь для {0}</r></e>
+  <e k="K" key="MV_SettingAbsorbUpgradeTrees"><s>Absorb VF upgrade trees into modular kits (preserves Utility Vehicles)</s><r>Собрать деревья улучшений VF в модульные комплекты (сохраняет грузовые автомобили)</r></e>
+  <e k="K" key="MV_SettingAbsorbUpgradeTreesTip"><s>Converts vehicle-specific upgrade tree nodes (VVE Upgrades, Tier 3 Upgrades, etc.) into craftable physical kits and removes redundant stat upgrades. Utility Vehicles farming/engineering/retrofit trees are always preserved. Restart required for full Def refresh.</s><r>Преобразует узлы дерева улучшений для конкретных транспортных средств (модернизации VVE, обновления уровня 3 и т. д.) в изготавливаемые физические комплекты и удаляет избыточные улучшения характеристик. Деревья для сельскохозяйственных/инжиниринговых/модернизированных транспортных средств всегда сохраняются. Для полного обновления Def требуется перезагрузка.</r></e>
+  <e k="K" key="MV_SettingAllowMinifiedTurrets"><s>Allow mounting minified defense turrets on vehicles</s><r>Разрешить установку мини-защитных турелей на технику.</r></e>
+  <e k="K" key="MV_SettingAllowMinifiedTurretsTip"><s>Allows hauling any minifiable colony defense turret (Mini-Turret, Autocannon, Uranium Slug, CE/modded turrets) directly onto vehicle hull grid cells.</s><r>Позволяет переносить любую мини-турель защиты колонии (мини-турель, автопушку, урановую пулю, CE/модифицированные турели) непосредственно на ячейки сетки корпуса машины.</r></e>
+  <e k="K" key="MV_Setting_AutoEquipGodModeVehicles"><s>Fit stock parts to vehicles placed in god mode</s><r>Установите стандартные детали на транспортные средства, переведенные в режим бога.</r></e>
+  <e k="K" key="MV_Setting_AutoEquipNpcVehicles"><s>Fit stock parts to NPC, enemy and trader vehicles</s><r>Установите стандартные детали на транспортные средства NPC, противника и торговца.</r></e>
+  <e k="K" key="MV_Setting_BuiltInPassengerFire"><s>Enable built-in passenger lean-out firing (civilian/transports)</s><r>Включить встроенную стрельбу с высунутыми пассажирами (гражданские/транспортные средства)</r></e>
+  <e k="K" key="MV_Setting_BuiltInPassengerFireTip"><s>Lets non-driver passengers in civilian cars, trucks, transports, and vehicles with a Modular Cabin lean out and fire their own ranged weapons. Automatically yields if the Driveby mod is active.</s><r>Позволяет пассажирам, не являющимся водителями, в гражданских автомобилях, грузовиках, транспорте и транспортных средствах с модульной кабиной высовываться и стрелять из собственного оружия дальнего боя. Автоматически уступает, если активен мод Driveby.</r></e>
+  <e k="K" key="MV_Setting_ClearTemplates"><s>Clear all saved templates</s><r>Очистить все сохраненные шаблоны</r></e>
+  <e k="K" key="MV_Setting_CustomizeVehicles"><s>Customize Vehicles &amp; Required Parts...</s><r>Настройка транспортных средств и необходимых деталей...</r></e>
+  <e k="K" key="MV_Setting_CustomizeVehiclesCount"><s>Customize Vehicles &amp; Required Parts ({0} modified)...</s><r>Настройка транспортных средств и необходимых деталей ({0} изменено)...</r></e>
+  <e k="K" key="MV_Setting_CustomizeVehiclesTip"><s>For each vehicle type, skip modular assembly, make all upgrades optional, or choose whether engines, fuel tanks, batteries, radiators and wheels are required. Changes take effect when you save, without a restart.</s><r>Для каждого типа транспортного средства пропустите модульную сборку, сделайте все обновления необязательными или выберите, потребуются ли двигатели, топливные баки, аккумуляторы, радиаторы и колеса. Изменения вступают в силу при сохранении, без перезагрузки.</r></e>
+  <e k="K" key="MV_Setting_EnableEmptyShellConstruction"><s>Build new vehicles as empty chassis</s><r>Создавайте новые автомобили на пустом шасси.</r></e>
+  <e k="K" key="MV_Setting_EnableThermalThrottling"><s>Limit engine power when cooling is insufficient</s><r>Ограничьте мощность двигателя при недостаточном охлаждении.</r></e>
+  <e k="K" key="MV_Setting_EnableVehicleHud"><s>Enable Vehicle HUD inspect dashboard</s><r>Включить проверку приборной панели HUD автомобиля</r></e>
+  <e k="K" key="MV_Setting_EnableVehicleHudTip"><s>Replaces the cramped plain-text bottom-left inspect box on vehicles with a compact RimHUD-style dashboard (hull, fuel, battery, heat, cargo, speed, V2G/solar, weapons, crew portraits, and a one-click Assembly shortcut). Does not affect RimHUD on colonists, animals, or mechanoids. You can also toggle back to plain text anytime via the corner button.</s><r>Заменяет тесное текстовое поле проверки в левом нижнем углу на транспортных средствах компактной приборной панелью в стиле RimHUD (корпус, топливо, аккумулятор, тепло, груз, скорость, V2G/солнечная энергия, оружие, портреты экипажа и ярлык сборки одним щелчком мыши). Не влияет на RimHUD на колонистах, животных или механоидах. Вы также можете в любой момент вернуться к обычному тексту с помощью угловой кнопки.</r></e>
+  <e k="K" key="MV_Setting_GarageWorkSpeedBonus"><s>Assembly speed bonus under a roof or in a garage</s><r>Бонус к скорости сборки под крышей или в гараже</r></e>
+  <e k="K" key="MV_Setting_HideVehicleBioAgeLine"><s>Hide biological age line on vehicles</s><r>Скрыть биологический возраст на транспортных средствах</r></e>
+  <e k="K" key="MV_Setting_HideVehicleBioAgeLineTip"><s>Removes RimWorld's default pawn biological-age description (e.g. &quot;Colonist, age 0&quot;) from vehicle inspect strings, both in the Vehicle HUD and when viewing plain text.</s><r>Удаляет описание биологического возраста пешки RimWorld по умолчанию (например, «Колонист, возраст 0») из строк проверки транспортного средства как в HUD транспортного средства, так и при просмотре обычного текста.</r></e>
+  <e k="K" key="MV_Setting_RwsAmmoMultiplier"><s>Universal RWS magazine expansion multiplier</s><r>Универсальный множитель расширения магазина RWS</r></e>
+  <e k="K" key="MV_Setting_RwsAmmoMultiplierTip"><s>Sets the vehicle belt-feed magazine multiplier for the T2 Universal RWS (default 4x; T1 Manual Mount scales at half, min 1x). Stacks on top of instance &amp; modular weapon attachment capacity.</s><r>Устанавливает множитель магазина с ленточной подачей автомобиля для универсального RWS T2 (по умолчанию 4x; ручное крепление T1 масштабируется вдвое, минимум 1x). Добавляется к экземпляру и модульному креплению оружия.</r></e>
+  <e k="K" key="MV_Setting_SavedTemplates"><s>Saved templates</s><r>Сохраненные шаблоны</r></e>
+  <e k="K" key="MV_Setting_ShowVisualStylingOverlays"><s>Show visible exterior styling overlays on vehicles</s><r>Показывать видимые накладки внешнего стиля на транспортных средствах</r></e>
+  <e k="K" key="MV_Setting_StrippedVehicleCount"><s>Vehicle types with parts removed from construction costs</s><r>Типы транспортных средств, детали которых исключены из затрат на строительство</r></e>
+  <e k="K" key="MV_Setting_UncapLocalMoveSpeed"><s>Remove local map speed cap (Experimental)</s><r>Удалить ограничение скорости на локальной карте (экспериментально)</r></e>
+  <e k="K" key="MV_Setting_UncapLocalMoveSpeedTip"><s>World map speed and aerial flight speed are already uncapped. Enabling this also removes the 95 c/s local map speed ceiling so extreme high-HP builds can exceed 100+ c/s on local maps (may cause collision tunneling or Vehicle Physics drift on narrow roads).</s><r>Скорость на карте мира и скорость воздушного полета уже не ограничены. Включение этого параметра также удаляет потолок скорости локальной карты в 95 с/с, поэтому сборки с экстремально высоким HP могут превышать 100+ с/с на локальных картах (может вызвать столкновение в туннелях или снос физики транспортных средств на узких дорогах).</r></e>
+  <e k="K" key="MV_Setting_UpgradeIntensity"><s>Multiplicative upgrade intensity</s><r>Интенсивность мультипликативной модернизации</r></e>
+  <e k="K" key="MV_SlotCount"><s>{0} installed, {1} required, {2} maximum</s><r>{0} установлено, {1} требуется, {2} максимум</r></e>
+  <e k="K" key="MV_SlotFull"><s>All slots are full.</s><r>Все слоты заполнены.</r></e>
+  <e k="K" key="MV_SlotHidden"><s>This chassis has no slot for that part.</s><r>В этом корпусе нет слота для этой детали.</r></e>
+  <e k="K" key="MV_SolarBatteryPowered"><s>Pure electric · Solar {0}W</s><r>Чисто электрическая · Солнечная энергия {0}Вт</r></e>
+  <e k="K" key="MV_SolarCharging"><s>☀ Solar +{0}W</s><r>☀ Солнечная +{0}Вт</r></e>
+  <e k="K" key="MV_SolarNoAircraft"><s>Solar generator modules cannot be installed on aircraft.</s><r>Солнечные генераторные модули нельзя устанавливать на самолеты.</r></e>
+  <e k="K" key="MV_SolarPowerTip"><s>Solar output {0}W deployed / {1}W stowed · max {2} per vehicle (cap 900W / 450W)</s><r>Солнечная мощность {0}Вт развернутая / {1}Вт сложенная · максимум {2} на транспортное средство (максимальная мощность 900 Вт / 450 Вт)</r></e>
+  <e k="K" key="MV_SolarShort"><s>Solar</s><r>Солнечная</r></e>
+  <e k="K" key="MV_SolarTip"><s>Solar array: {0}W deployed / {1}W stowed
+Live solar output: {2}W (sunlight {3}%)</s><r>Солнечная батарея: {0}Вт развернутая/{1}Вт уложенная
+Реальная солнечная мощность: {2}Вт (солнечный свет {3}%)</r></e>
+  <e k="K" key="MV_SolarWings_Auto"><s>Solar Wings: Auto</s><r>Солнечные Крылья: Авто</r></e>
+  <e k="K" key="MV_SolarWings_Desc"><s>Controls the vehicle's folding photovoltaic wings. Auto mode unfolds wings when parked outdoors in sunlight ({0}W rated) and automatically stows them while driving or drafted ({1}W rated). Toggle to Stowed to keep wings folded at all times.</s><r>Управляет складными фотоэлектрическими крыльями автомобиля. В автоматическом режиме крылья раскладываются при парковке на открытом воздухе под солнечным светом (номинальность {0}Вт) и автоматически убираются во время движения или на тяге (номинальность {1}Вт). Переключите переключатель в положение «Уложено», чтобы крылья всегда были сложенными.</r></e>
+  <e k="K" key="MV_SolarWings_Stowed"><s>Solar Wings: Stowed</s><r>Солнечные Крылья: уложены</r></e>
+  <e k="K" key="MV_SpeedPair"><s>Empty / full</s><r>Пустой/полный</r></e>
+  <e k="K" key="MV_SteamFuelTip"><s>Steam engines burn solid fuels such as wood and coal.</s><r>Паровые двигатели сжигают твердое топливо, такое как древесина и уголь.</r></e>
+  <e k="K" key="MV_StockTemplate"><s>Stock</s><r>Запас</r></e>
+  <e k="K" key="MV_StockTurretBlocked"><s>Stock vehicle turret</s><r>Башня серийного автомобиля</r></e>
+  <e k="K" key="MV_StockTurretBlockedShort"><s>Stock turret</s><r>Стандартная турель</r></e>
+  <e k="K" key="MV_StripParts"><s>Strip parts</s><r>Детали полосы</r></e>
+  <e k="K" key="MV_StripPartsTip"><s>Remove usable parts from this vehicle and leave the chassis in place.</s><r>Снимите с автомобиля годные к использованию детали и оставьте шасси на месте.</r></e>
+  <e k="K" key="MV_Style_Cabin"><s>Passenger cabin</s><r>Пассажирский салон</r></e>
+  <e k="K" key="MV_Style_CargoRack"><s>Roof rack</s><r>Багажник на крышу</r></e>
+  <e k="K" key="MV_Style_FrontPlate"><s>Stacked front armor plates</s><r>Сложенные лобовые бронеплиты</r></e>
+  <e k="K" key="MV_Style_FuelPods"><s>External fuel tanks</s><r>Внешние топливные баки</r></e>
+  <e k="K" key="MV_Style_HeavyBumper"><s>Heavy ram bumper</s><r>Тяжелый бампер</r></e>
+  <e k="K" key="MV_Style_LightAero"><s>Streamlined hull</s><r>Обтекаемый корпус</r></e>
+  <e k="K" key="MV_Style_SkirtArmor"><s>Armored side skirts</s><r>Бронированные боковые юбки</r></e>
+  <e k="K" key="MV_Style_SolarWings"><s>Folding solar wings</s><r>Складные солнечные крылья</r></e>
+  <e k="K" key="MV_Style_Spoiler"><s>Racing spoiler</s><r>Гоночный спойлер</r></e>
+  <e k="K" key="MV_Subsystem_Alternator"><s>Alternator</s><r>Генератор</r></e>
+  <e k="K" key="MV_Subsystem_Battery"><s>Battery</s><r>Батарея</r></e>
+  <e k="K" key="MV_Subsystem_ChassisKit"><s>Body &amp; styling</s><r>Тело и стиль</r></e>
+  <e k="K" key="MV_Subsystem_Engine"><s>Engine</s><r>Двигатель</r></e>
+  <e k="K" key="MV_Subsystem_Exhaust"><s>Exhaust</s><r>Выхлоп</r></e>
+  <e k="K" key="MV_Subsystem_FuelTank"><s>Fuel tank</s><r>Топливный бак</r></e>
+  <e k="K" key="MV_Subsystem_Radiator"><s>Radiator</s><r>Радиатор</r></e>
+  <e k="K" key="MV_Subsystem_Suspension"><s>Suspension</s><r>Приостановка</r></e>
+  <e k="K" key="MV_Subsystem_Transmission"><s>Transmission</s><r>Передача инфекции</r></e>
+  <e k="K" key="MV_Subsystem_Turret"><s>Weapon Hardpoints</s><r>Точки крепления оружия</r></e>
+  <e k="K" key="MV_Subsystem_Wheel"><s>Wheels / tracks</s><r>Колеса/гусеницы</r></e>
+  <e k="K" key="MV_Subsystem_Wiring"><s>Wiring &amp; ECU</s><r>Проводка и ЭБУ</r></e>
+  <e k="K" key="MV_TabModular"><s>Assembly</s><r>Сборка</r></e>
+  <e k="K" key="MV_TemplateApplied"><s>Applied template “{0}”.</s><r>Применен шаблон «{0}».</r></e>
+  <e k="K" key="MV_TemplateMaterials"><s>Remember preferred materials</s><r>Помните о предпочтительных материалах</r></e>
+  <e k="K" key="MV_TemplateName"><s>Template name</s><r>Имя шаблона</r></e>
+  <e k="K" key="MV_TemplateNameRequired"><s>Enter a template name.</s><r>Введите имя шаблона.</r></e>
+  <e k="K" key="MV_TemplateNoParts"><s>Install parts before saving a template.</s><r>Установите детали перед сохранением шаблона.</r></e>
+  <e k="K" key="MV_TemplateOverwrite"><s>A template named “{0}” already exists for these vehicles. Replace it?</s><r>Для этих автомобилей уже существует шаблон с именем «{0}». Заменить?</r></e>
+  <e k="K" key="MV_TemplateSaveFailed"><s>Could not save the assembly template.</s><r>Не удалось сохранить шаблон сборки.</r></e>
+  <e k="K" key="MV_TemplateSaved"><s>Saved template “{0}”.</s><r>Сохраненный шаблон «{0}».</r></e>
+  <e k="K" key="MV_TemplateScope"><s>Usable on</s><r>Можно использовать на</r></e>
+  <e k="K" key="MV_TemplateThisVehicle"><s>This vehicle type only</s><r>Только этот тип автомобиля</r></e>
+  <e k="K" key="MV_TemplateUnavailable"><s>This template requires {0}, which is no longer available.</s><r>Для этого шаблона требуется {0}, который больше не доступен.</r></e>
+  <e k="K" key="MV_TemplateUniversal"><s>All compatible vehicles</s><r>Все совместимые автомобили</r></e>
+  <e k="K" key="MV_TemplateUniversalTip"><s>Use this template on other chassis with matching slots.</s><r>Используйте этот шаблон на других шасси с соответствующими слотами.</r></e>
+  <e k="K" key="MV_ThermalLimitDisabled"><s>Thermal throttling is disabled.</s><r>Тепловое регулирование отключено.</r></e>
+  <e k="K" key="MV_ThermalThrottled"><s>Power limited by heat</s><r>Мощность ограничена теплом</r></e>
+  <e k="K" key="MV_ThermalThrottledTip"><s>Power is limited to {0}% of normal. Fit a better radiator or add exhaust cooling.</s><r>Мощность ограничена {0}% от нормальной. Установите лучший радиатор или добавьте охлаждение выхлопных газов.</r></e>
+  <e k="K" key="MV_ThresholdDragTip"><s>Drag either marker or click the bar to move the nearest marker in 5% steps. Hold Shift for 1% steps.</s><r>Перетащите любой маркер или щелкните полосу, чтобы переместить ближайший маркер с шагом 5 %. Удерживайте Shift для шагов в 1%.</r></e>
+  <e k="K" key="MV_TransmissionEfficiency"><s>Transmission efficiency</s><r>Эффективность передачи</r></e>
+  <e k="K" key="MV_Tune_Eco"><s>Eco</s><r>Эко</r></e>
+  <e k="K" key="MV_Tune_EcoTip"><s>Without car wiring (relative to Standard)
+Horsepower −10%, fuel or power use −22%, heat output −20%.
+Car wiring improves this tune. At maximum ECU efficiency, horsepower drops by only 5% and energy use by 30%.</s><r>Без автомобильной проводки (относительно стандартной)
+Л.с. -10%, потребление топлива или энергии -22%, тепловая мощность -20%.
+Автомобильная проводка улучшает эту настройку. При максимальной эффективности ЭБУ мощность снижается всего на 5%, а потребление энергии — на 30%.</r></e>
+  <e k="K" key="MV_Tune_Sport"><s>Sport</s><r>Спорт</r></e>
+  <e k="K" key="MV_Tune_SportTip"><s>Without car wiring (relative to Standard)
+Horsepower +16%, fuel or power use +22%, heat output +24%.
+Car wiring improves this tune. At maximum ECU efficiency, horsepower rises by 24%, while energy use and heat output rise by only 12% each.
+Acceleration increases by 12% with or without wiring.</s><r>Без автомобильной проводки (относительно стандартной)
+Лошадиная мощность +16%, потребление топлива или энергии +22%, тепловая мощность +24%.
+Автомобильная проводка улучшает эту настройку. При максимальной эффективности ЭБУ мощность увеличивается на 24 %, тогда как потребление энергии и тепловыделение увеличиваются всего на 12 % каждый.
+Ускорение увеличивается на 12 % с проводкой или без нее.</r></e>
+  <e k="K" key="MV_Tune_Standard"><s>Std</s><r>Стандартный</r></e>
+  <e k="K" key="MV_Tune_StandardTip"><s>Baseline horsepower, fuel or power use, and heat output (all ×1.00).
+Car wiring still improves efficiency and makes Eco and Sport tuning more effective.</s><r>Базовая мощность, расход топлива или мощности и тепловая мощность (все × 1,00).
+Автомобильная проводка по-прежнему повышает эффективность и делает эко- и спортивную настройку более эффективной.</r></e>
+  <e k="K" key="MV_TurretArcLabel"><s>Firing Arc</s><r>Зажигающая дуга</r></e>
+  <e k="K" key="MV_TurretAutonomous"><s>Autonomous (Battery)</s><r>Автономный (батарея)</r></e>
+  <e k="K" key="MV_TurretBadgeDragTip"><s>Drag with left mouse button to reposition. Right-click unstaged turrets to remove.</s><r>Перетащите левую кнопку мыши, чтобы изменить положение. Щелкните правой кнопкой мыши неустановленные турели, чтобы удалить их.</r></e>
+  <e k="K" key="MV_TurretCrewed"><s>Crew-Operated</s><r>Экипаж</r></e>
+  <e k="K" key="MV_TurretDone"><s>Done</s><r>Сделанный</r></e>
+  <e k="K" key="MV_TurretDragCue"><s>Drag ◀</s><r>Перетащите ◀</r></e>
+  <e k="K" key="MV_TurretDragEmptyCard"><s>Select a mounted turret on the grid or drag a warehouse turret onto the hull.</s><r>Выберите установленную турель на сетке или перетащите складскую турель на корпус.</r></e>
+  <e k="K" key="MV_TurretDragFromStockHint"><s>Drag directly onto the left hull grid (or click a cell) to place.</s><r>Перетащите курсор прямо на левую сетку корпуса (или щелкните ячейку), чтобы разместить ее.</r></e>
+  <e k="K" key="MV_TurretDragHint"><s>Drag turrets on the hull or from Warehouse onto cells, then click Apply.</s><r>Перетащите турели с корпуса или со склада на ячейки, затем нажмите «Применить».</r></e>
+  <e k="K" key="MV_TurretGodDragHint"><s>God Mode: drag weapons onto cells freely, then click Apply Instantly.</s><r>Режим Бога: свободно перетаскивайте оружие в ячейки, затем нажмите «Применить мгновенно».</r></e>
+  <e k="K" key="MV_TurretGridNoSpace"><s>No open hull cell available for this turret footprint.</s><r>Открытая ячейка корпуса для этой площади башни недоступна.</r></e>
+  <e k="K" key="MV_TurretGridOutOfHull"><s>Outside vehicle hull silhouette.</s><r>Внешний силуэт корпуса автомобиля.</r></e>
+  <e k="K" key="MV_TurretGridOverlap"><s>Overlaps an existing or queued turret.</s><r>Перекрывает существующую или стоящую в очереди турель.</r></e>
+  <e k="K" key="MV_TurretGridTitle"><s>Hull Weapon Hardpoint Grid</s><r>Сетка узлов крепления оружия корпуса</r></e>
+  <e k="K" key="MV_TurretLiveEditHint"><s>Live edit: click any valid cell or firing arc to apply immediately.</s><r>Оперативное редактирование: щелкните любую действительную ячейку или активирующую дугу, чтобы применить немедленно.</r></e>
+  <e k="K" key="MV_TurretMountedList"><s>Mounted Hardpoints</s><r>Установленные точки крепления</r></e>
+  <e k="K" key="MV_TurretMovedTag"><s>Moved</s><r>Взолнованный</r></e>
+  <e k="K" key="MV_TurretNoBatteryPower"><s>Autonomous turret offline: vehicle battery depleted.</s><r>Автономная турель отключена: аккумулятор машины разряжен.</r></e>
+  <e k="K" key="MV_TurretNoChanges"><s>No pending layout changes.</s><r>Нет ожидающих изменений макета.</r></e>
+  <e k="K" key="MV_TurretNoMountedHint"><s>No mounted turrets yet. Switch to Warehouse tab and drag one onto the hull.</s><r>Установленных турелей пока нет. Перейдите на вкладку «Склад» и перетащите один на корпус.</r></e>
+  <e k="K" key="MV_TurretReset"><s>Reset</s><r>Перезагрузить</r></e>
+  <e k="K" key="MV_TurretSelectCellHint"><s>Click any valid hull cell on the left grid to place or adjust a turret.</s><r>Щелкните любую допустимую ячейку корпуса в левой сетке, чтобы разместить или настроить башню.</r></e>
+  <e k="K" key="MV_TurretStagedTag"><s>Staged</s><r>Постановочный</r></e>
+  <e k="K" key="MV_UnitCells"><s>cells</s><r>клетки</r></e>
+  <e k="K" key="MV_UnitDays"><s>d</s><r>д</r></e>
+  <e k="K" key="MV_UnitHorsepower"><s>hp</s><r>л.с.</r></e>
+  <e k="K" key="MV_UnitKg"><s>kg</s><r>кг</r></e>
+  <e k="K" key="MV_UnitLiters"><s>L</s><r>Л</r></e>
+  <e k="K" key="MV_UnitWattDays"><s>Wd</s><r>Вт</r></e>
+  <e k="K" key="MV_UnitWatts"><s>W</s><r>Вт</r></e>
+  <e k="K" key="MV_UniversalMount_DisposableAmmoTag"><s>Disposable (Pre-loaded)</s><r>Одноразовый (предварительно загруженный)</r></e>
+  <e k="K" key="MV_UniversalMount_DisposableLoadedSummary"><s>Loaded: {0} · Disposable {1}/{2}</s><r>Загружен: {0} · Одноразовый {1}/{2}</r></e>
+  <e k="K" key="MV_UniversalMount_DisposableMagPreview"><s>Disposable · {0} pre-loaded shot(s) (clears when empty)</s><r>Одноразовые · {0} предварительно загруженные выстрелы (сбрасываются, когда они пусты)</r></e>
+  <e k="K" key="MV_UniversalMount_DisposableSpentMsg"><s>{0} expended; weapon mount on {1} is now empty.</s><r>{0} израсходовано; Крепление для оружия на {1} теперь пусто.</r></e>
+  <e k="K" key="MV_UniversalMount_EmptyTag"><s>Empty Mount · Load Gun</s><r>Пустое крепление · Зарядное ружье</r></e>
+  <e k="K" key="MV_UniversalMount_ExposedBadge"><s>Exposed Crew · Vulnerable</s><r>Открытый экипаж · Уязвимый</r></e>
+  <e k="K" key="MV_UniversalMount_GodCatalogHint"><s>God Mode: showing all eligible ranged weapons — click to mount instantly</s><r>Режим Бога: отображение всего подходящего оружия дальнего боя — нажмите, чтобы мгновенно смонтировать его.</r></e>
+  <e k="K" key="MV_UniversalMount_InvalidWeapon"><s>This item is not an eligible ranged handheld weapon for vehicle mounts.</s><r>Этот предмет не является подходящим ручным оружием дальнего боя для установки на транспортных средствах.</r></e>
+  <e k="K" key="MV_UniversalMount_LoadBtn"><s>Load Gun</s><r>Загрузочный пистолет</r></e>
+  <e k="K" key="MV_UniversalMount_LoadedInstantMsg"><s>Mounted {0} (expanded vehicle magazine: {1}).</s><r>Установлен {0} (расширенный журнал автомобиля: {1}).</r></e>
+  <e k="K" key="MV_UniversalMount_LoadedSummary"><s>Loaded: {0} · Mag {1}→{2}</s><r>Загружено: {0} · Маг {1}→{2}</r></e>
+  <e k="K" key="MV_UniversalMount_MagPreview"><s>Mag {0} → {1}</s><r>Маг {0} → {1}</r></e>
+  <e k="K" key="MV_UniversalMount_MountNow"><s>Load</s><r>Нагрузка</r></e>
+  <e k="K" key="MV_UniversalMount_NoWarehouseGuns"><s>No eligible ranged handheld weapons found in colony storage.</s><r>На складах колонии не обнаружено подходящего ручного оружия дальнего боя.</r></e>
+  <e k="K" key="MV_UniversalMount_PickerSearch"><s>Search weapon name / caliber...</s><r>Поиск названия/калибра оружия...</r></e>
+  <e k="K" key="MV_UniversalMount_PickerSubtitleT1"><s>T1 Exposed Manual Mount: inherits gun &amp; modular attachments, vehicle feed ×{0} (min {1}); gunner is exposed to incoming fire</s><r>Открытая ручная установка T1: наследует пистолет и модульные приспособления, подача автомобиля ×{0} (мин. {1}); наводчик подвергается входящему огню</r></e>
+  <e k="K" key="MV_UniversalMount_PickerSubtitleT2"><s>T2 Universal RWS: inherits gun &amp; modular attachments, belt-feed ×{0} (min {1}); unmanned battery-powered with zero crew exposure</s><r>T2 Universal RWS: унаследовал пистолет и модульные приспособления, ленточную подачу ×{0} (мин. {1}); беспилотный, с батарейным питанием, с нулевым воздействием на экипаж</r></e>
+  <e k="K" key="MV_UniversalMount_PickerTitle"><s>Select Handheld Weapon to Load into Mount</s><r>Выберите ручное оружие для загрузки в крепление</r></e>
+  <e k="K" key="MV_UniversalMount_QueuedLoad"><s>Pending gun: {0}</s><r>Ожидаемый пистолет: {0}</r></e>
+  <e k="K" key="MV_UniversalMount_QueuedMsg"><s>Queued weapon loading: {0} (a colonist will haul and mount it).</s><r>Загрузка оружия в очереди: {0} (колонист перетащит и установит его).</r></e>
+  <e k="K" key="MV_UniversalMount_RwsBadge"><s>Autonomous RWS · Safe</s><r>Автономный RWS · Безопасный</r></e>
+  <e k="K" key="MV_UniversalMount_SwapBtn"><s>Swap Gun</s><r>Сменный пистолет</r></e>
+  <e k="K" key="MV_UniversalMount_UnloadBtn"><s>Unload</s><r>Разгрузить</r></e>
+  <e k="K" key="MV_UniversalMount_UnloadedMsg"><s>Unloaded weapon from mount: {0}.</s><r>Оружие выгружено из крепления: {0}.</r></e>
+  <e k="K" key="MV_UpgradeMissingBoth"><s>Missing prerequisite upgrade node(s) ({0}) and research ({1}).</s><r>Отсутствуют необходимые узлы обновления ({0}) и исследования ({1}).</r></e>
+  <e k="K" key="MV_UpgradeMissingNodes"><s>Missing prerequisite upgrade node(s): {0}.</s><r>Отсутствуют необходимые узлы обновления: {0}.</r></e>
+  <e k="K" key="MV_UpgradeMissingResearch"><s>Missing prerequisite research: {0}.</s><r>Отсутствуют необходимые исследования: {0}.</r></e>
+  <e k="K" key="MV_UpgradeResearchMet"><s>Research: {0} (done)</s><r>Исследование: {0} (выполнено)</r></e>
+  <e k="K" key="MV_UpgradeResearchNeeded"><s>Requires research: {0}</s><r>Требуется исследование: {0}</r></e>
+  <e k="K" key="MV_VehicleDisabled"><s>{0} has stopped because required parts are missing.</s><r>{0} остановился, поскольку необходимые детали отсутствуют.</r></e>
+  <e k="K" key="MV_VehicleMoving"><s>Stop the vehicle before working on it.</s><r>Прежде чем приступить к работе, остановите автомобиль.</r></e>
+  <e k="K" key="MV_VehicleReady"><s>{0} has all required parts.</s><r>{0} имеет все необходимые детали.</r></e>
+  <e k="K" key="MV_Warehouse"><s>Parts in stock</s><r>Детали на складе</r></e>
+  <e k="K" key="MV_WarehouseReusable"><s>Stocked Kits (Free Install)</s><r>Стандартные комплекты (бесплатная установка)</r></e>
+  <e k="K" key="MV_WarehouseTip"><s>Candidates are ranked by performance for this slot, including quality and material effects.</s><r>Кандидаты ранжируются по результатам работы в этом слоте, включая качество и материальный эффект.</r></e>
+  <e k="K" key="MV_WiringShort"><s>ECU</s><r>ЭБУ</r></e>
+  <e k="K" key="MV_WorldSpeedShort"><s>World</s><r>Мир</r></e>
+  <e k="K" key="MV_WrongHullForKit"><s>This specialized upgrade kit only fits {0}.</s><r>Этот специализированный комплект обновления подходит только для {0}.</r></e>
+</AutoTranslateCache>
