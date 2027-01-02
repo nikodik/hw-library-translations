@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="sideria.bodyphysics" name="Body Soft Physics" language="Russian" version="1">
+  <e k="K" key="EarTailSway_ActiveRaceModsHeader"><s>Loaded &amp; Active Race Mods ({0})</s><r>Загруженные и активные расовые моды ({0})</r></e>
+  <e k="K" key="EarTailSway_AffectedByInertia"><s>Affected by Inertia</s><r>Под влиянием инерции</r></e>
+  <e k="K" key="EarTailSway_AffectedByInertiaDesc"><s>Allow walking, stopping, turning, and recoil inertia to drive appendage sway and chest bounce.</s><r>Позвольте ходьбе, остановке, повороту и инерции отдачи вызывать раскачивание придатков и подпрыгивание грудной клетки.</r></e>
+  <e k="K" key="EarTailSway_AffectedByWind"><s>Affected by Wind</s><r>Под влиянием ветра</r></e>
+  <e k="K" key="EarTailSway_AffectedByWindDesc"><s>Allow outdoor ears, tails, wings, gills, and antennae to sway with map wind speed and direction.</s><r>Позвольте наружным ушам, хвостам, крыльям, жабрам и усикам раскачиваться в зависимости от скорости и направления ветра на карте.</r></e>
+  <e k="K" key="EarTailSway_BiotechEntryName"><s>Biotech Xenotype Features</s><r>Особенности биотехнологического ксенотипа</r></e>
+  <e k="K" key="EarTailSway_Calib_AnimatePreview"><s>Animate Preview</s><r>Предварительный просмотр анимации</r></e>
+  <e k="K" key="EarTailSway_Calib_AppendageCanvasHint"><s>Drag cyan root pivot and orange tip handle directly</s><r>Перетащите голубую корневую точку и оранжевый маркер кончика напрямую.</r></e>
+  <e k="K" key="EarTailSway_Calib_ApplyAllBodyTypes"><s>Apply to all female body types</s><r>Подходит для всех типов женского тела</r></e>
+  <e k="K" key="EarTailSway_Calib_ApplyAllBodyTypesDesc"><s>When checked, this chest calibration covers all adult female body types of the selected race (including Female, Thin, Fat, Hulk, and custom mod body types). Uncheck to override only the single selected body type.</s><r>Если этот флажок установлен, эта калибровка груди охватывает все типы телосложения взрослых женщин выбранной расы (включая женские, худые, толстые, Халки и пользовательские типы телосложения модов). Снимите флажок, чтобы переопределить только один выбранный тип телосложения.</r></e>
+  <e k="K" key="EarTailSway_Calib_AutoSavedApplied"><s>Calibration auto-saved and hot-reloaded!</s><r>Калибровка автоматически сохраняется и загружается в горячем режиме!</r></e>
+  <e k="K" key="EarTailSway_Calib_BodyType"><s>BodyType</s><r>Тип тела</r></e>
+  <e k="K" key="EarTailSway_Calib_ChestCanvasHint"><s>Drag box edges or red center handle directly (cyan = pivot)</s><r>Перетащите края поля или красный центральный маркер напрямую (голубой = поворот).</r></e>
+  <e k="K" key="EarTailSway_Calib_CopiedXml"><s>Copied XML patch to clipboard.</s><r>Патч XML скопирован в буфер обмена.</r></e>
+  <e k="K" key="EarTailSway_Calib_CopyXml"><s>Copy XML Patch</s><r>Копировать XML-патч</r></e>
+  <e k="K" key="EarTailSway_Calib_DualSymmetric"><s>Dual symmetric (single-texture pair)</s><r>Двойная симметричность (пара одной текстуры)</r></e>
+  <e k="K" key="EarTailSway_Calib_EnableRule"><s>Enable this calibration rule</s><r>Включить это правило калибровки</r></e>
+  <e k="K" key="EarTailSway_Calib_ExportXml"><s>Export XML File</s><r>Экспорт XML-файла</r></e>
+  <e k="K" key="EarTailSway_Calib_ExportedXml"><s>Exported XML patch to: {0}</s><r>Экспортирован XML-патч в: {0}</r></e>
+  <e k="K" key="EarTailSway_Calib_FacingEast"><s>East</s><r>Восток</r></e>
+  <e k="K" key="EarTailSway_Calib_FacingEnabled"><s>Enable sway on this facing</s><r>Включить раскачивание этой облицовки</r></e>
+  <e k="K" key="EarTailSway_Calib_FacingNorth"><s>North</s><r>Север</r></e>
+  <e k="K" key="EarTailSway_Calib_FacingSouth"><s>South</s><r>Юг</r></e>
+  <e k="K" key="EarTailSway_Calib_FacingWest"><s>West</s><r>Запад</r></e>
+  <e k="K" key="EarTailSway_Calib_Grid"><s>Grid</s><r>Сетка</r></e>
+  <e k="K" key="EarTailSway_Calib_HasNorthSilhouette"><s>Enable back (North) outer silhouette sway</s><r>Включить изменение внешнего силуэта назад (север)</r></e>
+  <e k="K" key="EarTailSway_Calib_HelpBtn"><s>? Guide</s><r>? Гид</r></e>
+  <e k="K" key="EarTailSway_Calib_HelpGotIt"><s>Got it, let's calibrate</s><r>Понятно, давайте откалибровать</r></e>
+  <e k="K" key="EarTailSway_Calib_HelpTitle"><s>Calibration Workbench — Quick Guide</s><r>Инструмент калибровки — Краткое руководство</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_A1Desc"><s>Where the part attaches to head/body (stays pinned). Place at ear base, tail base, or wing shoulder.</s><r>Место прикрепления детали к голове/телу (остается закрепленным). Поместите у основания уха, основания хвоста или плеча крыла.</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_A1Title"><s>Cyan Dot (Root)</s><r>Голубая точка (корень)</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_A2Desc"><s>Outer tip with maximum sway. Cyan → Orange defines the bone direction.</s><r>Внешний кончик с максимальным колебанием. Голубой → Оранжевый определяет направление кости.</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_A2Title"><s>Orange Dot (Tip)</s><r>Оранжевая точка (наконечник)</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_A3Desc"><s>Keep Root smaller and Tip larger for a natural soft whip/sway.</s><r>Держите Root меньшего размера, а Tip больше, чтобы получить естественное мягкое движение/качание.</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_A3Title"><s>Root / Tip Angle</s><r>Угол корня / кончика</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_A4Desc"><s>Enable when a pair of ears/wings shares one texture—editing one side mirrors the other automatically.</s><r>Включите, когда пара ушей/крыльев имеет одну текстуру — редактирование одной стороны автоматически отражает другую.</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_A4Title"><s>Dual Symmetric</s><r>Двойная симметричная</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_A5Desc"><s>Tells the mod which texture uses this rig. Auto-filled when picked from the left list.</s><r>Сообщает моду, какая текстура использует этот риг. Заполняется автоматически при выборе из левого списка.</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_A5Title"><s>Texture Keyword</s><r>Ключевое слово текстуры</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_C1Desc"><s>Solid box marks the full-weight jiggle region (1:1 WYSIWYG with live gameplay). Place the South bottom edge slightly below the underbust line and the Side right edge along the breast tip outline, keeping shoulders, arms, and belly outside.</s><r>Сплошной прямоугольник отмечает полновесную область покачивания (1:1 WYSIWYG с живым игровым процессом). Поместите южный нижний край немного ниже линии под грудью, а боковой правый край — вдоль контура кончика груди, оставляя плечи, руки и живот снаружи.</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_C1Title"><s>Green / Blue Box</s><r>Зеленый/Синий ящик</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_C2Desc"><s>Peak bounce point—usually centered slightly below mid-chest.</s><r>Пиковая точка отскока — обычно чуть ниже середины груди.</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_C2Title"><s>Red Dot (Center)</s><r>Ред Дот (Центр)</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_C3Desc"><s>The anchor hinge. Auto-calculated by default; only enable &quot;Manual pivot override&quot; if motion droops too low or lifts too high.</s><r>Анкерный шарнир. По умолчанию рассчитывается автоматически; Включайте «Ручную коррекцию поворота» только в том случае, если движение падает слишком низко или поднимается слишком высоко.</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_C3Title"><s>Cyan Dot (Pivot)</s><r>Голубая точка (поворот)</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_C4Desc"><s>Overall bounce strength (1.0 default; 0.6–0.8 for subtle, ~1.2 for stronger).</s><r>Общая сила отскока (по умолчанию 1,0; 0,6–0,8 для слабого удара, ~1,2 для более сильного).</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_C4Title"><s>Amplitude Scale</s><r>Амплитудная шкала</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_C5Desc"><s>How fast motion settles. Lower = bouncier follow-through; higher = firmer, stops quickly.</s><r>Как быстро устанавливается движение. Ниже = более энергичное завершение; выше = тверже, быстро останавливается.</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_C5Title"><s>Damping Zeta</s><r>Демпфирование Зета</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_C6Desc"><s>Side-view tuning. Increase Underbust Drop if lower chest feels stiff; tighten the box or lower Belly Push if the stomach moves.</s><r>Тюнинг бокового обзора. Увеличьте падение под грудью, если нижняя часть груди кажется жесткой; подтяните коробку или опустите Belly Push, если живот шевелится.</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_C6Title"><s>Underbust / Belly</s><r>Под грудью/Животом</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_Sec1"><s>1. Quick Start (3 Steps)</s><r>1. Быстрый старт (3 шага)</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_Sec2"><s>2. Chest Parameters (Plain English)</s><r>2. Параметры груди (простой английский)</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_Sec3"><s>3. Ears / Tails / Wings</s><r>3. Уши/Хвосты/Крылья</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_Sec4"><s>4. Handy Tips</s><r>4. Полезные советы</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_Step1Desc"><s>Choose a race and body type at top-left (or click &quot;Pick Selected Pawn&quot;). Click [Body] for chest, or any ear/tail/wing below.</s><r>Выберите расу и тип телосложения в левом верхнем углу (или нажмите «Выбрать выбранную пешку»). Нажмите [Body], чтобы увидеть грудь или любое ухо/хвост/крыло ниже.</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_Step1Title"><s>Pick Target</s><r>Выберите Target</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_Step2Desc"><s>Left-drag directly on the center canvas. With &quot;Animate Preview&quot; checked, the texture itself jiggles live so you spot arm/collar bleed immediately.</s><r>Перетащите левую кнопку мыши прямо на центр холста. Если установлен флажок «Анимировать предварительный просмотр», текстура сама по себе покачивается в реальном времени, поэтому вы сразу заметите кровотечение из рук/воротников.</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_Step2Title"><s>Drag Box / Dots</s><r>Перетащите поле / точки</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_Step3Desc"><s>Click &quot;Save &amp; Apply Live&quot; to hot-reload immediately, or use &quot;Copy XML Patch&quot; / &quot;Export XML File&quot; to share a patch.</s><r>Нажмите «Сохранить и применить в реальном времени», чтобы немедленно выполнить горячую перезагрузку, или используйте «Копировать XML-патч» / «Экспорт XML-файла», чтобы поделиться патчем.</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_Step3Title"><s>Save or Export</s><r>Сохранить или экспортировать</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_Tip1"><s>Zoom in with the bottom slider for precision, or fine-tune numbers on the right panel.</s><r>Увеличьте масштаб с помощью нижнего ползунка для точности или настройте цифры на правой панели.</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_Tip2"><s>Switch to &quot;Live Pawn Preview&quot; to see real in-game physics with clothes on, even while paused.</s><r>Переключитесь на «Просмотр пешки в реальном времени», чтобы увидеть реальную физику игры в одежде даже во время паузы.</r></e>
+  <e k="K" key="EarTailSway_Calib_Help_Tip3"><s>Re-open this guide anytime via &quot;? Guide&quot; in the top-right corner.</s><r>Откройте это руководство повторно в любое время, нажав «? Руководство» в правом верхнем углу.</r></e>
+  <e k="K" key="EarTailSway_Calib_ManualAppendage"><s>Manual Appendage Rule</s><r>Правило ручного придатка</r></e>
+  <e k="K" key="EarTailSway_Calib_ManualPivot"><s>Manual pivot override</s><r>Ручное переопределение поворота</r></e>
+  <e k="K" key="EarTailSway_Calib_MirrorU"><s>Mirror U</s><r>Зеркало У</r></e>
+  <e k="K" key="EarTailSway_Calib_ModeLive"><s>Live Pawn Preview</s><r>Предварительный просмотр пешки в реальном времени</r></e>
+  <e k="K" key="EarTailSway_Calib_ModeUv"><s>UV Editor</s><r>УФ-редактор</r></e>
+  <e k="K" key="EarTailSway_Calib_NeedPickedPawnForLive"><s>Pick a selected in-game colonist first to enable live pawn preview.</s><r>Сначала выберите выбранного внутриигрового колониста, чтобы включить предварительный просмотр пешки в реальном времени.</r></e>
+  <e k="K" key="EarTailSway_Calib_NeedTexKeyword"><s>Select an appendage or enter a texPathContains keyword first.</s><r>Выберите придаток или сначала введите ключевое слово texPathContains.</r></e>
+  <e k="K" key="EarTailSway_Calib_NoAppendageFound"><s>No appendages scanned (enter keyword manually)</s><r>Придатки не сканируются (введите ключевое слово вручную)</r></e>
+  <e k="K" key="EarTailSway_Calib_NoPawnSelected"><s>No humanlike pawn is currently selected.</s><r>В настоящее время не выбрана ни одна человекоподобная пешка.</r></e>
+  <e k="K" key="EarTailSway_Calib_NoTexture"><s>No texture available for this facing (sliders still active)</s><r>Для этой облицовки текстура недоступна (ползунки все еще активны)</r></e>
+  <e k="K" key="EarTailSway_Calib_Param_AmplitudeScale"><s>Amplitude Scale</s><r>Амплитудная шкала</r></e>
+  <e k="K" key="EarTailSway_Calib_Param_DampingZeta"><s>Damping Zeta</s><r>Демпфирование Зета</r></e>
+  <e k="K" key="EarTailSway_Calib_Param_MaxRootDeg"><s>Max Root Angle (°)</s><r>Максимальный корневой угол (°)</r></e>
+  <e k="K" key="EarTailSway_Calib_Param_MaxTipDeg"><s>Max Tip Angle (°)</s><r>Максимальный угол кончика (°)</r></e>
+  <e k="K" key="EarTailSway_Calib_Param_PivotSideU"><s>Side Pivot U</s><r>Боковой шарнир U</r></e>
+  <e k="K" key="EarTailSway_Calib_Param_PivotSideV"><s>Side Pivot V</s><r>Боковой поворот V</r></e>
+  <e k="K" key="EarTailSway_Calib_Param_PivotSouthU"><s>South Pivot U</s><r>Южный Поворот U</r></e>
+  <e k="K" key="EarTailSway_Calib_Param_PivotSouthV"><s>South Pivot V</s><r>Южный Поворот V</r></e>
+  <e k="K" key="EarTailSway_Calib_Param_RootU"><s>Root Pivot U</s><r>Корневой шарнир U</r></e>
+  <e k="K" key="EarTailSway_Calib_Param_RootV"><s>Root Pivot V</s><r>Корневая точка V</r></e>
+  <e k="K" key="EarTailSway_Calib_Param_SideBellyPush"><s>Side Belly Push</s><r>Боковой толчок животом</r></e>
+  <e k="K" key="EarTailSway_Calib_Param_SideTipU"><s>Side Tip Outer U</s><r>Боковой наконечник, внешний U</r></e>
+  <e k="K" key="EarTailSway_Calib_Param_SideUnderbustDrop"><s>Side Underbust Drop</s><r>Боковое падение под грудью</r></e>
+  <e k="K" key="EarTailSway_Calib_Param_SideVBot"><s>Side Bottom V</s><r>Боковая нижняя V</r></e>
+  <e k="K" key="EarTailSway_Calib_Param_SideVTop"><s>Side Top V</s><r>Боковой верх V</r></e>
+  <e k="K" key="EarTailSway_Calib_Param_SideWallU"><s>Side Wall Anchor U</s><r>Анкер для боковой стены U</r></e>
+  <e k="K" key="EarTailSway_Calib_Param_SouthUCenter"><s>South Center U</s><r>Южный Центр U</r></e>
+  <e k="K" key="EarTailSway_Calib_Param_SouthUInner"><s>South Inner U</s><r>Южный внутренний U</r></e>
+  <e k="K" key="EarTailSway_Calib_Param_SouthUOuter"><s>South Outer U</s><r>Южный внешний U</r></e>
+  <e k="K" key="EarTailSway_Calib_Param_SouthVBot"><s>South Bottom V</s><r>Южное дно V</r></e>
+  <e k="K" key="EarTailSway_Calib_Param_SouthVCenter"><s>South Center V</s><r>Южный Центр V</r></e>
+  <e k="K" key="EarTailSway_Calib_Param_SouthVTop"><s>South Top V</s><r>Южный Топ V</r></e>
+  <e k="K" key="EarTailSway_Calib_Param_TexKeyword"><s>Texture Keyword</s><r>Ключевое слово текстуры</r></e>
+  <e k="K" key="EarTailSway_Calib_Param_TipU"><s>Tip Point U</s><r>Совет Пойнт U</r></e>
+  <e k="K" key="EarTailSway_Calib_Param_TipV"><s>Tip Point V</s><r>Совет: пункт V.</r></e>
+  <e k="K" key="EarTailSway_Calib_PickSelected"><s>Pick Selected Pawn</s><r>Выберите выбранную пешку</r></e>
+  <e k="K" key="EarTailSway_Calib_PickedPawn"><s>Picked {0} (Race: {1})</s><r>Выбран {0} (Раса: {1})</r></e>
+  <e k="K" key="EarTailSway_Calib_Plain"><s>Plain</s><r>Простой</r></e>
+  <e k="K" key="EarTailSway_Calib_ResetDone"><s>Restored default profile for current target.</s><r>Восстановлен профиль по умолчанию для текущей цели.</r></e>
+  <e k="K" key="EarTailSway_Calib_ResetTarget"><s>Reset Default</s><r>Сбросить настройки по умолчанию</r></e>
+  <e k="K" key="EarTailSway_Calib_ResetView"><s>Reset</s><r>Перезагрузить</r></e>
+  <e k="K" key="EarTailSway_Calib_SaveApply"><s>Save &amp; Apply Live</s><r>Сохранить и применить в реальном времени</r></e>
+  <e k="K" key="EarTailSway_Calib_SavedApplied"><s>Calibration saved and hot-reloaded!</s><r>Калибровка сохранена и выполнена горячая перезагрузка!</r></e>
+  <e k="K" key="EarTailSway_Calib_Sec_FacingBone"><s>Facing Bone UV ({0})</s><r>Лицевая кость УФ ({0})</r></e>
+  <e k="K" key="EarTailSway_Calib_Sec_Pivot"><s>Pivot (Optional Manual Override)</s><r>Поворот (дополнительное ручное управление)</r></e>
+  <e k="K" key="EarTailSway_Calib_Sec_SideEnv"><s>East / Side UV Envelope</s><r>Восточный / боковой УФ-конверт</r></e>
+  <e k="K" key="EarTailSway_Calib_Sec_SouthEnv"><s>South UV Envelope</s><r>Южный УФ-конверт</r></e>
+  <e k="K" key="EarTailSway_Calib_SelectRace"><s>Select Race</s><r>Выберите расу</r></e>
+  <e k="K" key="EarTailSway_Calib_Slot"><s>Appendage Slot</s><r>Слот для придатков</r></e>
+  <e k="K" key="EarTailSway_Calib_Slot_DualSymmetricEar"><s>Dual Symmetric Ears</s><r>Двойные симметричные уши</r></e>
+  <e k="K" key="EarTailSway_Calib_Slot_DualSymmetricWing"><s>Dual Symmetric Wings</s><r>Двойные симметричные крылья</r></e>
+  <e k="K" key="EarTailSway_Calib_Slot_LeftEar"><s>Left Ear</s><r>Левое ухо</r></e>
+  <e k="K" key="EarTailSway_Calib_Slot_LeftWing"><s>Left Wing</s><r>Левое крыло</r></e>
+  <e k="K" key="EarTailSway_Calib_Slot_RightEar"><s>Right Ear</s><r>Правое ухо</r></e>
+  <e k="K" key="EarTailSway_Calib_Slot_RightWing"><s>Right Wing</s><r>Правый фланг</r></e>
+  <e k="K" key="EarTailSway_Calib_Slot_Tail"><s>Tail</s><r>Хвост</r></e>
+  <e k="K" key="EarTailSway_Calib_TabAppendage"><s>Appendage Rig</s><r>Придаточная установка</r></e>
+  <e k="K" key="EarTailSway_Calib_TabChest"><s>Chest Envelope</s><r>Нагрудный конверт</r></e>
+  <e k="K" key="EarTailSway_Calib_Title"><s>Body &amp; Appendage Calibration Workbench</s><r>Стенд для калибровки тела и придатков</r></e>
+  <e k="K" key="EarTailSway_Category"><s>Body Soft Physics</s><r>Мягкая физика тела</r></e>
+  <e k="K" key="EarTailSway_ClickRaceModHint"><s>Click an entry to adjust part amplitudes</s><r>Щелкните запись, чтобы настроить амплитуды детали.</r></e>
+  <e k="K" key="EarTailSway_DisableChestInRigidArmor"><s>Lock Chest in Rigid Armor</s><r>Запереть сундук в твердой броне</r></e>
+  <e k="K" key="EarTailSway_DisableChestInRigidArmorDesc"><s>Automatically locks chest physics when wearing rigid plate, flak, or power armor while keeping soft silk and fur outfits flexible.</s><r>Автоматически блокирует физику груди при ношении жестких пластин, зенитной или силовой брони, сохраняя при этом гибкость одежды из мягкого шелка и меха.</r></e>
+  <e k="K" key="EarTailSway_Enabled"><s>Enable Body Soft Physics</s><r>Включить мягкую физику тела</r></e>
+  <e k="K" key="EarTailSway_EnabledDesc"><s>Enable soft-body motion for ears, tails, wings, gills, antennae, and proportioned chest dynamics across active races.</s><r>Обеспечьте плавное движение ушей, хвоста, крыльев, жабр, усиков и пропорциональную динамику грудной клетки для всех активных рас.</r></e>
+  <e k="K" key="EarTailSway_GlobalAmplitude"><s>Global Sway Amplitude</s><r>Амплитуда глобального влияния</r></e>
+  <e k="K" key="EarTailSway_GlobalAmplitudeDesc"><s>Scale overall sway and elasticity amplitude across all active races and parts.</s><r>Масштабируйте общее раскачивание и амплитуду эластичности для всех активных гонок и частей.</r></e>
+  <e k="K" key="EarTailSway_IdleFlick"><s>Subtle Idle Twitch</s><r>Легкое подергивание на холостом ходу</r></e>
+  <e k="K" key="EarTailSway_IdleFlickDesc"><s>Add occasional gentle ear perks and tail tip motion while idle.</s><r>Время от времени добавляйте легкие подергивания ушей и движения кончиком хвоста во время простоя.</r></e>
+  <e k="K" key="EarTailSway_MihoApparelTransmission"><s>Apparel Motion Ratio</s><r>Коэффициент движения одежды</r></e>
+  <e k="K" key="EarTailSway_MihoBreastEnabled"><s>Enable Chest Physics</s><r>Включить физику сундуков</r></e>
+  <e k="K" key="EarTailSway_MihoBreastEnabledDesc"><s>Enable proportioned soft-body chest physics across adult female races; uncheck to globally disable all chest physics.</s><r>Включить пропорциональную физику мягкого тела груди для взрослых женских рас; снимите флажок, чтобы глобально отключить всю физику сундуков.</r></e>
+  <e k="K" key="EarTailSway_NoActiveRaceMods"><s>No active alien race mods or Biotech xenotype features detected.</s><r>Никаких активных модификаций инопланетных рас или биотехнологических ксенотипов не обнаружено.</r></e>
+  <e k="K" key="EarTailSway_OpenCalibrator"><s>Calibration Workbench</s><r>Инструмент калибровки</r></e>
+  <e k="K" key="EarTailSway_OpenCalibratorDesc"><s>Open the visual calibration workbench to drag-tune chest UV envelopes and ear/tail/wing pivots for any race, apply live, or export pure XML patches.</s><r>Откройте инструмент визуальной калибровки, чтобы перетаскивать УФ-конверты груди и повороты ушей/хвоста/крыльев для любой расы, применять в реальном времени или экспортировать патчи в чистом формате XML.</r></e>
+  <e k="K" key="EarTailSway_Part_Ahoge"><s>Ahoge</s><r>Ахоге</r></e>
+  <e k="K" key="EarTailSway_Part_Antennae"><s>Antennae</s><r>Антенны</r></e>
+  <e k="K" key="EarTailSway_Part_Chest"><s>Chest Dynamics</s><r>Динамика грудной клетки</r></e>
+  <e k="K" key="EarTailSway_Part_Ears"><s>Ears</s><r>Уши</r></e>
+  <e k="K" key="EarTailSway_Part_Gills"><s>Head Gills</s><r>Головные жабры</r></e>
+  <e k="K" key="EarTailSway_Part_HeadFins"><s>Head Fins</s><r>Головные плавники</r></e>
+  <e k="K" key="EarTailSway_Part_Tail"><s>Tail</s><r>Хвост</r></e>
+  <e k="K" key="EarTailSway_Part_Tentacles"><s>Back Tentacles</s><r>Задние щупальца</r></e>
+  <e k="K" key="EarTailSway_Part_Wings"><s>Wings</s><r>Крылья</r></e>
+  <e k="K" key="EarTailSway_PerformanceMode"><s>Distant View Performance Mode</s><r>Режим удаленного просмотра</r></e>
+  <e k="K" key="EarTailSway_PerformanceModeDesc"><s>Automatically eases update rate when zoomed out over the colony to save performance while keeping full smoothness up close.</s><r>Автоматически снижает частоту обновления при уменьшении масштаба колонии, чтобы сэкономить производительность, сохраняя при этом полную плавность вблизи.</r></e>
+  <e k="K" key="EarTailSway_RacePopup_Confirm"><s>Confirm</s><r>Подтверждать</r></e>
+  <e k="K" key="EarTailSway_RacePopup_Enabled"><s>Enable physics for this race</s><r>Включить физику для этой расы</r></e>
+  <e k="K" key="EarTailSway_RacePopup_Overall"><s>Race Overall Amplitude</s><r>Общая амплитуда гонки</r></e>
+  <e k="K" key="EarTailSway_RacePopup_PartFormat"><s>{0} Amplitude</s><r>{0} Амплитуда</r></e>
+  <e k="K" key="EarTailSway_RacePopup_PartGloballyOff"><s>{0} Amplitude (Globally Off)</s><r>{0} Амплитуда (глобально выключено)</r></e>
+  <e k="K" key="EarTailSway_RacePopup_Reset"><s>Reset</s><r>Перезагрузить</r></e>
+  <e k="K" key="EarTailSway_ResetDefaults"><s>Reset Defaults</s><r>Сбросить настройки по умолчанию</r></e>
+  <e k="K" key="EarTailSway_ShelterUnderRoof"><s>Attenuate Wind Indoors</s><r>Ослабьте ветер в помещении</r></e>
+  <e k="K" key="EarTailSway_ShelterUnderRoofDesc"><s>Automatically reduce wind sway when standing under a roof.</s><r>Автоматически уменьшайте колебание ветра, когда находитесь под крышей.</r></e>
+  <e k="K" key="EarTailSway_Status_Active"><s>Active</s><r>Активный</r></e>
+  <e k="K" key="EarTailSway_Status_Custom"><s>Adjusted</s><r>Скорректировано</r></e>
+  <e k="K" key="EarTailSway_Status_Disabled"><s>Disabled</s><r>Неполноценный</r></e>
+</AutoTranslateCache>
