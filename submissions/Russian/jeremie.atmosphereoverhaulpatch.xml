@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="jeremie.atmosphereoverhaulpatch" name="Atmosphere Overhaul Patch 大气层重构兼容补丁" language="Russian" version="1">
+  <e k="K" key="AOPatch_Master"><s>Enable this mod</s><r>Включить этот мод</r></e>
+  <e k="K" key="AOPatch_MasterDesc"><s>Master switch. When off, no patches are installed.</s><r>Главный переключатель. Если выключено, патчи не устанавливаются.</r></e>
+  <e k="K" key="AOPatch_Omni_BiosphereTemperatureLocked"><s>AO has taken over temperature; this setting no longer applies</s><r>АО взял на себя температуру; этот параметр больше не применяется</r></e>
+  <e k="K" key="AOPatch_Omni_GroundFollows"><s>Ground temperature: follows air temperature (read-only)</s><r>Температура грунта: соответствует температуре воздуха (только чтение)</r></e>
+  <e k="K" key="AOPatch_Omni_Isolation"><s>Geometric isolation</s><r>Геометрическая изоляция</r></e>
+  <e k="K" key="AOPatch_Omni_IsolationDesc"><s>When enabled, the cells covered by domes and biospheres are marked impassable in AO's atmosphere mask, cutting off all air exchange with the outside. When disabled, the interior is still pinned to the target values but will exchange air with the outside through advection and diffusion.</s><r>При включении ячейки, покрытые куполами и биосферами, помечаются как непроходимые в маске атмосферы АО, перекрывая весь воздухообмен с внешней средой. При отключении внутренняя часть по-прежнему привязана к целевым значениям, но будет обмениваться воздухом с внешней средой посредством адвекции и диффузии.</r></e>
+  <e k="K" key="AOPatch_Omni_PressureAmbient"><s>Current ambient pressure: {0} hPa</s><r>Текущее давление окружающей среды: {0} гПа.</r></e>
+  <e k="K" key="AOPatch_Omni_PressureAuto"><s>Follow map atmosphere</s><r>Следуйте атмосфере карты</r></e>
+  <e k="K" key="AOPatch_Omni_TargetHumidity"><s>Relative humidity</s><r>Относительная влажность</r></e>
+  <e k="K" key="AOPatch_Omni_TargetOxygen"><s>Oxygen</s><r>Кислород</r></e>
+  <e k="K" key="AOPatch_Omni_TargetPressure"><s>Pressure</s><r>Давление</r></e>
+  <e k="K" key="AOPatch_Omni_TargetTemperature"><s>Temperature</s><r>Температура</r></e>
+  <e k="K" key="AOPatch_Omni_Targets"><s>Atmosphere targets</s><r>Атмосферные цели</r></e>
+  <e k="K" key="AOPatch_Omni_TargetsDesc"><s>Set the atmosphere targets shared by every dome and biosphere on this map. AO pins the covered cells to these values each simulation step.</s><r>Установите цели по атмосфере, общие для каждого купола и биосферы на этой карте. AO привязывает покрытые ячейки к этим значениям на каждом этапе моделирования.</r></e>
+  <e k="K" key="AOPatch_ProxyHeatAir"><s>Air mode</s><r>Воздушный режим</r></e>
+  <e k="K" key="AOPatch_ProxyHeatAirDesc"><s>This building's range delta is injected into the air temperature field.</s><r>Дельта диапазона этого здания вводится в поле температуры воздуха.</r></e>
+  <e k="K" key="AOPatch_ProxyHeatAirMode"><s>Default: air mode</s><r>По умолчанию: воздушный режим</r></e>
+  <e k="K" key="AOPatch_ProxyHeatAirModeDesc"><s>Default for newly placed buildings. Inject the range delta into the air temperature field. Overridable per building.</s><r>По умолчанию для вновь размещаемых зданий. Введите дельту диапазона в поле температуры воздуха. Переопределяется для каждого здания.</r></e>
+  <e k="K" key="AOPatch_ProxyHeatCooling"><s>Allow active cooling</s><r>Разрешить активное охлаждение</r></e>
+  <e k="K" key="AOPatch_ProxyHeatCoolingDesc"><s>Lets coolers use the range effect too. May cancel out AO's point sources; off by default.</s><r>Позволяет охладителям тоже использовать эффект дальности. Может аннулировать точечные источники АО; выключен по умолчанию.</r></e>
+  <e k="K" key="AOPatch_ProxyHeatCoolingRate"><s>Cooling cap: {0} °C/tick</s><r>Охлаждающая крышка: {0} °C/тик</r></e>
+  <e k="K" key="AOPatch_ProxyHeatDebugLog"><s>Diagnostic log</s><r>Журнал диагностики</r></e>
+  <e k="K" key="AOPatch_ProxyHeatDebugLogDesc"><s>Print a status summary (source count, active count, injected total) to the developer log. Enable when the range effect appears not to work.</s><r>Распечатайте сводную информацию о состоянии (количество источников, активное количество, общее количество введенных) в журнал разработчика. Включите, если эффект дальности не работает.</r></e>
+  <e k="K" key="AOPatch_ProxyHeatEnabled"><s>Enable range effect</s><r>Включить эффект диапазона</r></e>
+  <e k="K" key="AOPatch_ProxyHeatEnabledDesc"><s>Hand ProxyHeat's range heating to AO's simulation field. Enabling this force-disables ProxyHeat's own read-value layer.</s><r>Передайте нагрев диапазона ProxyHeat в поле моделирования AO. Включение этого параметра принудительно отключает собственный уровень чтения значений ProxyHeat.</r></e>
+  <e k="K" key="AOPatch_ProxyHeatGroundMode"><s>Default: ground mode</s><r>По умолчанию: наземный режим</r></e>
+  <e k="K" key="AOPatch_ProxyHeatGroundModeDesc"><s>Default for newly placed buildings. Inject into the ground temperature field; slower but reaches through roofs, no effect on vacuum maps. Overridable per building.</s><r>По умолчанию для вновь размещаемых зданий. Ввести в поле температуры грунта; медленнее, но проникает сквозь крыши, не влияет на карты вакуума. Переопределяется для каждого здания.</r></e>
+  <e k="K" key="AOPatch_ProxyHeatIndoorDefault"><s>New sources affect indoors by default</s><r>Новые источники по умолчанию влияют на помещения.</r></e>
+  <e k="K" key="AOPatch_ProxyHeatIndoorDefaultDesc"><s>Newly spawned buildings include indoor cells in their range by default. Can be overridden per building on its gizmo bar.</s><r>Вновь созданные здания по умолчанию включают в себя внутренние ячейки. Может быть переопределено для каждого здания на панели инструментов.</r></e>
+  <e k="K" key="AOPatch_ProxyHeatIndoors"><s>Affects indoors</s><r>Воздействует в помещении</r></e>
+  <e k="K" key="AOPatch_ProxyHeatIndoorsDesc"><s>When on, this device's range also covers indoor cells; when off it only applies outdoors.</s><r>Когда этот режим включен, радиус действия этого устройства также охватывает внутренние соты; в выключенном состоянии это применимо только на открытом воздухе.</r></e>
+  <e k="K" key="AOPatch_ProxyHeatJet"><s>Jet mode</s><r>Реактивный режим</r></e>
+  <e k="K" key="AOPatch_ProxyHeatJetDesc"><s>This building blows a heat jet forward along its facing. Suited to chimneys and hot-air outlets.</s><r>Это здание выбрасывает тепловую струю вперед вдоль своей облицовки. Подходит для дымоходов и выходов горячего воздуха.</r></e>
+  <e k="K" key="AOPatch_ProxyHeatJetLayers"><s>Jet layers: {0}</s><r>Слои струи: {0}</r></e>
+  <e k="K" key="AOPatch_ProxyHeatJetLayersDesc"><s>Jets start from the ring around the building; each extra layer sits one cell further out. Cells blocked by walls produce no jet.</s><r>Самолеты стартуют с кольца вокруг здания; каждый дополнительный слой располагается на одну ячейку дальше. Клетки, заблокированные стенками, не производят струи.</r></e>
+  <e k="K" key="AOPatch_ProxyHeatJetMode"><s>Default: jet mode</s><r>По умолчанию: реактивный режим.</r></e>
+  <e k="K" key="AOPatch_ProxyHeatJetModeDesc"><s>Default for newly placed buildings. Blows hot air outwards along true radials from the building centre (AO native wind field). Overridable per building.</s><r>По умолчанию для вновь размещаемых зданий. Выдувает горячий воздух наружу по истинным радиалам от центра здания (родное ветровое поле АО). Переопределяется для каждого здания.</r></e>
+  <e k="K" key="AOPatch_ProxyHeatJetSpeed"><s>Jet speed: {0} m/s</s><r>Скорость струи: {0} м/с</r></e>
+  <e k="K" key="AOPatch_ProxyHeatJetSpeedDesc"><s>Click to adjust this device's jet outlet speed.</s><r>Нажмите, чтобы отрегулировать скорость выхода струи этого устройства.</r></e>
+  <e k="K" key="AOPatch_ProxyHeatJetSpeedHint"><s>Initial jet speed is derived from the building radius; use the per-building Jet Speed button to fine-tune.</s><r>Начальная скорость струи определяется радиусом здания; для точной настройки используйте кнопку «Скорость реактивной струи» для каждого здания.</r></e>
+  <e k="K" key="AOPatch_ProxyHeatJetSpeedShort"><s>Jet speed: {0} m/s</s><r>Скорость струи: {0} м/с</r></e>
+  <e k="K" key="AOPatch_ProxyHeatSection"><s>ProxyHeat range effect (replacement)</s><r>Эффект диапазона ProxyHeat (замена)</r></e>
+  <e k="K" key="AOPatch_ProxyHeatSoil"><s>Ground mode</s><r>Наземный режим</r></e>
+  <e k="K" key="AOPatch_ProxyHeatSoilDesc"><s>This building's range delta is injected into the ground temperature field. Slower, but the heat reaches through roofs.</s><r>Дельта диапазона этого здания вводится в поле температуры земли. Медленнее, но жара проникает сквозь крыши.</r></e>
+  <e k="K" key="AOPatch_ProxyHeatStacking"><s>Allow temperature stacking</s><r>Разрешить суммирование по температуре</r></e>
+  <e k="K" key="AOPatch_ProxyHeatStackingDesc"><s>Overlapping heat sources add their deltas; off takes the maximum instead.</s><r>Перекрывающиеся источники тепла добавляют свои дельты; Вместо этого off берет максимум.</r></e>
+  <e k="K" key="AOPatch_ProxyHeatStrength"><s>Range strength: {0} °C/s</s><r>Сила диапазона: {0} °C/с</r></e>
+  <e k="K" key="AOPatch_ProxyHeatStrengthDesc"><s>Click to adjust how fast this device brings its range to the target temperature.</s><r>Нажмите, чтобы настроить, насколько быстро это устройство доводит диапазон до целевой температуры.</r></e>
+  <e k="K" key="AOPatch_ProxyHeatStrengthShort"><s>Strength: {0} °C/s</s><r>Сила: {0} °C/с</r></e>
+  <e k="K" key="AOPatch_SettingsCategory"><s>Atmosphere Overhaul Patch</s><r>Обновление атмосферы</r></e>
+  <e k="K" key="AOPatch_SkeletonNotice"><s>This build is a post-rewrite skeleton: no compatibility logic is implemented yet. All previous patches have been removed and will return module by module.</s><r>Эта сборка представляет собой скелет после перезаписи: логика совместимости еще не реализована. Все предыдущие патчи были удалены и будут возвращать модуль за модулем.</r></e>
+  <e k="K" key="AOPatch_VteProxyHeatDesc"><s>VTE-ProxyHeatPatch rewrites ProxyHeat's method structure and may prevent this mod's range effect from working. Please remove that patch from the mod list and restart.</s><r>VTE-ProxyHeatPatch переписывает структуру метода ProxyHeat и может помешать работе эффекта диапазона этого мода. Пожалуйста, удалите этот патч из списка модов и перезапустите.</r></e>
+  <e k="K" key="AOPatch_VteProxyHeatTitle"><s>VTE-ProxyHeatPatch detected</s><r>Обнаружен VTE-ProxyHeatPatch</r></e>
+  <e k="K" key="JAP.ACNet.Borne"><s>Borne</s><r>Родился</r></e>
+  <e k="K" key="JAP.ACNet.Capacity"><s>capacity</s><r>емкость</r></e>
+  <e k="K" key="JAP.ACNet.Compressors"><s>Compressors</s><r>Компрессоры</r></e>
+  <e k="K" key="JAP.ACNet.Demand"><s>demand</s><r>требовать</r></e>
+  <e k="K" key="JAP.ACNet.IndoorUnits"><s>Indoor units</s><r>Внутренние блоки</r></e>
+  <e k="K" key="JAP.ACNet.LoadRatio"><s>Load</s><r>Нагрузка</r></e>
+  <e k="K" key="JAP.ACNet.NetLoad"><s>Net load</s><r>Чистая нагрузка</r></e>
+  <e k="K" key="JAP.ACNet.NetworkTemp"><s>Network target</s><r>Сетевая цель</r></e>
+  <e k="K" key="JAP.ACNet.OutdoorLoad"><s>Outdoor load</s><r>Наружная нагрузка</r></e>
+  <e k="K" key="JAP.ACNet.Recovered"><s>Recovered</s><r>Восстановлено</r></e>
+  <e k="K" key="JAP.ACNet.Satisfaction"><s>Satisfaction</s><r>Удовлетворение</r></e>
+  <e k="K" key="JAP.ACNet.Unit"><s>unit</s><r>единица</r></e>
+  <e k="K" key="JAP.ACNet.Workload"><s>Workload</s><r>Рабочая нагрузка</r></e>
+  <e k="K" key="JGC_NaturalVent_Desc"><s>Linked to this vent's speed slider: any non-zero speed means natural ventilation is on. Clicking this button sets the slider to 0 (off) or the maximum (on); dragging the slider updates this button too. While intensive exchange is running the slider is locked at 0. Off by default.</s><r>Связано с ползунком скорости этого вентиляционного отверстия: любая ненулевая скорость означает, что естественная вентиляция включена. При нажатии на эту кнопку ползунок устанавливается на 0 (выключено) или на максимум (включено); перетаскивание ползунка также обновляет эту кнопку. Во время интенсивного обмена ползунок зафиксирован на значении 0. По умолчанию выключен.</r></e>
+  <e k="K" key="JGC_NaturalVent_Disabled"><s>Unavailable while intensive exchange is running.</s><r>Недоступно во время интенсивного обмена.</r></e>
+  <e k="K" key="JGC_NaturalVent_Label"><s>Natural ventilation</s><r>Естественная вентиляция</r></e>
+</AutoTranslateCache>
