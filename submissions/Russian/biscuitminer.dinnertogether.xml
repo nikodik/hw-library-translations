@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoTranslateCache mod="biscuitminer.dinnertogether" name="DinnerTogether" language="Russian" version="1">
+  <e k="D" t="JobDef" key="DT_CommunalMealJob.reportString"><s>Attending a communal meal.</s><r>Посещение общей трапезы.</r></e>
+  <e k="D" t="ThoughtDef" key="DT_CompletedCommunalMeal.stages.0.description"><s>We shared a meal and some time together. It felt good to sit down with everyone.</s><r>Мы вместе пообедали и некоторое время провели вместе. Было приятно посидеть со всеми.</r></e>
+  <e k="D" t="ThoughtDef" key="DT_CompletedCommunalMeal.stages.0.label"><s>enjoyed a communal meal</s><r>наслаждался общей трапезой</r></e>
+  <e k="K" key="DT_AfterMealHours"><s>After-meal stay (hours): {0}</s><r>Пребывание после еды (часы): {0}</r></e>
+  <e k="K" key="DT_AfterMealNoStay"><s>no stay</s><r>нет пребывания</r></e>
+  <e k="K" key="DT_AfterMealScatterHours"><s>After-meal departure spread (hours): {0}</s><r>Разброс отправлений после еды (часы): {0}</r></e>
+  <e k="K" key="DT_AfterMealScatterHoursDescription"><s>How widely diners stagger their own departure after the meal-end notification. 0 keeps everyone leaving together.</s><r>Как часто посетители откладывают свой уход после уведомления об окончании обеда. 0 заставляет всех уходить вместе.</r></e>
+  <e k="K" key="DT_AfterMealScatterTogether"><s>leaving together</s><r>уходим вместе</r></e>
+  <e k="K" key="DT_AllowSlaves"><s>Allow slaves in manual meals</s><r>Разрешить рабам получать еду вручную</r></e>
+  <e k="K" key="DT_AllowSlavesAbortConfirm"><s>This meal currently includes {0} slave participant(s). Turning off this setting will abort the entire meal, and slave seat assignments in this group will be removed. Continue?</s><r>В настоящее время в этот обед входят {0} рабы-участники. Отключение этой настройки приведет к отмене всего приема пищи, а подчиненные места в этой группе будут удалены. Продолжать?</r></e>
+  <e k="K" key="DT_AllowSlavesAbortTitle"><s>Abort communal meal?</s><r>Прервать совместную трапезу?</r></e>
+  <e k="K" key="DT_AllowSlavesDescription"><s>Shows slaves in the pawn cards, lets them take seats, and lets them join manual meals. Turning this off removes slave seat assignments in this group; scheduled meals use their own setting in the dining plan.</s><r>Показывает рабам пешечные карты, позволяет им занять места и позволяет им присоединиться к ручному питанию. Отключение этого параметра удаляет назначения подчиненных мест в этой группе; запланированные приемы пищи используют свою собственную настройку в плане питания.</r></e>
+  <e k="K" key="DT_AllowSlavesScheduledBadge"><s>⚠ {0} scheduled</s><r>⚠ {0} запланировано</r></e>
+  <e k="K" key="DT_AllowSlavesScheduledImpact"><s>This also removes slave seats used by scheduled meals that allow slaves. Those meals may have fewer participants or fail their threshold.</s><r>Это также удаляет рабские места, используемые для запланированных обедов, которые позволяют рабам. В этих обедах может участвовать меньше участников, или они могут не соответствовать установленному порогу.</r></e>
+  <e k="K" key="DT_AllowSlavesScheduledSeatsConfirm"><s>Removing slave seat assignments will affect scheduled meals that allow slaves in this group. Those meals may have fewer participants or fail their threshold. Continue?</s><r>Удаление назначений рабских мест повлияет на расписание приема пищи, которое позволяет рабам находиться в этой группе. В этих обедах может участвовать меньше участников, или они могут не соответствовать установленному порогу. Продолжать?</r></e>
+  <e k="K" key="DT_AllowSlavesScheduledSeatsTitle"><s>Remove slave seats?</s><r>Убрать рабские сиденья?</r></e>
+  <e k="K" key="DT_AssignPawn"><s>Assign pawn…</s><r>Назначить пешку…</r></e>
+  <e k="K" key="DT_AssignPawnHint"><s>If dragging does not respond, assign a pawn here.</s><r>Если перетаскивание не дает результатов, назначьте здесь пешку.</r></e>
+  <e k="K" key="DT_AutoAssign"><s>Auto-assign</s><r>Автоматическое назначение</r></e>
+  <e k="K" key="DT_AutoAssignGroup"><s>Auto-assign group</s><r>Автоматическое назначение группы</r></e>
+  <e k="K" key="DT_CanvasControls"><s>Scroll over the canvas to zoom at the pointer. Hold the middle mouse button to pan. View controls are locked while dragging a colonist.</s><r>Прокрутите холст, чтобы приблизить указатель. Удерживайте среднюю кнопку мыши для панорамирования. Элементы управления просмотром блокируются при перетаскивании колониста.</r></e>
+  <e k="K" key="DT_CanvasLocate"><s>Locate table</s><r>Найти таблицу</r></e>
+  <e k="K" key="DT_CanvasOtherTableReadOnly"><s>This seat owner belongs to a table outside the displayed scope. Open that table to edit the assignment.</s><r>Этот владелец места принадлежит к таблице за пределами отображаемой области. Откройте эту таблицу, чтобы изменить задание.</r></e>
+  <e k="K" key="DT_CanvasShowAll"><s>Show all</s><r>Показать все</r></e>
+  <e k="K" key="DT_ClearGroupSeats"><s>Clear group seats</s><r>Очистить групповые места</r></e>
+  <e k="K" key="DT_ClearSeats"><s>Clear this table</s><r>Очистить эту таблицу</r></e>
+  <e k="K" key="DT_ClickSeatPending"><s>Selected: {0}</s><r>Выбрано: {0}</r></e>
+  <e k="K" key="DT_CompletedMealMood"><s>Communal meal mood bonus: {0}</s><r>Бонус настроения за совместную трапезу: {0}</r></e>
+  <e k="K" key="DT_CompletedMealMoodDescription"><s>Mood bonus each participant gains when a communal meal ends successfully. 0 disables the bonus. The new value also applies to communal meal thoughts pawns already have.</s><r>Бонус настроения получает каждый участник, когда совместная трапеза успешно заканчивается. 0 отключает бонус. Новое значение также применимо к мыслям о совместной трапезе, которые уже есть у пешек.</r></e>
+  <e k="K" key="DT_CultureRequiresIdeology"><s>Culture icons require Ideology. Your saved preference is kept while this option is unavailable.</s><r>Иконы культуры требуют Идеологии. Сохраненные настройки сохраняются, пока эта опция недоступна.</r></e>
+  <e k="K" key="DT_CultureTip"><s>Culture: {0}</s><r>Культура: {0}</r></e>
+  <e k="K" key="DT_DiningActiveCount"><s>Participants: {0} people</s><r>Участники: {0} человек</r></e>
+  <e k="K" key="DT_DiningAssignedTable"><s>Table: {0}</s><r>Таблица: {0}</r></e>
+  <e k="K" key="DT_DiningAvailableCount"><s>Manual meal available: {0} people</s><r>Доступно питание вручную: {0} человек.</r></e>
+  <e k="K" key="DT_DiningCandidatesTitle"><s>Pawn cards ({0})</s><r>Пешечные карты ({0})</r></e>
+  <e k="K" key="DT_DiningCloseRoster"><s>Close roster · Return to selection</s><r>Закрыть состав · Вернуться к выбору</r></e>
+  <e k="K" key="DT_DiningConfigurationDescription"><s>Configure seats and communal meals for this table.</s><r>Настройте места и общие блюда для этого стола.</r></e>
+  <e k="K" key="DT_DiningConfigurationLabel"><s>Communal meal</s><r>Совместная трапеза</r></e>
+  <e k="K" key="DT_DiningCountdown"><s>{0} game min remaining</s><r>{0} осталось игровых минут</r></e>
+  <e k="K" key="DT_DiningGroupDefaultName"><s>Dining group {0}</s><r>Обеденная группа {0}</r></e>
+  <e k="K" key="DT_DiningGroupTitle"><s>Dining · {0}</s><r>Столовая · {0}</r></e>
+  <e k="K" key="DT_DiningHelpText"><s>Assign seats
+Click a pawn card, then a seat. You can also drag the pawn onto a seat. Pawns who already have seats exchange places; an unassigned pawn replaces the seat owner. A downed seat owner is replaced instead of exchanged.
+
+Cancel selection
+Click the selected card again or click empty space in the seating view. This does not remove a seat assignment.
+
+Remove assignments
+Right-click an occupied seat, use the button in its details, or drag its occupant into empty space. Dragging a card into empty space does not remove an assignment. Clear all assignments acts immediately on the displayed group, or on this table if it is unlinked. It does not cancel a meal already in progress.
+
+Move the view
+Use the wheel or − / + to zoom, and drag with the middle mouse button to pan. Locate table focuses a table; Show all brings all tables into view.
+
+People and meals
+Assigned seats counts people with a saved seat. Available participants counts those who can currently join the meal. During a meal, Participants shows those still taking part. Cancel meal ends the active meal without clearing saved seat assignments.
+
+Slaves
+Allow slaves in manual meals shows secure slaves in the pawn cards and lets them join manual meals. Turning it off removes slave seat assignments in this group; if a running meal includes slaves, you must confirm that the whole meal will be aborted, and you will be warned when scheduled meals still rely on those seats. Scheduled meals use each meal's own setting in the dining plan.</s><r>Назначьте места
+Нажмите на карту пешки, затем на место. Вы также можете перетащить пешку на сиденье. Пешки, у которых уже есть места, меняются местами; неназначенная пешка заменяет владельца места. Владелец сбитого места заменяется, а не обменивается.
+
+Отменить выбор
+Снова щелкните выбранную карту или щелкните пустое место в представлении мест. Это не удаляет назначение места.
+
+Удалить назначения
+Щелкните правой кнопкой мыши по занятому месту, используйте кнопку в его сведениях или перетащите занимающего его человека в пустое место. Перетаскивание карточки на пустое место не удаляет задание. Очистка всех назначений действует немедленно для отображаемой группы или для этой таблицы, если она не связана. Это не отменяет уже начавшийся прием пищи.
+
+Перемещение изображения
+Используйте колесо или − / + для масштабирования и перетаскивайте среднюю кнопку мыши для панорамирования. Команда «Найти таблицу» фокусирует таблицу; Показать все: отображаются все таблицы.
+
+Люди и блюда
+Назначенные места учитывают людей с сохраненными местами. Доступные участники учитывают тех, кто в данный момент может присоединиться к трапезе. Во время еды участники показывают тех, кто еще участвует. Отмена приема пищи завершает активный прием пищи без очистки сохраненных назначений мест.
+
+Рабы
+Разрешить рабам в ручном питании показывает безопасных рабов на картах пешек и позволяет им присоединяться к ручному питанию. При его отключении в этой группе удаляются подчиненные места; Если в текущий прием пищи входят рабы, вы должны подтвердить, что весь прием пищи будет прерван, и вы будете предупреждены, когда запланированный прием пищи все еще зависит от этих мест. Запланированные приемы пищи используют собственные параметры каждого приема пищи в плане питания.</r></e>
+  <e k="K" key="DT_DiningHelpTitle"><s>How to use</s><r>Как использовать</r></e>
+  <e k="K" key="DT_DiningLateCountdown"><s>Late arrivals: {0} game min remaining</s><r>Опоздавшие: осталось {0} игровых минут.</r></e>
+  <e k="K" key="DT_DiningReady"><s>Ready to gather for a meal.</s><r>Готовы собраться за трапезой.</r></e>
+  <e k="K" key="DT_DiningScheduleDecision"><s>Scheduled: invited pool {0} / available {1} / required {2}</s><r>Запланировано: приглашенный пул {0} / доступен {1} / требуется {2}</r></e>
+  <e k="K" key="DT_DiningSchedulePolicyNote"><s>This count is for manual meals only; the meal's food-need and slave policy are not applied. Scheduled results are shown on the Meal plan tab and after each scheduled attempt.</s><r>Этот подсчет относится только к блюдам, приготовленным вручную; политика потребности в еде и рабства не применяется. Запланированные результаты отображаются на вкладке «План питания» и после каждой запланированной попытки.</r></e>
+  <e k="K" key="DT_DiningScopeSummary"><s>Assigned seats: {0} people  |  {1}</s><r>Назначено мест: {0} человек |  {1}</r></e>
+  <e k="K" key="DT_DiningShowRoster"><s>View meal roster ({0})</s><r>Посмотреть список блюд ({0})</r></e>
+  <e k="K" key="DT_DiningSingleTitle"><s>Dining · {0} (unlinked table)</s><r>Столовая · {0} (несвязанный стол)</r></e>
+  <e k="K" key="DT_DownedCannotAssign"><s>Downed: cannot assign a seat.</s><r>Сбит: невозможно назначить место.</r></e>
+  <e k="K" key="DT_DropChanged"><s>The colonist or seat assignment has changed. Try dragging again.</s><r>Назначение колониста или места изменилось. Попробуйте перетащить еще раз.</r></e>
+  <e k="K" key="DT_DropDifferentMap"><s>Those two pawns are not on the same map. Exchange pawns within one map.</s><r>Эти две пешки не находятся на одной карте. Обменивайтесь пешками на одной карте.</r></e>
+  <e k="K" key="DT_DropInvalidSeat"><s>That chair is not a seat of this table. Drop onto a chair next to the table.</s><r>Этот стул не является местом этого стола. Спрыгните на стул рядом со столом.</r></e>
+  <e k="K" key="DT_DropNotColonist"><s>Only free colonists can be assigned a seat (slaves, guests, prisoners and babies cannot). Pick a free colonist.</s><r>Только свободные колонисты могут получить место (рабы, гости, заключенные и младенцы не могут). Выберите свободного колониста.</r></e>
+  <e k="K" key="DT_DropPawnGone"><s>That pawn is dead or not on this map. Pick a colonist that is present.</s><r>Эта пешка мертва или нет на этой карте. Выберите присутствующего колониста.</r></e>
+  <e k="K" key="DT_DropReadOnly"><s>Seats cannot be edited right now. Close and reopen the dining manager.</s><r>Места сейчас нельзя редактировать. Закройте и снова откройте менеджер столовой.</r></e>
+  <e k="K" key="DT_DropSamePawn"><s>You cannot exchange a pawn with itself. Drop onto a different pawn.</s><r>Вы не можете разменять пешку саму с собой. Перейдите на другую пешку.</r></e>
+  <e k="K" key="DT_DropSameSeat"><s>Source and target are the same seat; no exchange is needed.</s><r>Источник и цель находятся в одном месте; никакой обмен не нужен.</r></e>
+  <e k="K" key="DT_DropScopeInvalid"><s>That seat is outside the table group you are editing. Use a table inside the group.</s><r>Это место находится за пределами группы столов, которую вы редактируете. Используйте таблицу внутри группы.</r></e>
+  <e k="K" key="DT_DropSeatChanged"><s>The chair moved or rotated during the drag. Drag again onto its current position.</s><r>Кресло двигалось или вращалось во время перетаскивания. Перетащите еще раз в его текущее положение.</r></e>
+  <e k="K" key="DT_DropTableNotReady"><s>That table cannot be assigned right now (moving, rebuilding or loading). Try again in a moment.</s><r>Эту таблицу сейчас нельзя назначить (переместить, перестроить или загрузить). Повторите попытку через минуту.</r></e>
+  <e k="K" key="DT_DropViewMoved"><s>The canvas view moved during the action. Drag again.</s><r>Вид холста перемещался во время действия. Перетащите еще раз.</r></e>
+  <e k="K" key="DT_EmptySeat"><s>Unassigned seat</s><r>Неназначенное место</r></e>
+  <e k="K" key="DT_EnableDebugLogging"><s>Enable debug logging</s><r>Включить ведение журнала отладки</r></e>
+  <e k="K" key="DT_EnableDebugLoggingDescription"><s>Write meal timing, participant states and exit call paths to Player.log. Disabled by default. Enable before calling a meal when reporting a problem. Only changes and exit events are logged; earlier events cannot be recovered. Covers meals managed by the current map activity system.</s><r>Записывайте время приема пищи, состояния участников и пути выхода из Player.log. По умолчанию отключено. Включайте перед вызовом еды при сообщении о проблеме. Регистрируются только изменения и события выхода; более ранние события не могут быть восстановлены. Охватывает блюда, управляемые текущей системой действий карты.</r></e>
+  <e k="K" key="DT_EnableFaceDebugLogging"><s>Enable facing debug logging</s><r>Включить ведение журнала отладки</r></e>
+  <e k="K" key="DT_EnableFaceDebugLoggingDescription"><s>Write each participant's facing and toil changes during communal meals to Player.log. Very verbose; use only when investigating facing or animation problems. Independent of debug logging.</s><r>Записывайте в Player.log изменения в облике и работе каждого участника во время совместной трапезы. Очень многословен; используйте только при исследовании проблем с облицовкой или анимацией. Независимость от ведения журнала отладки.</r></e>
+  <e k="K" key="DT_EnableForcedMeal"><s>Enable forced meal</s><r>Включить принудительный прием пищи</r></e>
+  <e k="K" key="DT_EnableForcedMealDescription"><s>Shows the &quot;Force communal meal&quot; button in the dining window. This feature wakes sleepers and interrupts some work, and may interact unexpectedly with third-party mods (especially ones that modify pawn behavior, posture, or the work system). If unsure, leave this off.</s><r>Показывает кнопку «Принудить к совместному обеду» в окне столовой. Эта функция будит спящих и прерывает некоторую работу, а также может неожиданно взаимодействовать со сторонними модами (особенно с теми, которые изменяют поведение, положение или рабочую систему пешки). Если не уверены, оставьте это.</r></e>
+  <e k="K" key="DT_EnableScheduledMealSound"><s>Enable scheduled meal bell sound</s><r>Включить звук звонка по расписанию</r></e>
+  <e k="K" key="DT_EnableScheduledMealSoundDescription"><s>Play the bell when an automatically scheduled meal starts successfully. When disabled, the text notification is still shown. Manual meals and other notification sounds are unchanged.</s><r>Включите звонок, когда автоматически запланированный прием пищи начнется успешно. При отключении текстовое уведомление по-прежнему отображается. Ручное питание и другие звуки уведомлений не изменились.</r></e>
+  <e k="K" key="DT_ExchangeTableUnavailable"><s>Exchanging seats requires player-owned tables on this map.</s><r>Для обмена местами на этой карте требуются столы, принадлежащие игрокам.</r></e>
+  <e k="K" key="DT_ForcedMealAfterHours"><s>Forced meal after-meal stay (hours): {0}</s><r>Принудительный прием пищи послеобеденное пребывание (часы): {0}</r></e>
+  <e k="K" key="DT_ForcedMealTagAsleep"><s>(asleep)</s><r>(спящий)</r></e>
+  <e k="K" key="DT_ForcedMealTagCarrying"><s>(carrying items)</s><r>(перенос вещей)</r></e>
+  <e k="K" key="DT_ForcedMealTagWorking"><s>(working)</s><r>(работающий)</r></e>
+  <e k="K" key="DT_GatheringMinutes"><s>Gathering time (game minutes): {0}</s><r>Время сбора (игровые минуты): {0}</r></e>
+  <e k="K" key="DT_GatheringMinutesDescription"><s>Maximum gathering time for new manual and scheduled meals. Everyone arriving early can start the meal sooner. Existing meals keep their captured deadline; the late-arrival grace period is unchanged.</s><r>Максимальное время сбора для нового ручного и запланированного питания. Каждый, кто приедет раньше, может начать трапезу раньше. Существующие блюда сохраняют установленный срок; льготный период позднего прибытия не изменился.</r></e>
+  <e k="K" key="DT_GatheringMinutesOption"><s>{0} minutes</s><r>{0} минут</r></e>
+  <e k="K" key="DT_GatheringMinutesUnavailable"><s>Gathering time: configuration unavailable</s><r>Время сбора: конфигурация недоступна</r></e>
+  <e k="K" key="DT_GroupInspect"><s>Dining group: {0} ({1} tables)</s><r>Обеденная группа: {0} ({1} столов)</r></e>
+  <e k="K" key="DT_GroupLink"><s>Link dining group</s><r>Ссылка на обеденную группу</r></e>
+  <e k="K" key="DT_GroupLinkDesc"><s>Link two or more selected dining tables. Merging existing groups requires confirmation and clears all their dining schedules, including disabled meals.</s><r>Соедините два или более выбранных обеденных стола. Объединение существующих групп требует подтверждения и удаляет все их графики питания, включая питание для людей с ограниченными возможностями.</r></e>
+  <e k="K" key="DT_GroupMergeAfter"><s>Automatic dining will be turned off. You can set up new meals on the Schedule tab.</s><r>Автоматическое питание будет отключено. На вкладке Расписание можно настроить новые блюда.</r></e>
+  <e k="K" key="DT_GroupMergeScope"><s>The {0} tables listed below will become one group.
+Tables already in a group will bring all the other tables in that group with them.</s><r>Таблицы {0}, перечисленные ниже, станут одной группой. 
+Столы, уже входящие в группу, объединят с собой все остальные таблицы в этой группе.</r></e>
+  <e k="K" key="DT_GroupMergeTitle"><s>Merge dining tables</s><r>Объединить обеденные столы</r></e>
+  <e k="K" key="DT_GroupMergeWarning"><s>All existing dining schedules for these tables will be cleared, including disabled meals.</s><r>Все существующие расписания обедов для этих столов будут удалены, включая питание для инвалидов.</r></e>
+  <e k="K" key="DT_GroupNoLinkedTables"><s>No linked dining tables are selected.</s><r>Связанные обеденные столы не выбраны.</r></e>
+  <e k="K" key="DT_GroupRename"><s>Rename dining group</s><r>Переименовать обеденную группу</r></e>
+  <e k="K" key="DT_GroupRenameDesc"><s>Rename the dining group shared by all selected dining tables. Renaming is available during meals.</s><r>Переименуйте обеденную группу, общую для всех выбранных обеденных столов. Переименование доступно во время еды.</r></e>
+  <e k="K" key="DT_GroupRenameSelection"><s>Select dining tables that all belong to one dining group.</s><r>Выбирайте обеденные столы, которые принадлежат к одной обеденной группе.</r></e>
+  <e k="K" key="DT_GroupResult_Busy"><s>An affected table or group is having a meal or is still being cleaned up.</s><r>Затронутый стол или группа едят или все еще убираются.</r></e>
+  <e k="K" key="DT_GroupResult_ConfirmationRequired"><s>Confirm the dining schedule deletion before continuing.</s><r>Прежде чем продолжить, подтвердите удаление расписания обедов.</r></e>
+  <e k="K" key="DT_GroupResult_IdExhausted"><s>No more dining groups can be created on this map.</s><r>На этой карте больше нельзя создать обеденные группы.</r></e>
+  <e k="K" key="DT_GroupResult_InvalidGroup"><s>An affected dining group is unavailable or has conflicting membership.</s><r>Затронутая обеденная группа недоступна или имеет конфликтующее членство.</r></e>
+  <e k="K" key="DT_GroupResult_InvalidName"><s>Enter a non-empty dining group name.</s><r>Введите непустое имя обеденной группы.</r></e>
+  <e k="K" key="DT_GroupResult_InvalidSelection"><s>Select one or more different dining tables.</s><r>Выберите один или несколько разных обеденных столов.</r></e>
+  <e k="K" key="DT_GroupResult_InvalidTable"><s>An affected table is unavailable or is not owned by your colony.</s><r>Затронутая таблица недоступна или не принадлежит вашей колонии.</r></e>
+  <e k="K" key="DT_GroupResult_MergeRequired"><s>Confirm merging these dining groups and clearing their schedules.</s><r>Подтвердите объединение этих обеденных групп и очистку их расписаний.</r></e>
+  <e k="K" key="DT_GroupResult_NoChange"><s>The selected tables already have this link state.</s><r>Выбранные таблицы уже имеют это состояние связи.</r></e>
+  <e k="K" key="DT_GroupResult_NotReady"><s>Dining group operations are unavailable for this map.</s><r>Для этой карты недоступны операции обеденной группы.</r></e>
+  <e k="K" key="DT_GroupResult_StaleRequest"><s>The selection, dining groups, or dining plans have changed. Review the current state and retry.</s><r>Изменился выбор, обеденные группы или планы питания. Просмотрите текущее состояние и повторите попытку.</r></e>
+  <e k="K" key="DT_GroupSelect"><s>Select linked tables</s><r>Выбрать связанные таблицы</r></e>
+  <e k="K" key="DT_GroupSelectAtLeastTwo"><s>Select at least two dining tables.</s><r>Выберите как минимум два обеденных стола.</r></e>
+  <e k="K" key="DT_GroupSelectDesc"><s>Add all tables from the selected dining groups to the current selection.</s><r>Добавьте все столы из выбранных обеденных групп в текущую выборку.</r></e>
+  <e k="K" key="DT_GroupUnlink"><s>Unlink dining tables</s><r>Отсоединить обеденные столы</r></e>
+  <e k="K" key="DT_GroupUnlinkDesc"><s>Remove only the selected tables from their dining groups. Existing seat assignments are kept. Removing a group's last table requires confirmation to delete its dining plan. Unlinked tables do not receive a copy of the plan.</s><r>Удалить из обеденных групп только выбранные столы. Существующие назначения мест сохраняются. Для удаления последнего стола группы требуется подтверждение удаления плана питания. Несвязанные таблицы не получают копию плана.</r></e>
+  <e k="K" key="DT_GroupUnlinkPlanConfirm"><s>This will remove the last tables from these groups: {0}.
+
+Their dining plans will be deleted, including disabled meal entries. Unlinked tables will not receive copies of those plans. Existing seat assignments will be kept. Continue?</s><r>Это приведет к удалению последних столов из этих групп: {0}.
+
+Их планы питания будут удалены, включая отключенные записи о питании. Несвязанные таблицы не получат копии этих планов. Существующие распределения мест будут сохранены. Продолжать?</r></e>
+  <e k="K" key="DT_HistoryCounts"><s>Invited {0} · available {1} · required {2}</s><r>Приглашен {0} · доступен {1} · требуется {2}</r></e>
+  <e k="K" key="DT_HistoryDayOnly"><s>Day {0}</s><r>День {0}</r></e>
+  <e k="K" key="DT_HistoryEmpty"><s>No scheduled meal results yet.</s><r>Результаты запланированного приема пищи пока отсутствуют.</r></e>
+  <e k="K" key="DT_HistoryHelpText"><s>Recent scheduled results for this group, newest first; old failures without reason data are hidden. The reason is shown under each entry. The number of entries is set in mod options (3–10). This page is read-only and does not change the schedule.</s><r>Последние запланированные результаты для этой группы, сначала самые новые; данные о старых сбоях без причины скрыты. Причина указана под каждой записью. Количество записей задается в настройках мода (3–10). Эта страница доступна только для чтения и не меняет расписание.</r></e>
+  <e k="K" key="DT_HistoryHelpTitle"><s>Meal history</s><r>История еды</r></e>
+  <e k="K" key="DT_HistorySummary"><s>Meal history: {0} entries</s><r>История еды: {0} записей</r></e>
+  <e k="K" key="DT_HistoryTab"><s>Meal history</s><r>История еды</r></e>
+  <e k="K" key="DT_HomeFactionTip"><s>Home faction: {0} ({1})</s><r>Домашняя фракция: {0} ({1})</r></e>
+  <e k="K" key="DT_ManualMealTitle"><s>Manual meal</s><r>Ручное питание</r></e>
+  <e k="K" key="DT_MealAbortedLetterText"><s>The communal meal has been cancelled because it can no longer continue. Its remaining participants can return to their other activities.</s><r>Совместную трапезу отменили, поскольку она больше не может продолжаться. Остальные его участники могут вернуться к другим своим занятиям.</r></e>
+  <e k="K" key="DT_MealAlreadyActive"><s>This dining scope already has a communal meal awaiting completion or cleanup.</s><r>В этой столовой уже есть совместная трапеза, ожидающая завершения или уборки.</r></e>
+  <e k="K" key="DT_MealCancel"><s>Cancel meal</s><r>Отменить прием пищи</r></e>
+  <e k="K" key="DT_MealCancelChanged"><s>The meal or dining group has changed. Review the current scope and try again.</s><r>Изменилась группа приема пищи или обеда. Просмотрите текущую область действия и повторите попытку.</r></e>
+  <e k="K" key="DT_MealCancelledByPlayerLetterText"><s>You have cancelled the communal meal. Its participants can return to their other activities.</s><r>Вы отменили совместную трапезу. Его участники могут вернуться к другим своим занятиям.</r></e>
+  <e k="K" key="DT_MealCancelledLetterLabel"><s>Communal meal cancelled</s><r>Совместный обед отменен</r></e>
+  <e k="K" key="DT_MealCapacity"><s>No remaining seats.</s><r>Нет свободных мест.</r></e>
+  <e k="K" key="DT_MealCarrying"><s>Carrying someone or carrying items outside interruptible hauling work.</s><r>Перенос кого-либо или предметов за пределами прерываемых работ по транспортировке грузов.</r></e>
+  <e k="K" key="DT_MealChatting"><s>Chatting after the meal.</s><r>Разговор после еды.</r></e>
+  <e k="K" key="DT_MealCompletedMessage"><s>The communal meal ended successfully.</s><r>Совместная трапеза завершилась успешно.</r></e>
+  <e k="K" key="DT_MealDifferentActiveSeat"><s>This assignment differs from the fixed seat for the current meal.</s><r>Это назначение отличается от фиксированного места для текущего приема пищи.</r></e>
+  <e k="K" key="DT_MealDraftedOrMental"><s>Drafted or in a mental state.</s><r>В призыве или в психическом состоянии.</r></e>
+  <e k="K" key="DT_MealEating"><s>Eating with the group.</s><r>Еда вместе с группой.</r></e>
+  <e k="K" key="DT_MealEnded"><s>This meal has ended.</s><r>Эта трапеза закончилась.</r></e>
+  <e k="K" key="DT_MealExitThresholdMessage"><s>The communal meal was interrupted because participant departures reached the cancellation threshold. No successful meal bonus was awarded.</s><r>Совместная трапеза была прервана, поскольку количество отъездов участников достигло порога отмены. Бонус за успешное питание не был присужден.</r></e>
+  <e k="K" key="DT_MealExited"><s>Left this meal.</s><r>Оставил эту еду.</r></e>
+  <e k="K" key="DT_MealFoodFailure"><s>{0} left the communal meal because no acceptable food could be collected.</s><r>{0} отказался от общей трапезы, потому что не удалось собрать приемлемую еду.</r></e>
+  <e k="K" key="DT_MealGathering"><s>Gathering for this meal.</s><r>Собираемся на эту трапезу.</r></e>
+  <e k="K" key="DT_MealGatheringInsufficientMessage"><s>The communal meal was cancelled because too few participants were ready by the gathering deadline.</s><r>Совместную трапезу отменили, поскольку к установленному сроку сбора было готово слишком мало участников.</r></e>
+  <e k="K" key="DT_MealGatheringProgress"><s>Ready: {0}. At the deadline, the ready fraction must exceed {1}/{2} of those originally invited. Gathering time remaining: {3} game minutes (rounded up).</s><r>Готово: {0}. К крайнему сроку количество готовых участников должно превысить {1}/{2} первоначально приглашенных. Оставшееся время сбора: {3} игровые минуты (округляется в большую сторону).</r></e>
+  <e k="K" key="DT_MealGroupScope"><s>Meal scope: entire group &quot;{0}&quot; ({1} tables). Calling or cancelling applies to the whole group.</s><r>Объем питания: вся группа «{0}» ({1} столы). Вызов или отмена распространяется на всю группу.</r></e>
+  <e k="K" key="DT_MealIncapable"><s>Unable to walk, carry food or eat independently.</s><r>Не может ходить, переносить еду или есть самостоятельно.</r></e>
+  <e k="K" key="DT_MealInterruptedMessage"><s>The communal meal was interrupted.</s><r>Совместная трапеза была прервана.</r></e>
+  <e k="K" key="DT_MealInvalidConfig"><s>The communal meal configuration is missing or invalid.</s><r>Конфигурация общего питания отсутствует или недействительна.</r></e>
+  <e k="K" key="DT_MealInvalidTable"><s>This table is no longer available.</s><r>Эта таблица больше не доступна.</r></e>
+  <e k="K" key="DT_MealLateProgress"><s>Awaiting {0} late participants. Arrival time remaining: {1} game minutes (rounded up).</s><r>Ожидаем {0} опоздавших участников. Оставшееся время прибытия: {1} игровая минута (округляется в большую сторону).</r></e>
+  <e k="K" key="DT_MealLateReady"><s>Late: ready at the seat, waiting to join the meal.</s><r>Поздно: готов на месте, ожидая, чтобы присоединиться к трапезе.</r></e>
+  <e k="K" key="DT_MealLateTravelling"><s>Late: collecting food or travelling to the seat.</s><r>Опоздание: сбор еды или поездка на место.</r></e>
+  <e k="K" key="DT_MealLegacyScope"><s>Meal scope: this table's saved legacy meal only.</s><r>Объем еды: в этой таблице сохранены только устаревшие блюда.</r></e>
+  <e k="K" key="DT_MealLocalSeatScope"><s>The seat layout, assignment controls and clear button below edit this table only.</s><r>Расположение мест, элементы управления назначением и кнопка очистки ниже редактируют только эту таблицу.</r></e>
+  <e k="K" key="DT_MealNoFood"><s>No acceptable food or permitted social drug is currently available.</s><r>В настоящее время нет приемлемой еды или разрешенных социальных наркотиков.</r></e>
+  <e k="K" key="DT_MealNoReachableSeat"><s>No remaining seat can be safely reached and reserved.</s><r>Ни одно оставшееся место не может быть безопасно занято и зарезервировано.</r></e>
+  <e k="K" key="DT_MealNotColonist"><s>Only free colonists other than babies can join.</s><r>Присоединиться могут только свободные колонисты, кроме младенцев.</r></e>
+  <e k="K" key="DT_MealNotParticipant"><s>Not participating in this meal.</s><r>Не участвовать в этой трапезе.</r></e>
+  <e k="K" key="DT_MealOpen"><s>Communal meal</s><r>Совместная трапеза</r></e>
+  <e k="K" key="DT_MealOpenForced"><s>Force communal meal</s><r>Принудительная совместная трапеза</r></e>
+  <e k="K" key="DT_MealOriginalRoster"><s>Originally invited: {0}; still participating: {1}; departed: {2}.</s><r>Первоначально приглашено: {0}; еще участвует: {1}; улетел: {2}.</r></e>
+  <e k="K" key="DT_MealOtherActivity"><s>Already participating in another activity.</s><r>Уже участвую в другом мероприятии.</r></e>
+  <e k="K" key="DT_MealProtectedJob"><s>Current work or queued orders prevent joining.</s><r>Текущая работа или заказы в очереди не позволяют присоединиться.</r></e>
+  <e k="K" key="DT_MealReadyWaiting"><s>Ready at the seat, waiting for the meal to begin.</s><r>Готов на месте, ожидая начала еды.</r></e>
+  <e k="K" key="DT_MealResting"><s>Sleeping or lying down.</s><r>Спать или лежать.</r></e>
+  <e k="K" key="DT_MealRoping"><s>Currently roping animals.</s><r>В настоящее время связываем животных.</r></e>
+  <e k="K" key="DT_MealSeatInvalid"><s>The seat assigned to this character is no longer valid (chair removed, rebuilt, or table moved). Please assign the seat again.</s><r>Место, назначенное этому персонажу, больше недействительно (стул убран, перестроен или стол передвинут). Пожалуйста, назначьте место еще раз.</r></e>
+  <e k="K" key="DT_MealSelected"><s>Included in this meal.</s><r>Включено в этот обед.</r></e>
+  <e k="K" key="DT_MealSelectionSummary"><s>{0} participants can join; {1} seats available.</s><r>{0} участники могут присоединиться; {1} свободных мест.</r></e>
+  <e k="K" key="DT_MealSharedSeat"><s>This seat touches more than one dining table and cannot be used for a communal meal.</s><r>Это сиденье касается более чем одного обеденного стола и не может использоваться для совместной трапезы.</r></e>
+  <e k="K" key="DT_MealSingleScope"><s>Meal scope: this unlinked table only.</s><r>Объем питания: только эта несвязанная таблица.</r></e>
+  <e k="K" key="DT_MealSpaceBusy"><s>This table or one of its seats is in use, reserved, or part of another communal meal.</s><r>Этот стол или одно из его мест используется, зарезервировано или является частью другого совместного обеда.</r></e>
+  <e k="K" key="DT_MealStartChanged"><s>The communal meal could not start because its participants or seats changed. Please try again.</s><r>Совместная трапеза не могла начаться, поскольку поменялись ее участники или места. Пожалуйста, попробуйте еще раз.</r></e>
+  <e k="K" key="DT_MealStartNoReachableSeat"><s>A participant cannot reach or reserve their seat, so the meal cannot start.</s><r>Участник не может добраться до места или занять его, поэтому трапеза не может начаться.</r></e>
+  <e k="K" key="DT_MealStartParticipantOnFire"><s>A participant is on fire, so the meal cannot start.</s><r>Участник горит, поэтому трапеза не может начаться.</r></e>
+  <e k="K" key="DT_MealStartUnsafe"><s>There is an active threat near the dining table, so the meal cannot start. Try again once it is gone.</s><r>Возле обеденного стола активная угроза, поэтому трапеза не может начаться. Попробуйте еще раз, как только он исчезнет.</r></e>
+  <e k="K" key="DT_MealStartedLetterLabel"><s>Communal meal called</s><r>Совместная трапеза под названием</r></e>
+  <e k="K" key="DT_MealStartedLetterText"><s>A communal meal has been called for {0} participants. They will collect food and gather at the table before eating together.</s><r>Для {0} участников назначен совместный обед. Они соберут еду и соберутся за столом, прежде чем вместе поесть.</r></e>
+  <e k="K" key="DT_MealStayProgress"><s>Shared after-meal stay remaining: {0} game minutes (rounded up).</s><r>Оставшееся общее пребывание после еды: {0} игровых минут (округлено в большую сторону).</r></e>
+  <e k="K" key="DT_MealTooFew"><s>Too few eligible participants with seats.</s><r>Слишком мало подходящих участников с местами.</r></e>
+  <e k="K" key="DT_MealUnavailable"><s>Not available on this map.</s><r>Недоступно на этой карте.</r></e>
+  <e k="K" key="DT_MealUnloadFailed"><s>The communal meal could not start because a participant could not put down their carried items.</s><r>Совместная трапеза не могла начаться, потому что участник не смог поставить принесенные с собой вещи.</r></e>
+  <e k="K" key="DT_MealWaitingOthers"><s>Finished eating; waiting for others.</s><r>Закончил есть; ждем других.</r></e>
+  <e k="K" key="DT_NoAvailablePawn"><s>No available pawn to assign.</s><r>Нет доступной пешки для назначения.</r></e>
+  <e k="K" key="DT_NoCandidates"><s>No eligible pawns without a seat at this table.</s><r>Ни одна подходящая пешка не имеет места за этим столом.</r></e>
+  <e k="K" key="DT_NoSeats"><s>No supported seats beside this table.</s><r>Рядом с этим столом нет поддерживаемых сидений.</r></e>
+  <e k="K" key="DT_OtherTablesGroup"><s>Assigned outside this scope</s><r>Назначено вне этой области</r></e>
+  <e k="K" key="DT_ParticipationAll"><s>Everyone can participate</s><r>Каждый может принять участие</r></e>
+  <e k="K" key="DT_ParticipationPartial"><s>Some can participate</s><r>Некоторые могут участвовать</r></e>
+  <e k="K" key="DT_ParticipationTooFew"><s>Too few</s><r>Слишком мало</r></e>
+  <e k="K" key="DT_PlanAdd"><s>Add meal ({0}/{1})</s><r>Добавить еду ({0}/{1})</r></e>
+  <e k="K" key="DT_PlanAddLimitReached"><s>At most {0} meals can be scheduled.</s><r>Можно запланировать максимум {0} приемов пищи.</r></e>
+  <e k="K" key="DT_PlanApplyFirst"><s>Set first day</s><r>Установить первый день</r></e>
+  <e k="K" key="DT_PlanAttendanceAll"><s>All invited</s><r>Все приглашены</r></e>
+  <e k="K" key="DT_PlanAttendanceAllNote"><s>All invited people must be available; at least {0} people are always required. A sleeping person may prevent this meal.</s><r>Все приглашенные люди должны быть доступны; всегда требуется не менее {0} человек. Спящий человек может помешать этому приему пищи.</r></e>
+  <e k="K" key="DT_PlanAttendanceHalf"><s>At least half</s><r>По крайней мере половина</r></e>
+  <e k="K" key="DT_PlanAttendanceHalfNote"><s>Half of those invited after food filtering must be available; at least {0} people are always required.</s><r>Половина приглашенных после фильтрации еды должна быть доступна; всегда требуется не менее {0} человек.</r></e>
+  <e k="K" key="DT_PlanAttendanceMinimum"><s>At least {0}</s><r>Минимум {0}</r></e>
+  <e k="K" key="DT_PlanAttendanceMinimumNote"><s>At least {0} invited people must be available.</s><r>Должно быть доступно не менее {0} приглашенных людей.</r></e>
+  <e k="K" key="DT_PlanAttendanceTitle"><s>People needed to start</s><r>Людям нужно было начать</r></e>
+  <e k="K" key="DT_PlanCycleCurrent"><s>Repeats every {0} days from the first scheduled day.</s><r>Повторяется каждые {0} дней с первого запланированного дня.</r></e>
+  <e k="K" key="DT_PlanCycleDropdown"><s>Every {0} days ▾</s><r>Каждые {0} дней ▾</r></e>
+  <e k="K" key="DT_PlanDaily"><s>Every day</s><r>Каждый день</r></e>
+  <e k="K" key="DT_PlanDailyCurrent"><s>Repeats every day.</s><r>Повторяется каждый день.</r></e>
+  <e k="K" key="DT_PlanDailyDropdown"><s>Every day ▾</s><r>Каждый день ▾</r></e>
+  <e k="K" key="DT_PlanDaysAhead"><s>Set the first day: days from today (0 = today)</s><r>Установите первый день: дней с сегодняшнего дня (0 = сегодня)</r></e>
+  <e k="K" key="DT_PlanEditChanged"><s>The change could not be saved. Check the current group, meal name and time, then try again.</s><r>Изменение не удалось сохранить. Проверьте текущую группу, название и время приема пищи, а затем повторите попытку.</r></e>
+  <e k="K" key="DT_PlanEditSkipCleared"><s>Saved. The previous skip marker was cleared because its target changed.</s><r>Сохранено. Предыдущий маркер пропуска был удален, поскольку его цель изменилась.</r></e>
+  <e k="K" key="DT_PlanEditorHelp"><s>Changes apply to future meals. Select a repeat interval to apply it immediately. Times indicate when colonists are called to gather. Disabled rows still occupy a meal slot and reserve their time. Each meal can separately allow slaves; a running meal keeps the policy captured when it started.</s><r>Изменения коснутся будущих блюд. Выберите интервал повторения, чтобы применить его немедленно. Время указывает, когда колонистов призывают собраться. Ряды для инвалидов по-прежнему занимают место для еды и резервируют свое время. Каждую трапезу рабам можно разрешить отдельно; текущий прием пищи сохраняет политику в момент ее начала.</r></e>
+  <e k="K" key="DT_PlanEnabled"><s>Enable automatic meals</s><r>Включить автоматическое питание</r></e>
+  <e k="K" key="DT_PlanEveryDays"><s>Every {0} days</s><r>Каждые {0} дней</r></e>
+  <e k="K" key="DT_PlanFirstFuture"><s>First scheduled day: in {0} days</s><r>Первый запланированный день: через {0} дней.</r></e>
+  <e k="K" key="DT_PlanFirstPast"><s>First scheduled day: {0} days ago</s><r>Первый запланированный день: {0} дней назад</r></e>
+  <e k="K" key="DT_PlanFirstToday"><s>First scheduled day: today</s><r>Первый запланированный день: сегодня</r></e>
+  <e k="K" key="DT_PlanFoodAny"><s>No food need limit</s><r>Нет ограничений в еде</r></e>
+  <e k="K" key="DT_PlanFoodAnyNote"><s>Food need is ignored. A full colonist may still take food.</s><r>Потребность в еде игнорируется. Полный колонист все еще может принимать пищу.</r></e>
+  <e k="K" key="DT_PlanFoodPercentage"><s>Food bar remaining ≤{0}%</s><r>Остаток еды в баре ≤{0}%</r></e>
+  <e k="K" key="DT_PlanFoodPercentageNote"><s>Only characters with no more than {0}% of their food bar remaining are invited.</s><r>Приглашаются только персонажи, у которых осталось не более {0}% еды.</r></e>
+  <e k="K" key="DT_PlanFoodTitle"><s>Food need to be invited</s><r>Еду нужно пригласить</r></e>
+  <e k="K" key="DT_PlanFoodVanilla"><s>Meets vanilla food needs ≤30%</s><r>Удовлетворяет потребности в ванильных продуктах ≤30%</r></e>
+  <e k="K" key="DT_PlanFoodVanillaNote"><s>Uses each character's vanilla eating threshold. This does not delay eating before the meal.</s><r>Использует порог потребления ванили каждого персонажа. Это не задерживает прием пищи перед едой.</r></e>
+  <e k="K" key="DT_PlanHelpTitle"><s>Dining plan help</s><r>Справка по плану питания</r></e>
+  <e k="K" key="DT_PlanLegacyRecordNote"><s>legacy record, no reason data</s><r>устаревшая запись, данные без причины</r></e>
+  <e k="K" key="DT_PlanLinkRequired"><s>Link this table to a dining group before creating a meal plan.</s><r>Свяжите этот стол с обеденной группой, прежде чем создавать план питания.</r></e>
+  <e k="K" key="DT_PlanLocalDateUnavailable"><s>The local date is unavailable. The repeat cycle and first day cannot be changed yet.</s><r>Местная дата недоступна. Цикл повторения и первый день пока изменить нельзя.</r></e>
+  <e k="K" key="DT_PlanNameRequired"><s>Enter a meal name before saving.</s><r>Введите название блюда перед сохранением.</r></e>
+  <e k="K" key="DT_PlanNextMeal"><s>Next call: {0}, {1} at {2}</s><r>Следующий звонок: {0}, {1} в {2}</r></e>
+  <e k="K" key="DT_PlanNoFutureMeal"><s>No eligible future meal is available under the current plan and daily limit.</s><r>В соответствии с текущим планом и дневным лимитом нет подходящего будущего приема пищи.</r></e>
+  <e k="K" key="DT_PlanNoMeals"><s>No enabled meals are scheduled.</s><r>Включенных приемов пищи не запланировано.</r></e>
+  <e k="K" key="DT_PlanNoPreviousResult"><s>No previous scheduled meal result.</s><r>Нет результата предыдущего запланированного приема пищи.</r></e>
+  <e k="K" key="DT_PlanOverlapNote"><s>If this group is already dining or awaiting cleanup at call time, the scheduled meal is skipped.</s><r>Если эта группа уже обедает или ожидает уборки во время вызова, запланированный прием пищи пропускается.</r></e>
+  <e k="K" key="DT_PlanPolicyCollapse"><s>Hide conditions</s><r>Скрыть условия</r></e>
+  <e k="K" key="DT_PlanPolicyExpand"><s>Conditions</s><r>Условия</r></e>
+  <e k="K" key="DT_PlanPolicySummary"><s>Attendance: {0} · Food need: {1}</s><r>Посещаемость: {0} · Потребность в пище: {1}</r></e>
+  <e k="K" key="DT_PlanPreviousDecision"><s>Last scheduled result: {0} · invited pool {1} / available {2} / required {3}</s><r>Последний запланированный результат: {0} · приглашенный пул {1} / доступен {2} / требуется {3}</r></e>
+  <e k="K" key="DT_PlanPreviousResult"><s>Last scheduled result: {0}</s><r>Последний запланированный результат: {0}</r></e>
+  <e k="K" key="DT_PlanReasonPoolShort"><s>pool too small (food or seats)</s><r>слишком маленький бассейн (еда или сиденья)</r></e>
+  <e k="K" key="DT_PlanReasonPoolSufficientUnavailable"><s>pool sufficient, not enough available now</s><r>пула достаточно, сейчас недостаточно</r></e>
+  <e k="K" key="DT_PlanRecentCounts"><s>Invited {0} / available {1} / required {2}</s><r>Приглашен {0} / доступен {1} / требуется {2}</r></e>
+  <e k="K" key="DT_PlanRecentMode"><s>Threshold: {0}</s><r>Порог: {0}</r></e>
+  <e k="K" key="DT_PlanRecentReasonsTitle"><s>Why they couldn't take part</s><r>Почему они не смогли принять участие</r></e>
+  <e k="K" key="DT_PlanRemove"><s>Remove</s><r>Удалять</r></e>
+  <e k="K" key="DT_PlanRestoreSkip"><s>Restore meal</s><r>Восстановить еду</r></e>
+  <e k="K" key="DT_PlanRowDisabled"><s>This meal is disabled.</s><r>Эта еда отключена.</r></e>
+  <e k="K" key="DT_PlanRowEnabled"><s>Enabled</s><r>Включено</r></e>
+  <e k="K" key="DT_PlanRowHandledMarked"><s>Already handled today; it will not run again today. Next is marked to skip: {0} at {1}</s><r>Уже обработано сегодня; сегодня он больше не запустится. Далее помечено для пропуска: {0} на {1}</r></e>
+  <e k="K" key="DT_PlanRowHandledToday"><s>Already handled today; it will not run again today. Next: {0} at {1}</s><r>Уже обработано сегодня; сегодня он больше не запустится. Далее: {0} в {1}</r></e>
+  <e k="K" key="DT_PlanRowMarked"><s>Marked to skip: {0} at {1}</s><r>Отмечено для пропуска: {0} на {1}</r></e>
+  <e k="K" key="DT_PlanRowNext"><s>Next: {0} at {1}</s><r>Далее: {0} в {1}</r></e>
+  <e k="K" key="DT_PlanRowNoFuture"><s>No eligible future date for this meal.</s><r>Нет подходящей даты для этого блюда в будущем.</r></e>
+  <e k="K" key="DT_PlanScheduleDisabled"><s>Automatic meals are off.</s><r>Автоматическое питание отключено.</r></e>
+  <e k="K" key="DT_PlanScheduleTimeUnavailable"><s>The next meal is unavailable while the local time or map position cannot be read.</s><r>Следующий прием пищи недоступен, пока невозможно прочитать местное время или положение на карте.</r></e>
+  <e k="K" key="DT_PlanScheduleUnavailable"><s>Automatic meals are not ready on this map.</s><r>На этой карте автоматическое питание не готово.</r></e>
+  <e k="K" key="DT_PlanScopeSummary"><s>Assigned seats: {0} people</s><r>Назначено мест: {0} человек.</r></e>
+  <e k="K" key="DT_PlanSkipChanged"><s>The meal or schedule changed. Review the current target and try again.</s><r>Еда или график изменились. Просмотрите текущую цель и повторите попытку.</r></e>
+  <e k="K" key="DT_PlanSkipNext"><s>Skip next meal</s><r>Пропустить следующий прием пищи</r></e>
+  <e k="K" key="DT_PlanSkipTooLate"><s>This meal is already due or processed; it cannot be restored.</s><r>Этот обед уже готов или готов; его невозможно восстановить.</r></e>
+  <e k="K" key="DT_PlanSlavesAllow"><s>Allow</s><r>Позволять</r></e>
+  <e k="K" key="DT_PlanSlavesAllowed"><s>Slaves allowed</s><r>Рабы разрешены</r></e>
+  <e k="K" key="DT_PlanSlavesDeny"><s>Not allowed</s><r>Не разрешено</r></e>
+  <e k="K" key="DT_PlanSlavesNote"><s>When enabled, secure slaves with assigned seats count toward this meal's roster and thresholds. Food need and other eligibility still apply. Changes affect future occurrences only; a running meal keeps its captured policy.</s><r>Если эта функция включена, защищенные рабы с назначенными местами учитываются в списке и пороговых значениях этой еды. Потребность в продовольствии и другие права по-прежнему применяются. Изменения влияют только на будущие события; бегущая еда сохраняет свою захваченную политику.</r></e>
+  <e k="K" key="DT_PlanSlavesTitle"><s>Slave participation</s><r>Рабское участие</r></e>
+  <e k="K" key="DT_PlanTab"><s>Dining plan</s><r>План питания</r></e>
+  <e k="K" key="DT_PlanUnavailable"><s>Scheduled meals are not available yet. You can still start a meal manually below. Scheduling will require a linked dining group; opening this window does not link tables.</s><r>Планового питания пока нет. Вы по-прежнему можете начать прием пищи вручную ниже. Для планирования потребуется связанная обеденная группа; открытие этого окна не связывает таблицы.</r></e>
+  <e k="K" key="DT_PreviewUnavailable"><s>The table preview could not be drawn. Close and reopen this window to try again.</s><r>Не удалось отобразить предварительный просмотр таблицы. Закройте и снова откройте это окно, чтобы повторить попытку.</r></e>
+  <e k="K" key="DT_QuestLodger"><s>Temporary quest member</s><r>Временный участник квеста</r></e>
+  <e k="K" key="DT_ReconfirmPosition"><s>Reconfirm map position</s><r>Подтвердите положение карты</r></e>
+  <e k="K" key="DT_ReconfirmPositionDescription"><s>If automatic meals on the current map are paused because its world position changed or could not be confirmed, re-confirm the current position here. If the position changed, the schedule restarts from now and earlier schedule history and skip marks are cleared.</s><r>Если автоматическое питание на текущей карте приостановлено из-за того, что его положение в мире изменилось или не удалось подтвердить, повторно подтвердите текущее положение здесь. Если позиция изменилась, расписание возобновляется с настоящего момента, а предыдущая история расписания и метки пропуска удаляются.</r></e>
+  <e k="K" key="DT_ReconfirmPositionMovedText"><s>The current position differs from the saved one. Automatic meals for {0} will restart from the current position, and earlier schedule history and skip marks will be cleared.</s><r>Текущая позиция отличается от сохраненной. Автоматическое питание для {0} возобновится с текущей позиции, а история предыдущего расписания и отметки пропуска будут удалены.</r></e>
+  <e k="K" key="DT_ReconfirmPositionMovedTitle"><s>Reconfirm position</s><r>Подтвердить позицию</r></e>
+  <e k="K" key="DT_ReplaceDownedSeat"><s>Release to replace the downed seat owner. They will become unassigned.</s><r>Отпустите, чтобы заменить владельца сбитого сиденья. Они станут неназначенными.</r></e>
+  <e k="K" key="DT_ResetSchedule"><s>Reset this map's schedule</s><r>Сбросить расписание этой карты</r></e>
+  <e k="K" key="DT_ResetScheduleBlocked"><s>The schedule was reset, but automatic meals still cannot start: {0}</s><r>Расписание было сброшено, но автоматическое питание по-прежнему не может запуститься: {0}</r></e>
+  <e k="K" key="DT_ResetScheduleConfirmation"><s>Reset this map's schedule? Schedule history, skip marks and processing progress will be cleared and cannot be restored. Groups, tables, seats and meal plans are kept.</s><r>Сбросить расписание этой карты? История расписания, отметки пропуска и ход обработки будут удалены и не могут быть восстановлены. Группы, столы, места и планы питания сохраняются.</r></e>
+  <e k="K" key="DT_ResetScheduleDeferred"><s>This map's schedule has been reset. Automatic meals will resume after the load barrier clears.</s><r>Расписание этой карты было сброшено. Автоматическое питание возобновится после устранения барьера нагрузки.</r></e>
+  <e k="K" key="DT_ResetScheduleDescription"><s>Clear this map's schedule history, skip marks and processing progress so automatic meals can start again. Groups, tables, seats and meal plans are kept.</s><r>Очистите историю расписания этой карты, пропустите отметки и ход обработки, чтобы автоматическое питание могло начаться снова. Группы, столы, места и планы питания сохраняются.</r></e>
+  <e k="K" key="DT_ResetScheduleNotAllowed"><s>The schedule cannot be reset in the current state.</s><r>Расписание невозможно сбросить в текущем состоянии.</r></e>
+  <e k="K" key="DT_ResetSchedulePositionUnavailable"><s>The map's world position could not be read, so the schedule was not reset.</s><r>Мировое положение карты невозможно было прочитать, поэтому расписание не было сброшено.</r></e>
+  <e k="K" key="DT_ResetScheduleSuccess"><s>This map's schedule has been reset; automatic meals will be attempted again.</s><r>Расписание этой карты было сброшено; автоматическое питание будет предпринято снова.</r></e>
+  <e k="K" key="DT_ResetScheduleUnavailable"><s>No dining schedule is available on the current map, or the game is still loading.</s><r>На текущей карте нет расписания обедов, или игра все еще загружается.</r></e>
+  <e k="K" key="DT_ResetSettings"><s>Reset to defaults</s><r>Сбросить настройки по умолчанию</r></e>
+  <e k="K" key="DT_ResetSettingsDescription"><s>Restore all DinnerTogether options to their defaults: after-meal stay 1 hour, departure spread 0.25 hours, meal bell enabled, gathering time from the default schedule, communal meal mood bonus back to its default.</s><r>Восстановите все параметры DinnerTogether к значениям по умолчанию: пребывание после еды 1 час, интервал отъезда 0,25 часа, включен звонок о приеме пищи, время сбора по расписанию по умолчанию, бонус настроения за совместным приемом пищи обратно к значениям по умолчанию.</r></e>
+  <e k="K" key="DT_ScheduleAdmissionBarrier"><s>Automatic meals are waiting for meal activities on every map to finish loading.</s><r>Автоматическое питание ожидает завершения загрузки действий по приему пищи на каждой карте.</r></e>
+  <e k="K" key="DT_ScheduleAdmissionConfig"><s>Automatic meals are paused because the schedule configuration is invalid.</s><r>Автоматическое питание приостановлено, поскольку конфигурация расписания недействительна.</r></e>
+  <e k="K" key="DT_ScheduleAdmissionReviewRequired"><s>Automatic meals must complete the appropriate new-map or loaded-game review before starting.</s><r>Перед началом автоматического питания необходимо выполнить соответствующий обзор новой карты или загруженной игры.</r></e>
+  <e k="K" key="DT_ScheduleAdmissionTime"><s>Automatic meals are waiting for a valid game time to establish their starting boundary.</s><r>Автоматические блюда ждут допустимого игрового времени, чтобы установить начальную границу.</r></e>
+  <e k="K" key="DT_ScheduleHistoryEntries"><s>Schedule history entries: {0}</s><r>Записи истории расписания: {0}</r></e>
+  <e k="K" key="DT_ScheduleHistoryEntriesDescription"><s>How many results the schedule history tab shows ({0}–{1}). Display only; saved history is not deleted.</s><r>Сколько результатов показывает вкладка истории расписания ({0}–{1}). Только отображение; сохраненная история не удаляется.</r></e>
+  <e k="K" key="DT_ScheduleInsufficientBody"><s>This meal didn't happen — of the {0} assigned, {1}; only {2} could attend, short of {3}.</s><r>Этого приема пищи не произошло — из назначенных {0}, {1}; только {2} могли присутствовать, не считая {3}.</r></e>
+  <e k="K" key="DT_ScheduleInsufficientBodyNone"><s>This meal didn't happen — of the {0} assigned, {1}; nobody could attend, short of {2}.</s><r>Этого приема пищи не произошло — из назначенных {0}, {1}; никто не смог присутствовать, за исключением {2}.</r></e>
+  <e k="K" key="DT_ScheduleInsufficientCounts"><s>This meal didn't happen: {0} invited, and only {1} could attend, short of {2}.</s><r>Этого ужина не произошло: приглашено {0}, и только {1} смог присутствовать, не считая {2}.</r></e>
+  <e k="K" key="DT_ScheduleInsufficientCountsNone"><s>This meal didn't happen: {0} invited, and nobody could attend, short of {1}.</s><r>Этого ужина не произошло: приглашено {0}, и никто не смог присутствовать, кроме {1}.</r></e>
+  <e k="K" key="DT_ScheduleInsufficientEmptyRoster"><s>Meal aborted, no participants are assigned.</s><r>Прием пищи прерван, участники не назначены.</r></e>
+  <e k="K" key="DT_ScheduleInsufficientRoster"><s>This meal didn't happen: only {0} had a usable seat, short of {1}.</s><r>Этого обеда не произошло: только в {0} было свободное место, не считая {1}.</r></e>
+  <e k="K" key="DT_ScheduleLoadActivityReviewUnavailable"><s>Automatic meals are paused because meal activity ownership could not be verified.</s><r>Автоматическое питание приостановлено, поскольку не удалось подтвердить право собственности на прием пищи.</r></e>
+  <e k="K" key="DT_ScheduleLoadAmbiguousActivityLink"><s>Automatic meals are paused because a saved meal cannot be matched safely to its activity.</s><r>Автоматическое питание приостанавливается, поскольку сохраненный прием пищи невозможно безопасно сопоставить с его действием.</r></e>
+  <e k="K" key="DT_ScheduleLoadGroupReviewUnavailable"><s>Automatic meals are paused because dining group records could not be verified.</s><r>Автоматическое питание приостановлено, поскольку не удалось проверить записи группы обедов.</r></e>
+  <e k="K" key="DT_ScheduleLoadInvalidSchedule"><s>Automatic meals are paused because the saved schedule is invalid.</s><r>Автоматическое питание приостановлено, поскольку сохраненное расписание недействительно.</r></e>
+  <e k="K" key="DT_ScheduleLoadNotReviewed"><s>Automatic meals are waiting for schedule review.</s><r>Автоматические блюда ждут пересмотра расписания.</r></e>
+  <e k="K" key="DT_ScheduleLoadRecordsReviewed"><s>Meal records have been reviewed. Automatic meals are waiting for admission checks.</s><r>Записи о приеме пищи проверены. Автоматические блюда ждут входных проверок.</r></e>
+  <e k="K" key="DT_ScheduleLoadRemoved"><s>Automatic meals are unavailable because this map has been removed.</s><r>Автоматическое питание недоступно, поскольку эта карта была удалена.</r></e>
+  <e k="K" key="DT_ScheduleLoadReviewing"><s>Automatic meals are waiting for loaded meal records to be reviewed.</s><r>Автоматические блюда ожидают проверки загруженных записей о приеме пищи.</r></e>
+  <e k="K" key="DT_ScheduleMealFallback"><s>Meal {0}</s><r>Еда {0}</r></e>
+  <e k="K" key="DT_SchedulePositionChanged"><s>Automatic meals are paused because the saved map position or longitude changed.</s><r>Автоматическое питание приостанавливается, поскольку изменилось сохраненное положение на карте или долгота.</r></e>
+  <e k="K" key="DT_SchedulePositionReanchored"><s>The map position changed. Automatic meals for {0} resumed from the current position; earlier schedule history and skip marks were cleared.</s><r>Положение карты изменилось. Автоматическое питание на {0} возобновлено с текущей позиции; предыдущая история расписания и отметки пропуска были удалены.</r></e>
+  <e k="K" key="DT_SchedulePositionUnavailable"><s>Automatic meals are unavailable because this map has no supported world position.</s><r>Автоматическое питание недоступно, поскольку у этой карты нет поддерживаемого положения в мире.</r></e>
+  <e k="K" key="DT_ScheduleReasonBusyWork"><s>{0} busy with work</s><r>{0} занят работой</r></e>
+  <e k="K" key="DT_ScheduleReasonCarrying"><s>{0} carrying something</s><r>{0} несёт что-то</r></e>
+  <e k="K" key="DT_ScheduleReasonDraftedOrMental"><s>{0} drafted or unstable</s><r>{0} драфтовый или нестабильный</r></e>
+  <e k="K" key="DT_ScheduleReasonIncapable"><s>{0} unable to move</s><r>{0} не могу двигаться</r></e>
+  <e k="K" key="DT_ScheduleReasonNoFood"><s>{0} found no food</s><r>{0} не нашел еды</r></e>
+  <e k="K" key="DT_ScheduleReasonNotHungry"><s>{0} not hungry</s><r>{0} не голоден</r></e>
+  <e k="K" key="DT_ScheduleReasonOther"><s>{0} for other reasons</s><r>{0} по другим причинам</r></e>
+  <e k="K" key="DT_ScheduleReasonOtherActivity"><s>{0} at another activity</s><r>{0} на другом занятии</r></e>
+  <e k="K" key="DT_ScheduleReasonOtherJoin"><s>, and </s><r>, и </r></e>
+  <e k="K" key="DT_ScheduleReasonResting"><s>{0} resting</s><r>{0} отдыхает</r></e>
+  <e k="K" key="DT_ScheduleReasonSeatBusy"><s>{0} seat occupied</s><r>{0} место занято</r></e>
+  <e k="K" key="DT_ScheduleReasonSeatInvalid"><s>{0} seat unusable</s><r>{0} сиденье непригодно для использования</r></e>
+  <e k="K" key="DT_ScheduleReasonSeatUnreachable"><s>{0} could not reach a seat</s><r>{0} не смог добраться до места</r></e>
+  <e k="K" key="DT_ScheduleReasonUnavailable"><s>{0} unavailable</s><r>{0} недоступен</r></e>
+  <e k="K" key="DT_ScheduleResultBusy"><s>This meal didn't happen — another communal meal is still running, or the last one is still being cleared. The next scheduled meal will try again once the table is free.</s><r>Этого приема пищи не произошло — еще идет очередной совместный прием пищи или последний все еще очищается. Следующий запланированный прием пищи будет повторен, как только стол освободится.</r></e>
+  <e k="K" key="DT_ScheduleResultFailed"><s>The scheduled meal could not start. It will not be retried.</s><r>Запланированный прием пищи не начался. Повторная попытка не будет выполнена.</r></e>
+  <e k="K" key="DT_ScheduleResultInsufficient"><s>Skipped because too few assigned participants can participate.</s><r>Пропущено, поскольку принять участие могут слишком мало назначенных участников.</r></e>
+  <e k="K" key="DT_ScheduleResultInterrupted"><s>Interrupted when loading the game. This meal will not be restarted.</s><r>Прерывается при загрузке игры. Этот прием пищи не будет возобновлен.</r></e>
+  <e k="K" key="DT_ScheduleResultInvalidated"><s>The scheduled meal is no longer valid and will not be started.</s><r>Запланированный прием пищи больше не действителен и не будет начат.</r></e>
+  <e k="K" key="DT_ScheduleResultPending"><s>Preparing the scheduled meal.</s><r>Приготовление запланированного обеда.</r></e>
+  <e k="K" key="DT_ScheduleResultSkipped"><s>Skipped as requested.</s><r>Пропустил по запросу.</r></e>
+  <e k="K" key="DT_ScheduleResultStarted"><s>The scheduled meal has started.</s><r>Запланированный прием пищи начался.</r></e>
+  <e k="K" key="DT_ScheduleResultUnsafe"><s>Skipped because a threat is active near the dining table.</s><r>Пропущено, поскольку рядом с обеденным столом активна угроза.</r></e>
+  <e k="K" key="DT_ScheduleRuleAll"><s>the full roster ({0} people)</s><r>полный состав ({0} человек)</r></e>
+  <e k="K" key="DT_ScheduleRuleHalf"><s>the half threshold (at least {0})</s><r>полупорог (не менее {0})</r></e>
+  <e k="K" key="DT_ScheduleRuleMinimum"><s>the {0}-person minimum</s><r>минимум {0} человек</r></e>
+  <e k="K" key="DT_ScheduledMealStartedMessage"><s>{0}: scheduled communal meal started for {1} participants.</s><r>{0}: запланированный общий обед начался для {1} участников.</r></e>
+  <e k="K" key="DT_ScopeAssignedGroup"><s>Assigned in this scope</s><r>Назначено в этой области</r></e>
+  <e k="K" key="DT_SeatOwner"><s>Seat owner: {0}</s><r>Владелец места: {0}</r></e>
+  <e k="K" key="DT_SeatsTab"><s>Seat arrangement</s><r>Расположение сидений</r></e>
+  <e k="K" key="DT_SeatsTitle"><s>Seats: {0}</s><r>Мест: {0}</r></e>
+  <e k="K" key="DT_SettingsGroupDebug"><s>Debug</s><r>Отлаживать</r></e>
+  <e k="K" key="DT_SettingsGroupForcedMeal"><s>Forced meal settings</s><r>Принудительные настройки еды</r></e>
+  <e k="K" key="DT_SettingsGroupIcons"><s>Icons</s><r>Иконки</r></e>
+  <e k="K" key="DT_SettingsGroupMeal"><s>Meal settings</s><r>Настройки питания</r></e>
+  <e k="K" key="DT_SettingsGroupReset"><s>Reset</s><r>Перезагрузить</r></e>
+  <e k="K" key="DT_SharedSeatCannotAssign"><s>This seat touches more than one dining table and cannot receive a new owner. Its current owner is kept and can be unassigned.</s><r>Это сиденье касается более чем одного обеденного стола и не может принять нового владельца. Его текущий владелец сохраняется, и его назначение может быть отменено.</r></e>
+  <e k="K" key="DT_SharedSeatOwnerRetained"><s>The existing seat assignment is kept. You can remove it explicitly.</s><r>Существующее распределение мест сохраняется. Вы можете удалить его явно.</r></e>
+  <e k="K" key="DT_SharedSeatWarning"><s>This seat cell touches more than one dining table and cannot be used for communal meals or receive a new owner. Move a table or chair so this cell touches only one dining table; eligibility returns when the conflict is removed. Normal everyday use is unaffected.</s><r>Эта ячейка сиденья соприкасается более чем с одним обеденным столом и не может использоваться для совместного приема пищи или приема нового владельца. Переместите стол или стул так, чтобы эта ячейка касалась только одного обеденного стола; Право на участие возвращается, когда конфликт устранен. Обычное повседневное использование не пострадает.</r></e>
+  <e k="K" key="DT_ShowCultureIcons"><s>Show culture icons on colonist cards</s><r>Показывать значки культур на карточках колонистов.</r></e>
+  <e k="K" key="DT_ShowCultureIconsDescription"><s>Display the culture associated with each colonist's ideoligion. Culture icons are distinct from ideoligion emblems.</s><r>Покажите культуру, связанную с идеологией каждого колониста. Иконы культуры отличаются от эмблем идеологии.</r></e>
+  <e k="K" key="DT_ShowFoodPreferenceIcons"><s>Show food preference icons (Personal Food Preferences)</s><r>Показывать значки предпочтений в еде (личные предпочтения в еде)</r></e>
+  <e k="K" key="DT_ShowFoodPreferenceIconsDescription"><s>Display personal food preference icons and tooltips in Meals and seats.</s><r>Отображение значков и подсказок личных предпочтений в еде в разделе «Питание и места».</r></e>
+  <e k="K" key="DT_Unassign"><s>Remove seat owner</s><r>Удалить владельца места</r></e>
+  <e k="K" key="DT_UnassignedGroup"><s>No assigned seat</s><r>Нет назначенного места</r></e>
+</AutoTranslateCache>
